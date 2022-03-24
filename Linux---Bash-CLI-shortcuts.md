@@ -1,0 +1,1 @@
+* Ctrl-U: delete all characters before cursor 
