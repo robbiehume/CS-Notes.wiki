@@ -16,7 +16,7 @@
 * Create new branch: git checkout -b <new_branch_name>
 * Checkout branch: git checkout <branch_name>
 
-####HEAD is a pointer to a branch, it tells you what is checked out
+#### HEAD is a pointer to a branch, it tells you what is checked out
 
 #### Un add file:
 * git reset <file>
@@ -31,7 +31,7 @@
 * It allows other team members to review the code and provide feedback before merging
 * Pull requests are based upon branches, not individual commits
 
-####Merge a branch:
+#### Merge a branch:
 * git merge <branch_name> : merges branch_name into the current branch
 * When git performs a merge, it looks for 3 commits
     1. common ancestor commit: the latest commit in common
