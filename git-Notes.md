@@ -21,7 +21,7 @@
 #### Un add file:
 * git reset <file>
 
-####Push to branch:
+#### Push to branch:
 * git push origin master
     * if -u flag added after git, it will save the settings so that typing "git push" would automatically push to origin master
 
