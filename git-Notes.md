@@ -9,20 +9,20 @@
 * Show commit graph: git log --all --decorate --oneline --graph
 
 #### Setup local repository from remote repository:
-* git remote add origin <link_to_remote_repo>
+* `git remote add origin <link_to_remote_repo>`
     * This adds a remote, which is essentially a url to another repository
     * The command essentially maps the word "origin" to the url given 
 #### Branching:
-* Create new branch: git checkout -b <new_branch_name>
-* Checkout branch: git checkout <branch_name>
+* Create new branch: `git checkout -b <new_branch_name>`
+* Checkout branch: `git checkout <branch_name>`
 
 #### HEAD is a pointer to a branch, it tells you what is checked out
 
 #### Un add file:
-* git reset <file>
+* `git reset <file>`
 
 #### Push to branch:
-* git push origin master
+* `git push origin master`
     * if -u flag added after git, it will save the settings so that typing "git push" would automatically push to origin master
 
 #### Pull requests:
@@ -32,7 +32,7 @@
 * Pull requests are based upon branches, not individual commits
 
 #### Merge a branch:
-* git merge <branch_name> : merges branch_name into the current branch
+* `git merge <branch_name>` : merges branch_name into the current branch
 * When git performs a merge, it looks for 3 commits
     1. common ancestor commit: the latest commit in common
     2. last commit on parent branch
@@ -53,12 +53,12 @@
 * Instead of resolving a merge conflict, you can also undo it by going back to the state before the conflict happened
     * This is done with the --abort flag
 
-#### Check if branch is merged: git branch --merged
-#### Delete branch: git branch -d <branch_name>
+#### Check if branch is merged: `git branch --merged`
+#### Delete branch: `git branch -d <branch_name>`
 
 #### Rebase:
 
 Use this sequence -> if local changes conflict with the upstream changes and git pull refuses to overwrite your changes.  In that case, you can stash your changes away, perform a pull, and then unstash
-	git stash
-	git pull
-	git stash pop
+	`git stash`
+	`git pull`
+	`git stash pop`
