@@ -1,1 +1,64 @@
-Each developer has a local repository which is a copy/version of the remote repository
+* Each developer has a local repository which is a copy/version of the remote repository
+    * The remote directory is "the source of truth"; it's the most up to date version
+* Github tracks history of commits
+* A branch is a copy of a repository at a certain point in time that has different changes
+    * It allows you to work on and test a new feature without directly affecting the master branch
+    * Once you're sure the feature branch is working okay, you merge it with the master branch
+    * On the feature branch, you can still continuously update it with the most recent updates from master 
+* Staging area (AKA index): place to temporarily adding files to be included in the next commit
+* Show commit graph: git log --all --decorate --oneline --graph
+
+#### Setup local repository from remote repository:
+* git remote add origin <link_to_remote_repo>
+    * This adds a remote, which is essentially a url to another repository
+    * The command essentially maps the word "origin" to the url given 
+#### Branching:
+* Create new branch: git checkout -b <new_branch_name>
+* Checkout branch: git checkout <branch_name>
+
+####HEAD is a pointer to a branch, it tells you what is checked out
+
+#### Un add file:
+* git reset <file>
+
+####Push to branch:
+* git push origin master
+    * if -u flag added after git, it will save the settings so that typing "git push" would automatically push to origin master
+
+#### Pull requests:
+* This is a feature provided by a git hosting service (GitHub, GitLab, etc.) so may slightly vary between them
+* Pull requests are a way to communicate about code and review it
+* It allows other team members to review the code and provide feedback before merging
+* Pull requests are based upon branches, not individual commits
+
+####Merge a branch:
+* git merge <branch_name> : merges branch_name into the current branch
+* When git performs a merge, it looks for 3 commits
+    1. common ancestor commit: the latest commit in common
+    2. last commit on parent branch
+    3. last commit on child branch
+* git merge connects all these commits together 
+
+#### Types of merges:
+* Fast-forward merge: there is a direct commit path between the two branches
+    * This is when the parent branch hasn't changed since the child branched off
+* 3-way merge: need a merge commit to combine the two branches
+
+#### Merge conflict:
+* Merge conflicts can occur when merging changes from a different source cause contradictions 
+    * Can also occur from a pull, rebase, or stash
+* Usually caused when trying to merge branches that have changed the same line(s) in the same file(s)
+* Manually solve the merge conflict, then commit the change
+* Fix the file (resolve the merge conflict), add those changes, then commit the changes, and then you should be able to push/pull again
+* Instead of resolving a merge conflict, you can also undo it by going back to the state before the conflict happened
+    * This is done with the --abort flag
+
+#### Check if branch is merged: git branch --merged
+#### Delete branch: git branch -d <branch_name>
+
+#### Rebase:
+
+Use this sequence -> if local changes conflict with the upstream changes and git pull refuses to overwrite your changes.  In that case, you can stash your changes away, perform a pull, and then unstash
+	git stash
+	git pull
+	git stash pop
