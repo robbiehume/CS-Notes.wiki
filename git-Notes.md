@@ -1,3 +1,4 @@
+#### General
 * Each developer has a local repository which is a copy/version of the remote repository
     * The remote directory is "the source of truth"; it's the most up to date version
 * Github tracks history of commits
