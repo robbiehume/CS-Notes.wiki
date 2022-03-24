@@ -1,3 +1,4 @@
+
 #### General
 * Each developer has a local repository which is a copy/version of the remote repository
     * The remote directory is "the source of truth"; it's the most up to date version
@@ -63,3 +64,10 @@ Use this sequence -> if local changes conflict with the upstream changes and git
 * `git stash`
 * `git pull`
 * `git stash pop`
+
+
+
+
+![image](https://user-images.githubusercontent.com/64663489/160008726-f3378170-abe7-40dd-92f1-f748d4e6daf2.png)
+![image](https://user-images.githubusercontent.com/64663489/160008813-947982b7-75e6-4081-80f0-dc49cd42a362.png)
+
