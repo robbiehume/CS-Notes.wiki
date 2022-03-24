@@ -1,1 +1,1 @@
-* [git notes](https://github.com/robbiehume/CS-Notes/wiki/Git-Notes)
+Each developer has a local repository which is a copy/version of the remote repository
