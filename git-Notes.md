@@ -10,18 +10,27 @@
 * Staging area (AKA index): place to temporarily adding files to be included in the next commit
 * Show commit graph: git log --all --decorate --oneline --graph
 
+## Setup
+
 #### Setup local repository from remote repository:
 * `git remote add origin <link_to_remote_repo>`
     * This adds a remote, which is essentially a url to another repository
     * The command essentially maps the word "origin" to the url given 
-#### Branching:
+#### Set git name and email:
+* `git config --global user.name "Robbie"`
+* `git config --global user.email "<email>"`
+
+
+## Branching:
 * Create new branch: `git checkout -b <new_branch_name>`
 * Checkout branch: `git checkout <branch_name>`
 
 #### HEAD is a pointer to a branch, it tells you what is checked out
 
-#### Un add file:
-* `git reset <file>`
+## Staging
+* **Add all files:** `git `
+* **Remove file from staging area** (un-add file): `git reset <file>`
+* **Remove all files from staging area:** `git reset`
 
 #### Push to branch:
 * `git push origin master`
@@ -33,6 +42,7 @@
 * It allows other team members to review the code and provide feedback before merging
 * Pull requests are based upon branches, not individual commits
 
+## Merging
 #### Merge a branch:
 * `git merge <branch_name>` : merges branch_name into the current branch
 * When git performs a merge, it looks for 3 commits
@@ -57,6 +67,15 @@
 
 #### Check if branch is merged: `git branch --merged`
 #### Delete branch: `git branch -d <branch_name>`
+
+#### Merge local branch with master without losing local changes: [Link](https://www.csestack.org/merge-local-branch-with-master-changes/)
+* *On local branch*
+* `git stash`
+* `git checkout master`
+* `git pull origin master`
+* `git checkout <local branch>`
+* `git merge master `
+* `git stash pop`
 
 #### Rebase:
 
