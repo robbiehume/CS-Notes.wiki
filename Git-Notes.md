@@ -1,1 +1,1 @@
-[git notes](https://github.com/robbiehume/CS-Notes/wiki/Git-Notes)
+* [git notes](https://github.com/robbiehume/CS-Notes/wiki/Git-Notes)
