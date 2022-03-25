@@ -2,23 +2,27 @@
 #### General
 * Each developer has a local repository which is a copy/version of the remote repository
     * The remote directory is "the source of truth"; it's the most up to date version
-* Github tracks history of commits
+* Github / GitLab tracks history of commits
 * A branch is a copy of a repository at a certain point in time that has different changes
     * It allows you to work on and test a new feature without directly affecting the master branch
     * Once you're sure the feature branch is working okay, you merge it with the master branch
     * On the feature branch, you can still continuously update it with the most recent updates from master 
 * Staging area (AKA index): place to temporarily adding files to be included in the next commit
-* Show commit graph: git log --all --decorate --oneline --graph
+* **Show commit graph:** `git log --all --decorate --oneline --graph`
+* **Get help with a command:** `git help <command>`
 
 ## Setup
+
+#### Set git name and email:
+* `git config --global user.name "Robbie"`
+* `git config --global user.email "<email>"`
 
 #### Setup local repository from remote repository:
 * `git remote add origin <link_to_remote_repo>`
     * This adds a remote, which is essentially a url to another repository
     * The command essentially maps the word "origin" to the url given 
-#### Set git name and email:
-* `git config --global user.name "Robbie"`
-* `git config --global user.email "<email>"`
+
+#### **Clone a remote repo:** `git clone <url> <where to clone>`
 
 
 ## Branching:
@@ -29,6 +33,7 @@
 
 ## Staging
 * **Add all files:** `git `
+* ? git add -A ? (add all untrackedchanged files?)
 * **Remove file from staging area** (un-add file): `git reset <file>`
 * **Remove all files from staging area:** `git reset`
 
