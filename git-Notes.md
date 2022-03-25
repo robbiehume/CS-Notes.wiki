@@ -22,7 +22,7 @@
     * This adds a remote, which is essentially a url to another repository
     * The command essentially maps the word "origin" to the url given 
 
-#### **Clone a remote repo:** `git clone <url> <where to clone>`
+**Clone a remote repo:** `git clone <url> <where to clone>`
 
 
 ## Branching:
