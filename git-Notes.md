@@ -3,11 +3,11 @@
 * Each developer has a local repository which is a copy/version of the remote repository
     * The remote directory is "the source of truth"; it's the most up to date version
 * Github / GitLab tracks history of commits
-* A branch is a copy of a repository at a certain point in time that has different changes
+* A **branch** is a copy of a repository at a certain point in time that has different changes
     * It allows you to work on and test a new feature without directly affecting the master branch
     * Once you're sure the feature branch is working okay, you merge it with the master branch
     * On the feature branch, you can still continuously update it with the most recent updates from master 
-* Staging area (AKA index): place to temporarily adding files to be included in the next commit
+* **Staging area** (AKA index): place to temporarily adding files to be included in the next commit
 * **Show commit graph:** `git log --all --decorate --oneline --graph`
 * **Get help with a command:** `git help <command>`
 
@@ -36,6 +36,8 @@
 * ? git add -A ? (add all untrackedchanged files?)
 * **Remove file from staging area** (un-add file): `git reset <file>`
 * **Remove all files from staging area:** `git reset`
+
+## Pushing / Pulling
 
 #### Push to branch:
 * `git push origin master`
