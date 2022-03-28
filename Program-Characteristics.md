@@ -1,1 +1,30 @@
-note
+#### Programming Paradigms:
+* Imperative: programming with an explicit sequence of commands that update state
+    * Procedural: specifies series of well-structured procedures and steps to compose a program
+        * C, Java, BASIC
+    * Object-Oriented: based on objects and data encapsulation 
+         * Java, Python, JavaScript, C++
+    * Parallel Processing Approach:
+* Declarative: programming by specifying the result you want, not how to get it
+    * Functional: programs constructed by applying and composing functions. Loops and conditional statements are NOT supported
+        * Scala, Haskell, JavaScript?
+    * Logical:
+    * Database Processing Approach:
+
+#### Weak vs Strong Typed:
+* Weak: implicit casting of data types
+* Strong: no combining two different data types
+
+#### Dynamic vs Static Typed:
+* Dynamic
+* Static
+
+#### Compiled vs Interpreted:
+* Compiled: translate instructions once before running code
+* Interpreted: translate instructions while code is executed
+    * Slows it down and can potentially make it harder to test/debug
+    * Allows for dynamic typing
+* Hybrid:
+
+#### Low-level vs High-level:
+	
