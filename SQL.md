@@ -6,13 +6,13 @@
 		If any of these tables are not directly related, also include all tables between them and figure out how to join them correctly
 * Start with smaller/simpler queries and put them together, checking the results along the way
 
-#### Approach to Complex SQL Queries
+#### [Approach to Complex SQL Queries](https://www.youtube.com/watch?v=Vy8NRI24aXg)
 * 0.1. look at the question, what will I need?
     * What tables?
     * GROUP BY?
     * Subquery?
     * Outer joins?
-    * ### ### Big expressions?
+    * Big expressions?
 * 0.2. get some working code
 * Get the joins right 
     * Add one join at a time and test/verify along the way
