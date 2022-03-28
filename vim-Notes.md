@@ -1,2 +1,13 @@
 Comment multiple lines:
 * Ctrl+V to enter 'visual block mode, then select first character of lines you want to comment out
+* Shift+i to enter INSERT mode, then type #
+* Then hit ESC
+
+Copy lines without line numbers:
+* Hold Alt and start selecting from the beginning of line (for Mac, use Ctrl instead)
+* Or just turn off line numbers (:set nonu)
+
+<br/>
+
+
+![image](https://user-images.githubusercontent.com/64663489/160405793-80e31be6-93c1-4803-9880-b63102f528a6.png)
