@@ -36,6 +36,7 @@
 * ? git add -A ? (add all untrackedchanged files?)
 * **Remove file from staging area** (un-add file): `git reset <file>`
 * **Remove all files from staging area:** `git reset`
+* **See files that changed:** `git diff --name-only`
 
 ## Pushing / Pulling
 
