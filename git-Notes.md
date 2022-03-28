@@ -31,9 +31,11 @@
 
 #### HEAD is a pointer to a branch, it tells you what is checked out
 
-## Staging
-* **Add all files:** `git `
-* ? git add -A ? (add all untrackedchanged files?)
+## Staging / Committing
+* **Add all modified files:** `git add .`
+* **Add and commit all modified files:** `git commit -a -m "Message"`
+    * Only adds modified files and not new or deleted files
+* **Add all modified, new, and deleted files:** `git add -A` ?
 * **Remove file from staging area** (un-add file): `git reset <file>`
 * **Remove all files from staging area:** `git reset`
 * **See files that changed:** `git diff --name-only`
