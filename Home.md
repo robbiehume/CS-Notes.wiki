@@ -7,6 +7,7 @@ Welcome to the CS-Notes wiki!
     * [Program Characteristics](https://github.com/robbiehume/CS-Notes/wiki/Program-Characteristics)
     * [OOP notes](https://github.com/robbiehume/CS-Notes/wiki/OOP-notes)
     * [Processes and Threading](https://github.com/robbiehume/CS-Notes/wiki/Processes-and-Threading)
+    * [Memory Management](https://github.com/robbiehume/CS-Notes/wiki/Memory-Management)
 * [bash Scripting](https://github.com/robbiehume/CS-Notes/wiki/Bash-Scripting)
 * [Program Characteristics](https://github.com/robbiehume/CS-Notes/wiki/Program-Characteristics)
 * [TCP / IP Notes](https://github.com/robbiehume/CS-Notes/wiki/TCP-%5C---IP-Notes)
