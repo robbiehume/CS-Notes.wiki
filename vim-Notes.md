@@ -9,5 +9,6 @@ Copy lines without line numbers:
 
 <br/>
 
+**Save and run script:** `:w|!%:p`
 
 ![image](https://user-images.githubusercontent.com/64663489/160405793-80e31be6-93c1-4803-9880-b63102f528a6.png)
