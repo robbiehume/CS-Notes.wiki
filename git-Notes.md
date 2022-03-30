@@ -87,7 +87,7 @@
 * `git merge master `
 * `git stash pop`
 
-#### Rebase:
+#### ??? Rebase: ???
 
 Use this sequence -> if local changes conflict with the upstream changes and git pull refuses to overwrite your changes.  In that case, you can stash your changes away, perform a pull, and then unstash
 * `git stash`
