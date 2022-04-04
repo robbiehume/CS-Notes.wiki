@@ -23,22 +23,22 @@
 	else
 		echo "Your name is NOT Robbie or Jack"
 	fi`
-	Integer Comparison
-		Equal/NOT equal: -eq / -ne
-		Greater (Less) than: -gt / -lt
-		Greater (Less) than or equal to: -ge / -le
-	String comparison:
-		Equal: = or ==
-		NOT Equal: !=
-		Check if string is null (zero length): -z
-	File Condition Flags
-	  For the following flags: <flag> <filename> 
-		-e : true if file exists
-		-f : true if file exists and is a regular file
-		-d : true if file exists and is a directory
-		-s : true if the file has non-zero size
+- Integer Comparison
+    - Equal/NOT equal: -eq / -ne
+    - Greater (Less) than: -gt / -lt
+    - Greater (Less) than or equal to: -ge / -le
+- String comparison:
+    - Equal: = or ==
+    - NOT Equal: !=
+    - Check if string is null (zero length): -z
+- File Condition Flags
+    - For the following flags: <flag> <filename> 
+        - -e : true if file exists
+        - -f : true if file exists and is a regular file
+        - -d : true if file exists and is a directory
+        - -s : true if the file has non-zero size
 	
-	Case statement
+- Case statement
 		read - p 'Are you 21 or over? Y/N "  ANSWER
 		case "$ANSWER" in 
 			[yY] | [yY][eE][sS])
@@ -52,7 +52,7 @@
 				;;
 		Esac
 	
-	For loop
+- For loop
 		FILES=$(ls *.txt)
 		for FILE in $FILES
 			do 
@@ -60,7 +60,7 @@
 				mv $FILE $NEW-$FILE
 		done
 	
-	While loop
+- While loop
 		LINE=1
 		while read -r CURRENT_LINE
 			do
@@ -68,7 +68,7 @@
 				((LINE++))
 		done < "./file.txt"
 	
-	Function
+- Function
 		function sayHello() {
 			echo "Hello World, my name is $1"
 		}
