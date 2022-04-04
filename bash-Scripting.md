@@ -1,19 +1,19 @@
-- Variable
+- **Variable**
     - Can do: `my name is $NAME_VAR` or `my name is ${NAME_VAR}`
-- Increment number variable
+- **Increment number variable**
     - `((num++))`
 	Built-in variables
     - `$@`   //all command line arguments 
     - `$#`    // number of command line arguments
-- Print array values
+- **Print array values**
     - `echo ${arr[0]}`
-- User input
+- **User input**
     - `read -p "Enter your name: " NAME`
         - Input is stored to NAME variable
     - Multiple input:
         - `read name1 name2`
             - Stores first entered name as name1 and second as name2
-- If statement
+- **If statement**
     - ``` 
       if [ "$NAME" == "Robbie" ]
       then
@@ -25,22 +25,22 @@
           echo "Your name is NOT Robbie or Jack"
       fi
       ```
-- Integer Comparison
+- **Integer Comparison**
     - Equal/NOT equal: -eq / -ne
     - Greater (Less) than: -gt / -lt
     - Greater (Less) than or equal to: -ge / -le
-- String comparison:
+- **String comparison:**
     - Equal: = or ==
     - NOT Equal: !=
     - Check if string is null (zero length): -z
-- File Condition Flags
+- **File Condition Flags**
     - For the following flags: <flag> <filename> 
         - -e : true if file exists
         - -f : true if file exists and is a regular file
         - -d : true if file exists and is a directory
         - -s : true if the file has non-zero size
 	
-- Case statement
+- **Case statement**
     - ```
       read - p 'Are you 21 or over? Y/N "  ANSWER
       case "$ANSWER" in 
@@ -56,7 +56,7 @@
       Esac
       ```
 	
-- For loop
+- **For loop**
     - ```
       FILES=$(ls *.txt)
       for FILE in $FILES
@@ -66,7 +66,7 @@
       done
       ```
 	
-- While loop
+- **While loop**
     - ```
       LINE=1
       while read -r CURRENT_LINE
@@ -76,7 +76,7 @@
       done < "./file.txt"
       ```
 	
-- Function
+- **Function**
     - ```
       function sayHello() {
           echo "Hello World, my name is $1"
