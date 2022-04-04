@@ -1,1 +1,76 @@
-note
+- Variable
+    - Can do: `my name is $NAME_VAR` or `my name is ${NAME_VAR}`
+- Increment number variable
+    - `((num++))`
+	Built-in variables
+    - `$@`   //all command line arguments 
+    - `$#`    // number of command line arguments
+- Print array values
+    - `echo ${arr[0]}`
+- User input
+    - `read -p "Enter your name: " NAME`
+        - Input is stored to NAME variable
+    - Multiple input:
+        - `read name1 name2`
+            - Stores first entered name as name1 and second as name2
+- If statement
+    - ` if [ "$NAME" == "Robbie" ]
+	then
+		echo "Your name is Robbie"
+	elif [ "$NAME" == "Jack" ]
+	then
+		echo "Your name is Jack"
+	else
+		echo "Your name is NOT Robbie or Jack"
+	fi`
+	Integer Comparison
+		Equal/NOT equal: -eq / -ne
+		Greater (Less) than: -gt / -lt
+		Greater (Less) than or equal to: -ge / -le
+	String comparison:
+		Equal: = or ==
+		NOT Equal: !=
+		Check if string is null (zero length): -z
+	File Condition Flags
+	  For the following flags: <flag> <filename> 
+		-e : true if file exists
+		-f : true if file exists and is a regular file
+		-d : true if file exists and is a directory
+		-s : true if the file has non-zero size
+	
+	Case statement
+		read - p 'Are you 21 or over? Y/N "  ANSWER
+		case "$ANSWER" in 
+			[yY] | [yY][eE][sS])
+				echo 'You can have a beer :)'
+				;;
+			[nN] | [nN][oO])
+				echo 'Sorry, no drinking'
+				;;
+			*)
+				echo 'Please enter y/yes or n/no'
+				;;
+		Esac
+	
+	For loop
+		FILES=$(ls *.txt)
+		for FILE in $FILES
+			do 
+				echo "Renaming $FILE to new-$FILE"
+				mv $FILE $NEW-$FILE
+		done
+	
+	While loop
+		LINE=1
+		while read -r CURRENT_LINE
+			do
+				echo "$LINE: $CURRENT_LINE"
+				((LINE++))
+		done < "./file.txt"
+	
+	Function
+		function sayHello() {
+			echo "Hello World, my name is $1"
+		}
+		
+		sayHello "Robbie"
