@@ -1,3 +1,5 @@
+## [Network Routing: Diagrams and info ](https://lucid.app/lucidchart/ec251994-5e28-4172-8e35-425c584a6f12/view?page=0_0#)
+
 ## OSI Model:
 - Helps provide a big picture view and isolate issues to a certain layer 
 - 7 layers:
