@@ -40,7 +40,26 @@ Syntax:
 
 ## Operators:
 Equality:
-- == : implicitly cast and check if same value 
-    - `1 == "1"` // true
-- === : check if they are the same type **and** value 
-    - `1 === "1"` // false
+- `==` (!=) : implicitly cast and check if same value 
+    - `1 == "1"` &nbsp; // true
+- `===` (!==) : check if they are the same type **and** value 
+    - `1 === "1"`&nbsp; // false
+- Spaceship (`<=>`): 
+    - $x <=> $y returns: 
+        - 1 if left ($x) is greater than right ($y)
+        - 0 if equal
+        - -1 if right ($y) is greater than left ($x)
+
+Logical:
+- `and` / `&&`
+- `or` / `||`
+- `xor`: true only if one of the expressions is true, false otherwise (both true/false)
+
+String operator (`.`):
+- Combine strings:
+    - ```
+      $a = "My name is ";
+      $b = $a . "is Robbie";
+      ```
+
+Control structures:
