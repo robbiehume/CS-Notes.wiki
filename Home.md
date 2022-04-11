@@ -11,5 +11,8 @@ Welcome to the CS-Notes wiki!
 * [bash Scripting](https://github.com/robbiehume/CS-Notes/wiki/Bash-Scripting)
 * [Program Characteristics](https://github.com/robbiehume/CS-Notes/wiki/Program-Characteristics)
 * [TCP / IP Notes](https://github.com/robbiehume/CS-Notes/wiki/TCP-%5C---IP-Notes)
-* [Python](https://github.com/robbiehume/CS-Notes/wiki/Python)
-* [SQL](https://github.com/robbiehume/CS-Notes/wiki/SQL)
+
+* Languages
+    * [Python](https://github.com/robbiehume/CS-Notes/wiki/Python)
+    * [SQL](https://github.com/robbiehume/CS-Notes/wiki/SQL)
+    * [PHP](https://github.com/robbiehume/CS-Notes/wiki/PHP)
