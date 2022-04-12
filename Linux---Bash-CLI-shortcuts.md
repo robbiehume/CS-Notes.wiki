@@ -1,3 +1,13 @@
+### Terminal vs shell (bash) vs CLI vs Command Prompt
+* **Terminal** (emulator): the actual window that comes up where you run stuff
+    * Emulates the old classical terminal where you put commands 
+    * May do additional things also 
+* **Shell** (bash): the language that runs in most terminal emulators 
+    * It is a program that provides an interface between the user and the OS / kernel
+* **Command line** (CLI): the line you're actually typing on 
+* **Command prompt** (PS1): the part to the left of the command line 
+    * It's built / defined in the shell
+
 * Ctrl-U: delete all characters before cursor 
 * Ctrl-K : delete all characters after cursor 
 * Ctrl-W : delete previous word 
