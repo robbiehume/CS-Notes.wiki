@@ -1,3 +1,4 @@
+[Using Git commands that will make you look like a senior developer](https://levelup.gitconnected.com/using-git-commands-that-will-make-you-look-like-a-senior-developer-14247f4aca3b)
 
 #### General
 * Each developer has a local repository which is a copy/version of the remote repository
