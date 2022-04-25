@@ -7,13 +7,13 @@
     * Treats objects on server-side as resources that can be created or destroyed
         * Ex. of server-side object: a blog post in a database  
 
-HTTP Methods:
+**HTTP Methods:**
 * **GET**: retrieve data from a specified resource
 * **POST**: submit data to be processed to a specific resource 
 * **PUT**: update a specified resource 
 * **DELETE**: delete a specified resource 
 
-Authentication:
+**Authentication:**
 * Some APIs require authentication to use their service
 * Can be done with OAUTH token
 
