@@ -11,6 +11,7 @@ Welcome to the CS-Notes wiki!
 * [bash Scripting](https://github.com/robbiehume/CS-Notes/wiki/Bash-Scripting)
 * [Program Characteristics](https://github.com/robbiehume/CS-Notes/wiki/Program-Characteristics)
 * [TCP / IP Notes](https://github.com/robbiehume/CS-Notes/wiki/TCP-%5C---IP-Notes)
+* [REST API & HTTP](https://github.com/robbiehume/CS-Notes/wiki/REST-API-&-HTTP)
 
 * Languages
     * [Python](https://github.com/robbiehume/CS-Notes/wiki/Python)
