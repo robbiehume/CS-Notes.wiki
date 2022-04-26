@@ -1,6 +1,8 @@
-**Links**
+Links
 * [What is a REST API?](https://www.youtube.com/watch?v=lsMQRaeKNDk)
 * [Web Server Concepts and Example](https://www.youtube.com/watch?v=9J1nJOivdyw)
+
+***
 
 **API** (Application programming interface): contract provided by one piece of software to another 
 * Structured request and response
