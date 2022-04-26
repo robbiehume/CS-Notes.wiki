@@ -1,10 +1,10 @@
 Links
-* [AWS Lambda & Serverless](https://www.youtube.com/watch?v=71cd5XerKss)
+* [AWS Lambda & Serverless Framework](https://www.youtube.com/watch?v=71cd5XerKss)
 * [Serverless with Lambda & API Gateway | AWS BASICS](https://www.youtube.com/watch?v=CkbkMznVqQk)
 
 ***
 
-## Serverless
+## Serverless Architecture 
 * Serverless doesn't actually mean there's no server, it means that you as the developer don't have to care about the server behind the scenes 
     * As the developer, you don't have to care about writing code for a server, creating a server, maintaining a server, or deploying a server 
     * It allows you to focus on code instead of web server infrastructure 
