@@ -23,7 +23,7 @@
 * Some APIs require authentication to use their service
 * Can be done with OAUTH token
 
-**Web Servers**
+## **Web Servers**
 * A web server is essentially just a piece of software that serves web content
     * While it helps to have dedicated hardware for it, it can run on any computer 
 * To serve web content, a web server listens on a port for a request sent via a transport protocol and returns a response with the requested resource 
