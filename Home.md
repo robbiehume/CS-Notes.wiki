@@ -10,6 +10,8 @@ Welcome to the CS-Notes wiki!
     * [Memory Management](https://github.com/robbiehume/CS-Notes/wiki/Memory-Management)
 * [bash Scripting](https://github.com/robbiehume/CS-Notes/wiki/Bash-Scripting)
 * [Program Characteristics](https://github.com/robbiehume/CS-Notes/wiki/Program-Characteristics)
+
+**Networking**
 * [TCP / IP Notes](https://github.com/robbiehume/CS-Notes/wiki/TCP-%5C---IP-Notes)
 * [REST API & HTTP](https://github.com/robbiehume/CS-Notes/wiki/REST-API-&-HTTP)
 
