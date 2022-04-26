@@ -25,8 +25,7 @@ AWS Lambda Functions:
 * Event-driven approach; code functions only run when a trigger occurs
     * Ex: if a file is uploaded to an S3 storage bucket, take a certain action
 
-
 AWS API Gateway:
-
-
+* Allows you to create a RESTful API for AWS services (Lambda, EC2, etc.)
+    * Ex: can setup an API that runs a Lambda function when you make a certain HTTP request (GET, POST, etc.)
 ## Cloud Computing
