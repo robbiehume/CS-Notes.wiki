@@ -1,5 +1,6 @@
 Links
 * [AWS Lambda & Serverless](https://www.youtube.com/watch?v=71cd5XerKss)
+* [Serverless with Lambda & API Gateway | AWS BASICS](https://www.youtube.com/watch?v=CkbkMznVqQk)
 
 ***
 
