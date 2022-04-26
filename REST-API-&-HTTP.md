@@ -1,17 +1,21 @@
-* **API** (Application programming interface): contract provided by one piece of software to another 
-    * Structured request and response
-    * Is a way for two separate pieces of software to communicate with each other 
-    
-* **REST** (**Re**presentational **S**tate ******T******ransfer): architecture style for designing networked applications
-    * Relies on **stateless, client-server protocol**, usually **HTTP**
-    * Treats objects on server-side as resources that can be created or destroyed
-        * Ex. of server-side object: a blog post in a database  
-    * Usually returns JSON data
+**Links**
+* [What is a REST API?](https://www.youtube.com/watch?v=lsMQRaeKNDk)
+* [Web Server Concepts and Example](https://www.youtube.com/watch?v=9J1nJOivdyw)
 
-* **REST API Benefits**
-    * Simple / standardized
-    * Scalable / stateless
-    * High performance, mostly due to caching
+**API** (Application programming interface): contract provided by one piece of software to another 
+* Structured request and response
+* Is a way for two separate pieces of software to communicate with each other 
+    
+**REST** (**Re**presentational **S**tate ******T******ransfer): architecture style for designing networked applications
+* Relies on **stateless, client-server protocol**, usually **HTTP**
+* Treats objects on server-side as resources that can be created or destroyed
+    * Ex. of server-side object: a blog post in a database  
+* Usually returns JSON data
+
+**REST API Benefits**
+* Simple / standardized
+* Scalable / stateless
+* High performance, mostly due to caching
 
 **HTTP Methods:**
 * **GET**: retrieve data from a specified resource
