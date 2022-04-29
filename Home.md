@@ -14,7 +14,7 @@ Welcome to the CS-Notes wiki!
 
 **Languages**
 * [Python](https://github.com/robbiehume/CS-Notes/wiki/Python)
-    * [Python](https://github.com/robbiehume/CS-Notes/wiki/Django-(Python))
+    * [Django](https://github.com/robbiehume/CS-Notes/wiki/Django-(Python))
 * [SQL](https://github.com/robbiehume/CS-Notes/wiki/SQL)
 * [PHP](https://github.com/robbiehume/CS-Notes/wiki/PHP)
 * [bash scripting](https://github.com/robbiehume/CS-Notes/wiki/Bash-Scripting)
