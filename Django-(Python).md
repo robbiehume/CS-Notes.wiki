@@ -1,0 +1,6 @@
+* **Apps:** At the heart of every Django website is apps, which are small pieces of the project that make up the entire website
+    * Apps typically contain some kind of database models, URLs, views, and other info about about a particular part of the website
+* **Views:** functions that are in charge of processing a users request when they visit a certain URL or endpoint on the website.
+* **URL Routing:** to handle URL routing in a Django app, you create URL patterns in a list and attach different paths to those views
+    * This is how Django knows which view to fire off when a user visits a URL on the website
+* Template 
