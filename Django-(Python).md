@@ -3,4 +3,4 @@
 * **Views:** functions that are in charge of processing a users request when they visit a certain URL or endpoint on the website.
 * **URL Routing:** to handle URL routing in a Django app, you create URL patterns in a list and attach different paths to those views
     * This is how Django knows which view to fire off when a user visits a URL on the website
-* Template 
+*  
