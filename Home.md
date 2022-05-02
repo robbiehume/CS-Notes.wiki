@@ -18,6 +18,7 @@ Welcome to the CS-Notes wiki!
 * [SQL](https://github.com/robbiehume/CS-Notes/wiki/SQL)
 * [PHP](https://github.com/robbiehume/CS-Notes/wiki/PHP)
 * [bash scripting](https://github.com/robbiehume/CS-Notes/wiki/Bash-Scripting)
+* [HTML](https://github.com/robbiehume/CS-Notes/wiki/HTML)
 
 **Single topic pages**
 * [git notes](https://github.com/robbiehume/CS-Notes/wiki/Git-Notes)
