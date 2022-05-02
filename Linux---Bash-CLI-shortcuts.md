@@ -1,4 +1,6 @@
 ### Terminal vs shell (bash) vs CLI vs Command Prompt
+* [Difference between Terminal, Console, Shell, and Command Line - Article](https://www.geeksforgeeks.org/difference-between-terminal-console-shell-and-command-line/)
+* [Terminal vs. Bash vs. Command line vs. Prompt - YT Video](https://www.youtube.com/watch?v=hMSByvFHOro)
 * **Terminal** (emulator): the actual window that comes up where you run stuff
     * Emulates the old classical terminal where you put commands 
     * May do additional things also 
