@@ -7,3 +7,10 @@
 * **Static Routing**: web server serves actual file out of a folder 
 * **Dynamic Routing**: serve the content dynamically from a database depending on the user or other different data 
     * Does this by sending all requests to a single file that serves as an entry point for the web app which will dynamically return a response based on certain parameters
+
+
+## Websites / Web Apps
+* Static website: the resources it retrieves don't change
+    * A static website is like ordering takeout, but modern web apps are like dining in person at a sit-down restaurant which comes with a lot more complexity 
+* Dynamic website: resources and webpage can adapt depending on different factors (date, user, location, etc.)
+    * This is done with back-end logic  
