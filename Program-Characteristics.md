@@ -1,3 +1,13 @@
+| Language | Paradigm | Weak vs Strong | Dynamic vs Static | Comp. vs Interp. |
+| --- | --- | --- |  --- | --- |
+| Python | OOP | Strong | Dynamic | Interpreted |
+| Java | OOP | Strong | Static | Hybrid |
+| JavaScript | OOP | Weak | Dynamic | Interpreted |
+| C | Imperative/Procedural | Weak | Static | Compiled |
+| C++ | OOP | Weak | Static | Compiled |
+| PHP | Multi-paradigm | Weak | Dynamic | Interpreted |
+
+
 #### Programming Paradigms:
 * Imperative: programming with an explicit sequence of commands that update state
     * Procedural: specifies series of well-structured procedures and steps to compose a program
@@ -16,8 +26,8 @@
 * Strong: no combining two different data types
 
 #### Dynamic vs Static Typed:
-* Dynamic
-* Static
+* Dynamic: data types are not predefined for variables; the type is determined at runtime
+* Static: variable data type must be declared before defining value 
 
 #### Compiled vs Interpreted:
 * Compiled: translate instructions once before running code
@@ -28,3 +38,4 @@
 
 #### Low-level vs High-level:
 	
+
