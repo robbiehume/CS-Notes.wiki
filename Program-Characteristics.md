@@ -7,6 +7,7 @@
 | C++ | OOP | Weak | Static | Compiled |
 | PHP | Multi-paradigm | Weak | Dynamic | Interpreted |
 
+[Statically v. dynamically v. strongly v. weakly typed languages](https://www.educative.io/edpresso/statically-v-dynamically-v-strongly-v-weakly-typed-languages)
 
 #### Programming Paradigms:
 * Imperative: programming with an explicit sequence of commands that update state
