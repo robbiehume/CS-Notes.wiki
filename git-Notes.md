@@ -40,6 +40,7 @@
 * **Remove file from staging area** (un-add file): `git reset <file>`
 * **Remove all files from staging area:** `git reset`
 * **See files that changed:** `git diff --name-only`
+* **See differences between files on different branches:** `git diff branch1 branch2 -- file.txt`
 * **Reset back to most recent commit and erase all current changes:** `git reset --hard HEAD`
 
 
