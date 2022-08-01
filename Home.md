@@ -20,6 +20,7 @@ Welcome to the CS-Notes wiki!
 * [PHP](https://github.com/robbiehume/CS-Notes/wiki/PHP)
 * [bash scripting](https://github.com/robbiehume/CS-Notes/wiki/Bash-Scripting)
 * [HTML](https://github.com/robbiehume/CS-Notes/wiki/HTML)
+* [JavaScript](https://github.com/robbiehume/CS-Notes/wiki/JavaScript)
 
 **Single topic pages**
 * [git notes](https://github.com/robbiehume/CS-Notes/wiki/Git-Notes)
