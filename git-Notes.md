@@ -29,8 +29,12 @@
 
 
 ## Branching:
-* Create new branch: `git checkout -b <new_branch_name>`
-* Checkout branch: `git checkout <branch_name>`
+* **Create new branch**: `git checkout -b <new_branch_name>`
+* **Checkout branch**: `git checkout <branch_name>`
+* **See all branches**: `git branch -a`
+* **Delete branch**: 
+    * Delete branch locally: `git branch -d <branch_name>`
+    * Delete branch from remote repo: `git push origin --delete <branch_name>`
 
 #### HEAD is a pointer to a branch, it tells you what is checked out
 
@@ -82,7 +86,6 @@
     * This is done with the --abort flag
 
 #### Check if branch is merged: `git branch --merged`
-#### Delete branch: `git branch -d <branch_name>`
 
 #### Merge local branch with master without losing local changes: [Link](https://www.csestack.org/merge-local-branch-with-master-changes/)
 * *On local branch*
