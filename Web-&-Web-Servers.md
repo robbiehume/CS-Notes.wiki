@@ -18,8 +18,17 @@ Links
 * Dynamic website: resources and webpage can adapt depending on different factors (date, user, location, etc.)
     * This is done with back-end logic  
 
-## Apache
+## Web app / web server flow
+* Client (browser) will send an HTTP request to the web server, requesting a web page or some other resource 
+* The server will return the necessary resource 
+    * There may also be an application server that holds servlets that the web server can retrieve to handle a request by the client 
 
+
+
+## Apache Web Server 
+* [Install Apache Web Server on CentOS](https://www.digitalocean.com/community/tutorials/how-to-install-the-apache-web-server-on-centos-8)
+* Most popular web server software (around 60% of web servers)
+* Uses Apache httpd (HTTP Daemon) to listen and respond to network requests
 
 
 
