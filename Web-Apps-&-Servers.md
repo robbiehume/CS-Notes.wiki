@@ -20,9 +20,9 @@ Links
 
 
 ## Websites / Web Apps
-* Static website: the resources it retrieves don't change
+* **Static website**: the resources it retrieves don't change
     * A static website is like ordering takeout, but modern web apps are like dining in person at a sit-down restaurant which comes with a lot more complexity 
-* Dynamic website: resources and webpage can adapt depending on different factors (date, user, location, etc.)
+* **Dynamic website**: resources and webpage can adapt depending on different factors (date, user, location, etc.)
     * This is done with back-end logic  
 
 ## Web app / web server flow
