@@ -1,3 +1,6 @@
+Links
+* [Web Server Concepts and Example](https://www.youtube.com/watch?v=9J1nJOivdyw)
+
 ## **Web Servers**
 * A web server is essentially just a piece of software that serves web content
     * While it helps to have dedicated hardware for it, it can run on any computer 
@@ -14,3 +17,10 @@
     * A static website is like ordering takeout, but modern web apps are like dining in person at a sit-down restaurant which comes with a lot more complexity 
 * Dynamic website: resources and webpage can adapt depending on different factors (date, user, location, etc.)
     * This is done with back-end logic  
+
+## Apache
+
+
+
+
+
