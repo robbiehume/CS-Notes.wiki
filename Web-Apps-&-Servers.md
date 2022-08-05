@@ -1,11 +1,17 @@
 Links
 * [Web Server Concepts and Example](https://www.youtube.com/watch?v=9J1nJOivdyw)
 * [How the Web Works (Article)](https://academind.com/tutorials/how-the-web-works)
+* https://github.com/robbiehume/CS-Notes/wiki/REST-API-&-HTTP
+
+***
 
 ## **Web Servers**
 * A web server is essentially just a piece of software on a dedicated computer server that serves web content
     * While it helps to have dedicated hardware for it, it can run on any computer 
 * To serve web content, a web server listens on a port for a request sent via a transport protocol and returns a response with the requested resource 
+* A web server can "listen" on many different different ports, but most commonly 80 (HTTP) and 443 (HTTPS)
+* A response can include resources such as HTML, JSON, JS, images, etc.
+
 
 **Web Server Static vs Dynamic Routing**
 * **Static Routing**: web server serves actual file out of a folder 
