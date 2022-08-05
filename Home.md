@@ -3,7 +3,7 @@ Welcome to the CS-Notes wiki!
 **Networking**
 * [TCP / IP Notes](https://github.com/robbiehume/CS-Notes/wiki/TCP-%5C---IP-Notes)
 * [REST API & HTTP](https://github.com/robbiehume/CS-Notes/wiki/REST-API-&-HTTP)
-* [Web and Web Servers](https://github.com/robbiehume/CS-Notes/wiki/Web-&-Web-Servers)
+* [Web Apps & Servers](https://github.com/robbiehume/CS-Notes/wiki/Web-Apps-&-Servers)
 
 **Programming Concepts**
 * [Program Characteristics](https://github.com/robbiehume/CS-Notes/wiki/Program-Characteristics)
