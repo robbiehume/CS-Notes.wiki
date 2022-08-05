@@ -1,8 +1,9 @@
 Links
 * [Web Server Concepts and Example](https://www.youtube.com/watch?v=9J1nJOivdyw)
+* [How the Web Works (Article)](https://academind.com/tutorials/how-the-web-works)
 
 ## **Web Servers**
-* A web server is essentially just a piece of software that serves web content
+* A web server is essentially just a piece of software on a dedicated computer server that serves web content
     * While it helps to have dedicated hardware for it, it can run on any computer 
 * To serve web content, a web server listens on a port for a request sent via a transport protocol and returns a response with the requested resource 
 
