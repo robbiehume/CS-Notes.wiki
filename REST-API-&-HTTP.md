@@ -60,7 +60,8 @@ Links
 * Some APIs require authentication to use their service
 * Can be done with OAUTH token
 
-
-
+## CGI
+* Set of standards that define how info is exchanged between the web server and a custom script
+* 
 
 
