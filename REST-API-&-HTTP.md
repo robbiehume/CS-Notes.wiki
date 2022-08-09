@@ -67,6 +67,8 @@ Links
 * Can be done with OAUTH token
 * Authentication can be in the head or passed as a URL parameter 
 
+**Postman** is a nice app used to test requests / responses
+
 ## CGI
 * Set of standards that define how info is exchanged between the web server and a custom script
 * 
