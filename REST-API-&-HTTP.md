@@ -18,6 +18,12 @@ Links
 * **POST**: submit data to be processed to a specific resource 
 * **PUT**: update a specified resource 
 * **DELETE**: delete a specified resource 
+* Examples:
+    * `GET    https://mysite.com/api/users`
+    * `GET    https://mysite.com/api/users/1 OR https://mysite.com/api/users/details/1`
+    * `POST   https://mysite.com/api/users`
+    * `PUT    https://mysite.com/api/users/1 OR https://mysite.com/api/users/update/1`
+    * `DELETE    https://mysite.com/api/users/1 OR https://mysite.com/api/users/delete/1`
 
 **HTTP Status Codes**
 * 1xx - Informational: request received / processing
@@ -59,6 +65,7 @@ Links
 **Authentication:**
 * Some APIs require authentication to use their service
 * Can be done with OAUTH token
+* Authentication can be in the head or passed as a URL parameter 
 
 ## CGI
 * Set of standards that define how info is exchanged between the web server and a custom script
