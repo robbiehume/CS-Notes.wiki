@@ -37,7 +37,7 @@ Links
 
 ## **REST API**
     
-**REST** (**Re**presentational **S**tate ******T******ransfer): architecture style for designing networked applications
+**REST** (**Re**presentational **S**tate **T**ransfer): architecture style for designing networked applications
 * Relies on **stateless, client-server protocol**, usually **HTTP**
 * Treats objects on server-side as resources that can be created or destroyed
     * Resources are the core building blocks of RESTful systems  
