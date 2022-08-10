@@ -10,6 +10,7 @@
 * **Command prompt** (PS1): the part to the left of the command line 
     * It's built / defined in the shell
 
+## Keyboard Shortcuts
 * Ctrl-U: delete all characters before cursor 
 * Ctrl-K : delete all characters after cursor 
 * Ctrl-W : delete previous word 
@@ -21,14 +22,18 @@
     * This is quicker than !!
     * Ctrl-N to do next command
 	
-* Search history: 
+
+## Commands	
+* **grep**:
+    * **Find word in files of local directory:** `grep <word> ./*`
+        * Can add flags:
+            * `-i`: ignore case; `-r`: recursive; `-n`:include line number; `-l`: only show filename 
+
+* **find:** `find <path> -name <file_name>`
+    * **Find file starting from current directory**: `find . -name file.*`
+	
+* Search command history: 
     * Type what you're searching for then do Fn-UP or Fn-DOWN
 	
-* awk : print certain words from output or file 
+* **awk** : print certain words from output or file 
     * `ls -ltr | awk '{print $6,$7,$9}'`       -->     month day filename
-	
-* Grep:
-    * **Find word in files:** `grep word path_to/*`
-
-* **Find file:** `find <path> <file_name>`
-	
