@@ -56,6 +56,8 @@ Links
 **API** (Application programming interface): contract provided by one piece of software to another 
 * Structured request and response
 * Is a way for two separate pieces of software to communicate with each other 
+* Usually done over the web (web service / REST API), but can also be done locally 
+* [API vs Web Service](https://rapidapi.com/blog/api-vs-web-service/)
 
 **REST API Benefits**
 * Simple / standardized
@@ -67,10 +69,12 @@ Links
 * Can be done with OAUTH token
 * Authentication can be in the head or passed as a URL parameter 
 
-**Postman** is a nice app used to test requests / responses
+**Postman** is a nice app used to test requests / responses; also www.apigee.com/console
 
 ## CGI
 * Set of standards that define how info is exchanged between the web server and a custom script
+* Put script in /var/www/cgi-bin
 * 
+
 
 
