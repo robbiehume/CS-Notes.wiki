@@ -1,5 +1,4 @@
 **MVC (Model-View-Controller)**
-* 
 
 **Monolith vs Microservices**
 * [YouTube video](https://www.youtube.com/watch?v=CdBtNQZH8a4)
