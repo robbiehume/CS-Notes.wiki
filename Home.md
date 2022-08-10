@@ -9,6 +9,7 @@ Welcome to the CS-Notes wiki!
 **Programming Concepts**
 * [Program Characteristics](https://github.com/robbiehume/CS-Notes/wiki/Program-Characteristics)
 * [OOP notes](https://github.com/robbiehume/CS-Notes/wiki/OOP-notes)
+* [Software Design Patterns & Architectures](https://github.com/robbiehume/CS-Notes/wiki/Software-Design-Patterns-&-Architectures)
 
 **OS, Processes, and Memory**
 * [Processes and Threading](https://github.com/robbiehume/CS-Notes/wiki/Processes-and-Threading)
