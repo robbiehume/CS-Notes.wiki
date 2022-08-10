@@ -1,2 +1,5 @@
 ## Things to look into 
-* Systemctl / Systemd
+* systemctl: [using systemctl to manage systems services](https://www.digitalocean.com/community/tutorials/how-to-use-systemctl-to-manage-systemd-services-and-units)
+* systemd: 
+    * [systemd essentials](https://www.digitalocean.com/community/tutorials/systemd-essentials-working-with-services-units-and-the-journal)
+    * [understanding systems units and unit files (more recently updated)](https://www.digitalocean.com/community/tutorials/understanding-systemd-units-and-unit-files)
