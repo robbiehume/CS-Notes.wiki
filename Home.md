@@ -10,9 +10,10 @@ Welcome to the CS-Notes wiki!
 * [Program Characteristics](https://github.com/robbiehume/CS-Notes/wiki/Program-Characteristics)
 * [OOP notes](https://github.com/robbiehume/CS-Notes/wiki/OOP-notes)
 
-**OS Processes and Memory**
+**OS, Processes, and Memory**
 * [Processes and Threading](https://github.com/robbiehume/CS-Notes/wiki/Processes-and-Threading)
 * [Memory Management](https://github.com/robbiehume/CS-Notes/wiki/Memory-Management)
+* [Linux OS Notes](https://github.com/robbiehume/CS-Notes/wiki/Linux-OS-Notes)
 
 **Languages**
 * [Python](https://github.com/robbiehume/CS-Notes/wiki/Python)
