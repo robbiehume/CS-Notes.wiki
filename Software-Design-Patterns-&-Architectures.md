@@ -1,0 +1,20 @@
+**MVC (Model-View-Controller)**
+* 
+
+**Monolith vs Microservices**
+* [YouTube video](https://www.youtube.com/watch?v=CdBtNQZH8a4)
+* **Monolith**
+    * Server-side system based on single application
+    * Easy to develop, deploy, and manage
+    * Challenges:
+        * Each part is highly dependent on other parts, something tends to break over time
+        * Each part must be written in the same language / framework
+        * Adding features becomes harder over time 
+        * Hard to scale certain parts 
+* **Microservices**
+    * Each app function is its own independent containerized component and they interact with each other through APIs
+    * Advantages    
+        * Allows you to use different languages / frameworks for different components 
+        * Because they are independent components, they can be deployed at different times
+        * If one microservice goes down, the rest of the app is still functional 
+        * Can scale each component individually 
