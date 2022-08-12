@@ -11,16 +11,16 @@
     * It's built / defined in the shell
 
 ## Keyboard Shortcuts
-* Ctrl-U: delete all characters before cursor 
-* Ctrl-K : delete all characters after cursor 
-* Ctrl-W : delete previous word 
+* `Ctrl-U` : delete all characters before cursor 
+* `Ctrl-K` : delete all characters after cursor 
+* `Ctrl-W` : delete previous word 
     * Can also do ALT-BACKSPACE
-* Ctrl-L : clear the screen 
-* Alt-T : swap current word with the previous word
-* Ctrl-_ : undo last key press 
-* Ctrl-P : select previous command from history
+* `Ctrl-L` : clear the screen 
+* `Alt-T` : swap current word with the previous word
+* `Ctrl-_` : undo last key press 
+* `Ctrl-P` : select previous command from history
     * This is quicker than !!
-    * Ctrl-N to do next command
+    * `Ctrl-N` to do next command
 	
 
 ## Commands	
