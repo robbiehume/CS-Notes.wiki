@@ -15,6 +15,7 @@ Welcome to the CS-Notes wiki!
 * [Processes and Threading](https://github.com/robbiehume/CS-Notes/wiki/Processes-and-Threading)
 * [Memory Management](https://github.com/robbiehume/CS-Notes/wiki/Memory-Management)
 * [Linux OS Notes](https://github.com/robbiehume/CS-Notes/wiki/Linux-OS-Notes)
+* [Unix / Linux History](https://github.com/robbiehume/CS-Notes/wiki/Unix-%5C-Linux-History)
 
 **Languages**
 * [Python](https://github.com/robbiehume/CS-Notes/wiki/Python)
