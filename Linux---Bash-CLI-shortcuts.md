@@ -37,3 +37,6 @@
 	
 * **awk** : print certain words from output or file 
     * `ls -ltr | awk '{print $6,$7,$9}'`       -->     month day filename
+
+* **man** : 
+    * Search man for keyword: `man -k <key_word>`
