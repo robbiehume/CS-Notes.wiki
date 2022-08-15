@@ -10,7 +10,7 @@
 * Developed by Bell Labs in mid-1960s, led by Ken Thompson and Dennis Ritchie 
 * Many of its concepts were derivative of its predecessor (Multics), but it was instead written in C so it could be more portable 
 * The problem was that Unix was owned by AT&T and wasn't open source
-* BSD (Berkeley Software Distribution):
+* **BSD** (Berkeley Software Distribution):
     * Initially created as an add-on to to AT&T's Unix
     * Eventually was released as open source under the now-familiar BSD license 
     * macOS is a BSD-derivative
@@ -25,14 +25,21 @@
 
 ## Linux Distributions
 ### Red Hat-based
+[Fedora vs RHEL vs CentOS](https://danielmiessler.com/study/fedora_redhat_centos/)
+
+[CentOS Changes](https://www.cbtnuggets.com/blog/certifications/open-source/why-centos-linux-is-going-away)
+* Originally the development cycle was Fedora --> RHEL --> CentOS Linux
+    * Now it will be Fedora --> CentOS Stream --> RHEL 
+
 Distros:
 * **RHEL** (Red Hat Enterprise Linux)
     * Red Hat's commercial offering, it replaced the initial Red Hat [Commercial] Linux
-* **CentOS [8 / Stream]** (Community Enterprise Operating System)
-    * CentOS 8 was basically a free version of the stable release of RHEL
+* **CentOS 8** (Community Enterprise Operating System)
+    * Basically a free version of the stable release of RHEL
     * CentOS 8 discontinued support in favor of CentOS Stream
-    * CentOS Stream is a rolling-release distro for RHEL which acts as a gateway between Fedora and RHEL
-        * Instead of a stable release, it'll now be based on the RHEL development branch 
+* **CentOS Stream** 
+    * Is a rolling-release distro for RHEL which acts as a gateway between Fedora and RHEL
+        * Instead of a stable release, it'll now be based on the RHEL development branch
 * **Fedora**
     * FOSS, managed by Fedora Project and sponsored by Red Hat
 * **Rocky Linux**
