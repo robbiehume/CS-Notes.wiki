@@ -7,3 +7,21 @@
 ## How programs get run
 * https://unix.stackexchange.com/questions/268766/what-exactly-happens-when-i-execute-a-file-in-my-shell
 * [How a Unix / Linux shell script is executed](http://teaching.idallen.com/cst8177/13w/notes/000_shell_script_execution.html)
+
+## Directory Structure
+* [Common Directories Explained](https://www.howtogeek.com/117435/htg-explains-the-linux-directory-structure-explained/)
+* [FHS (Filesystem Hierarchy Standard)](https://www.howtogeek.com/117435/htg-explains-the-linux-directory-structure-explained/)
+* `/bin`: essential user binaries (programs); important system programs and utilities 
+    * `/usr/bin`: non-essential command binaries 
+* `/sbin`: similar to **/bin**; contains essential binaries generally intended to be run by root for sysadmin stuff
+    * `/usr/sbin`: non-essential system administration binaries 
+* `/lib`: libraries essential for binaries in **/bin** and **/sbin**
+* `/etc`: contains system-wide configuration files
+* `/opt`: contains subdirectories for optional software packages
+    * Commonly used by proprietary software that doesn't obey the standard file system hierarchy 
+* `/proc`: contains special files that represent system / kernel and process information 
+* `/tmp`: used by applications to store temporary files. The files are generally deleted whenever the system is restarted 
+* `/usr`: contains apps and files used by users, as opposed to by the system
+    * Holds things that are read-only in normal operation 
+* `/usr/local`: where locally compiled apps install to by default 
+* `/var`: contains variable files, i.e. files whose content is expected to continually change during normal operation of the system, such as logs and temporary e-mail files 
