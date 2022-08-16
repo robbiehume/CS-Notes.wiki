@@ -71,10 +71,13 @@ Links
 
 **Postman** is a nice app used to test requests / responses
 
-## CGI
+## CGI / FastCGI
 * Set of standards that define how info is exchanged between the web server and a custom script
 * Put script in /var/www/cgi-bin
-* 
-
+* Must add carriage return and new line to end of each HTTP header line ('\r\n'; '\r\n\r\n' after last header line)
+* FastCGI is very similar to CGI, but instead of spinning up a new process for each web request, while FastCGI has long running processes
+    * This allows for higher efficiency and speed because you don't have to wait for the process to start up
+    * The downside though is that you have to define each endpoint in the config file ahead of time
+* It's best to start with CGI and only switch to FastCGI if you run into performance issues
 
 
