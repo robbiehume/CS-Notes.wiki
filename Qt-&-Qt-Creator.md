@@ -1,0 +1,1 @@
+[fix qDebug() output](https://forum.qt.io/topic/81430/unable-to-see-the-qdebug-messages-on-console)
