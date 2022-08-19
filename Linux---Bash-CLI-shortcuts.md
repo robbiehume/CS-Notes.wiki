@@ -1,3 +1,8 @@
+### Misc. Helpful Links
+* [Sourcing a .bashrc](https://stackoverflow.com/questions/2518127/how-to-reload-bashrc-settings-without-logging-out-and-back-in-again)
+  
+___
+
 ### Terminal vs shell (bash) vs CLI vs Command Prompt
 * [Difference between Terminal, Console, Shell, and Command Line - Article](https://www.geeksforgeeks.org/difference-between-terminal-console-shell-and-command-line/)
 * [Terminal vs. Bash vs. Command line vs. Prompt - YT Video](https://www.youtube.com/watch?v=hMSByvFHOro)
