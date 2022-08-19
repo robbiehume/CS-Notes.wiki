@@ -27,6 +27,7 @@ Welcome to the CS-Notes wiki!
 * [HTML](https://github.com/robbiehume/CS-Notes/wiki/HTML)
 * [JavaScript](https://github.com/robbiehume/CS-Notes/wiki/JavaScript)
 * [C / C++](https://github.com/robbiehume/CS-Notes/wiki/C-&-Cpp-Notes)
+    * [Qt](https://github.com/robbiehume/CS-Notes/wiki/Qt-&-Qt-Creator)
 
 **Single topic pages**
 * [git notes](https://github.com/robbiehume/CS-Notes/wiki/Git-Notes)
