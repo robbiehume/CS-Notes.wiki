@@ -16,4 +16,9 @@
       <target>: <dependencies>
            <action>
       ```
-* CMake:
+
+### Make:
+* Determines what pieces of a large program need to be re-compiled, and issue the commands necessary to recompile them 
+
+### CMake:
+
