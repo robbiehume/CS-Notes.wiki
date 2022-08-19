@@ -9,7 +9,7 @@
     * `g++ <file_name1> <file_name2> ... -o <executable_name>`
     * clang is another compiler that can be used. It uses CMake
 
-## Makefiles
+## Make & makefiles
 * Allow you to just compile parts you want to 
 * Structure:
     * ``` 
@@ -19,6 +19,7 @@
 
 ### Make:
 * Determines what pieces of a large program need to be re-compiled, and issue the commands necessary to recompile them 
+* It's typically used to build executable programs and libraries from source code
 
 ### CMake:
 
