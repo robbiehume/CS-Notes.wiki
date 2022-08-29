@@ -23,19 +23,19 @@
     * Database Processing Approach:
 
 #### Weak vs Strong Typed:
-* Weak: implicit casting of data types
-* Strong: no combining two different data types
+* **Weak**: implicit casting of data types
+* **Strong**: no combining two different data types
 
 #### Dynamic vs Static Typed:
-* Dynamic: data types are not predefined for variables; the type is determined at runtime
-* Static: variable data type must be declared before defining value 
+* **Dynamic**: data types are not predefined for variables; the type is determined at runtime
+* **Static**: variable data type must be declared before defining value 
 
 #### Compiled vs Interpreted:
-* Compiled: translate instructions once before running code
-* Interpreted: translate instructions while code is executed
+* **Compiled**: translate instructions once before running code
+* **Interpreted**: translate instructions while code is executed
     * Slows it down and can potentially make it harder to test/debug
     * Allows for dynamic typing
-* Hybrid:
+* **Hybrid**:
 
 #### Low-level vs High-level:
 	
