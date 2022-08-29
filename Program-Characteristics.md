@@ -24,7 +24,8 @@
 
 #### Weak vs Strong Typed:
 * **Weak**: implicit casting of data types
-* **Strong**: no combining two different data types
+* **Strong**: implicit conversions between unrelated types isn't allowed
+* Ex: allowing `2 + "hey"  //"2hey"` or not
 
 #### Dynamic vs Static Typed:
 * **Dynamic**: data types are not predefined for variables; the type is determined at runtime
