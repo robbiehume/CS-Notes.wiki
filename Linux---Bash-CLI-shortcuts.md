@@ -43,9 +43,9 @@ ___
 * **man** : 
     * Search man for keyword: `man -k <keyword>`
 
-* Search command history: 
+* **Search command history**: 
     * Type what you're searching for then do Fn-UP or Fn-DOWN
 
-* See if certain process is running: `ps aux | grep <string_to_search_for>`
+* **See if certain process is running**: `ps aux | grep <string_to_search_for>`
 
-* Kill a process: `sudo kill -9 <process_id>`
+* **Kill a process**: `sudo kill -9 <process_id>`
