@@ -37,11 +37,15 @@ ___
 * **find:** `find <path> -name <file_name>`
     * **Find file starting from current directory**: `find . -name file.*`
 	
-* Search command history: 
-    * Type what you're searching for then do Fn-UP or Fn-DOWN
-	
 * **awk** : print certain words from output or file 
     * `ls -ltr | awk '{print $6,$7,$9}'`       -->     month day filename
 
 * **man** : 
     * Search man for keyword: `man -k <keyword>`
+
+* Search command history: 
+    * Type what you're searching for then do Fn-UP or Fn-DOWN
+
+* See if certain process is running: `ps aux | grep <string_to_search_for>`
+
+* Kill a process: `sudo kill -9 <process_id>`
