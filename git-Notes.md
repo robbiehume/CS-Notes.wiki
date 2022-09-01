@@ -24,13 +24,6 @@
 
 **Clone a remote repo:** `git clone <url> <where to clone>`
 
-#### Setup local repository from remote repository:
-* `git remote add origin <link_to_remote_repo>`
-    * This adds a remote, which is essentially a url to another repository
-    * The command essentially maps the word "origin" to the url given 
-
-
-
 
 ## Branching:
 * **Create new branch**: `git checkout -b <new_branch_name>`
