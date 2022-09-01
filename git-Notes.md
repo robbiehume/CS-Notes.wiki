@@ -20,12 +20,16 @@
 * `git config --global user.name "Robbie"`
 * `git config --global user.email "<email>"`
 
+#### **Initialize local repository**: `git init`
+
+**Clone a remote repo:** `git clone <url> <where to clone>`
+
 #### Setup local repository from remote repository:
 * `git remote add origin <link_to_remote_repo>`
     * This adds a remote, which is essentially a url to another repository
     * The command essentially maps the word "origin" to the url given 
 
-**Clone a remote repo:** `git clone <url> <where to clone>`
+
 
 
 ## Branching:
