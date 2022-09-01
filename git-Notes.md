@@ -16,13 +16,17 @@
 
 ## Setup
 
-#### Set git name and email:
+**Set git name and email**:
 * `git config --global user.name "Robbie Hume"`
 * `git config --global user.email "<email>"`
 
-#### **Initialize local repository**: `git init`
+**Initialize local repository**: `git init`
 
 **Clone a remote repo:** `git clone <url> <where to clone>`
+
+**Setting up SSH keys**:
+* `ssh-keygen`
+* Add key (`cat .ssh/id_rsa.pub`) to GitLab/GitHub account 
 
 
 ## Branching:
