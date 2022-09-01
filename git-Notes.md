@@ -17,7 +17,7 @@
 ## Setup
 
 #### Set git name and email:
-* `git config --global user.name "Robbie"`
+* `git config --global user.name "Robbie Hume"`
 * `git config --global user.email "<email>"`
 
 #### **Initialize local repository**: `git init`
