@@ -29,16 +29,6 @@
 * Add key (`cat .ssh/id_rsa.pub`) to GitLab/GitHub account 
 
 
-## Branching:
-* **Create new branch**: `git checkout -b <new_branch_name>`
-* **Checkout branch**: `git checkout <branch_name>`
-* **See all branches**: `git branch -a`
-* **Delete branch**: 
-    * Delete branch locally: `git branch -d <branch_name>`
-    * Delete branch from remote repo: `git push origin --delete <branch_name>`
-
-#### HEAD is a pointer to a branch, it tells you what is checked out
-
 ## Staging / Committing
 * **Add all modified files:** `git add .`
 * **Add and commit all modified files:** `git commit -am "Message"`
@@ -66,6 +56,17 @@
 * Pull requests are a way to communicate about code and review it
 * It allows other team members to review the code and provide feedback before merging
 * Pull requests are based upon branches, not individual commits
+
+## Branching:
+* **Create new branch**: `git checkout -b <new_branch_name>`
+    * **Push new branch to remote**: `git push -u origin <branch_name>`
+* **Checkout branch**: `git checkout <branch_name>`
+* **See all branches**: `git branch -a`
+* **Delete branch**: 
+    * Delete branch locally: `git branch -d <branch_name>`
+    * Delete branch from remote repo: `git push origin --delete <branch_name>`
+
+#### HEAD is a pointer to a branch, it tells you what is checked out
 
 ## Merging
 #### Merge a branch:
