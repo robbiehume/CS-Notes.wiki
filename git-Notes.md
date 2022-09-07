@@ -102,6 +102,13 @@
 * `git merge master `
 * `git stash pop`
 
+#### Merging new changes from local dev branch and new changes others made to master:
+* Push new local dev branch commits to remote dev
+* Checkout local master, then pull from remote master 
+* Checkout local dev and merge in local master, then push to remote dev
+* Checkout local master and merge in dev, then push to remote master 
+* Checkout local dev again and the repeat process when new changes are made to master 
+
 #### ??? Rebase: ???
 
 Use this sequence -> if local changes conflict with the upstream changes and git pull refuses to overwrite your changes.  In that case, you can stash your changes away, perform a pull, and then unstash
