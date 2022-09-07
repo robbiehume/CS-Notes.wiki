@@ -20,9 +20,9 @@
 * `git config --global user.name "Robbie Hume"`
 * `git config --global user.email "<email>"`
 
-**Initialize local repository**: `git init`
-
 **Clone a remote repo:** `git clone <url> <where to clone>`
+
+**Initialize local repository**: `git init`
 
 **Setting up SSH keys**:
 * `ssh-keygen`
