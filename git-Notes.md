@@ -41,14 +41,18 @@
 
 ## Staging / Committing
 * **Add all modified files:** `git add .`
-* **Add and commit all modified files:** `git commit -a -m "Message"`
+* **Add and commit all modified files:** `git commit -am "Message"`
     * Only adds modified files and not new or deleted files
 * **Add all modified, new, and deleted files:** `git add -A` ?
 * **Remove file from staging area** (un-add file): `git reset <file>`
-* **Remove all files from staging area:** `git reset`
+* **Unstage all files:** `git reset`
 * **See files that changed:** `git diff --name-only`
 * **See differences between files on different branches:** `git diff branch1 branch2 -- file.txt`
 * **Reset back to most recent commit and erase all current changes:** `git reset --hard HEAD`
+* **Deleting (removing) file**:
+    * Use `git rm <file>`
+    * If you just do `rm <file>` you'll also have to do `git add <file>`
+    * `git rm --cached <file>`: Remove file from index (staging it for deletion on the next commit), but keep file copy in local file system
 
 
 ## Pushing / Pulling
