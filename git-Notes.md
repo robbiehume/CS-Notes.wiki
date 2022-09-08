@@ -45,21 +45,6 @@
     * `git rm --cached <file>`: Remove file from index (staging it for deletion on the next commit), but keep file copy in local file system
 
 
-## Pushing / Pulling / Fetching
-
-#### Push to branch:
-* `git push origin master`
-    * if -u flag added after git, it will save the settings so that typing "git push" would automatically push to origin master
-
-#### Pull requests:
-* This is a feature provided by a git hosting service (GitHub, GitLab, etc.) so may slightly vary between them
-* Pull requests are a way to communicate about code and review it
-* It allows other team members to review the code and provide feedback before merging
-* Pull requests are based upon branches, not individual commits
-
-#### Fetching 
-* **Update remote branches**: `git fetch`
-
 ## Branching:
 * **Create new branch**: `git checkout -b <new_branch_name>`
     * **Push new branch to remote**: `git push -u origin <branch_name>`
@@ -70,6 +55,18 @@
     * Delete branch from remote repo: `git push origin --delete <branch_name>`
 
 #### HEAD is a pointer to a branch, it tells you what is checked out
+
+
+## Pushing / Pulling / Fetching
+
+#### Pull requests:
+* This is a feature provided by a git hosting service (GitHub, GitLab, etc.) so may slightly vary between them
+* Pull requests are a way to communicate about code and review it
+* It allows other team members to review the code and provide feedback before merging
+* Pull requests are based upon branches, not individual commits
+
+#### Fetching 
+* **Update remote branches**: `git fetch`
 
 
 ## Merging
