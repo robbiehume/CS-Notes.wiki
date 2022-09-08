@@ -14,6 +14,7 @@
     * Will occur if pointers aren't deleted (freed) before it goes out of scope
 * **Dangling pointer:** points to memory that has already been freed
     * Trying to access it may cause a **segmentation fault**
+* **Segmentation Fault:** error caused by trying to access memory that doesn't exist or that the program is not allowed to access. It will crash the program
 
 ## Stack vs Heap
 **Stack:**
