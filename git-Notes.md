@@ -119,6 +119,9 @@ Use this sequence -> if local changes conflict with the upstream changes and git
 * `git stash pop`
 
 
+## Misc. commands
+* **See list of git branches ordered by commit time**: `git for-each-ref --sort=-committerdate`
+    * Add `refs/heads/` to end of command if only want to see remote branches
 
 
 ![image](https://user-images.githubusercontent.com/64663489/160008726-f3378170-abe7-40dd-92f1-f748d4e6daf2.png)
