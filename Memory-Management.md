@@ -10,7 +10,7 @@
 
 ### Memory issues
 
-* **Memory leak:** memory that hasn't been freed and there is no was to access (or free) it 
+* **Memory leak:** memory that hasn't been freed and there is no way to access (or free) it 
     * Will occur if pointers aren't deleted (freed) before it goes out of scope
 * **Dangling pointer:** points to memory that has already been freed
     * Trying to access it may cause a **segmentation fault**
