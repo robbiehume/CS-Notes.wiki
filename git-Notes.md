@@ -45,7 +45,7 @@
     * `git rm --cached <file>`: Remove file from index (staging it for deletion on the next commit), but keep file copy in local file system
 
 
-## Pushing / Pulling
+## Pushing / Pulling / Fetching
 
 #### Push to branch:
 * `git push origin master`
@@ -57,6 +57,9 @@
 * It allows other team members to review the code and provide feedback before merging
 * Pull requests are based upon branches, not individual commits
 
+#### Fetching 
+* **Update remote branches**: `git fetch`
+
 ## Branching:
 * **Create new branch**: `git checkout -b <new_branch_name>`
     * **Push new branch to remote**: `git push -u origin <branch_name>`
@@ -67,6 +70,7 @@
     * Delete branch from remote repo: `git push origin --delete <branch_name>`
 
 #### HEAD is a pointer to a branch, it tells you what is checked out
+
 
 ## Merging
 **ALWAYS pull down any changes from remote to your local master before merging in changes from your local dev branch**
