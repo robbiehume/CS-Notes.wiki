@@ -69,6 +69,7 @@
 #### HEAD is a pointer to a branch, it tells you what is checked out
 
 ## Merging
+**ALWAYS pull down any changes from remote to your local master before merging in changes from your local dev branch**
 #### Merge a branch:
 * `git merge <branch_name>` : merges branch_name into the current branch
 * When git performs a merge, it looks for 3 commits
