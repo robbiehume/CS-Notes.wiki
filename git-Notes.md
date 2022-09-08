@@ -51,8 +51,8 @@
 * **Checkout branch**: `git checkout <branch_name>`
 * **See all branches**: `git branch -a`
 * **Delete branch**: 
-    * Delete branch locally: `git branch -d <branch_name>`
-    * Delete branch from remote repo: `git push origin --delete <branch_name>`
+    * **Delete branch locally**: `git branch -d <branch_name>`
+    * **Delete branch from remote repo**: `git push -d origin <branch_name>`
 
 #### HEAD is a pointer to a branch, it tells you what is checked out
 
