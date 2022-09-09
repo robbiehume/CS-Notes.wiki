@@ -43,6 +43,8 @@ ___
 * **man** : 
     * Search man for keyword: `man -k <keyword>`
 
+* **sed** :
+
 * **Search command history**: 
     * Type what you're searching for then do Fn-UP or Fn-DOWN
 
