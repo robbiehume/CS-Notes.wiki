@@ -3,7 +3,7 @@
 
 ## jQuery
 * The standalone $ stands for jQuery. Ex: `$.each()` is equivalent to `jQuery.each()`
-    * Side note: `$.each()` is not the same as `$(selector).each()`
+    * Side note: `$.each()` is not the same as `$(selector).each()`; [source](https://api.jquery.com/jquery.each/)
 * There is also the $() method used to get HTML elements
     * `$("p")` : get all \<p\> elements
     * `$("#test")` : get all elements with id="test"
