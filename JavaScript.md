@@ -2,6 +2,7 @@
 
 ## Useful links
 * [Different ways to loop through array in JS](https://stackoverflow.com/questions/3010840/loop-through-an-array-in-javascript)
+* [JS vs jQuery vs Ajax](https://bsscommerce.com/blog/javascript-jquery-ajax-are-they-the-same-or-different/)
 
 ## jQuery
 * [jQuery Examples](https://www.w3schools.com/jquery/jquery_examples.asp)
