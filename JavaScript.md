@@ -4,6 +4,7 @@
 * [Different ways to loop through array in JS](https://stackoverflow.com/questions/3010840/loop-through-an-array-in-javascript)
 
 ## jQuery
+* [jQuery Examples](https://www.w3schools.com/jquery/jquery_examples.asp)
 * The standalone $ stands for jQuery. Ex: `$.each()` is equivalent to `jQuery.each()`
     * Side note: `$.each()` is not the same as `$(selector).each()`; [source](https://api.jquery.com/jquery.each/)
 * There is also the $() method used to get HTML elements
