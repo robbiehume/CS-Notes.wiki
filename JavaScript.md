@@ -1,5 +1,7 @@
 [JavaScript Colab Notes](https://colab.research.google.com/drive/1Cd26j1jZG0ft76WzmP4MrDYXpOvUjPii?usp=sharing)
 
+## Useful links
+* [Different ways to loop through array in JS](https://stackoverflow.com/questions/3010840/loop-through-an-array-in-javascript)
 
 ## jQuery
 * The standalone $ stands for jQuery. Ex: `$.each()` is equivalent to `jQuery.each()`
@@ -9,3 +11,4 @@
     * `$("#test")` : get all elements with id="test"
     * `$(".test")` : get all elements with class="test"
     * `$(this)` : get the current HTML element 
+
