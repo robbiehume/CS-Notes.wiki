@@ -63,3 +63,6 @@ String operator (`.`):
       ```
 
 Control structures:
+
+## Classes and objects
+- [Calling a user-defined function inside constructor?](https://stackoverflow.com/questions/4335618/php-calling-a-user-defined-function-inside-constructor)
