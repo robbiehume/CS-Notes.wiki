@@ -54,4 +54,4 @@ ___
 
 * **Create symlink**:
     * Go to directory where you want to create link
-    * `ln -s <source_file> <sym_link_name>`
+    * `ln -s <source_file_path> <sym_link_name>`
