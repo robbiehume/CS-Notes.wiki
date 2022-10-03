@@ -31,17 +31,36 @@
     * `&var`
 * **Declare a pointer with `*`**
     * `int *ptr` or `int* ptr`
-* Assigning address to pointer variable
+* **Assigning address to pointer variable**
     * `ptr = &var`
-* Dereferencing a pointer
+* **Dereferencing a pointer**
     * When `*` is used outside of variable declaration, it means dereferencing the pointer 
     * `*ptr` // means the value at the address that ptr points to 
     * When dereferencing a pointer, it looks at the type of pointer to know how many bytes from the base address to retrieve
-* Pointer arithmetic:
-    *
+* **Pointer arithmetic:**
+    * d
 * **Double pointers** (pointer to a pointer):
     * A pointer itself occupies a memory address, so you can have another pointer that points to it
     * Not really needed in C++
-### Header
+### Passing pointers / addresses in functions
+* **Pass by value**
+    * Changes made by the function have no effect on value of the original argument from the calling function 
+    * definition: `func(int x)`  &emsp;  call: `func(x)`
+* **Pass by reference (C)**
+    * Addresses of variables are passed so that changes are made to the original argument variable
+    * definition: `func(int *x)`   &emsp;   call: `func(&x)` or `func(ptr)` (where ptr is a pointer to x)
+* **C++**
+    * **Pass by pointer**: same as pass by reference in C 
+    * **Pass by reference**:
+        * In C++, you can add a `&` to a function definition parameter and it will use the address without needing to dereference it 
+        * Essentially get to have the capability of pass by pointer, but in a cleaner / easier way
+    * ```
+      int i = 2;
+      func(i); // after this i will be changed to 5
+      }
+      func(int& i){
+          i = 5; // don't need to dereference like with a pointer (*i = 5)
+      }
+      ```
 
 
