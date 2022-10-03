@@ -51,3 +51,7 @@ ___
 * **See if certain process is running**: `ps aux | grep <string_to_search_for>`
 
 * **Kill a process**: `sudo kill -9 <process_id>`
+
+* **Create symlink**:
+    * Go to directory where you want to create link
+    * `ln -s <source_file> <sym_link_name>`
