@@ -40,6 +40,7 @@
 * **Pointer arithmetic:**
     * d
 * **Double pointers** (pointer to a pointer):
+    * [Use cases](https://stackoverflow.com/questions/5580761/why-use-double-indirection-or-why-use-pointers-to-pointers)  
     * A pointer itself occupies a memory address, so you can have another pointer that points to it
     * Not really needed in C++
 ### Passing pointers / addresses in functions
