@@ -42,7 +42,8 @@
 * **Double pointers** (pointer to a pointer):
     * [Use cases](https://stackoverflow.com/questions/5580761/why-use-double-indirection-or-why-use-pointers-to-pointers)  
     * A pointer itself occupies a memory address, so you can have another pointer that points to it
-    * Not really needed in C++
+    * An example use would be if you wanted an array of char *
+    * Not really needed in C++?
 ### Passing pointers / addresses in functions
 * **Pass by value**
     * Changes made by the function have no effect on value of the original argument from the calling function 
