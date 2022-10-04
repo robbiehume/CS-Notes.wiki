@@ -8,6 +8,8 @@
 
 * **When using pointers, always use memory from the heap**
 
+* [Notes on pointers from C/C++ wiki](https://github.com/robbiehume/CS-Notes/wiki/C-&-Cpp-Notes#pointers)
+
 ### Memory issues
 
 * **Memory leak:** memory that hasn't been freed and there is no way to access (or free) it 
