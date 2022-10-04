@@ -75,3 +75,11 @@
 * **Note**: only need to add the `virtual` keyword to the function in the base class, not any derived classes 
     * Can add the `override` keyword to the derived function to ensure no mistakes are made [(link)](https://www.geeksforgeeks.org/override-keyword-c/)
 
+### lvalue vs rvalue:
+* **lvalue:** something that points to a specific memory location
+* **rvalue:** something that doesn't point anywhere 
+* In general, rvalues are temporary and short lived, while lvalues live a longer life since they exist as variables
+    * Another way to think about it is lvalues as containers and rvalues as things contained in the containers
+* Ex: `int x = 2;`
+    * `2` is an **rvalue**; a number has no specific memory address except for a temporary register 
+    * `x` is an **lvalue**; a variable has a specific memory location and allows for things like `int* y = &x`
