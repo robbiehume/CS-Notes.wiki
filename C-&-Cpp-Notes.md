@@ -71,4 +71,5 @@
     * **Pure virtual function**: means it can't be defined in the parent but has to be defined in any child subclass
 
 * They ensure the correct function is called for an object, regardless of the type of reference (or pointer) used for function call 
+* **Note**: only need to add the virtual keyword to the function in the base class, not any derived classes 
 
