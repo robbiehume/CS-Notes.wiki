@@ -58,7 +58,7 @@
     * **Pass by reference**:
         * In C++, you can add a `&` to a function definition parameter and it will create a reference to the variable passed and any changes will change the original variable 
         * Essentially get to have the capability of pass by pointer, but in a cleaner / easier way where you don't have to do any pointer dereferencing 
-        * If passing an rvalue (see [rvalue vs rvalue](https://github.com/robbiehume/CS-Notes/wiki/C-&-Cpp-Notes#lvalue-vs-rvalue-link) below), must add `const` in front of parameter type (const QString& s)
+        * If passing an rvalue (see [rvalue vs rvalue](https://github.com/robbiehume/CS-Notes/wiki/C-&-Cpp-Notes#lvalue-vs-rvalue-link) below), must add `const` in front of parameter type (`const QString& s`)
             * The benefits of using the reference are to avoid unnecessary copying and construction of temporary values
     * ```
       int i = 2;
