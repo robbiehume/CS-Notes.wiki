@@ -44,7 +44,7 @@
     * A pointer itself occupies a memory address, so you can have another pointer that points to it
     * An example use would be if you wanted an array of char *
     * Not really needed in C++?
-### Passing pointers / addresses in functions
+### Types of argument passing
 * **Pass by value**
     * Changes made by the function have no effect on value of the original argument from the calling function 
     * definition: `func(int x)`  &emsp;  call: `func(x)`
@@ -52,10 +52,12 @@
     * Addresses of variables are passed so that changes are made to the original argument variable
     * definition: `func(int *x)`   &emsp;   call: `func(&x)` or `func(ptr)` (where ptr is a pointer to x)
 * **C++**
-    * **Pass by pointer**: same as pass by reference in C 
+    * [Pass by pointer vs reference](https://www.geeksforgeeks.org/passing-by-pointer-vs-passing-by-reference-in-c/)
+        * Pass by reference is preferred, unless specifically needing to use a pointer
+    * **Pass by address / pointer**: same as pass by reference in C 
     * **Pass by reference**:
-        * In C++, you can add a `&` to a function definition parameter and it will use the address without needing to dereference it 
-        * Essentially get to have the capability of pass by pointer, but in a cleaner / easier way
+        * In C++, you can add a `&` to a function definition parameter and it will create a reference to the variable passed and any changes will change the original variable 
+        * Essentially get to have the capability of pass by pointer, but in a cleaner / easier way where you don't have to do any pointer dereferencing 
     * ```
       int i = 2;
       func(i); // after this i will be changed to 5
