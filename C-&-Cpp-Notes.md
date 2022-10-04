@@ -69,7 +69,7 @@
 ### Virtual functions
 * **Virtual function**: a member function that is declared in the base class and overridden by a derived class
     * **Pure virtual function**: means it can't be defined in the parent but has to be defined in any child subclass
-
 * They ensure the correct function is called for an object, regardless of the type of reference (or pointer) used for function call 
-* **Note**: only need to add the virtual keyword to the function in the base class, not any derived classes 
+* **Note**: only need to add the `virtual` keyword to the function in the base class, not any derived classes 
+    * Can add the `override` keyword to the derived function to ensure no mistakes are made [(link)](https://www.geeksforgeeks.org/override-keyword-c/)
 
