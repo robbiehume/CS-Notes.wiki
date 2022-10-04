@@ -58,6 +58,7 @@
     * **Pass by reference**:
         * In C++, you can add a `&` to a function definition parameter and it will create a reference to the variable passed and any changes will change the original variable 
         * Essentially get to have the capability of pass by pointer, but in a cleaner / easier way where you don't have to do any pointer dereferencing 
+        * For an rvalue (see
     * ```
       int i = 2;
       func(i); // after this i will be changed to 5
@@ -75,7 +76,7 @@
 * **Note**: only need to add the `virtual` keyword to the function in the base class, not any derived classes 
     * Can add the `override` keyword to the derived function to ensure no mistakes are made [(link)](https://www.geeksforgeeks.org/override-keyword-c/)
 
-### lvalue vs rvalue:
+### lvalue vs rvalue: [link](https://www.internalpointers.com/post/understanding-meaning-lvalues-and-rvalues-c)
 * **lvalue:** something that points to a specific memory location
 * **rvalue:** something that doesn't point anywhere 
 * In general, rvalues are temporary and short lived, while lvalues live a longer life since they exist as variables
