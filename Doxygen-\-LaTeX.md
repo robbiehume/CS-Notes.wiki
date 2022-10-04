@@ -32,4 +32,5 @@
   
 
 ## LaTeX
-* Generate with 
+* Generate pdf from LaTeX:
+    * Inside `latex` directory, run `make pdf`
