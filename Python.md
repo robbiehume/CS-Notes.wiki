@@ -11,3 +11,4 @@ Colab Notebooks
 * Python uses pass-by-object-reference for function parameter passing
     * Any changes to the actual object held in the parameter will change the original variable 
     * Any reassignment will not be reflected in the original variable 
+* When passing a variable of a mutable object (list, dict, set, classes, etc.), make sure that you pass a copy if you don't want the original variable object to be modified by any changes in the function 
