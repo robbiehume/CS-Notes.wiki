@@ -28,7 +28,7 @@
 
 ### Misc. tips
 * @b makes a word bold
-* Can include HTML formatting (<br>, &emsp;, etc.)
+* Can include HTML formatting (`<br>`, `&emsp;`, etc.)
   
 
 ## LaTeX
