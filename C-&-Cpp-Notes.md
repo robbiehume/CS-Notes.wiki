@@ -65,4 +65,9 @@
       }
       ```
 
+## C++
+### Virtual functions
+* **Virtual function**: a member function that is declared in the base class and overridden by a derived class
+* They ensure the correct function is called for an object, regardless of the type of reference (or pointer) used for function call 
+* **Pure virtual function**: means it can't be defined in the parent but has to be defined in any child subclass
 
