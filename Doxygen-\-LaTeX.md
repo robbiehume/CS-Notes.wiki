@@ -17,6 +17,13 @@
     * `sudo dnf install texlive-core`
     * `sudo dnf install doxygen-latex`
 * Use GUI to generate everything
+* Configuring Doxygen settings in GUI
+    * Set the Project name, Source code directory, and Destination directory
+    * Set EXTRACT_PRIVATE to YES (in Build section of Expert tab)
+    * Set INLINE_INHERITED_MEMB to YES (in Project section)
+    * Add src, include, and class_markdown_docs directories to INPUT (in Input section) 
+    * Set USE_MDFILE_AS_MAINPAGE to the README.md file path (in Input section)
+    * Add headerFile path to LATEX_HEADER (in LaTeX section)      
 
 ### Common Tags
 * @brief
