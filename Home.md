@@ -37,5 +37,6 @@ Welcome to the CS-Notes wiki!
 * [vim notes](https://github.com/robbiehume/CS-Notes/wiki/vim-notes)
 * [Linux / Bash CLI shortcuts](https://github.com/robbiehume/CS-Notes/wiki/Linux---Bash-CLI-shortcuts)
 * [MS Windows Shortcuts](https://github.com/robbiehume/CS-Notes/wiki/Microsoft-Windows-Shortcuts)
+* [Doxygen / LaTeX](https://github.com/robbiehume/CS-Notes/wiki/Doxygen-%5C-LaTeX)
 
 
