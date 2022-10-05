@@ -38,7 +38,13 @@
     * `*ptr` // means the value at the address that ptr points to 
     * When dereferencing a pointer, it looks at the type of pointer to know how many bytes from the base address to retrieve
 * **Pointer arithmetic:**
-    * d
+    * Can add / subtract integers to/from a pointer to access different memory addresses
+    * Whatever integer is added/subtracted, multiply it by the size of the pointer type
+    * Ex: int ptr equals contains 1000
+        * `ptr = ptr + 1` // ptr now equals 1004: 1000 + (1 * sizeof(int))
+    * `p[1]` is equivalent to `*(p+1)`; both get the value of the 2nd element
+    * `&p[1]` is equivalent to `p+1`; both get the memory address of the 2nd element 
+         
 * **Double pointers** (pointer to a pointer):
     * [Use cases](https://stackoverflow.com/questions/5580761/why-use-double-indirection-or-why-use-pointers-to-pointers)  
     * A pointer itself occupies a memory address, so you can have another pointer that points to it
@@ -69,13 +75,19 @@
       }
       ```
 
-### Arrays and pointers
+### Arrays vs pointers ([link](https://www.geeksforgeeks.org/pointer-vs-array-in-c/))
 * When an array is passed to a function, it just passes the pointer to the first element
 * A few differences of arrays vs pointers
     * `sizeof(arr)` returns the total size of the elements in the array; `sizeof(ptr)` returns the size of the pointer itself
     * `arr` is an alias for `&arr[0]` (address of the first element of the array); `&ptr` returns the address of the pointer variable itself
     * `char arr[] = "abc"` sets first 4 elements in arr to 'a','b', 'c', and '\0'
         * `char *ptr = "abc"` sets pointer to address of the "abc" string (which may be stored in read-only memory and thus unchangeable 
+* Initializing an array:
+    * On the stack: `int arr[n];`
+        * Will be deleted once the calling function ends (goes out of scope)
+    * On the heap: `int* arr = malloc(n * sizeof(int));`
+        * Will stay around until deallocated with `free()`
+        * **Preferred way** unless you know the array size is small or you only need it for a short period of time 
 
 ## C++
 ### Virtual functions
