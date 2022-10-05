@@ -14,6 +14,7 @@
 
 * **Memory leak:** memory that hasn't been freed and there is no way to access (or free) it 
     * Will occur if pointers aren't deleted (freed) before it goes out of scope
+    * If the program runs long enough it could run out of memory or other potential issues 
 * **Dangling pointer:** points to memory that has already been freed
     * Trying to access it may cause a **segmentation fault**
 * **Segmentation Fault:** error caused by trying to access memory that doesn't exist or that the program is not allowed to access. It will crash the program
