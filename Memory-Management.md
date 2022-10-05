@@ -27,5 +27,5 @@
 **Heap:**
 * Limited by system memory
 * Uses pointers; must dynamically manage it (test with valgrind)
-* Benefit of storing thins in the heap is you only need to use as much memory as you need to
+* Benefit of storing things in the heap is you only need to use as much memory as you need to
 * Allows for memory to be shared across separate threads and even between processes
