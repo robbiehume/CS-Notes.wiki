@@ -69,6 +69,14 @@
       }
       ```
 
+### Arrays and pointers
+* When an array is passed to a function, it just passes the pointer to the first element
+* A few differences of arrays vs pointers
+    * `sizeof(arr)` returns the total size of the elements in the array; `sizeof(ptr)` returns the size of the pointer itself
+    * `arr` is an alias for `&arr[0]` (address of the first element of the array); `&ptr` returns the address of the pointer variable itself
+    * `char arr[] = "abc"` sets first 4 elements in arr to 'a','b', 'c', and '\0'
+        * `char *ptr = "abc"` sets pointer to address of the "abc" string (which may be stored in read-only memory and thus unchangeable 
+
 ## C++
 ### Virtual functions
 * **Virtual function**: a member function that is declared in the base class and overridden by a derived class
