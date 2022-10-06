@@ -48,9 +48,9 @@ Links:
     * `git rm --cached <file>`: Remove file from index (staging it for deletion on the next commit), but keep file copy in local file system
 
 ## Seeing file differences (`git diff`)
-* `git diff` shows the differences between the current state of your project (working directory/tree) and the index; it shows what changes are not yet staged
-* `git diff --cached` will compare the index with HEAD. This will show the difference between the index and your last commit: the changes that are staged for the next commit 
-* `git diff HEAD` will show changes in the working directory since your last commit; what you would be committing if you run **git commit -a**
+* **`git diff`** shows the differences between the current state of your project (working directory/tree) and the index; it shows what changes are not yet staged
+* **`git diff --cached`** will compare the index with HEAD. This will show the difference between the index and your last commit: the changes that are staged for the next commit 
+* **`git diff HEAD`** will show changes in the working directory since your last commit; what you would be committing if you run **git commit -a**
 * **See changes of already staged file(s)**: `git diff --cached` // can pass filename to just diff it 
 * **See differences between files on different branches:** `git diff branch1 branch2 -- file_name`
     * If comparing a remote branch, run `git fetch` first to make sure it's updated
@@ -110,6 +110,9 @@ Links:
 
 #### Check if branch is merged: `git branch --merged`
 
+
+## Merge situations
+
 #### Merge local branch with master without losing local changes: [Link](https://www.csestack.org/merge-local-branch-with-master-changes/)
 * *On local branch*
 * `git stash`
@@ -138,6 +141,7 @@ Use this sequence -> if local changes conflict with the upstream changes and git
 * **See list of git branches ordered by commit time**: `git for-each-ref --sort=-committerdate`
     * Add `refs/heads/` to end of command if only want to see remote branches
 
+---
 
 ![image](https://user-images.githubusercontent.com/64663489/160008726-f3378170-abe7-40dd-92f1-f748d4e6daf2.png)
 ![image](https://user-images.githubusercontent.com/64663489/160008813-947982b7-75e6-4081-80f0-dc49cd42a362.png)
