@@ -3,6 +3,9 @@ Links
 * [How the Web Works (Article)](https://academind.com/tutorials/how-the-web-works)
 * https://github.com/robbiehume/CS-Notes/wiki/REST-API-&-HTTP
 
+
+Misc.
+* Linux netstat to see network connections, ports, and processes using them ([link](https://www.howtogeek.com/513003/how-to-use-netstat-on-linux/)
 ***
 
 ## **Web Servers**
