@@ -1,6 +1,11 @@
-[Using Git commands that will make you look like a senior developer](https://levelup.gitconnected.com/using-git-commands-that-will-make-you-look-like-a-senior-developer-14247f4aca3b)
+Links:
+*[Using Git commands that will make you look like a senior developer](https://levelup.gitconnected.com/using-git-commands-that-will-make-you-look-like-a-senior-developer-14247f4aca3b)
 
-[git Colab Notes](https://colab.research.google.com/drive/1GYb3Tw7fBqI28w71qUocFRoz7jWvms0R)
+*[10 Must Know Git Commands That Almost Nobody Knows](https://blog.webdevsimplified.com/2021-10/advanced-git-commands/)
+
+*[git Colab Notes](https://colab.research.google.com/drive/1GYb3Tw7fBqI28w71qUocFRoz7jWvms0R)
+
+---
 
 #### General
 * Each developer has a local repository which is a copy/version of the remote repository
