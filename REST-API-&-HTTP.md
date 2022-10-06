@@ -40,6 +40,9 @@ Links
 * 5xx - Server Error: server failed to fulfill an apparent valid request
     * `500` - Internal server error
 
+**HTTP Authentication header request**:
+* WWW-Authenticate header: [link](https://www.geeksforgeeks.org/http-headers-www-authenticate/)
+* Sending the header will prompt the browser for a user name and password and then that authentication with each request
 
 ## **REST API**
     
