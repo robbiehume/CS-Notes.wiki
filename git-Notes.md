@@ -27,7 +27,7 @@ Links:
 
 **Clone a remote repo:** `git clone <url> <where to clone>`
 
-**Initialize local repository**: `git init`
+**Initialize local repository** (not cloning a remote repo): `git init`
 
 **Setting up SSH keys**:
 * `ssh-keygen`
