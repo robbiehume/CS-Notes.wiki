@@ -77,6 +77,12 @@
         - But it is faster
         - Useful for streaming or voice calls
 
-Port vs Protocol:
-- Protocol: how to communicate
-- Port: where to communicate
+## Misc. Notes
+
+### Sockets:
+* A **socket** is one endpoint of a two-way communication link 
+* An endpoint consists of a combination of an **IP address** and a **port number**
+
+### Port vs Protocol:
+* Protocol: how to communicate
+* Port: where to communicate
