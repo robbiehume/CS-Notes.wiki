@@ -1,9 +1,7 @@
 Links:
-*[Using Git commands that will make you look like a senior developer](https://levelup.gitconnected.com/using-git-commands-that-will-make-you-look-like-a-senior-developer-14247f4aca3b)
-
-*[10 Must Know Git Commands That Almost Nobody Knows](https://blog.webdevsimplified.com/2021-10/advanced-git-commands/)
-
-*[git Colab Notes](https://colab.research.google.com/drive/1GYb3Tw7fBqI28w71qUocFRoz7jWvms0R)
+* [Using Git commands that will make you look like a senior developer](https://levelup.gitconnected.com/using-git-commands-that-will-make-you-look-like-a-senior-developer-14247f4aca3b)
+* [10 Must Know Git Commands That Almost Nobody Knows](https://blog.webdevsimplified.com/2021-10/advanced-git-commands/)
+* [git Colab Notes](https://colab.research.google.com/drive/1GYb3Tw7fBqI28w71qUocFRoz7jWvms0R)
 
 ---
 
@@ -18,6 +16,8 @@ Links:
 * **Staging area** (AKA index): place to temporarily adding files to be included in the next commit
 * **Show commit graph:** `git log --all --decorate --oneline --graph`
 * **Get help with a command:** `git help <command>`
+
+* HEAD is the commit on which you based the changes in the working tree? ([link](https://stackoverflow.com/questions/3293607/difference-between-git-head-and-the-current-project-state/3293804#3293804))
 
 ## Setup
 
@@ -41,14 +41,22 @@ Links:
 * **Add all modified, new, and deleted files:** `git add -A` ?
 * **Remove file from staging area** (un-add file): `git reset <file>`
 * **Unstage all files:** `git reset`
-* **See files that changed:** `git diff --name-only`
-* **See changes of already staged file(s)**: `git diff --cached` // can pass filename to just diff it 
-* **See differences between files on different branches:** `git diff branch1 branch2 -- file.txt`
 * **Reset back to most recent commit and erase all current changes:** `git reset --hard HEAD`
 * **Deleting (removing) file**:
     * Use `git rm <file>`
     * If you just do `rm <file>` you'll also have to do `git add <file>`
     * `git rm --cached <file>`: Remove file from index (staging it for deletion on the next commit), but keep file copy in local file system
+
+## Seeing file differences (`git diff`)
+* `git diff` shows the differences between the current state of your project (working directory/tree) and the index; it shows what changes are not yet staged
+* `git diff --cached` will compare the index with HEAD. This will show the difference between the index and your last commit: the changes that are staged for the next commit 
+* `git diff HEAD` will show changes in the working directory since your last commit; what you would be committing if you run **git commit -a**
+* **See changes of already staged file(s)**: `git diff --cached` // can pass filename to just diff it 
+* **See differences between files on different branches:** `git diff branch1 branch2 -- file_name`
+    * If [remote-path] and [local-path] are the same: `git diff origin/master -- [local-path]` // fetch master first before running. 
+        * [link](https://stackoverflow.com/questions/21101572/difference-between-file-in-local-repository-and-origin)
+
+![image](https://user-images.githubusercontent.com/64663489/194370991-790f5286-afc2-4e5a-b865-ca568f9eb3a0.png)
 
 
 ## Branching:
@@ -132,4 +140,5 @@ Use this sequence -> if local changes conflict with the upstream changes and git
 
 ![image](https://user-images.githubusercontent.com/64663489/160008726-f3378170-abe7-40dd-92f1-f748d4e6daf2.png)
 ![image](https://user-images.githubusercontent.com/64663489/160008813-947982b7-75e6-4081-80f0-dc49cd42a362.png)
+![](https://i.stack.imgur.com/Gs0jx.png)
 
