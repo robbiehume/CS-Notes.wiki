@@ -38,8 +38,17 @@ Misc.
 ## Apache Web Server 
 * [Install Apache Web Server on CentOS](https://www.digitalocean.com/community/tutorials/how-to-install-the-apache-web-server-on-centos-8)
 * Most popular web server software (around 60% of web servers)
-* Uses Apache httpd (HTTP Daemon) to listen and respond to network requests
+* Uses Apache httpd (apache2) to listen and respond to network requests
 *
 
+
+## API vs Web Services vs Microservices
+* [Link](https://www.decipherzone.com/blog-detail/api-vs-web-services-vs-microservices)
+* **Web services**:
+    * Web services are a set of technologies and rules that enable two or more components on the web to interoperate and talk to each other 
+    * All web services are APIs, but only some APIs are web services 
+* **Microservices**:    
+    * Microservices are architectural styles used in modern web apps that require more fragmented functionality 
+    * Each service is a modular, unique process that can be deployed independently 
 
 
