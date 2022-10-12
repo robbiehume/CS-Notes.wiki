@@ -39,5 +39,5 @@
   
 
 ## LaTeX
-* Generate pdf from LaTeX:
+* Generate pdf from LaTeX: ([link](https://stackoverflow.com/questions/4099572/how-to-get-a-single-pdf-document-from-doxygen))
     * Inside `latex` directory, run `make pdf`
