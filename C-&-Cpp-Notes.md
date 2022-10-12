@@ -105,3 +105,6 @@
 * Ex: `int x = 2;`
     * `2` is an **rvalue**; a number has no specific memory address except for a temporary register 
     * `x` is an **lvalue**; a variable has a specific memory location and allows for things like `int* y = &x`
+
+### explicit identifier 
+
