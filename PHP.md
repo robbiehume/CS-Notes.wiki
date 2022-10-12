@@ -1,3 +1,8 @@
+### Links
+* [Conditional assignment operators in PHP](https://www.educative.io/answers/what-are-the-conditional-assignment-operators-in-php)
+
+---
+
 ### General
 - PHP is processed server side; need a server to run it
 - Browsers interact with the web server (Apache), which then runs the needed .php file by sending it to the PHP processor
