@@ -2,4 +2,6 @@
 
 
 ## Useful websites / resources
-* [tutorialspoint.com](www.tutorialspoint.com)
+* [tutorialspoint.com](https://www.tutorialspoint.com)
+* [geeksforgeeks.com](https://www.geeksforgeeks.org/)
+* [programiz.com](https://www.programiz.com/)
