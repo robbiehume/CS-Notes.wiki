@@ -16,17 +16,34 @@
 * Every class has a main() method: `public static void main(String[] args)`
 * Define a class:
     * `public class ClassName{}`
+* Because of **constructor overloading**, a class can have multiple constructors as long as they have different parameter value types
+* An object instance of a class is created with the `new` keyword: `Car ferrari = new Car("Ferrari")`
+    * This creates a reference data type, which holds the value of the instance's memory address
+* In order to print out an object, it should have a `toString()` method
+  
 
 
 ## Functions
 * public, static, void
+* Types of argument passing: [link](https://stackoverflow.com/questions/40480/is-java-pass-by-reference-or-pass-by-value)
+    * **Pass by value**: pass the value of the variable; `func(1)`, `func("hi")`
+    * **Pass by reference**: pass an object reference; `func(obj)`
+        * If the object is modified in the callee function, it is reflected in the variable that was passed from the caller function
+        * If a new object is assigned to the argument variable inside the callee function, then it won't be reflected in the caller function
+    * Ex: 
+    *     
+      ```
+      func(MyObject obj):
+      obj.num = 1;              // will be reflected in the variable object that was passed to func()
+      obj = new MyObject(2);    // won't be reflected in the variable object that was passed to func()
+      ```
 
 ## Built-in functions
 * Printing: System.out.println() or System.out.print()
 
 
 ## Variables
-* **Primitive types**: int, double, boolean, char; **Object types**: String
+* **Primitive types**: int, double, boolean, char, null; **Object types**: String
 * Java is **statically-typed**; each variable type must be declared and the value must match that type
 * Variable names should be in camelCase: `boolean isCamelCase = true`
 * For comparing objects, like String, always use `.eauals()`
@@ -39,4 +56,4 @@
         * `String greeting = new String("Hello World");`
     * String concatenation: use `+` operator
 
-
+## Program file structure
