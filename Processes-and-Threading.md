@@ -24,3 +24,5 @@
 * **Locks**
 
 * **Multiprocessing / multithreading**
+
+* **Coroutines / Subroutines**
