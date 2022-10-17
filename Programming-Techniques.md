@@ -6,26 +6,28 @@
 
 ### Anonymous (lambda) functions
 
-### Closure
-* A **closure** is an inner function that remembers and has access to variables in the local scope in which it was created, even after the outer function has finished executing
-
-### Currying
-
-### Decorators and Wrappers
-* A **decorator** is just a function that takes another function as an argument, adds some kind of functionality, and then returns another function
-    * All of this without altering the source code of the original function that was passed in
-* A **wrapper** is something that wraps a function, usually adding some extra behavior to it 
-* A decorator is a type of wrapper; an adaptor is another type of wrapper
-
 ### First-class functions vs Higher-order functions ([link](https://stackoverflow.com/questions/10141124/any-difference-between-first-class-function-and-high-order-function))
 * **First-class functions** are functions that are treated like an object (or are assignable to a variable)
     * When you say that a language has first-class functions, that means that the language treats functions as values – that you can assign a function to a variable, pass it around, etc.
 * **Higher-order functions** are functions that take at least one first-class function as a parameter, or return at least one first-class function
     * Types of higher-order functions: map, filter, reduce
 
+### Closure
+* A **closure** is an inner function that remembers and has access to variables in the local scope in which it was created, even after the outer function has finished executing
+
+### Decorators and Wrappers
+* A **decorator** is just a function that takes another function as an argument, adds some kind of functionality, and then returns another function
+    * All of this without altering the source code of the original function that was passed in
+    * In essence, decorators are a kind of higher-order function
+* A **wrapper** is something that wraps a function, usually adding some extra behavior to it 
+* A decorator is a type of wrapper; an adaptor is another type of wrapper
+
+### Currying (partial functions)
+* 
 
 ### Generators
 * **Generators** allow us to look at one value at a time and to not store the entire sequence of numbers when it's not necessary to
+
 
 ### Coroutines / Subroutines
 
