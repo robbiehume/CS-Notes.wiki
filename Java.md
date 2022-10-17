@@ -1,5 +1,6 @@
-Links
-
+### Links
+* [Java Refresher](https://web.stanford.edu/class/archive/cs/cs108/cs108.1092/JavaBasicRefresher.pdf)
+* [Java Quick Guide](https://www.tutorialspoint.com/java/java_quick_guide.htm)
 
 ---
 
@@ -27,9 +28,14 @@ Links
 * **Primitive types**: int, double, boolean, char; **Object types**: String
 * Java is **statically-typed**; each variable type must be declared and the value must match that type
 * Variable names should be in camelCase: `boolean isCamelCase = true`
+* For comparing objects, like String, always use `.eauals()`
+* `final` keyword:
+    * Used to define a variable value that can't be changed; `final int yearBorn = 1999;`
 * **Strings: **
     * String literal: any sequence of characters enclosed in double-quotes ("")
         * `String greeting = "Hello World";`
     * String object: an instance of the String class
         * `String greeting = new String("Hello World");`
+    * String concatenation: use `+` operator
+
 
