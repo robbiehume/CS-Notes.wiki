@@ -39,7 +39,7 @@
       ```
 
 ## Built-in functions
-* Printing: System.out.println() or System.out.print()
+* Printing: `System.out.println()` or `System.out.print()`
 
 
 ## Variables
@@ -60,6 +60,25 @@
 
 
 ## Arrays
+* Should import Arrays package: `import java.util.Arrays;`
 * `int[] nums = {1, 2, 3}`
+* **Get array output**: `Arrays.toString(nums)`
+* **Creating an empty array**: `String[] names = new String[5]`
+    * Then can set each element: `names[0] = "Robbie"`
+* **Get length of array**: `names.length`
+
+## ArrayLists
+* **ArrayLists** allow us to create mutable and dynamic lists, unlike regular arrays
+* Import ArrayList package: `import java.util.ArrayList;`
+* **Create ArrayList**: `ArrayList<Integer> ages = new ArrayList<Integer>();`
+    * The `<` `>` (angle brackets) are used for **generics**, which are a Java construct that allows us to define classes and objects as parameters of an ArrayList
+    * For that reason, can't use primitive types in an ArrayList
+        * int, double, and char need to Integer, Double, or Char type inside the angle brackets 
+* **Add item**: 
+    * **Add to end**: `ages.add(21)`
+    * **Add to specific index**: `ages.add(1, 21)`
+        * It keeps the order of the rest of the items, i.e. doesn't just replace the item at the index, it inserts it and any element to the right has its index value increased by 1
+
+
 
 
