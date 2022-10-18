@@ -23,7 +23,9 @@
 * A decorator is a type of wrapper; an adaptor is another type of wrapper
 
 ### Currying (partial functions)
-* 
+* **Currying** refers to creating new functions from existing functions by applying partial arguments
+    * Thus, this concept is sometimes also termed partial functions
+* In simple terms, Currying is used to transform multiple-argument function into single argument function by evaluating incremental nesting of function arguments
 
 ### Generators
 * **Generators** allow us to look at one value at a time and to not store the entire sequence of numbers when it's not necessary to
