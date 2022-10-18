@@ -70,7 +70,15 @@
             * `0` : the strings are equal
             * `<0` : string object is lex. less than the string argument
             * `>0` : string object is lex. greater than the string argument 
-        * **Check lex. order (ignoring case)**: `str.compareToIgnoreCase("Hi");` // -4      
+        * **Check lex. order (ignoring case)**: `str.compareToIgnoreCase("Hi");` // -4     
+    * **Get index of a character**: `str.indexOf(e);` // 1
+    * **Get character at index**: `str.charAt(1);` // 'e'
+    * **Get substring**: 
+        * **From index to end**: `str.substring(3);` // "lo" 
+        * **Index range**: `str.substring(1, 4);` // "ell"
+    * **Uppercase / Lowercase**:
+        * **Get all uppercase**: `str.toUpperCase();` // "HELLO"
+        * **Get all lowercase**: `str.toLowerCase();` // "hello"
 
 ## Arrays
 * Should import Arrays package: `import java.util.Arrays;`
