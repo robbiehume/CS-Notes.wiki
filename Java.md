@@ -12,6 +12,10 @@
     * It will compile the executable as `file_name.class`
 * Run: `java file_name`
 
+
+## Program file structure
+
+
 ## Classes
 * Every class has a main() method: `public static void main(String[] args)`
 * Define a class:
@@ -21,7 +25,6 @@
     * This creates a reference data type, which holds the value of the instance's memory address
 * In order to print out an object, it should have a `toString()` method that will be called when the object is passed to  print() or println()
   
-
 
 ## Methods (functions):
 * public, static, void
@@ -41,7 +44,6 @@
 ## Built-in functions
 * Printing: `System.out.println()` or `System.out.print()`
 
-
 ## Variables
 * **Primitive types**: int, double, boolean, char, null; **Object types**: String
 * Java is **statically-typed**; each variable type must be declared and the value must match that type
@@ -49,15 +51,26 @@
 * For comparing objects, like String, always use `.eauals()`
 * `final` keyword:
     * Used to define a variable value that can't be changed; `final int yearBorn = 1999;`
-* **Strings: **
-    * String literal: any sequence of characters enclosed in double-quotes ("")
-        * `String greeting = "Hello World";`
-    * String object: an instance of the String class
-        * `String greeting = new String("Hello World");`
-    * String concatenation: use `+` operator
 
-## Program file structure
-
+## Strings
+* **String literal**: any sequence of characters enclosed in double-quotes ("")
+    * `String str_lit = "Hello";`
+* **String object**: an instance of the String class
+    * `String str = new String("Hello");`
+* **String concatenation**: use `+` operator
+* Strings are immutable objects so any string methods don't actually change a String object
+* String methods:
+    * **Get total number of characters**: `str.length()` // 5
+    * **Concatenate two strings**: `str = str.concat(" World);` // "Hello World"
+        * Need to reassign str value if wanting to store concatenated string
+    * **Compare strings**:
+        * **Check if equal**: `str.equals("Hi");` // false
+        * **Check if equal (ignoring case)**: `str.equalsIgnoreCase("hello");` // true 
+        * **Check lexicographical (dictionary) order**: `str.compareTo("hi");` // -4
+            * `0` : the strings are equal
+            * `<0` : string object is lex. less than the string argument
+            * `>0` : string object is lex. greater than the string argument 
+        * **Check lex. order (ignoring case)**: `str.compareToIgnoreCase("Hi");` // -4      
 
 ## Arrays
 * Should import Arrays package: `import java.util.Arrays;`
@@ -75,10 +88,16 @@
     * For that reason, can't use primitive types in an ArrayList
         * int, double, and char need to Integer, Double, or Char type inside the angle brackets 
 * **Add item**: 
-    * **Add to end**: `ages.add(21)`
-    * **Add to specific index**: `ages.add(1, 21)`
+    * **Add to end**: `ages.add(21);`
+    * **Add to specific index**: `ages.add(1, 21);`
         * It keeps the order of the rest of the items, i.e. doesn't just replace the item at the index, it inserts it and any element to the right has its index value increased by 1
-
+* **Get size**: `ages.size();`
+* **Getting an index element**: `ages.get(1);` // gets element at index 1
+* **Setting an index element**: `ages.set(1, 25);` // sets element at index 1 to the value 25
+* **Removing an element**:
+    * **By value**: `ages.remove(25);` // removes the first instance of the value
+    * **By index**: `ages.remove(1);`
+* **Get an elements index**: `ages.indexOf(25);`
 
 
 
