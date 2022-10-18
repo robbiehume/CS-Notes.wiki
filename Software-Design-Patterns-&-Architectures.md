@@ -1,3 +1,8 @@
+Links
+* [The 7 Most Important Software Design Patterns](https://learningdaily.dev/the-7-most-important-software-design-patterns-d60e546afb0e)
+
+---
+
 **MVC (Model-View-Controller)**
 
 **Monolith vs Microservices**
