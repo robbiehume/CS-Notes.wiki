@@ -61,6 +61,7 @@ Distros:
 
 Package managers:
 * dpkg, **apt** 
+* Search for package name by keyword: `apt-cache search --names-only <keyword>`
 
 ### FreeBSD
 * Technically not a Linux distro, it is an indirect descendant of AT&T Unix via the BSD
