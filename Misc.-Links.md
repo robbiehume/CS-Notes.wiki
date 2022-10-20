@@ -2,6 +2,13 @@
 
 
 ## Useful websites / resources
+**General programming concepts:**
 * [tutorialspoint.com](https://www.tutorialspoint.com)
 * [geeksforgeeks.com](https://www.geeksforgeeks.org/)
 * [programiz.com](https://www.programiz.com/)
+
+**Misc.:**
+* [DigitalOcean](https://www.digitalocean.com)
+    * Good for network and Linux concepts
+* [Atlassian](https://www.atlassian.com/git)
+    * Good git tutorials 
