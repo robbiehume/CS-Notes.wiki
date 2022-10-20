@@ -11,3 +11,13 @@
     * Allows for good code reusability
 * **Encapsulation**: group related variables and functions within an object 
     * Allows you to hide data access from the user, and instead use getters and setters
+
+
+### SOLID Design Principles
+* **`S`ingle-responsibility principle**:
+    * There should never be more than one reason for a class to change. In other words, every class should have only one responsibility
+* **`O`pen-closed principle**:
+* **`L`iskov substitution principle**:
+* **`I`nterface segregation principle**:
+* **`D`ependency inversion principle**:
+
