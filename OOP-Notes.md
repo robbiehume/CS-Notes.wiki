@@ -2,7 +2,7 @@
 * OOP allows for easy code reuse and elimination of redundant code
 * It is also easier to maintain, because with abstraction you don't have to worry as much about changes affecting other parts of code that use that objects methods since there are limited parameters passed compared to a procedural language
 	 
-#### 4 Pillars of OOP (`APIE`)
+### 4 Pillars of OOP (`APIE`)
 * **Abstraction**: only show the necessary details to the user of the object
     * Only care about calling the method, don't care about the underlying implementation 
 * **Polymorphism** (many forms): allows you to use a method that behaves differently depending on the object
