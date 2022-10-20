@@ -13,11 +13,14 @@
     * Allows you to hide data access from the user, and instead use getters and setters
 
 
-### SOLID Design Principles
+### SOLID Design Principles ([link](https://www.digitalocean.com/community/conceptual-articles/s-o-l-i-d-the-first-five-principles-of-object-oriented-design))
 * **`S`ingle-responsibility principle**:
-    * There should never be more than one reason for a class to change. In other words, every class should have only one responsibility
+    * There should never be more than one reason for a class to change. In other words, every class should have only one responsibility / job
 * **`O`pen-closed principle**:
+    * Objects or entities should be open for extension, but closed for modification
 * **`L`iskov substitution principle**:
+    * Every subclass or derived class should be substitutable for their base or parent class
 * **`I`nterface segregation principle**:
+    * A client should never be forced to implement an interface that it doesn't use, or clients shouldn't be forced to depend on methods that they don't use
 * **`D`ependency inversion principle**:
-
+    * Entities must depend on abstractions, not on concretions. It states that the high-level module must not depend on the low-level module, they should depend on abstractions
