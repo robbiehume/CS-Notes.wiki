@@ -86,6 +86,7 @@ Links:
 
 
 ## Merging
+* Selectively merge certain files: [link](https://stackoverflow.com/questions/449541/how-can-i-selectively-merge-or-pick-changes-from-another-branch-in-git)
 **ALWAYS pull down any changes from remote to your local master before merging in changes from your local dev branch**
 #### Merge a branch:
 * `git merge <branch_name>` : merges branch_name into the current branch
