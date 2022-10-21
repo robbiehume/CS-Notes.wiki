@@ -48,11 +48,12 @@ Links:
     * `git rm --cached <file>`: Remove file from index (staging it for deletion on the next commit), but keep file copy in local file system
 
 ## Seeing file differences (`git diff`)
+* ["What are the differences between these git diff commands?"](https://stackoverflow.com/questions/3686452/what-are-the-differences-between-these-git-diff-commands)
 * **See files that changed:** `git diff --name-only`
 * **`git diff`** shows the differences between the current state of your project (working directory/tree) and the index; it shows what changes are not yet staged
 * **`git diff HEAD`** will show all changes in the working directory since your last commit; what you would be committing if you run **git commit -a**
 * **`git diff --cached`** will compare the index with HEAD. This will show the difference between what has been added to the index (staged) and your last commit: the changes that are staged for the next commit 
-    * Ex: if you changed two files since last commit, and staged one of them, `git diff HEAD` would show the differences in both files; `git diff --cached` would only show the differences in the staged file
+    * **Ex**: if you changed two files since last commit, and staged one of them, `git diff HEAD` would show the differences in both files; `git diff --cached` would only show the differences in the staged file
 * **See changes of already staged file(s)**: `git diff --cached` // can pass filename to just diff it 
 * **See differences between files on different branches:** `git diff branch1 branch2 -- file_name`
     * If comparing a remote branch, run `git fetch` first to make sure it's updated
