@@ -24,6 +24,14 @@
 * An object instance of a class is created with the `new` keyword: `Car ferrari = new Car("Ferrari")`
     * This creates a reference data type, which holds the value of the instance's memory address
 * In order to print out an object, it should have a `toString()` method that will be called when the object is passed to  print() or println()
+
+
+### Access identifiers (public, private, protected):
+* [link1](https://docs.oracle.com/javase/tutorial/java/javaOO/accesscontrol.html), [link2](https://stackoverflow.com/questions/215497/what-is-the-difference-between-public-protected-package-private-and-private-in)
+* `public`: any part of the code can access it 
+* `protected`: can also be accessed by a subclass or package member
+* `private`: only the class object itself can access it
+
   
 
 ## Methods (functions):
