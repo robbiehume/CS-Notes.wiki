@@ -65,7 +65,10 @@ TDD Demo: https://youtu.be/58jGpV2Cg50?t=2640
 * As you build tests, start from the bottom up. I.e. the tests should start easier/mundane and get harder/higher-level
 
 ## Lesson 5:
-* 
+* https://www.youtube.com/watch?v=sn0aFEMVTpA
+
+## Lesson 6:
+* https://www.youtube.com/watch?v=l-gF0vDhJVI
 
 
 
