@@ -49,6 +49,9 @@
       obj = new MyObject(2);    // won't be reflected in the variable object that was passed to func()
       ```
 
+## Control statement flow
+* Any variable defined in a control statement is only accessible in that scope 
+
 ## Built-in functions
 * Printing: `System.out.println()` or `System.out.print()`
 
