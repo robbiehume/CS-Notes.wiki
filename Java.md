@@ -14,6 +14,9 @@
 
 
 ## Program file structure
+* Most Java programs utilize multiple classes 
+* Each class has its own file, but even though they are in different files, various classes can have access to each other 
+* Only one file needs a `main()` method, that's the file to run 
 
 
 ## Classes
@@ -26,13 +29,19 @@
 * In order to print out an object, it should have a `toString()` method that will be called when the object is passed to  print() or println()
 * `this` keyword can be used to reference attributes and methods of the current object 
 
+### Inheritance: 
+* Use `extends` keyword: `class Triangle extends Shape` 
+* `super()` method acts like the parent constructor and is used inside the child constructor 
+    * Don't necessarily have to call the `super()` constructor, could just set the inherited attributes directly 
+
 
 ### Access modifiers (public, private, protected):
 * [link1](https://docs.oracle.com/javase/tutorial/java/javaOO/accesscontrol.html), [link2](https://stackoverflow.com/questions/215497/what-is-the-difference-between-public-protected-package-private-and-private-in)
 * `public`: any part of the code can access it 
 * `protected`: can also be accessed by a subclass or package member
 * `private`: only the class object itself can access it
-
+* `default` (no modifier provided): can be accessed by class or package
+* <img src="https://user-images.githubusercontent.com/64663489/197614141-cb181deb-b432-462b-a7f7-ed2f7ed7f34d.png" width="400">
   
 
 ## Methods (functions):
