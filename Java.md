@@ -8,7 +8,7 @@
 ## General
 * JVM (Java Virtual Machine) ensures the same Java code can be run on different OS and platforms 
 * Java is a compiled language, the source code is transformed to byte code by a compiler before being executed by the JVM
-* Compile: `Java file_name.java`
+* Compile: `javac file_name.java`
     * It will compile the executable as `file_name.class`
 * Run: `java file_name`
 
