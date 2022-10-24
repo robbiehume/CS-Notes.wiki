@@ -27,7 +27,7 @@
 * `this` keyword can be used to reference attributes and methods of the current object 
 
 
-### Access identifiers (public, private, protected):
+### Access modifiers (public, private, protected):
 * [link1](https://docs.oracle.com/javase/tutorial/java/javaOO/accesscontrol.html), [link2](https://stackoverflow.com/questions/215497/what-is-the-difference-between-public-protected-package-private-and-private-in)
 * `public`: any part of the code can access it 
 * `protected`: can also be accessed by a subclass or package member
@@ -49,6 +49,16 @@
       obj.num = 1;              // will be reflected in the variable object that was passed to func()
       obj = new MyObject(2);    // won't be reflected in the variable object that was passed to func()
       ```
+
+### Static methods and variables
+* **static methods** are methods that belong to an entire class, not a specific object of the class
+    * They're called using the class name and the `.` operator (ex: Math.random())
+* **static variables** belong to the class itself instead of belonging to a specific object of the class
+    * They're useful for keeping object instance counts of a class 
+* `static` keyword usually comes after the access modifier (public, private, etc.)
+* **Note**: static methods can't interact with non-static instance variables 
+    * Additionally, the `this` keyword can't be used by a static method since static methods are associated with an entire class, not a specific object of that class 
+    * Non-static methods can interact with static variables though 
 
 ## Control statement flow
 * Any variable defined in a control statement is only accessible in that scope 
