@@ -24,6 +24,7 @@
 * An object instance of a class is created with the `new` keyword: `Car ferrari = new Car("Ferrari")`
     * This creates a reference data type, which holds the value of the instance's memory address
 * In order to print out an object, it should have a `toString()` method that will be called when the object is passed to  print() or println()
+* `this` keyword can be used to reference attributes and methods of the current object 
 
 
 ### Access identifiers (public, private, protected):
