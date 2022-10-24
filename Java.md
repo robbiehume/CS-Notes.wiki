@@ -33,6 +33,22 @@
 * Use `extends` keyword: `class Triangle extends Shape` 
 * `super()` method acts like the parent constructor and is used inside the child constructor 
     * Don't necessarily have to call the `super()` constructor, could just set the inherited attributes directly 
+* If `final` keyword is added after a parent class method's access modifier, we disallow any child classes from changing that method
+    * Ex: `public final void printVar(){}`
+
+### Polymorphism
+* **Polymorphism** allows a child class to share the info and behavior of its parent class while also incorporating its own functionality 
+* One common use of polymorphism is overriding parent class methods in a child class and can give a single method slightly different meanings for different subclasses 
+    * The override method in the child class should have the same name, return type, and parameters as the parent method
+* Need to add the `@Override` above the child method definition 
+* Can use `super` keyword if wanting to specifically call the parent method
+    * `super.methodName()`
+* An important facet of polymorphism is the ability to use a child class object where an object of its parent class is expected
+    * One way to do this is to explicitly instantiate a child class object as a member of the parent class:
+        * `Shape triangle = new Triangle();`
+    * Even if `triangle` was instantiated normally as a `Triangle` object, it could still be used whenever a `Shape` object is expected, but the explicit child as parent syntax above is most helpful when we want to declare objects in bulk
+    * If explicit instantiation is used, then if the child has a method that the parent doesn't, then it won't be able to use it; i.e. it views it as if it is an instance of the parent object 
+
 
 
 ### Access modifiers (public, private, protected):
