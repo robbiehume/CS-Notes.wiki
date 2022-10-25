@@ -56,6 +56,7 @@ Abstraction can be achieved with either abstract classes or interfaces
 * An `interface` is a completely "**abstract class**" that's used to group related methods with empty bodies
     * To access the interface methods, the interface must be "implemented" (kinda like inherited) by another class with the `implements` keyword (instead of `extends`). The body of the interface method is provided by the "implemented" class
     * In an interface, all methods are abstract
+* **A class can implement multiple interfaces, but only inherit from one class**
 * Need to add `@Override` keyword above any child class method that is overridden from the abstract class or interface
 * When to use each:
     * Consider **using abstract classes and inheritance** when our problem makes the evidence “A is a B”. For example, “Dog is an Animal”, “Lamborghini is a Car”, etc.
