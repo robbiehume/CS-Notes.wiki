@@ -36,21 +36,31 @@
 * **Packages**:
     * A package in Java is a namespace that organizes a set of related classes and interfaces
 
-### Abstract Classes vs Interfaces:
-* Data **abstraction** is the process of hiding certain details and showing only essential information to the user.
-Abstraction can be achieved with either abstract classes or interfaces 
-* The `abstract` keyword is a non-access modifier, used for classes and methods:
-    * **Abstract class**: is a restricted class that cannot be used to create objects (to access it, it must be inherited from another class)
-        * It can have both abstract and regular methods 
-    * **Abstract method**: can only be used in an abstract class, and it does not have a body. The body is provided by the subclass (inherited from)
-* An `interface` is a completely "**abstract class**" that's used to group related methods with empty bodies
-
 ### Inheritance: 
 * Use `extends` keyword: `class Triangle extends Shape` 
 * `super()` method acts like the parent constructor and is used inside the child constructor 
     * Don't necessarily have to call the `super()` constructor, could just set the inherited attributes directly 
 * If `final` keyword is added after a parent class method's access modifier, we disallow any child classes from changing that method
     * Ex: `public final void printVar(){}`
+
+### Abstraction (Abstract Classes vs Interfaces):
+* Data **abstraction** is the process of hiding certain details and showing only essential information to the user.
+Abstraction can be achieved with either abstract classes or interfaces 
+* [Abstract class vs interface in Java](https://www.geeksforgeeks.org/difference-between-abstract-class-and-interface-in-java/)
+* [Using an Interface vs. Abstract Class in Java](https://www.baeldung.com/java-interface-vs-abstract-class)
+* The `abstract` keyword is a non-access modifier, used for classes and methods:
+    * **Abstract class**: is a restricted class that cannot be used to create objects (to access it, it must be inherited from another class)
+        * It can have both abstract and regular methods 
+    * **Abstract method**: can only be used in an abstract class, and it does not have a body. The body is provided by the subclass (inherited from)
+    * Abstract classes and methods can be used to achieve security, by hiding certain details and only showing the important details of an object 
+* An `interface` is a completely "**abstract class**" that's used to group related methods with empty bodies
+    * To access the interface methods, the interface must be "implemented" (kinda like inherited) by another class with the `implements` keyword (instead of `extends`). The body of the interface method is provided by the "implemented" class
+    * In an interface, all methods are abstract
+* Need to add `@Override` keyword above any child class method that is overridden from the abstract class or interface
+* When to use each:
+    * Consider **using abstract classes and inheritance** when our problem makes the evidence “A is a B”. For example, “Dog is an Animal”, “Lamborghini is a Car”, etc.
+    * Consider **using the interface** when our problem makes the statement “A is capable of [doing this]”. For example, “Clonable is capable of cloning an object”, “Drawable is capable of drawing a shape”, etc.
+
 
 ### Polymorphism
 * **Polymorphism** allows a child class to share the info and behavior of its parent class while also incorporating its own functionality 
