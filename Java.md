@@ -20,7 +20,7 @@
 ## Program file structure
 * Most Java programs utilize multiple classes 
 * Each class has its own file, but even though they are in different files, various classes can have access to each other 
-* Only one file needs a `main()` method, that's the file to run 
+* Only one class file in an app / program needs a `main()` method, that's the file to run 
 
 
 ## Classes
