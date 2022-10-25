@@ -11,6 +11,7 @@
 * Compile: `javac file_name.java`
     * It will compile the executable as `file_name.class`
 * Run: `java file_name`
+* [Compile multiple Java source files](https://www.baeldung.com/java-compile-multiple-files)
 
 ### Naming conventions
 * camelCase for variables and methods
@@ -32,6 +33,17 @@
     * This creates a reference data type, which holds the value of the instance's memory address
 * In order to print out an object, it should have a `toString()` method that will be called when the object is passed to  print() or println()
 * `this` keyword can be used to reference attributes and methods of the current object 
+* **Packages**:
+    * A package in Java is a namespace that organizes a set of related classes and interfaces
+
+### Abstract Classes vs Interfaces:
+* Data **abstraction** is the process of hiding certain details and showing only essential information to the user.
+Abstraction can be achieved with either abstract classes or interfaces 
+* The `abstract` keyword is a non-access modifier, used for classes and methods:
+    * **Abstract class**: is a restricted class that cannot be used to create objects (to access it, it must be inherited from another class)
+        * It can have both abstract and regular methods 
+    * **Abstract method**: can only be used in an abstract class, and it does not have a body. The body is provided by the subclass (inherited from)
+* An `interface` is a completely "**abstract class**" that's used to group related methods with empty bodies
 
 ### Inheritance: 
 * Use `extends` keyword: `class Triangle extends Shape` 
