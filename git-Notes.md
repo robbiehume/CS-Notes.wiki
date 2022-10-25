@@ -26,6 +26,7 @@ Links:
 * `git config --global user.email "<email>"`
 
 **Clone a remote repo:** `git clone <url> <where to clone>`
+* If cloning to current directory, just do `git clone <url>`
 
 **Initialize local repository** (not cloning a remote repo): `git init`
 
