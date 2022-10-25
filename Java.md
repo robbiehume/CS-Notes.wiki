@@ -12,6 +12,10 @@
     * It will compile the executable as `file_name.class`
 * Run: `java file_name`
 
+### Naming conventions
+* camelCase for variables and methods
+* PascalCase for classes and interfaces 
+* SNAKE_CASE (uppercase) for constants 
 
 ## Program file structure
 * Most Java programs utilize multiple classes 
