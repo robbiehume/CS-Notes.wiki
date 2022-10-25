@@ -6,6 +6,7 @@
 * [tutorialspoint.com](https://www.tutorialspoint.com)
 * [geeksforgeeks.com](https://www.geeksforgeeks.org/)
 * [programiz.com](https://www.programiz.com/)
+* [w3schools.com](https://www.w3schools.com)
 
 **Misc.:**
 * [DigitalOcean](https://www.digitalocean.com)
