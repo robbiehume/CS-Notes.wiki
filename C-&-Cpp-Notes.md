@@ -8,7 +8,7 @@
     * **C**: gcc, **C++**: g++
     * `g++ <file_name1> <file_name2> ... -o <executable_name>`
     * clang is another compiler that can be used. It uses CMake
-    * Joe recommends CMake (he says its the latest and greatest)
+    * **Joe recommends CMake** (he says its the latest and greatest)
 
 ## Make & makefiles
 * Allow you to just compile parts you want to 
@@ -24,6 +24,7 @@
 
 ### CMake:
 
+## Macros:
 
 ## Pointers:
 * A pointer contains the starting memory address of the data it points to
