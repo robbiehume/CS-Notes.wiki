@@ -8,6 +8,10 @@ Links
 * [Python Functions: Lambdas, Closures, Decorators, and Currying](https://betterprogramming.pub/python-functions-lambdas-closures-decorators-and-currying-83165d099abe)
 * [Intro to Advanced Python Topics](https://python-course.eu/advanced-python/)
 
+General resource websites:
+* [Real Python](https://realpython.com)
+* [Python Like You Mean It](https://www.pythonlikeyoumeanit.com/intro.html)
+
 
 ---
 
