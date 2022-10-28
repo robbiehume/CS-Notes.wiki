@@ -107,5 +107,9 @@
     * `2` is an **rvalue**; a number has no specific memory address except for a temporary register 
     * `x` is an **lvalue**; a variable has a specific memory location and allows for things like `int* y = &x`
 
-### explicit identifier 
+### `explicit` identifier 
+
+### Copy Constructor
+* A **copy constructor** is a member function that initializes an object using another object of the same class
+    * In simple terms, a constructor which creates an object by initializing it with an object of the same class, which has been created previously is known as a copy constructor
 
