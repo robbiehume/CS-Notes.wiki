@@ -182,13 +182,17 @@ Abstraction can be achieved with either abstract classes or interfaces
     * **Add to end**: `ages.add(21);`
     * **Add to specific index**: `ages.add(1, 21);`
         * It keeps the order of the rest of the items, i.e. doesn't just replace the item at the index, it inserts it and any element to the right has its index value increased by 1
-* **Get size**: `ages.size();`
 * **Getting an index element**: `ages.get(1);` // gets element at index 1
 * **Setting an index element**: `ages.set(1, 25);` // sets element at index 1 to the value 25
 * **Removing an element**:
     * **By value**: `ages.remove(25);` // removes the first instance of the value
     * **By index**: `ages.remove(1);`
 * **Get an elements index**: `ages.indexOf(25);`
+* **Get size**: `ages.size();`
+
+
+## HashMap
+* `import java.util.HashMap` in order to use it 
 
 
 
