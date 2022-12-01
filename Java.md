@@ -193,6 +193,9 @@ Abstraction can be achieved with either abstract classes or interfaces
 
 ## HashMap
 * `import java.util.HashMap` in order to use it 
+* **Declare**: `HashMap<String, Integer> str_num = new HashMap<>();`
+* **Add key-value pair**: `str_num.put('one', 1);`
+* **Access value**: `str_num.get('one');`
 
 
 
