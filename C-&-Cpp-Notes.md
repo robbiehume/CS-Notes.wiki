@@ -1,3 +1,9 @@
+## Links
+* [Programming with C++ as a second language](https://www.ics.uci.edu/~leep/lec/lec00)
+* [C++ for Python Programmers](https://runestone.academy/ns/books/published/cpp4python/index.html)
+* [C++ for Python Programmers (different resource)](https://cs.kenyon.edu/wp-content/uploads/2020/11/CForPythonProgrammers.pdf)
+
+
 ## Compiling Process (PCAL)
 * PCAL steps
     * Preprocessing
