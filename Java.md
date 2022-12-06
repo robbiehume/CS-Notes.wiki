@@ -196,6 +196,12 @@ Abstraction can be achieved with either abstract classes or interfaces
 * **Declare**: `HashMap<String, Integer> str_num = new HashMap<>();`
 * **Add key-value pair**: `str_num.put('one', 1);`
 * **Access value**: `str_num.get('one');`
+* **Remove key-value pair**: `str_num.remove('one');`
+* **Remove all pairs**: `str_num.clear();`
+* **Get size**: `str_num.size();`
+* **Traverse HashMap**: `for (String key : str_num.keySet()){...`
+* **Additional methods**: `.containsKey()`, `.replace()`, `.values()`
+
 
 
 
