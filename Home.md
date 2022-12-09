@@ -27,7 +27,7 @@ Welcome to the CS-Notes wiki!
     * [Django](https://github.com/robbiehume/CS-Notes/wiki/Django-(Python))
     * [pandas](https://github.com/robbiehume/CS-Notes/wiki/pandas-Notes)
 * [Java](https://github.com/robbiehume/CS-Notes/wiki/Java)
-    * [Spring](https://github.com/robbiehume/CS-Notes/wiki/Spring-(Java))
+    * [Spring](https://github.com/robbiehume/CS-Notes/wiki/Spring-&-Spring-Boot)
 * [SQL](https://github.com/robbiehume/CS-Notes/wiki/SQL)
 * [PHP](https://github.com/robbiehume/CS-Notes/wiki/PHP)
 * [bash scripting](https://github.com/robbiehume/CS-Notes/wiki/Bash-Scripting)
