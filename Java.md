@@ -203,5 +203,21 @@ Abstraction can be achieved with either abstract classes or interfaces
 * **Additional methods**: `.containsKey()`, `.replace()`, `.values()`
 
 
-
+## Set
+* `import java.util.Set` to use it; need to import the other Set class implementations if using them 
+* Multiple implementations: `HashSet`, `TreeSet`, `LinkedHashSet`
+* **Declare**: `Set<String> colors = new HashSet<String>();`
+* **Adding item**: `colors.add("red");`
+    * Any duplicate items aded will be ignored
+* **Removing item**: `colors.remove("red");`
+* **Check if item is in the set**: `colors.contains("red");`
+* **Get size**: `colors.size();`
+* **Iterate through Set**: `for (String item : colors){...`
+* **Set operations**: 
+    * **Union**: combine two sets; uses `.addAll()`
+        * `set1.addAll(set2);`  // set1 gets set2's values added to it
+    * **Intersection**: only keep values both sets have; uses `.retainAll()`
+        * `set1.retainAll(set2);`  // set1 gets updated with the intersection of the two sets
+    * **Complement**: remove any overlapping values
+        * `set1.removeAll(set2);`  // set1 will remove any values that were in set2
 
