@@ -5,7 +5,7 @@ Links
 
 
 Misc.
-* Linux netstat to see network connections, ports, and processes using them ([link](https://www.howtogeek.com/513003/how-to-use-netstat-on-linux/)
+* Linux netstat to see network connections, ports, and processes using them ([link])(https://www.howtogeek.com/513003/how-to-use-netstat-on-linux/)
 ***
 
 ## **Web Servers**
