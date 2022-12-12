@@ -1,7 +1,10 @@
 Links
 * [What is a REST API?](https://www.youtube.com/watch?v=lsMQRaeKNDk)
 * [Web Server Concepts and Example](https://www.youtube.com/watch?v=9J1nJOivdyw)
+* [HTTP Requests quick guide (Codecademy)](https://www.codecademy.com/article/http-requests)
+* [REST API quick guide (Codecademy)](https://www.codecademy.com/article/what-is-rest)
 * https://github.com/robbiehume/CS-Notes/wiki/Web-Apps-&-Servers
+
 
 ***
 
