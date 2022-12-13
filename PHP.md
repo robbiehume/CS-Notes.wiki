@@ -1,5 +1,6 @@
 ### Links
 * [Conditional assignment operators in PHP](https://www.educative.io/answers/what-are-the-conditional-assignment-operators-in-php)
+* [PHP Youtube tutorial](https://www.youtube.com/watch?v=OK_JCtrrv-c)
 
 ---
 
@@ -11,12 +12,19 @@
 - PHP is what's called a preprocessor: it processes on the server side before it sends it back 
 - Most of the time PHP code is used to write out or output some kind of HTML, CSS, or JS code
 
+### Misc. Notes
+- `var_dump()`
+
 ### Characteristics
 - Loosely typed 
 
 PHP tag:
 - When adding it inside HTML: `<?php *code* ?>`
 - When creating pure php file (no HTML just PHP): `<?php *code*` (no closing tag)
+
+**Including HTML**:
+- `<?php include “header.html” ?>`
+- Helps make website more modulized 
 
 Syntax:
 - Must add semicolon at end (;)
@@ -30,6 +38,8 @@ Syntax:
       ```
 - Comments: // and /* */
 
+## User input form / URL parameters
+
 ## Data types:
 10 primitive data types broken into 3 categories:
 - Scalar: string ('' or ""), integer, float, boolean (true or false)
@@ -42,6 +52,20 @@ Syntax:
     - Same with referencing them: `echo $myVar` or `echo "value: $myVar"`
 - Constants: 
     - `CONST PI = 3.14;`
+
+## String functions:
+- `$str_var = “String”`
+- `strtoupper($str_var)` 	// STRING;	`strtolower($str_var)` 	// string
+- `strlen($str_var)` 	// 6
+- `$str_var[1]`	// “t”
+- `$str_var[5]` = “G” 	// StrinG
+- `str_replace(“St”, “sT”, $str_var) `	// sTring
+- `substr($str_var, 3, 2)` 	// in
+- **String concatenation**:
+    - `$a = “hello ”`
+    - `$b = $a . “world”` 	// “hello world”
+    - `$a .= “world”`		// “world world”
+
 
 ## Operators:
 Equality:
