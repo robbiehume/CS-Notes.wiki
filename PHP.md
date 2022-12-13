@@ -38,7 +38,16 @@ Syntax:
       ```
 - Comments: // and /* */
 
-## User input form / URL parameters
+## User input form (@1:20:00) / URL parameters (@1:29:00):
+- `$_GET["<name of HTML tag>"]`
+- When an HTML form is submitted, it goes to the specified URL and passes the form data parameters 
+
+**POST vs GET**:
+- When GET is used for the HTML form method, it shows the values in the URL
+- When POST is used, it doesn’t show it in the URL
+    - POST should be used when you have sensitive info that you’re using like a password or credit card number
+    - In PHP, need to use $_POST instead of $_GET to retrieve the value
+
 
 ## Data types:
 10 primitive data types broken into 3 categories:
@@ -66,6 +75,22 @@ Syntax:
     - `$b = $a . “world”` 	// “hello world”
     - `$a .= “world”`		// “world world”
 
+## Arrays
+- `$arr = array(“hi”, “hello”, 1, false)`
+- `$arr[4] = “yo”`		// $arr: “hi”, “hello”, 1, false, “yo”
+- `echo $arr[4]`		// “yo”
+- `echo count($arr)` 	// 5
+
+Using checkboxes: 
+- Storing checkbox values in an array (@1:50:00)
+
+## Associative arrays (map / dictionary):
+- Can also store key/value pairs 
+- `$grades = array(“Jim”=>”A+”, “Pam”=>”B-“, “Oscar”=>”C+”)`
+- `echo $grades[“Jim”]`	// “A+”
+- `$grades[“Jim”] = “F”`
+- `echo count($grades)`	// 3
+
 
 ## Operators:
 Equality:
@@ -92,6 +117,10 @@ String operator (`.`):
       ```
 
 Control structures:
+
+## Switch statement: 
+
+
 
 ## Classes and objects
 - [Calling a user-defined function inside constructor?](https://stackoverflow.com/questions/4335618/php-calling-a-user-defined-function-inside-constructor)
