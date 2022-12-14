@@ -86,4 +86,14 @@ Links
     * The downside though is that you have to define each endpoint in the config file ahead of time
 * It's best to start with CGI and only switch to FastCGI if you run into performance issues
 
+## curl
+* curl is useful for testing API endpoints without having to use a web interface 
+* GET command: `curl <url endpoint>`
+* Specify the HTTP request type (`-X` or `--request`): `curl -X DELETE <url endpoint>` or `curl --request DELETE <url endpoint>`
+* Add data to the request body (`-d` or `--data`): `curl -X PUT -d "username=Robbie" http://sample-api.com/users/1`
+    * If `-d` is used and no method is specified, it defaults to `PUT`
+* Setting a header (`-H` or `--header`): 
+    * Set request content type: `curl -d "{ \"username\": \"Lily\" }" -H "Content-Type: application/json" http://sample-api.com/users`
+    * The `curl` default content-type for `POST`/`PUT` requests is `application/x-www-form-urlencoded`
+* View server response headers (`-i` or `--include`): `curl -i <url endpoint>`
 
