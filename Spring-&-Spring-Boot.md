@@ -16,7 +16,7 @@ General notes
 <img src="https://cdn.ttgtmedia.com/rms/onlineimages/serverside-three_tier_arch-f.png" width="500">
 
 ## Setup and structure 
-* www.start.spring.io can be used to quickly build a new Spring Boot project 
+* [start.spring.io](https://start.spring.io) can be used to quickly build a new Spring Boot project 
 * Spring Boot projects are organized by a predefined Maven folder structure
 * Main files in every Spring Boot project:
     * `pom.xml`: specifies and loads important project data, such as configuration, build profiles, and dependencies
