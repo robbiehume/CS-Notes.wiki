@@ -31,21 +31,29 @@ General notes
 ## Controllers
 * Spring controllers define endpoints and sends data in response to requests sent to those endpoints 
 * In Spring, a class is marked as a controller and each of its methods is associated with an endpoint 
-* `@RestController` annotation is used to declare a class as a controller that can provide application-specific types of data as part of an HTTP response 
-    * It should be added to each class that will handle responses to HTTP requests 
-    * It combines the functionality of two separate annotations: `@Controller` and `@ResponseBody`
-        * `@Controller` is used to make a class identifiable to Spring as a component of the web app
-        * `@ResponseBody` tells Spring to convert the return values of a controller's methods to JSON and bind that JSON to the HTTP response body 
-    * To use it, `import org.springframework.web.bind.annotation.RestController;`      
-* `@RequestMapping` annotation is used to wire request types and endpoints to specific class methods 
-    * It accepts several arguments: `path`, `method`, `params`, and `consumes` 
-        * `path`: is used to determine where requests are mapped: `@RequestMapping(path = "/endpoint1")`
-        * `method`: specifies which HTTP method should be used when accessing the controller method 
-            * Ex: RequestMethod.POST, .PUT, .DELETE, etc. 
-            * RequestMethod.GET is used as default if nothing is provided
-        * `params`: filters requests based on given parameters
-        * `consumes`: used to specify which media type can be consumed
+
+**`@RestController`** annotation is used to declare a class as a controller that can provide application-specific types of data as part of an HTTP response 
+* To use it, `import org.springframework.web.bind.annotation.RestController;`      
+* It should be added to each class that will handle responses to HTTP requests 
+* It combines the functionality of two separate annotations: `@Controller` and `@ResponseBody`
+    * `@Controller` is used to make a class identifiable to Spring as a component of the web app
+    * `@ResponseBody` tells Spring to convert the return values of a controller's methods to JSON and bind that JSON to the HTTP response body 
+
+**`@RequestMapping`** annotation is used to wire request types and endpoints to specific class methods 
+* To use it, `import org.springframework.web.bind.annotation.RequestMapping;` 
+* It accepts several arguments: `path`, `method`, `params`, and `consumes` 
+    * `path`: is used to determine where requests are mapped: `@RequestMapping(path = "/endpoint1")`
+    * `method`: specifies which HTTP method should be used when accessing the controller method 
+        * Ex: RequestMethod.POST, .PUT, .DELETE, etc. 
+        * RequestMethod.GET is used as default if nothing is provided
+        * **NOTE**: when using the RequestMethod enum, you need to `import org.springframework.web.bind.annotation.RequestMethod`
+    * `params`: filters requests based on given parameters
+    * `consumes`: used to specify which media type can be consumed
             * Common types are "text/plain", "application/JSON", etc. 
+* It can also be used at the class level:
+    * When you use @RequestMapping at the class level, the specified path argument becomes the base path
+    * For example: a class with `@RequestMapping("/books")` will map all appropriate requests to this class, and in this case, "/books" becomes the base path
+    * Methods in the class can be further mapped by adding `@RequestMapping` annotation to them
 
 
 
