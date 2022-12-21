@@ -63,4 +63,13 @@ General notes
     * Need to `import org.springframework.web.bind.annotation.GetMapping;`
 * For example: `@RequestMapping("/about", method = RequestMethod.GET)` is equivalent to `@GetMapping("/about")`
 
-
+#### Query parameters
+* `@RequestParam` is an annotation that can be used at the method parameter level to parse query parameters and capture those parameters as method arguments 
+* This is helpful because we can take values passed in from the HTTP request, parse them, and then bind the values to a controller method for further processing 
+* Ex for HTTP request `libraryapp.com/book?author_count2&published_year=1995`
+    * ```
+      @GetMapping("/book")
+      public Book isBookAvailable(@RequestParam int author_count, @RequestParam int published_year) {
+          return books.find(author_count, published_year);
+      }
+      ```
