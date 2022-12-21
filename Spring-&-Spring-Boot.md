@@ -63,9 +63,11 @@ General notes
     * Need to `import org.springframework.web.bind.annotation.GetMapping;`
 * For example: `@RequestMapping("/about", method = RequestMethod.GET)` is equivalent to `@GetMapping("/about")`
 
-#### Query parameters
+### URL query parameters and Template path variables 
+#### URL query parameters (`@RequestParam`)
 * `@RequestParam` is an annotation that can be used at the method parameter level to parse query parameters and capture those parameters as method arguments 
 * This is helpful because we can take values passed in from the HTTP request, parse them, and then bind the values to a controller method for further processing 
+* Need to `import org.springframework.web.bind.annotation.RequestParam`
 * Ex for HTTP request `libraryapp.com/book?author_count2&published_year=1995`
     * ```
       @GetMapping("/book")
@@ -73,3 +75,30 @@ General notes
           return books.find(author_count, published_year);
       }
       ```
+#### Template path variables (`@PathVariable`)
+* `@PathVariable` allows for the variable to passed as the path instead of as a URL parameter 
+* To use it, `import org.springframework.web.bind.annotation.RequestMapping;` 
+* Ex for HTTP request `libraryapp.com/books/28937`, use `/books/{id}` template path
+    * ```
+      @GetMapping("/{id}")
+      public Book isBookAvailable(@PathVariable int id)  {
+          return book.findByID(id);
+      }
+      ``` 
+
+#### Deserializing into objects (using `@RequestBody`)
+* `@RequestBody` annotation allows Spring to automatically deserialize the HTTP request body into a Java object which can be bound to the method and further processed
+* This would be done for requests that provide data in its body (other than in URL query parameters)
+    * Like a POST form request 
+* Ex using a Book object 
+    * ```
+      class Book {
+          public int authorCount;
+          public int publishedYear;
+      }
+      ...
+      @GetMapping("/book")
+      public Book isBookAvailable(@RequestBody Book book) {
+          return book.find(book.authorCount, book.publishedYear);
+      }
+      ``` 
