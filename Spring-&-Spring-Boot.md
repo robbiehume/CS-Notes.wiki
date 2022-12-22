@@ -102,3 +102,40 @@ General notes
           return book.find(book.authorCount, book.publishedYear);
       }
       ``` 
+
+## Handling HTTP response status codes
+* Both the `ResponseStatusException` class and `@ResponseStatus` annotation can be used to specify an HTTP status code. `ResponseStatusException` is used to create specific responses dynamically, while a `@ResponseStatus` determines the status code for any response returned by the method.
+
+#### Sending response status code (using `@ResponseStatus`)
+* `@ResponseStatus` can be applied to **methods** to apply custom HTTP status codes and reasons to an HTTP response 
+    * It accepts parameters for the status `code` and `reason` 
+* Need to `import org.springframework.web.bind.annotation.ResponseStatus` to use `@ResponseStatus`
+* Also need to import `import org.springframework.http.HttpStatus` to use `HttpStatus.<status>` enum 
+* ```
+  @PutMapping(path="/book")
+  @ResponseStatus(code = HttpStatus.CREATED, reason = "Book was successfully added")
+  public string addNewBook(@RequestParam string title) {
+      ... 
+  }
+  ``` 
+
+#### Response exception Handling (using `ResponseStatusException`)
+* `ResponseStatusException` allows us to handle errors and throw exceptions
+* It accepts up to 3 arguments: `HttpStatus code`, `String reason`, and `Throwable cause` 
+* Need to `import org.springframework.web.server.ResponseStatusException`
+* Ex: if expecting a numerical book ISBN, then an exception can be thrown if a non-number character is received
+    * ```
+      @GetMapping("/{id}")
+      public Book isBookAvailable(@PathVariable string id) 
+      {
+          if (id.isNumeric()) {
+              int id_int = Integer.parseInt(id)
+              return book.findByID(id_int)
+          } 
+          else {
+              throw new ResponseStatusException(HttpStatus.BAD_REQUEST, "The ID contained a non-numerical value.");
+          }
+      }
+      ```
+
+
