@@ -1,4 +1,4 @@
-General notes
+**General notes**
 * Spring is an open-source Java framework that can be used to build RESTful web applications 
 * It can be used for the MVC design pattern 
 * Similar to Node.js, Django, etc., but for Java
@@ -137,5 +137,43 @@ General notes
           }
       }
       ```
+
+## Spring Beans
+* Spring beans allow us to have code reusability 
+* A Spring bean is an object managed by the **Spring Inversion of Control (IoC) container**
+* The Spring IoC container's management of beans includes bean instantiation / assembly and the management of dependency injections 
+* Can mark a class as a Spring bean using the `@Component` annotation
+* Can instantiate these class objects in another class with the `@Autowired` annotation
+* Ex: 
+    * ```
+      @Component
+      public class RaceTrack {
+        private String location;
+        private int miles;
+        private String trackType;
+      }
+       
+      @Component
+      public class Driver {
+        private String name;
+        private String team;
+        private int yearsExperience;
+      }
+
+      public class RaceRound {
+        private String startTime;
+        @Autowired
+        private RaceTrack currentRaceTrack;
+        @Autowired
+        private Driver currentDriver;
+      }
+      ```
+
+#### Automated beans
+* The fully-automatic annotations approach is facilitated using three annotations, which in combination together tell the framework where to start looking, how to search our code, and automatically instantiate beans from the found components
+    * @Configuration: notifies the framework that beans may be created via the annotated class
+    * @ComponentScan: tells the framework to scan our code for components such as classes, controllers, services, etc.
+    * @EnableAutoConfiguration: tells the container to auto-create beans from he found components 
+
 
 
