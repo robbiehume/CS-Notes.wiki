@@ -174,6 +174,7 @@
     * @Configuration: notifies the framework that beans may be created via the annotated class
     * @ComponentScan: tells the framework to scan our code for components such as classes, controllers, services, etc.
     * @EnableAutoConfiguration: tells the container to auto-create beans from he found components 
-
+* `@SpringBootApplication` annotation combines all three together 
+    * Add the annotation above the class 
 
 
