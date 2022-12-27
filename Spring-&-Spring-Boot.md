@@ -177,4 +177,21 @@
 * `@SpringBootApplication` annotation combines all three together 
     * Add the annotation above the class 
 
+#### Bean representation and dependencies 
+* Spring represents beans as a `BeanDefinition` object that has several properties
+    * Two specific ones are `class` and `properties`
+* When the container instantiates a bean from a class, it populates the `class` property of that bean with the fully qualified name we have provided (ex: `com.package.RacingGame.RaceRound`)
+    * The class property is Spring's way of representing the bean's underlying Java type so it knows what to instantiate
+* The `properties` property is populated from the properties of our class 
+    * If we have used a built-in type such as int or string, the container converts the property of our class into the same type of property for the bean
+    * If we have a custom type, such as `RaceTrack` or `Driver`, this is a dependency and the container needs to create a `BeanDefinition` object for each of these types as well 
+* When a class encapsulates other objects, the referenced objects become a dependency for the outer class
+    * In other words, these other objects must be created so the outer class can use it 
+    * The container looks at our classes and, depending on the method you choose, instantiates beans from the referenced objects (`RaceTrack` or `Driver`) before it instantiates a bean from the outer classes (`RaceRound`) 
+* Spring implements a way for the objects needed by another object to be provided as beans for others to reference 
+* This process is known as dependency injection: 
+    * Our classes no longer have to instantiate their own dependencies 
+    * Therefore, the control of dependencies has been inverted back to the container, and this is why we call it an Inversion of Control (IoC) container 
+
+ 
 
