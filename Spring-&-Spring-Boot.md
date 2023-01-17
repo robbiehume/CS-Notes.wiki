@@ -53,7 +53,7 @@
     * `consumes`: used to specify which media type can be consumed
             * Common types are "text/plain", "application/JSON", etc. 
 * It can also be used at the class level:
-    * When you use @RequestMapping at the class level, the specified path argument becomes the base path
+    * When you use `@RequestMapping` at the class level, the specified path argument becomes the base path
     * For example: a class with `@RequestMapping("/books")` will map all appropriate requests to this class, and in this case, "/books" becomes the base path
     * Methods in the class can be further mapped by adding `@RequestMapping` annotation to them
 
@@ -61,7 +61,7 @@
 * Instead of providing the method type in the `@RequestMapping`, we can use method-specific mapping annotations
 * Ex: `GetMapping`, `PostMapping`, `PutMapping`, `DeleteMapping`
     * Need to `import org.springframework.web.bind.annotation.GetMapping;`
-* For example: `@RequestMapping("/about", method = RequestMethod.GET)` is equivalent to `@GetMapping("/about")`
+* For example: `@GetMapping("/about")` is equivalent to `@RequestMapping("/about", method = RequestMethod.GET)`
 
 ### URL query parameters and Template path variables 
 #### URL query parameters (`@RequestParam`)
