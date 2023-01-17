@@ -217,3 +217,11 @@
 
  
 ## Spring Boot
+* Spring Boot is a collection of tools that extends the Spring framework and makes it easier to build applications quickly
+* It reads from the `pom.xml` file to know what dependencies to use 
+* Some common Spring Boot tools are "Starters", Auto-configuration, Custom configurations with **application.properties**, and Distribution of your application
+* Starters: each one represents a set of dependencies with which to run our application
+    * Ex: `spring-boot-starter-web` dependency instructs Spring Boot to configure Tomcat for running a server and Spring MVC for routing HTTP requests  
+* Auto-Configuration: 
+    * `SpringApplication` class: responsible for starting up the Spring IoC container 
+    * `@SpringBootApplication` annotation: enables Spring Boot to review our dependencies and assume the intended purpose of the application. It will configure and run the application to best fit the assumed purpose 
