@@ -169,6 +169,17 @@
         private Driver currentDriver;
       }
       ```
+* Can also inject dependencies via the constructor (which doesn't require an annotation):
+    * ```
+      public class CoffeeController {
+ 
+          private final CoffeeRepository coffeeRepository;
+ 
+          public CoffeeController(CoffeeRepository coffeeRepo) {
+              this.coffeeRepository = coffeeRepo;
+          }
+      }
+      ```
 
 #### Automated beans
 * The fully-automatic annotations approach is facilitated using three annotations, which in combination together tell the framework where to start looking, how to search our code, and automatically instantiate beans from the found components
@@ -205,4 +216,4 @@
     * Therefore, the control of dependencies has been inverted back to the container, and this is why we call it an Inversion of Control (IoC) container 
 
  
-
+## Spring Boot
