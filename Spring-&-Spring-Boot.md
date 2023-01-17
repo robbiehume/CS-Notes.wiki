@@ -176,6 +176,16 @@
     * **@EnableAutoConfiguration**: tells the container to auto-create beans from he found components 
 * `@SpringBootApplication` annotation combines all three together 
     * Add the annotation above the class 
+* Ex: 
+    * ```
+      @SpringBootApplication
+      public class RecipeApplication {
+ 
+          public static void main(String[] args) {
+              SpringApplication.run(RecipeApplication.class, args);
+          }
+      }
+      ```
 
 #### Bean representation and dependencies 
 * Spring represents beans as a `BeanDefinition` object that has several properties
