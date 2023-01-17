@@ -171,9 +171,9 @@
 
 #### Automated beans
 * The fully-automatic annotations approach is facilitated using three annotations, which in combination together tell the framework where to start looking, how to search our code, and automatically instantiate beans from the found components
-    * @Configuration: notifies the framework that beans may be created via the annotated class
-    * @ComponentScan: tells the framework to scan our code for components such as classes, controllers, services, etc.
-    * @EnableAutoConfiguration: tells the container to auto-create beans from he found components 
+    * **@Configuration**: notifies the framework that beans may be created via the annotated class
+    * **@ComponentScan**: tells the framework to scan our code for components such as classes, controllers, services, etc.
+    * **@EnableAutoConfiguration**: tells the container to auto-create beans from he found components 
 * `@SpringBootApplication` annotation combines all three together 
     * Add the annotation above the class 
 
