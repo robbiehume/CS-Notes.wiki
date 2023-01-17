@@ -3,7 +3,8 @@
 * It can be used for the MVC design pattern 
 * Similar to Node.js, Django, etc., but for Java
 * Spring contains templates for many different kinds of applications (Spring Cloud, Spring Web, Spring Services, Spring Boot, etc.)
-* Spring Boot is an extension of the Spring framework, which eliminates the boilerplate configurations required for setting up a Spring app and allows for quick development 
+* Spring Boot is an extension of the Spring framework, and it eliminates the boilerplate configurations required for setting up a Spring app and allows for quick development 
+* Spring uses the IoC (inversion of control) container to handle the flow instead of the developer having to manage it
 
 **Annotations**:
 * Annotations (used by the `@` symbol), are built-in units of Spring code that make complex functionality readily available 
@@ -140,7 +141,7 @@
 
 ## Spring Beans
 * Spring beans allow us to have code reusability 
-* A Spring bean is an object managed by the **Spring Inversion of Control (IoC) container**
+* A Spring bean is an instance of a class managed by the **Spring Inversion of Control (IoC) container**
 * The Spring IoC container's management of beans includes bean instantiation / assembly and the management of dependency injections 
 * Can mark a class as a Spring bean using the `@Component` annotation
 * Can instantiate these class objects in another class with the `@Autowired` annotation
@@ -200,7 +201,7 @@
     * The container looks at our classes and, depending on the method you choose, instantiates beans from the referenced objects (`RaceTrack` or `Driver`) before it instantiates a bean from the outer classes (`RaceRound`) 
 * Spring implements a way for the objects needed by another object to be provided as beans for others to reference 
 * This process is known as dependency injection: 
-    * Our classes no longer have to instantiate their own dependencies 
+    * Our classes no longer have to instantiate their own dependencies, Spring does it for us
     * Therefore, the control of dependencies has been inverted back to the container, and this is why we call it an Inversion of Control (IoC) container 
 
  
