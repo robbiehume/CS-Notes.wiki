@@ -76,7 +76,7 @@
 * This is helpful because we can take values passed in from the HTTP request, parse them, and then bind the values to a controller method for further processing 
 * Need to `import org.springframework.web.bind.annotation.RequestParam`
 * Ex for HTTP request `libraryapp.com/book?author_count2&published_year=1995`
-    * ```
+    * ```java
       @GetMapping("/book")
       public Book isBookAvailable(@RequestParam int author_count, @RequestParam int published_year) {
           return books.find(author_count, published_year);
@@ -86,7 +86,7 @@
 * `@PathVariable` allows for the variable to passed as the path instead of as a URL parameter 
 * To use it, `import org.springframework.web.bind.annotation.RequestMapping;` 
 * Ex for HTTP request `libraryapp.com/books/28937`, use `/books/{id}` template path
-    * ```
+    * ```java
       @GetMapping("/{id}")
       public Book isBookAvailable(@PathVariable int id)  {
           return book.findByID(id);
@@ -98,7 +98,7 @@
 * This would be done for requests that provide data in its body (other than in URL query parameters)
     * Like a POST form request 
 * Ex using a Book object 
-    * ```
+    * ```java
       class Book {
           public int authorCount;
           public int publishedYear;
@@ -118,7 +118,7 @@
     * It accepts parameters for the status `code` and `reason` 
 * Need to `import org.springframework.web.bind.annotation.ResponseStatus` to use `@ResponseStatus`
 * Also need to import `import org.springframework.http.HttpStatus` to use `HttpStatus.<status>` enum 
-* ```
+* ```java
   @PutMapping(path="/book")
   @ResponseStatus(code = HttpStatus.CREATED, reason = "Book was successfully added")
   public string addNewBook(@RequestParam string title) {
@@ -131,7 +131,7 @@
 * It accepts up to 3 arguments: `HttpStatus code`, `String reason`, and `Throwable cause` 
 * Need to `import org.springframework.web.server.ResponseStatusException`
 * Ex: if expecting a numerical book ISBN, then an exception can be thrown if a non-number character is received
-    * ```
+    * ```java
       @GetMapping("/{id}")
       public Book isBookAvailable(@PathVariable string id) 
       {
@@ -152,7 +152,7 @@
 * Can mark a class as a Spring bean using the `@Component` annotation
 * Can instantiate these class objects in another class with the `@Autowired` annotation
 * Ex: 
-    * ```
+    * ```java
       @Component
       public class RaceTrack {
         private String location;
@@ -176,7 +176,7 @@
       }
       ```
 * Can also inject dependencies via the constructor (which doesn't require an annotation):
-    * ```
+    * ```java
       public class CoffeeController {
  
           private final CoffeeRepository coffeeRepository;
@@ -195,7 +195,7 @@
 * `@SpringBootApplication` annotation combines all three together 
     * Add the annotation above the class 
 * Ex: 
-    * ```
+    * ```java
       @SpringBootApplication
       public class RecipeApplication {
  
@@ -272,7 +272,7 @@
 * We write Java classes and use annotations to identify them as models to Spring Data JPA, then Spring Data JPA sends instructions to the Hibernate ORM to execute the correct SQL statements depending on the methods that we've called on our model and the annotations we've put on its fields 
 * We add JPA annotations that allow us to specify class parameters in order to map the class object to a database table
 * Ex: 
-    * ```
+    * ```java
       @Entity    // tells the ORM this model will be used to represent a table or relation in our database
       @Table(name="PEOPLE")    // tells ORM what table name this model corresponds to;
       public class Person {    // in this ex. it says that the Person entity represents a single entry in the PEOPLE table
