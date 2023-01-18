@@ -253,6 +253,7 @@
     * It allows you to switch between database types without needing to change the application logic 
     * Ex: if you wanted to switch fro MySQL to PostgreSQL, you would only need to update the configuration of the Spring Boot application to point to the new database
     * This is allow possible because of the JPA standard. As long as the appropriate JDBC drivers exist for a given database, implementations of the JPA will be able to translate Java objects to the right SQL queries, which may be different between databases
+    * The database type is specified in `application.properties`
 * H2
     * H2 is a relational database written entirely in Java
     * One convenient feature of H2 is that it can run on the same kind of infrastructure as your application and can run entirely "in-memory"
