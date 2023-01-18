@@ -259,4 +259,13 @@
     * One convenient feature of H2 is that it can run on the same kind of infrastructure as your application and can run entirely "in-memory"
     * This makes it was to use to test your Spring Boot application on your machine, without having to obtain a database server from elsewhere for your application to use
     * To connect to an embedded H2 database using Spring Data JPA, you need to add the dependency to `pom.xml` and add the url and driverClassName in `application.properties`
+    * In `pom.xml` and `application.properties` add:
+        * ```
+          // pom.xml                                      // application.properties          
+          <dependency>                                    spring.datasource.url=jdbc:h2:~/<db_name>.db
+            <groupId>com.h2database</groupId>             spring.datasource.driverClassName=org.h2.Driver
+            <artifactId>h2</artifactId>
+            <scope>runtime</scope>
+          </dependency>
+          ```
 
