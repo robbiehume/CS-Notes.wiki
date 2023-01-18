@@ -3,9 +3,13 @@ Links
 
 ---
 
-**MVC (Model-View-Controller)**
+## MVC (Model-View-Controller)
+* [MVC Codecademy notes](https://www.codecademy.com/article/mvc)
+* **Model**: data representation of the components of the app, usually stored in a database
+* **View**:
+* **Controller**:
 
-**Monolith vs Microservices**
+## Monolith vs Microservices
 * [YouTube video](https://www.youtube.com/watch?v=CdBtNQZH8a4)
 * **Monolith**
     * Server-side system based on single application
