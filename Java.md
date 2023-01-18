@@ -97,12 +97,11 @@ Abstraction can be achieved with either abstract classes or interfaces
         * If the object is modified in the callee function, it is reflected in the variable that was passed from the caller function
         * If a new object is assigned to the argument variable inside the callee function, then it won't be reflected in the caller function
     * Ex: 
-    *     
-      ```
-      func(MyObject obj):
-      obj.num = 1;              // will be reflected in the variable object that was passed to func()
-      obj = new MyObject(2);    // won't be reflected in the variable object that was passed to func()
-      ```
+        * ```java
+          func(MyObject obj):
+          obj.num = 1;              // will be reflected in the variable object that was passed to func()
+          obj = new MyObject(2);    // won't be reflected in the variable object that was passed to func()
+          ```
 
 ### Static methods and variables
 * **static methods** are methods that belong to an entire class, not a specific object of the class
@@ -117,7 +116,7 @@ Abstraction can be achieved with either abstract classes or interfaces
 ## Control flow statements 
 * Any variable defined in a control statement is only accessible in that scope 
 ### For loop:
-* ```
+* ```java
   for (int num : numArray){
       ...
   }
