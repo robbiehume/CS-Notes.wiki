@@ -225,3 +225,9 @@
 * Auto-Configuration: 
     * `SpringApplication` class: responsible for starting up the Spring IoC container 
     * `@SpringBootApplication` annotation: enables Spring Boot to review our dependencies and assume the intended purpose of the application. It will configure and run the application to best fit the assumed purpose 
+
+
+## Data(bases) with JPA
+* 
+
+
