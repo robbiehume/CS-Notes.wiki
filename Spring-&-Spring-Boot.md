@@ -1,3 +1,9 @@
+**Codecademy Cheatsheets**
+* [How Spring Works](https://www.codecademy.com/learn/paths/create-rest-apis-with-spring-and-java/tracks/spring-apis-web-and-spring-basics/modules/how-spring-works/cheatsheet)
+* [Spring Controllers](https://www.codecademy.com/learn/paths/create-rest-apis-with-spring-and-java/tracks/spring-apis-responding-to-requests/modules/spring-controllers/cheatsheet)
+* [Boots and Beans](https://www.codecademy.com/learn/paths/create-rest-apis-with-spring-and-java/tracks/spring-apis-spring-context/modules/boots-and-beans/cheatsheet)
+* [Data with JPA](https://www.codecademy.com/learn/paths/create-rest-apis-with-spring-and-java/tracks/spring-apis-data-with-jpa/modules/data-strategies/cheatsheet)
+
 **General notes**
 * Spring is an open-source Java framework that can be used to build RESTful web applications 
 * It can be used for the MVC design pattern 
@@ -227,7 +233,29 @@
     * `@SpringBootApplication` annotation: enables Spring Boot to review our dependencies and assume the intended purpose of the application. It will configure and run the application to best fit the assumed purpose 
 
 
-## Data(bases) with JPA
-* 
+## Spring Data JPA (Java Persistence API)
+* **Spring Data JPA** "wraps" JPA to make it a seamless process to integrate a database into your Spring Boot Application
+    * It is available in the `spring-boot-starter-data-jpa` dependency
+* **JPA** is the underlying standard used to translate objects from Java into queries that can be sent to the underlying database
+    * JPA does this by wrapping around **JDBC** (Java Database Connectivity), which is a standard for sending raw database queries to the underlying database 
+    * JPA is a standard that can be implemented by an **ORM** (object-relational mapping)
+    * JPA and the ORM allow us to work with classes and methods instead of defining tables and queries in SQL code
+    * Ex: 
+        * ```
+          SELECT name
+          FROM plants         --->     Plant roseName = plantRepository.findByName('rose').name;
+          WHERE name='rose'
+          ```
+* **Hibernate** is the most common ORM used with Spring Data JPA
 
+#### Database Types
+* Spring Data JPA supports many different kinds of databases
+    * It allows you to switch between database types without needing to change the application logic 
+    * Ex: if you wanted to switch fro MySQL to PostgreSQL, you would only need to update the configuration of the Spring Boot application to point to the new database
+    * This is allow possible because of the JPA standard. As long as the appropriate JDBC drivers exist for a given database, implementations of the JPA will be able to translate Java objects to the right SQL queries, which may be different between databases
+* H2
+    * H2 is a relational database written entirely in Java
+    * One convenient feature of H2 is that it can run on the same kind of infrastructure as your application and can run entirely "in-memory"
+    * This makes it was to use to test your Spring Boot application on your machine, without having to obtain a database server from elsewhere for your application to use
+    * To connect to an embedded H2 database using Spring Data JPA, you need to update the application’s `application.properties`
 
