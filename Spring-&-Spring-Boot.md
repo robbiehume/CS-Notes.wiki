@@ -235,7 +235,7 @@
 
 ## Spring Data JPA (Java Persistence API)
 * **Spring Data JPA** "wraps" JPA to make it a seamless process to integrate a database into your Spring Boot Application
-    * It is available in the `spring-boot-starter-data-jpa` dependency
+    * It is available in the `spring-boot-starter-data-jpa` dependency, which needs to be added to the `pom.xml` file
 * **JPA** is the underlying standard used to translate objects from Java into queries that can be sent to the underlying database
     * JPA does this by wrapping around **JDBC** (Java Database Connectivity), which is a standard for sending raw database queries to the underlying database 
     * JPA is a standard that can be implemented by an **ORM** (object-relational mapping)
@@ -258,5 +258,5 @@
     * H2 is a relational database written entirely in Java
     * One convenient feature of H2 is that it can run on the same kind of infrastructure as your application and can run entirely "in-memory"
     * This makes it was to use to test your Spring Boot application on your machine, without having to obtain a database server from elsewhere for your application to use
-    * To connect to an embedded H2 database using Spring Data JPA, you need to update the application’s `application.properties`
+    * To connect to an embedded H2 database using Spring Data JPA, you need to add the dependency to `pom.xml` and add the url and driverClassName in `application.properties`
 
