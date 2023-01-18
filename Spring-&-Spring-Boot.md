@@ -268,4 +268,23 @@
             <scope>runtime</scope>
           </dependency>
           ```
-
+### Using JPA
+* We write Java classes and use annotations to identify them as models to Spring Data JPA, then Spring Data JPA sends instructions to the Hibernate ORM to execute the correct SQL statements depending on the methods that we've called on our model and the annotations we've put on its fields 
+* We add JPA annotations that allow us to specify class parameters in order to map the class object to a database table
+* Ex: 
+    * ```
+      @Entity    // tells the ORM this model will be used to represent a table or relation in our database
+      @Table(name="PEOPLE")    // tells ORM what table name this model corresponds to;
+      public class Person {    // in this ex. it says that the Person entity represents a single entry in the PEOPLE table
+ 
+          @Id    // tells the ORM this field (id) will be used to uniquely identify a single entry in our PEOPLE relation
+          @GeneratedValue   // tells the ORM this value won't be provided and should be "auto-generated" by the database
+          private Integer id;
+ 
+          @Column(name="NAME")    // tells the ORM what column in the underlying relation the annotated field corresponds to
+          private String name;    // in this ex. the age field of our class corresponds to the AGE column in the PEOPLE relation
+ 
+          @Column(name="AGE")
+          private Integer age;
+      }
+      ```
