@@ -268,7 +268,7 @@
             <scope>runtime</scope>
           </dependency>
           ```
-### Using JPA
+### JPA class models
 * We write Java classes and use annotations to identify them as models to Spring Data JPA, then Spring Data JPA sends instructions to the Hibernate ORM to execute the correct SQL statements depending on the methods that we've called on our model and the annotations we've put on its attributes 
 * We need getter and setter methods for each attribute so that the ORM is able to interact with the model (class) and access / modify fields / attributes in the model as required 
 * We add JPA annotations that allow us to specify class parameters in order to map the class object to a database table
@@ -290,3 +290,24 @@
           private Integer age;
       }
       ```
+
+### JPA repositories
+* Spring Data JPA uses repositories to determine how to use a model to interact with the database
+* A repository is a data access and manipulation layer that wraps around a data model 
+* It comes with methods o call on instances of the data model
+    * `.save()`, `.delete()` `.findAll()`, `.findById()`
+* CrudRepository is an interface that gives full CRUD functionality for your model 
+    * Extend your class model with it and parameterize it with the model and ID field 
+    * ```java
+      import org.springframework.data.repository.CrudRepository;
+      import com.codecademy.people.entities.Person;
+      // creating an extension of the CrudRepository that can manage our Person model
+      public interface PersonRepository extends CrudRepository<Person, Integer> { }
+      ```
+* Useful methods of CrudRepository interface:
+    * `.findById(Integer id)`: allows you to query the database to find an instance of your model by its ID field
+    * `.findAll()`: allows you to retrieve ALL the entries in the database for a given model
+    * `.save(Person p)`: allows you to create AND modify instances of your model in the database
+    * `.delete(Person p)`: allows you to delete instances of your model from the database
+
+
