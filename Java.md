@@ -130,7 +130,7 @@ Abstraction can be achieved with either abstract classes or interfaces
 * **Primitive types**: int, double, boolean, char, null; **Object types**: String
 * Java is **statically-typed**; each variable type must be declared and the value must match that type
 * Variable names should be in camelCase: `boolean isCamelCase = true`
-* For comparing objects, like String, always use `.eauals()`
+* For comparing objects, like String, always use `.equals()`
 * `final` keyword:
     * Used to define a variable value that can't be changed; `final int yearBorn = 1999;`
 
