@@ -293,7 +293,7 @@
 ### JPA repositories
 * Spring Data JPA uses repositories to determine how to use a model to interact with the database
 * A repository is a data access and manipulation layer that wraps around a data model 
-* It comes with methods o call on instances of the data model
+* It comes with methods to call on instances of the data model
 * CrudRepository is an interface that gives full CRUD functionality for your model 
     * Extend your class model with it and parameterize it with the model and ID field 
     * ```java
