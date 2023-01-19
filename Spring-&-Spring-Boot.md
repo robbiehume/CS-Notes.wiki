@@ -274,6 +274,7 @@
 * We add JPA annotations that allow us to specify class parameters in order to map the class object to a database table
 * Ex: 
     * ```java
+      import javax.persistence.*;    // can import each one specifically: javax.persistence.Entity, "".Id, etc.
       @Entity    // tells the ORM this model will be used to represent a table or relation in our database
       @Table(name="PEOPLE")    // tells ORM what table name this model corresponds to;
       public class Person {    // in this ex. it says that the Person entity represents a single entry in the PEOPLE table
