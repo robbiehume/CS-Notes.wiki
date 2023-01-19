@@ -269,7 +269,8 @@
           </dependency>
           ```
 ### Using JPA
-* We write Java classes and use annotations to identify them as models to Spring Data JPA, then Spring Data JPA sends instructions to the Hibernate ORM to execute the correct SQL statements depending on the methods that we've called on our model and the annotations we've put on its fields 
+* We write Java classes and use annotations to identify them as models to Spring Data JPA, then Spring Data JPA sends instructions to the Hibernate ORM to execute the correct SQL statements depending on the methods that we've called on our model and the annotations we've put on its attributes 
+* We need getter and setter methods for each attribute so that the ORM is able to interact with the model (class) and access / modify fields / attributes in the model as required 
 * We add JPA annotations that allow us to specify class parameters in order to map the class object to a database table
 * Ex: 
     * ```java
