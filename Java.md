@@ -25,9 +25,9 @@
 
 
 ## Classes
-* Every class has a main() method: `public static void main(String[] args)`
-* Define a class:
-    * `public class ClassName{}`
+* Every app has a main() method: `public static void main(String[] args)`
+* Define a public class: `public class ClassName{}`
+* Public class constructor: `public ClassName(){}`
 * Because of **constructor overloading**, a class can have multiple constructors as long as they have different parameter value types
 * An object instance of a class is created with the `new` keyword: `Car ferrari = new Car("Ferrari")`
     * This creates a reference data type, which holds the value of the instance's memory address
