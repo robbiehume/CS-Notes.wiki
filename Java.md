@@ -23,6 +23,14 @@
 * Each class has its own file, but even though they are in different files, various classes can have access to each other 
 * Only one class file in an app / program needs a `main()` method, that's the file to run 
 
+### Packages: [link](https://www.javatpoint.com/package#packageex)
+* A package in Java is a namespace used to group related classes and interfaces
+* Think of it as a folder in a file directory
+   * Each part of a package path corresponds to a subdirectory 
+* There are built-in packages (packages from the Java API), and user-defined packages 
+* Package naming conventions
+    * Packages are named in reverse order of domain names, i.e., org.geeksforgeeks.practice
+    * The package name should be lowercase to avoid conflict with class names 
 
 ## Classes
 * Every app has a main() method: `public static void main(String[] args)`
