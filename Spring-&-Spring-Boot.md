@@ -178,7 +178,6 @@
 * Can also inject dependencies via the constructor (which doesn't require an annotation):
     * ```java
       public class CoffeeController {
- 
           private final CoffeeRepository coffeeRepository;
  
           public CoffeeController(CoffeeRepository coffeeRepo) {
@@ -295,7 +294,6 @@
 * Spring Data JPA uses repositories to determine how to use a model to interact with the database
 * A repository is a data access and manipulation layer that wraps around a data model 
 * It comes with methods o call on instances of the data model
-    * `.save()`, `.delete()` `.findAll()`, `.findById()`
 * CrudRepository is an interface that gives full CRUD functionality for your model 
     * Extend your class model with it and parameterize it with the model and ID field 
     * ```java
@@ -310,4 +308,22 @@
     * `.save(Person p)`: allows you to create AND modify instances of your model in the database
     * `.delete(Person p)`: allows you to delete instances of your model from the database
 
-
+### Connecting a repository to a controller
+* A `RestController` is used as the layer of the application that takes requests from the user and accordingly sends commands to the repository or data access layer to accomplish what task the user requested in their REST call
+* The repository must be a dependency of the controller
+    * You make the repository _bean_ available to the controller class using _dependency injection_
+    * Since the extension of the `CrudRepository` will be used in the "Spring context", it is implicitly a _bean_
+* To make a bean available to a class that depends on it, you can simply add it was a field of the class and include it in the constructor 
+    * Spring Boot will automatically "wire" in the dependency when it discovers the dependency in the Spring context 
+* Ex: 
+    * ```java
+      @RestController
+      public class PersonController {
+        private final PersonRepository personRepository;
+ 
+        public PersonController(final PersonRepository personRepository) {
+          this.personRepository = personRepository;
+        }
+        // ... all REST endpoint mappings
+      }
+      ```
