@@ -126,13 +126,21 @@ Abstraction can be achieved with either abstract classes or interfaces
 ## Built-in functions
 * Printing: `System.out.println()` or `System.out.print()`
 
-## Variables
-* **Primitive types**: int, double, boolean, char, null; **Object types**: String
+## Variables / Data types
+* **Primitive types**: `int`, `double`, `boolean`, `char`, `null`; **Object types**: `String`
 * Java is **statically-typed**; each variable type must be declared and the value must match that type
-* Variable names should be in camelCase: `boolean isCamelCase = true`
+* Variable names should be in camelCase: `boolean isCamelCase = true;`
 * For comparing objects, like String, always use `.equals()`
 * `final` keyword:
     * Used to define a variable value that can't be changed; `final int yearBorn = 1999;`
+* `int` vs `Integer`:
+    * `int` is a primitive data type that has less flexibility
+    * `Integer` is a wrapper class for `int` data type and gives us more flexibility in storing, converting, and manipulating an int data 
+        * Since it's a class, it has various built-in methods that are useful 
+    * Default value of `int` is `0`, for `Integer` it's `null`
+* `boolean` vs `Boolean`: 
+    * `boolean` is the primitive type and therefore uses much less memory
+    * `Boolean` is a wrapper class and give more useful methods 
 
 ## Strings
 * **String literal**: any sequence of characters enclosed in double-quotes ("")
