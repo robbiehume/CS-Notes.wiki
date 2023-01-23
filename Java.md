@@ -113,8 +113,8 @@ Abstraction can be achieved with either abstract classes or interfaces
     * Ex: 
         * ```java
           func(MyObject obj):
-          obj.num = 1;              // will be reflected in the variable object that was passed to func()
-          obj = new MyObject(2);    // won't be reflected in the variable object that was passed to func()
+              obj.num = 1;              // will be reflected in the variable object that was passed to func()
+              obj = new MyObject(2);    // won't be reflected in the variable object that was passed to func()
           ```
 
 ### Static methods and variables
