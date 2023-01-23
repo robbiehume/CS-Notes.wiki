@@ -5,6 +5,11 @@
 
 ---
 
+### Java tips and tricks
+* [How to make System.out.println() shorter](https://stackoverflow.com/questions/3320764/how-to-make-system-out-println-shorter)
+
+---
+
 ## General
 * JVM (Java Virtual Machine) ensures the same Java code can be run on different OS and platforms 
 * Java is a compiled language, the source code is transformed to byte code by a compiler before being executed by the JVM
