@@ -10,6 +10,7 @@ Welcome to the CS-Notes wiki!
 * [Cloud Computing and Serverless](https://github.com/robbiehume/CS-Notes/wiki/Cloud-Computing-and-Serverless)
 
 **Programming Concepts**
+* [General Programming Notes](https://github.com/robbiehume/CS-Notes/wiki/General-Programming-Notes)
 * [Program Characteristics](https://github.com/robbiehume/CS-Notes/wiki/Program-Characteristics)
 * [Programming Techniques](https://github.com/robbiehume/CS-Notes/wiki/Programming-Techniques)
 * [OOP notes](https://github.com/robbiehume/CS-Notes/wiki/OOP-notes)
