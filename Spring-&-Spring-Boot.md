@@ -1,3 +1,6 @@
+**Links**:
+* [Spring boot quick intro tutorial](https://spring.io/guides/gs/rest-service)
+
 **Codecademy Cheatsheets**
 * [How Spring Works](https://www.codecademy.com/learn/paths/create-rest-apis-with-spring-and-java/tracks/spring-apis-web-and-spring-basics/modules/how-spring-works/cheatsheet)
 * [Spring Controllers](https://www.codecademy.com/learn/paths/create-rest-apis-with-spring-and-java/tracks/spring-apis-responding-to-requests/modules/spring-controllers/cheatsheet)
@@ -96,6 +99,11 @@
           return books.find(author_count, published_year);
       }
       ```
+* Can also have it fill a default value if parameter isn't provided: 
+    * ```java
+      @RequestParam(value="published_year", defaultValue="2023") int year
+      ```
+
 #### Template path variables (`@PathVariable`)
 * `@PathVariable` allows for the variable to passed as the path instead of as a URL parameter 
 * To use it, `import org.springframework.web.bind.annotation.RequestMapping;` 
