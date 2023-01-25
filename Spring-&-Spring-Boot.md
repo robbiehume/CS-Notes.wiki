@@ -12,6 +12,20 @@
 * Spring Boot is an extension of the Spring framework, and it eliminates the boilerplate configurations required for setting up a Spring app and allows for quick development 
 * Spring uses the IoC (inversion of control) container to handle the flow instead of the developer having to manage it
 
+**Maven**:
+* Maven is a build tool that helps with building and documenting an Java project
+    * A build tool generates source code, documentation from the code, compiles the code, and packages the compiled code into JAR files
+        * A JAR (Java ARchive) file is the Java zip file format 
+    * A build tool also installs packaged code in repositories (local, server, or central)
+* Maven is based on the POM (project object model)
+    * POM is an XML file that has all the info regarding project and config details
+    * It also includes the code and plugins used by Maven in a project 
+* Problems Maven solves:
+    * Getting the right JAR files for each project, as there may be different versions of separate packages
+    * Prevents us from having to manually download dependencies from its official website 
+    * Also helps create the right project structure which is essential for execution
+    * Helps with building and deploying the project to make it work 
+
 **Annotations**:
 * Annotations (used by the `@` symbol), are built-in units of Spring code that make complex functionality readily available 
 * For example, `@GetMapping("/helloworld")` annotation means that the annotated method will be executed every time the app receives a GET request to the `/helloworld` endpoint
