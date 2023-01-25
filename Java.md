@@ -48,6 +48,7 @@
 * `this` keyword can be used to reference attributes and methods of the current object 
 * **Packages**:
     * A package in Java is a namespace that organizes a set of related classes and interfaces
+* [Multiple & nested classes in one file](https://www.scaler.com/topics/a-single-java-program-can-contain-how-many-classes/)
 
 ### Inheritance: 
 * Use `extends` keyword: `class Triangle extends Shape` 
@@ -129,16 +130,19 @@ Abstraction can be achieved with either abstract classes or interfaces
 
 ## Control flow statements 
 * Any variable defined in a control statement is only accessible in that scope 
-### For loop:
+### For(-each) loop:
 * ```java
-  for (int num : numArray){
+  for (int num : numArray){       // equivalent to for (int i=0; I<numArray.length; i++) {int num = numArray[i]; ... }
       ...
   }
   ```
 
-
 ## Built-in functions
 * Printing: `System.out.println()` or `System.out.print()`
+* `.forEach(<action>)`: performs a provided action on each element of the iterable  
+
+<img src="https://media.geeksforgeeks.org/wp-content/cdn-uploads/20210315172345/Java-Collections-Framework-Hierarchy.png" width="500">
+
 
 ## Variables / Data types
 * **Primitive types**: `int`, `double`, `boolean`, `char`, `null`; **Object types**: `String`
@@ -194,6 +198,7 @@ Abstraction can be achieved with either abstract classes or interfaces
 
 ## ArrayLists
 * **ArrayLists** allow us to create mutable and dynamic lists, unlike regular arrays
+* It inherits from the `List` interface 
 * Import ArrayList package: `import java.util.ArrayList;`
 * **Create ArrayList**: `ArrayList<Integer> ages = new ArrayList<Integer>();`
     * The `<` `>` (angle brackets) are used for **generics**, which are a Java construct that allows us to define classes and objects as parameters of an ArrayList
