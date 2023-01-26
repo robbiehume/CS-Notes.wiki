@@ -34,5 +34,43 @@
 * The HTML (template) within the controlled element can have dynamic data output to it
 * The purpose of using Vue is to make websites, or widgets within a website, more interactive and dynamic
     * One part of this is being able to output dynamic variables / data 
-    *
+    * Ex: dynamically displaying a certain value based upon which button was clicked 
+* We do this by adding a `data()` function  
+    * ```javascript 
+      // JS                                         // HTML
+      const app = Vue.createApp({                      ...
+          data() {                                     <div id="app">
+              return {                                     <p>{ title }</p>
+                  title: 'Harry Potter'                </div>
+              }                                        ...
+          }
+      });
+      app.mount('#app');
+      ```
 
+* We do this by adding a `data()` function   
+    * <table><tr>
+          <th>app.js</th>
+          <th>index.html</th>
+      </tr><tr><td>
+
+      ```javascript 
+      const app = Vue.createApp({
+          data() {
+              return {
+                  title: 'Harry Potter'
+              }
+          }
+      });
+      app.mount('#app');
+      ```
+      </td><td>
+
+      ```html 
+      ...
+      <div id="app">
+          <p>{ title }</p>
+      </div>
+      ...
+      ```
+      </td></tr></table>
