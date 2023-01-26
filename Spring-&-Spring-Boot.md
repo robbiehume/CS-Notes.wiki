@@ -14,6 +14,7 @@
 * Spring contains templates for many different kinds of applications (Spring Cloud, Spring Web, Spring Services, Spring Boot, etc.)
 * Spring Boot is an extension of the Spring framework, and it eliminates the boilerplate configurations required for setting up a Spring app and allows for quick development 
 * Spring uses the IoC (inversion of control) container to handle the flow instead of the developer having to manage it
+* **AOP (aspect-oriented programming)** is a programming paradigm that aims to increase modularity by allowing the separation of cross-cutting concerns
 
 **Maven**:
 * Maven is a build tool that helps with building and documenting an Java project
