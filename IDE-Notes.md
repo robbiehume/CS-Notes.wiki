@@ -1,6 +1,9 @@
 ## VS Code
 ### HTML/CSS & JavaScript
 * If you type `doc` then hit **tab**, it will import boilerplate HTML template
+* Live server to view immediate page changes 
+    * Right-click on the code and then select `Open with Live Server`
+    * If you want to view it within VS Code, then type `Cmd-Shift-P`, then select `Simple Browser: Show`, and then go to the Live Server URL 
 
 
 ## IntelliJ
