@@ -4,6 +4,7 @@
 
 ### General Notes
 * Vue doesn't require semicolons, but you can still use them if you want 
+* The purpose of using Vue is to make websites, or widgets within a website, more interactive and dynamic
 
 ## Overview
 * Vue is a JS framework for creating fast, reliable, and interactive web apps and pages 
@@ -29,11 +30,9 @@
     * This object will be the component controlling the defined app element  
     * Inside the object, you can include any data, functions, etc. you want to give it access to 
     * Can also include the component HTML template that will be rendered inside the app element 
-    * ```javascript
-      const app = Vue.createApp({
-      // data, functions
-      template: '<h2>I am the template</h2>'
-      })
-      app.mount('#<element_id>')    
-      ```
+    * It's better to define the template within the HTML file though 
+* The HTML (template) within the controlled element can have dynamic data output to it
+* The purpose of using Vue is to make websites, or widgets within a website, more interactive and dynamic
+    * One part of this is being able to output dynamic variables / data 
+    *
 
