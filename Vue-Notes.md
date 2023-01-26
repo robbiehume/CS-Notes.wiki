@@ -2,8 +2,10 @@
 * [Vue Youtube tutorial](https://www.youtube.com/playlist?list=PL4cUxeGkcC9hYYGbV60Vq3IXYNfDk8At1)
 * [Vue LinkedIn tutorial](https://www.linkedin.com/learning/vue-js-3-essential-training/emitting-updates?autoplay=true&u=2162610)
 
+### General Notes
+* Vue doesn't require semicolons, but you can still use them if you want 
 
-## General notes
+## Overview
 * Vue is a JS framework for creating fast, reliable, and interactive web apps and pages 
     * Can also be used to create stand-alone widgets (i.e. search bar, contact form, or other interactive things)
 * Vue uses components that can be injected into pages and re-used
@@ -17,4 +19,21 @@
         * It also also takes over the linking and routing of other pages on the site 
         * Ex: if the `/contact` link is clicked, Vue will intercept the request and render the Contact component 
 
+## Creating a Vue app
+* Create the Vue app: `const app = Vue.createApp()`
+* Then need to attach it to an element in the DOM: `app.mount('#<element_id>')`
+* By doing this, Vue will then control anything within that element 
+    * This includes any kind of dynamic data we want to output inside the element or any events or interactions that occur inside it (mouse click or movement events)
+    * Ex: if a user clicked on a button inside a controlled div, then we could have it so that Vue reacts a certain way
+* In order to control a Vue app section, need to pass a root component object to `Vue.createApp()`
+    * This object will be the component controlling the defined app element  
+    * Inside the object, you can include any data, functions, etc. you want to give it access to 
+    * Can also include the component HTML template that will be rendered inside the app element 
+    * ```javascript
+      const app = Vue.createApp({
+      // data, functions
+      template: '<h2>I am the template</h2>'
+      })
+      app.mount('#<element_id>')    
+      ```
 
