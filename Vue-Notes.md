@@ -56,7 +56,7 @@
       ```html 
       ...
       <div id="app">
-          <p>{ title }</p>
+          <p>{{ title }}</p>
       </div>
       ...
       ```
