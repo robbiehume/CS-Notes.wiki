@@ -5,6 +5,12 @@
     * Right-click on the code and then select `Open with Live Server`
     * If you want to view it within VS Code, then type `Cmd-Shift-P`, then select `Simple Browser: Show`, and then go to the Live Server URL 
 
+### Useful extensions
+* **Live Server**
+* **Vetur** for Vue syntax
+* **Material Icon Theme** by Philipp Kief: shows icons next to files depending on the file type 
+
+
 
 ## IntelliJ
 ### Java
