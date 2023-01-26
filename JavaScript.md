@@ -14,3 +14,7 @@
     * `$(".test")` : get all elements with class="test"
     * `$(this)` : get the current HTML element 
 
+## Angular vs React vs Vue
+* [Comparison link](https://www.codeinwp.com/blog/angular-vs-vue-vs-react/)
+
+
