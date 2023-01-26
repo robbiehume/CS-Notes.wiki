@@ -1,3 +1,6 @@
+## General Notes
+* In VS Code, if you type `doc` then hit **tab**, it will import boilerplate HTML template
+
 ## Common Tags
 
 [HTML Tags & Elements](https://www.w3schools.com/tags/ref_byfunc.asp)
