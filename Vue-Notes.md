@@ -138,9 +138,9 @@
 #### Attribute binding (`v-bind`)
 * Attribute binding is when we bind dynamic values to HTML attributes 
 * Can use `v-bind` for this
-    * `<a v-bind:href="url">dynamic url</a>
+    * `<a v-bind:href="url">dynamic url</a>`
     * This will fill in the value of the `data()` attribute `url`
 * Can also just use a `:` instead of the whole `v-bind:`
-    * `<a :href="url">dynamic url</a>
+    * `<a :href="url">dynamic url</a>`
 
 
