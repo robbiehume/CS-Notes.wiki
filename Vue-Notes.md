@@ -83,7 +83,7 @@
 
 ## Vue directives / events
 * [List of Vue built-in directives](https://vuejs.org/api/built-in-directives.html)
-* [YouTube tutorial explanation](https://youtu.be/F7PLPJqVotk?t=813)
+* [YouTube tutorial explanation (#2 and #3)](https://youtu.be/F7PLPJqVotk?t=813)
 * Vue directives can be added to HTML elements to allow us to react to certain events 
 * Ex: `<button v-on:click="age++">Increase age</button>`
     * Whenever the button is clicked, it will increase the age variable 
