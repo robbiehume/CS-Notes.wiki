@@ -89,11 +89,12 @@
     * Whenever the button is clicked, it will increase the age variable 
     * The quotations value is JavaScript code to be implemented when the event happens 
     * `v-on:` can be shorthanded to `@`; ex: `@click`
-* `v-on` or `@`
-    * `v-on:
+* `v-on` or `@`: [notes link](https://github.com/robbiehume/CS-Notes/wiki/Vue-Notes#outputting-lists-v-for)
+* `v-for`: [notes link](https://github.com/robbiehume/CS-Notes/wiki/Vue-Notes#outputting-lists-v-for)
+* `v-bind` or `:`: [notes link](https://github.com/robbiehume/CS-Notes/wiki/Vue-Notes#attribute-binding-v-bind)
 
 
-#### Conditional rendering 
+#### Conditional rendering (`v-if` / `v-show`)
 * Sometimes we may want to show content only based on specific conditions 
     * Ex: if a user is logged in, show a logout icon. If not, show a sign in icon
 * Can do this with `v-if` / `v-show` directive to only include / show a component if the criteria is met 
