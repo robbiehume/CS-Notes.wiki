@@ -45,5 +45,6 @@ Welcome to the CS-Notes wiki!
 * [MS Windows Shortcuts](https://github.com/robbiehume/CS-Notes/wiki/Microsoft-Windows-Shortcuts)
 * [Doxygen / LaTeX](https://github.com/robbiehume/CS-Notes/wiki/Doxygen-%5C-LaTeX)
 * [IDE Notes (VS Code, IntelliJ)](https://github.com/robbiehume/CS-Notes/wiki/IDE-Notes)
+* [DevOps Notes (Ansible)](https://github.com/robbiehume/CS-Notes/wiki/DevOps)
 
 
