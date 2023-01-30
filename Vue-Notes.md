@@ -105,3 +105,41 @@
     * If the expression is false, it just hides the element with CSS, but doesn't remove it from the DOM
     * `v-show` has a lot less overhead than removing it from the DOM with `v-if`
     * Use it if you need to toggle something very often, and if not then use `v-if`
+
+
+#### Handling events
+* When events occur, we get access to an Event object we can use and pass into a Vue method
+    * `@mouseover="handleEvent"` // don't need to define event object if its the only arg
+* When passing it as a parameter, it needs to be the first argument if there are multiple
+    * `@mouseover="handleEvent($event, 5)"` // need to define the event object
+* The Event object gives us a lot of info about what event occurred and the state when it occurred 
+* Ex: 
+    * ```javascript
+      methods: {
+          handleEvent(e) {
+              console.log(e)    // logs the event object to the console
+          }
+      }
+      ```
+
+#### Outputting lists (`v-for`)
+* Can use `v-for` to cycle through an array of data and output each item in a template 
+* Ex: if there is a books array defined in `data()`, containing objects with a title and author
+    * ```html
+      <ul>
+          <li v-for="book in books">
+              <h>{{ book.title }} by {{ book.author }}</h>
+          </li>
+      </ul>
+      ```
+
+
+#### Attribute binding (`v-bind`)
+* Attribute binding is when we bind dynamic values to HTML attributes 
+* Can use `v-bind` for this
+    * `<a v-bind:href="url">dynamic url</a>
+    * This will fill in the value of the `data()` attribute `url`
+* Can also just use a `:` instead of the whole `v-bind:`
+    * `<a :href="url">dynamic url</a>
+
+
