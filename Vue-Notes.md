@@ -89,7 +89,7 @@
     * Whenever the button is clicked, it will increase the age variable 
     * The quotations value is JavaScript code to be implemented when the event happens 
     * `v-on:` can be shorthanded to `@`; ex: `@click`
-* `v-on` or `@`: [notes link](https://github.com/robbiehume/CS-Notes/wiki/Vue-Notes#outputting-lists-v-for)
+* `v-on` or `@`: [notes link](https://github.com/robbiehume/CS-Notes/wiki/Vue-Notes#conditional-rendering-v-if--v-show)
 * `v-for`: [notes link](https://github.com/robbiehume/CS-Notes/wiki/Vue-Notes#outputting-lists-v-for)
 * `v-bind` or `:`: [notes link](https://github.com/robbiehume/CS-Notes/wiki/Vue-Notes#attribute-binding-v-bind)
 
