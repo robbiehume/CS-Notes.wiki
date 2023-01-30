@@ -1,6 +1,7 @@
 #### Links
 * [Vue Youtube tutorial](https://www.youtube.com/playlist?list=PL4cUxeGkcC9hYYGbV60Vq3IXYNfDk8At1)
 * [Vue LinkedIn tutorial](https://www.linkedin.com/learning/vue-js-3-essential-training/emitting-updates?autoplay=true&u=2162610)
+* Vue Tutorial files: `/Users/rob/Vue-Tutorial`
 
 ### General Notes
 * Vue doesn't require semicolons, but you can still use them if you want 
@@ -36,7 +37,7 @@
     * One part of this is being able to output dynamic variables / data 
     * Ex: dynamically displaying a certain value based upon which button was clicked 
     * It doesn't matter what type the dynamic data is 
-* We do this by adding a `data()` function   
+* We do this by adding a `data()` function and `methods` property
     * <table><tr>
           <th>app.js</th>
           <th>index.html</th>
@@ -49,6 +50,11 @@
                   title: 'Harry Potter',
                   author: 'JK Rowling'
               }
+          },
+          methods: {
+              changeTitle() {
+                  this.title = 'Fantastic Beasts'
+              }
           }
       });
       app.mount('#app');
@@ -58,21 +64,44 @@
       ```html 
       ...
       <div id="app">
-          <p>{{ title }} by {{ author }}</p>
+          <p>{{ title }} by {{ author }} (age {{ age }})</p>
+          <button v-on:click="age++">Increase age</button>
+          <button @click="changeTitle">Change book title</button>
       </div>
       ...
       ```
       </td></tr></table>
+* `methods` property
+    * With `methods: {...}` added to the `Vue.createApp()`, we can add functions that our Vue app can use
+    * This can be helpful to change variable values 
+* Can then call a defined method in the directive 
+    * `@click="changeTitle"`
+    * Can also pass in arguments: `@click="changeTitle('title1')"`
+* Can also change data within the HTML: 
+    * `<button @click="title = 'Fantastic Beasts'">Change book title</button>`
 
 
 ## Vue directives / events
 * [List of Vue built-in directives](https://vuejs.org/api/built-in-directives.html)
+* [YouTube tutorial explanation](https://youtu.be/F7PLPJqVotk?t=813)
 * Vue directives can be added to HTML elements to allow us to react to certain events 
 * Ex: `<button v-on:click="age++">Increase age</button>`
     * Whenever the button is clicked, it will increase the age variable 
     * The quotations value is JavaScript code to be implemented when the event happens 
     * `v-on:` can be shorthanded to `@`; ex: `@click`
-* `v-on`
+* `v-on` or `@`
+    * `v-on:
 
 
-
+#### Conditional rendering 
+* Sometimes we may want to show content only based on specific conditions 
+    * Ex: if a user is logged in, show a logout icon. If not, show a sign in icon
+* Can do this with `v-if` / `v-show` directive to only include / show a component if the criteria is met 
+* Ex: `<p v-if:"title == 'Harry Potter'>"The book is Harry Potter</p>
+* `v-if=""`: conditionally render an element based on the truthy-ness of the expression value
+    * If the expression is false, it removes the element from the DOM
+    * `v-else`: denotes the "else block" for `v-if` or a `v-if` / `v-else-if` chain
+* `v-show=""`: toggle the element's visibility based on the truthy-ness of the expression value
+    * If the expression is false, it just hides the element with CSS, but doesn't remove it from the DOM
+    * `v-show` has a lot less overhead than removing it from the DOM with `v-if`
+    * Use it if you need to toggle something very often, and if not then use `v-if`
