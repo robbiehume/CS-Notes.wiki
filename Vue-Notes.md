@@ -35,6 +35,7 @@
 * The purpose of using Vue is to make websites, or widgets within a website, more interactive and dynamic
     * One part of this is being able to output dynamic variables / data 
     * Ex: dynamically displaying a certain value based upon which button was clicked 
+    * It doesn't matter what type the dynamic data is 
 * We do this by adding a `data()` function   
     * <table><tr>
           <th>app.js</th>
@@ -45,7 +46,8 @@
       const app = Vue.createApp({
           data() {
               return {
-                  title: 'Harry Potter'
+                  title: 'Harry Potter',
+                  author: 'JK Rowling'
               }
           }
       });
@@ -56,8 +58,21 @@
       ```html 
       ...
       <div id="app">
-          <p>{{ title }}</p>
+          <p>{{ title }} by {{ author }}</p>
       </div>
       ...
       ```
       </td></tr></table>
+
+
+## Vue directives / events
+* [List of Vue built-in directives](https://vuejs.org/api/built-in-directives.html)
+* Vue directives can be added to HTML elements to allow us to react to certain events 
+* Ex: `<button v-on:click="age++">Increase age</button>`
+    * Whenever the button is clicked, it will increase the age variable 
+    * The quotations value is JavaScript code to be implemented when the event happens 
+    * `v-on:` can be shorthanded to `@`; ex: `@click`
+* `v-on`
+
+
+
