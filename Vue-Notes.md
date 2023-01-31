@@ -109,19 +109,18 @@
 
 
 #### Handling events
-* When events occur, we get access to an Event object we can use and pass into a Vue method
-    * `@mouseover="handleEvent"` // don't need to define event object if its the only arg
-* When passing it as a parameter, it needs to be the first argument if there are multiple
-    * `@mouseover="handleEvent($event, 5)"` // need to define the event object
 * The Event object gives us a lot of info about what event occurred and the state when it occurred 
+* **Scenarios**:
+    * No event object, no parameters: HTML: `@click="func"`; JS: `func(){`
+    * No event object, with parameters: HTML: `@click="func(arg)"`; JS: `func(param){`
+    * Event object, no parameters: HTML: `@click="func"`; JS: `func(e){`
+    * Event object and parameters: HTML: `@click="func($event, arg)"`; JS: `func(e, param){`
+* Can also pass Vue objects to the method
 * Ex: 
-    * ```javascript
-      methods: {
-          handleEvent(e) {
-              console.log(e)    // logs the event object to the console
-          }
-      }
+    * ```html
+      <li v-for="book in books" @click="toggleFav(book)"> book_name </li>
       ```
+    * In Vue / JS, you can then just manipulate the object directly: `book.isFav = !book.isFav`
 
 #### Outputting lists (`v-for`)
 * Can use `v-for` to cycle through an array of data and output each item in a template 
@@ -143,4 +142,24 @@
 * Can also just use a `:` instead of the whole `v-bind:`
     * `<a :href="url">dynamic url</a>`
 
+
+#### Dynamic class styling
+* Can use `v-bind` (or `:`) to dynamically / conditionally add class values to elements 
+    * `:class="{ class_name: expression}"`
+* Ex: `<li v-for="book in books" :class="{ fav: book.isFav }"></li>`
+    * This will give it a class of "fav" if the value of isFav on the object in the books array in data() is true
+
+
+#### Computed properties
+* A computed property is a way to define a data property inside our components that depends on other data we have inside that component 
+* Ex: create a filtered array based on another defined array in the data() and update it if the original array changes 
+* These computed properties are located in the `computed: {...}` attribute in `data()`
+    * ```javascript
+      computed: {
+          filteredBooks() {
+              return this.books.filter((book) => book.isFav)
+          }
+      }
+      ```
+    * Then could output just the favorite books: `<p v-for:"book in filteredBooks"> {{ book.title }} </p>`
 
