@@ -16,6 +16,7 @@
 * Push configuration is where the main server pushes configuration to the nodes 
     * Don't have to install a client; requires less overhead 
 * **Ansible is a push configuration setup **
+    * It's agent less, so you don't have to install agent software on the nodes 
     * It uses ssh to access and configure the nodes
 
 
@@ -25,17 +26,52 @@
 * The nodes are the servers to be configured. They are controlled by the local machine 
 * The local machine also has an inventory it manages
     * The inventory is a document that groups the nodes under specific labels 
-* Modules are the configurations pushed to the nodes
-    * These configuration code files are called playbooks 
+* Modules are the configurations pushed to the nodes, they represent one small specific task
+    * Multiple modules are combined to create tasks and playbooks  
+    * Module examples: install Nginx server, create cloud instance, create / copy file, etc. 
+    * [Ansible Module Index](https://docs.ansible.com/ansible/2.9/modules/modules_by_category.html)
 
-#### Playbooks 
+#### Inventory
+* Can group servers into categories to help manage them easier 
+* ```ini
+  [webservers]
+  web1.myserver.com     // can be hostname or IP address
+  10.24.0.2
+
+  [databases]
+  10.24.0.7
+  10.24.0.8
+  ```
+
+### Playbooks 
+* [Ansible playbooks notes / examples](https://spacelift.io/blog/ansible-playbooks)
 * Playbooks are the core of Ansible 
 * They are the instructions to define the architecture of your hardware 
 * They're written in YAML 
 * You define the host and tasks for each "play" you want to implement on specific servers 
+* A **play** consists of which **tasks** you want to be executed on which **hosts** with which **user** 
+* The hosts can come from the inventory hosts file 
+* A **playbook** consists of one or more plays 
+    * The plays are implemented in the order they're defined 
+* Can declare vars to can be used 
+    * ```yaml
+      - name: rename table and set owner 
+        hosts: databases
+        remote_user: root
+        vars: 
+            tablename: foo
 
-#### Inventory
-* Can group servers into categories to help manage them easier 
+        tasks:
+            - name: Rename table {{ tablename }} to bar
+              postgresql_table: 
+                  table: {{ tablename }}
+                  rename: bar 
+            - name: set owner to someuser 
+            ...
+      ```
+
+#### YAML
+* YAML has strict indentation levels 
 
 
 
