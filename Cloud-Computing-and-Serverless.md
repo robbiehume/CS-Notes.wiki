@@ -29,4 +29,14 @@ AWS Lambda Functions:
 AWS API Gateway:
 * Allows you to create a RESTful API for AWS services (Lambda, EC2, etc.)
     * Ex: can setup an API that runs a Lambda function when you make a certain HTTP request (GET, POST, etc.)
+
+
 ## Cloud Computing
+
+
+## AWS S3 (simple storage service) buckets 
+* S3 buckets provides safe and secure object storage 
+* It automatically makes copies on multiple devices at multiple facilities 
+* Provides different storage classifications 
+* Also provides ACL
+
