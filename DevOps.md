@@ -9,6 +9,7 @@
     * IT automation: instructions are written to automate the IT professional's work
     * Configuration management: consistency of all systems in the infrastructure is maintained 
     * Automatic deployment: applications are deployed automatically on a variety of environments 
+* Can use Ansible Tower to provide a GUI
 
 #### Pull / push configuration
 * Pull configuration is where nodes check with the main server periodically and fetch configurations from it
