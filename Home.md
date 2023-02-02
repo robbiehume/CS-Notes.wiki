@@ -8,6 +8,7 @@ Welcome to the CS-Notes wiki!
 * [REST API & HTTP](https://github.com/robbiehume/CS-Notes/wiki/REST-API-&-HTTP)
 * [Web Apps & Servers](https://github.com/robbiehume/CS-Notes/wiki/Web-Apps-&-Servers)
 * [Cloud Computing and Serverless](https://github.com/robbiehume/CS-Notes/wiki/Cloud-Computing-and-Serverless)
+* [AWS](https://github.com/robbiehume/CS-Notes/wiki/AWS)
 
 **Programming Concepts**
 * [General Programming Notes](https://github.com/robbiehume/CS-Notes/wiki/General-Programming-Notes)
