@@ -1,8 +1,19 @@
 Links
 * [AWS Lambda & Serverless Framework](https://www.youtube.com/watch?v=71cd5XerKss)
 * [Serverless with Lambda & API Gateway | AWS BASICS](https://www.youtube.com/watch?v=CkbkMznVqQk)
+* [ELB with ASG for EC2](https://docs.aws.amazon.com/autoscaling/ec2/userguide/autoscaling-load-balancer.html)
+---
 
-***
+## AWS Overview
+* AWS provides a lot of different services 
+    * EC2, ELB, ASG, S3, VPC, RDS
+* [Common service icons](https://www.cloudockit.com/the-25-most-used-aws-icons-explained/)
+
+
+## EC2 (Elastic Compute Cloud)
+* Gives you bare servers to run software on
+* Can access an EC2 through putty (or similar ssh client) or AWS provides a browser CLI access page 
+
 
 ## Serverless Architecture 
 * Serverless doesn't actually mean there's no server, it means that you as the developer don't have to care about the server behind the scenes 
@@ -31,11 +42,10 @@ AWS API Gateway:
     * Ex: can setup an API that runs a Lambda function when you make a certain HTTP request (GET, POST, etc.)
 
 
-## Cloud Computing
-
-
-## AWS S3 (simple storage service) buckets 
+## S3 (simple storage service) buckets 
 * S3 buckets provides safe and secure object storage 
 * It automatically makes copies on multiple devices at multiple facilities 
 * Provides different storage classifications 
 * Also provides ACL
+
+## RDS (Relational Database Service)
