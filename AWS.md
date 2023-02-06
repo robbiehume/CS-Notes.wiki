@@ -31,6 +31,14 @@ Links
     7. Review 
         * Can setup public / private key pairs to login with PuTTY (`ec2-user` is the default user)
 
+## ELBs (elastic load balancer)
+* ELBs allow you to better handle traffic 
+* When it detects an unhealthy EC2 instance, it'll stop routing traffic to it and spread the load across the other instances 
+* When using VPC, you can create security groups assisted with ELB to provide additional networking security options
+* Can set the protocol and port for both the load balancer and the EC2 instance 
+* Need to set the health check that the load balancer will use to monitor the EC2 instances 
+
+## ASGs (autoscaling groups)
 
 ## Serverless Architecture 
 * Serverless doesn't actually mean there's no server, it means that you as the developer don't have to care about the server behind the scenes 
