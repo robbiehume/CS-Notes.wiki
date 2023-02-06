@@ -29,7 +29,7 @@ Links
     5. Add tags to be able to identify the EC2 instance easier; this is necessary for large environments with lots of instances 
     6. Configure the Security Groups / firewall 
     7. Review 
-        * Can setup public / private key pairs to login with PuTTY
+        * Can setup public / private key pairs to login with PuTTY (`ec2-user` is the default user)
 
 
 ## Serverless Architecture 
