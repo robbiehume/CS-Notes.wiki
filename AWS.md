@@ -13,6 +13,16 @@ Links
 ## EC2 (Elastic Compute Cloud)
 * Gives you bare servers to run software on
 * Can access an EC2 through putty (or similar ssh client) or AWS provides a browser CLI access page 
+* EC2 creation steps:
+    1. Choose an AMI (Amazon Machine Image)
+        * AMI is a template used to create a new instance / machine based on user requirement 
+        * It includes configs related to the software, OS, volume info, and access permissions 
+        * There are predefined AMIs and you can also create custom ones 
+    2. Choose an instance type (the hardware specs you need)
+    3. Configure the instance (how many, what subnets, etc.)
+    4. Add storage (S3)
+    5. Add tags to be able to identify the EC2 instance easier; this is necessary for large environments with lots of instances 
+    6. Configure the firewall (Security Group)
 
 
 ## Serverless Architecture 
