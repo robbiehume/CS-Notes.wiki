@@ -32,11 +32,17 @@ Links
         * Can setup public / private key pairs to login with PuTTY (`ec2-user` is the default user)
 
 ## ELBs (elastic load balancer)
-* ELBs allow you to better handle traffic 
-* When it detects an unhealthy EC2 instance, it'll stop routing traffic to it and spread the load across the other instances 
+* Benefits of load balancers:
+    * They allow you to better handle traffic and spread the load across multiple instances
+    * Allow you to only expose a single point of access (DNS) to your application 
+    * Can seamlessly handle instance failures without the user even realizing 
+    * Can also use cookies to enforce stickiness where a user is always sent to the same instance 
+* When the ELB detects an unhealthy EC2 instance, it'll stop routing traffic to it and spread the load across the other instances 
 * When using VPC, you can create security groups assisted with ELB to provide additional networking security options
 * Can set the protocol and port for both the load balancer and the EC2 instance 
 * Need to set the health check that the load balancer will use to monitor the EC2 instances 
+* When using an ELB with an ASG, it' not necessary to register individual EC2 instances with the ELB 
+    * Instances that are launched by the ASG are automatically registered with the ELB
 
 ## ASGs (autoscaling groups)
 
