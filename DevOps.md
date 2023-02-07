@@ -35,15 +35,25 @@
 #### Inventory
 * Can group servers into categories to help manage them easier 
     * The inventory file is usually located in `/etc/ansible/hosts`
-* ```ini
-  [webservers]
-  web1.myserver.com     // can be hostname or IP address
-  10.24.0.2
+    * ```ini
+      [webservers]
+      web1.myserver.com     // can be hostname or IP address
+      10.24.0.2
 
-  [databases]
-  10.24.0.7
-  10.24.0.8
-  ```
+      [databases]
+      10.24.0.7
+      10.24.0.8
+      ```
+* Can specify an ssh user and key to use to connect to a specific host (useful for AWS instances)
+    * `hostname.com ansible_ssh_user=<user name> ansible_ssh_private_key_file=<path to key file>`
+* Or you can define them for the whole group:
+    * ```ini
+      [<group name>:vars]
+      ansible_ssh_user=ec2-user
+      ansible_ssh_private_key_file=/Users/rh/Downloads/key_pair.pem
+      ```
+
+
 
 ### Playbooks 
 * [Ansible playbooks notes / examples](https://spacelift.io/blog/ansible-playbooks)
@@ -71,11 +81,12 @@
             - name: set owner to someuser 
             ...
       ```
+* **Running a playbook**: `ansible-playbook <path to playbook>` 
 
 #### YAML
 * YAML has strict indentation levels 
 
-
+### Running a playbook
 
 
 
