@@ -34,6 +34,7 @@
 
 #### Inventory
 * Can group servers into categories to help manage them easier 
+    * The inventory file is usually located in `/etc/ansible/hosts`
 * ```ini
   [webservers]
   web1.myserver.com     // can be hostname or IP address
