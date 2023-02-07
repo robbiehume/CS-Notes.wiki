@@ -31,6 +31,7 @@
     * Multiple modules are combined to create tasks and playbooks  
     * Module examples: install Nginx server, create cloud instance, create / copy file, etc. 
     * [Ansible Module Index](https://docs.ansible.com/ansible/2.9/modules/modules_by_category.html)
+    * [Built in modules](https://docs.ansible.com/ansible/latest/collections/ansible/builtin/index.html)
 
 #### Inventory
 * Can group servers into categories to help manage them easier 
