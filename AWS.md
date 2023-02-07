@@ -64,7 +64,8 @@ Links
         * Only pay for the storage that you use 
         * It is a bootable image on an EC2 instance 
 * **Scaling plan**: helps a user configure a set of instructions for scaling based on software requirements 
-
+    * Dynamic scaling: helps optimize resources (for availability and price) based on required metrics and thresholds 
+    * Predictive scaling: predicts the future workload based on daily / weekly trends and regularly forecast future network traffic 
 ## Serverless Architecture 
 * Serverless doesn't actually mean there's no server, it means that you as the developer don't have to care about the server behind the scenes 
     * As the developer, you don't have to care about writing code for a server, creating a server, maintaining a server, or deploying a server 
