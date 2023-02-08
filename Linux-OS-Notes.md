@@ -25,3 +25,18 @@
     * Holds things that are read-only in normal operation 
 * `/usr/local`: where locally compiled apps install to by default 
 * `/var`: contains variable files, i.e. files whose content is expected to continually change during normal operation of the system, such as logs and temporary e-mail files 
+
+
+## systemd and systemctl 
+### systemctl
+* [using systemctl to manage systems services](https://www.digitalocean.com/community/tutorials/how-to-use-systemctl-to-manage-systemd-services-and-units)
+* Service application actions
+    * Starting: `sudo systemctl start <application>`
+    * Stopping: `sudo systemctl stop <application>`
+    * Start on boot: `sudo systemctl enable <application>` // run disable to no longer start at boot 
+    * Restart: `sudo systemctl restart <application>`
+    * Reload config w/o restarting if possible, if not then restart: `sudo systemctl reload-or-restart <application>`
+
+### systemd 
+* [systemd essentials](https://www.digitalocean.com/community/tutorials/systemd-essentials-working-with-services-units-and-the-journal)
+* [understanding systems units and unit files (more recently updated)](https://www.digitalocean.com/community/tutorials/understanding-systemd-units-and-unit-files)
