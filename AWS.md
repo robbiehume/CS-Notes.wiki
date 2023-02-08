@@ -4,6 +4,14 @@ Links
 * [ELB with ASG for EC2](https://docs.aws.amazon.com/autoscaling/ec2/userguide/autoscaling-load-balancer.html)
 ---
 
+### Common AWS tutorial docs
+* [Create a classic load balancer](https://docs.aws.amazon.com/elasticloadbalancing/latest/classic/elb-getting-started.html)
+* [Set up an EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/get-set-up-for-amazon-ec2.html)
+* [Load balancer EC2 health check failures](https://docs.aws.amazon.com/elasticloadbalancing/latest/classic/ts-elb-healthcheck.html)
+    * Add EC2 security group rule to allow traffic from load balancer security group 
+
+---
+
 ## AWS Overview
 * AWS provides a lot of different services 
     * EC2, ELB, ASG, S3, VPC, RDS
