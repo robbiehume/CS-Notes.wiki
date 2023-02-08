@@ -21,12 +21,12 @@ Links
 ## EC2 (Elastic Compute Cloud)
 * [EC2 tutorial video](https://www.youtube.com/watch?v=8TlukLu11Yo)
 * Gives you bare servers to run software on
-* Can access an EC2 through putty (or similar ssh client) or AWS provides a browser CLI access page 
+* Can access an EC2 through putty (or similar ssh client) or AWS provides a browser CLI access page (select instance and click "connect")
 * EC2 creation steps:
     1. Choose an AMI (Amazon Machine Image)
         * AMI is a template used to create a new instance / machine based on user requirement 
         * It includes configs related to the software, OS, storage volume info, and access permissions 
-        * There are predefined AMIs and you can also create custom ones 
+        * There are predefined AMIs and you can also create custom ones or copy an image from an existing instance 
     2. Choose an instance type (the hardware specs you need)
         * The types are organized into 5 main families: 
             * Compute optimized, Memory optimized, GPU optimized, Storage optimized, and General purpose 
