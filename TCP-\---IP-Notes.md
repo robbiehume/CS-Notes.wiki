@@ -53,6 +53,16 @@
         - Ports could be thought of as different doors going into the building
 - Network port: identifies an application or service running on a networked device
 
+
+## Public vs Private IPs
+* A **public IP** address is the one that can be accessed directly over the internet and is assigned to your network router by your ISP
+* A **private IP** address is the address your network router assigns your device
+    * Each device within the same network is assigned a unique private IP address. This is how devices on the same network communicate with each other 
+* Private IP addresses are on one of these subnets:
+    * 10.0.0.0
+    * 172.16.0.0
+    * 192.168.0.0
+
 ## DNS: 
 - Translates domain names into IP addresses
 	
@@ -63,8 +73,8 @@
 	
 ## Network Address Translation (NAT):
 - NAT maps/translates one IP address(es) by modifying the network address info in the IP header of network packets
-- Allows for multiple to share the same public IP address
-		This helps prevent IPv4 address exhaustion 
+- Allows for multiple devices to share the same public IP address
+    * This helps prevent IPv4 address exhaustion 
 	
 ## TCP vs UDP:
 - TCP (transmission control protocol):
