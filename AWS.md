@@ -18,6 +18,10 @@ Links
 * [Common service icons](https://www.cloudockit.com/the-25-most-used-aws-icons-explained/)
 
 
+## Security groups
+* Security groups act as a firewall to allow / disallow certain traffic based on different parameters (port, IP, etc.)
+* If you plan to launch EC2 instances in multiple regions, you need to create a security group for each region 
+
 ## EC2 (Elastic Compute Cloud)
 * [EC2 tutorial video](https://www.youtube.com/watch?v=8TlukLu11Yo)
 * Gives you bare servers to run software on
@@ -40,6 +44,7 @@ Links
         * Can setup public / private key pairs to login with PuTTY (`ec2-user` is the default user)
 
 ## ELBs (elastic load balancer)
+* [How ELBs work (AWS docs)](https://docs.aws.amazon.com/elasticloadbalancing/latest/userguide/how-elastic-load-balancing-works.html)
 * 3 types of AWS load balancers: classic, application, and network
     * Also can set it up as internal (private) or external (public)
 * Benefits of load balancers:
@@ -54,6 +59,7 @@ Links
 * Need to set the health check that the load balancer will use to monitor the EC2 instances 
 * When using an ELB with an ASG, it' not necessary to register individual EC2 instances with the ELB 
     * Instances that are launched by the ASG are automatically registered with the ELB
+* You need to add a rule to the security group used by the EC2 instances that allows traffic from the ELB security group 
 
 ## ASG (autoscaling group)
 * AWS auto scaling helps you monitor applications and automatically adjust capacity to maintain steady, predictable performance at the lowest possible cost 
@@ -74,6 +80,9 @@ Links
 * **Scaling plan**: helps a user configure a set of instructions for scaling based on software requirements 
     * Dynamic scaling: helps optimize resources (for availability and price) based on required metrics and thresholds 
     * Predictive scaling: predicts the future workload based on daily / weekly trends and regularly forecast future network traffic 
+* When creating an ASG, you assign the ins
+* You create a configuration launch template for the EC2 instances
+
 ## Serverless Architecture 
 * Serverless doesn't actually mean there's no server, it means that you as the developer don't have to care about the server behind the scenes 
     * As the developer, you don't have to care about writing code for a server, creating a server, maintaining a server, or deploying a server 
@@ -106,5 +115,8 @@ AWS API Gateway:
 * It automatically makes copies on multiple devices at multiple facilities 
 * Provides different storage classifications 
 * Also provides ACL
+
+## VPC
+* [AWS default VPCs](https://docs.aws.amazon.com/vpc/latest/userguide/default-vpc.html)
 
 ## RDS (Relational Database Service)
