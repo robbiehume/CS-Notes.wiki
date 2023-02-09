@@ -86,3 +86,10 @@
 ### Port vs Protocol:
 * Protocol: how to communicate
 * Port: where to communicate
+
+### Subnets:
+* A subnet is a network inside a network. They make networks more efficient 
+* Through subnetting, network traffic can travel a shorter distance without passing through unnecessary routers to reach its destination
+* Analogy: Imagine Alice puts a letter in the mail that is addressed to Bob, who lives in the town right next to hers. For the letter to reach Bob as quickly as possible, it should be delivered right from Alice's post office to the post office in Bob's town, and then to Bob. If the letter is first sent to a post office hundreds of miles away, Alice's letter could take a lot longer to reach Bob.
+    * Like the postal service, networks are more efficient when messages travel as directly as possible
+    * When a network receives data packets from another network, it will sort and route those packets by subnet so that the packets do not take an inefficient route to their destination
