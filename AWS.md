@@ -9,7 +9,7 @@ Links
 * [Set up an EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/get-set-up-for-amazon-ec2.html)
 * [Load balancer EC2 health check failures](https://docs.aws.amazon.com/elasticloadbalancing/latest/classic/ts-elb-healthcheck.html)
     * Add EC2 security group rule to allow traffic from load balancer security group 
-
+* [How to connect to your Linux instance](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/AccessingInstances.html)
 ---
 
 ## AWS Overview
@@ -118,5 +118,6 @@ AWS API Gateway:
 
 ## VPC
 * [AWS default VPCs](https://docs.aws.amazon.com/vpc/latest/userguide/default-vpc.html)
+* A VPC uses an [internet gateway](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_Internet_Gateway.html) to be able to communicate with the outside internet 
 
 ## RDS (Relational Database Service)
