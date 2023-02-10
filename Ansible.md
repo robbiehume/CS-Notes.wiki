@@ -1,6 +1,6 @@
 
 
-## Ansible
+## Overview
 * [Ansible Overview (YouTube)](https://www.youtube.com/watch?v=wgQ3rHFTM4E)
 * Ansible is a tool in a DevOps environment for helping you manage servers 
 * It allows you to write a script to describe the installation and have it deploy to multiple servers 
@@ -11,17 +11,17 @@
     * Automatic deployment: applications are deployed automatically on a variety of environments 
 * Can use Ansible Tower to provide a GUI
 
-#### Pull / push configuration
+## Pull / push configuration
 * Pull configuration is where nodes check with the main server periodically and fetch configurations from it
     * Each server has client software to connect / communicate with the main server 
 * Push configuration is where the main server pushes configuration to the nodes 
     * Don't have to install a client; requires less overhead 
-* **Ansible is a push configuration setup **
+* **Ansible is a push configuration setup**
     * It's agent less, so you don't have to install agent software on the nodes 
     * It uses ssh to access and configure the nodes
 
 
-#### Ansible architecture 
+## Ansible architecture 
 * The local machine where Ansible is installed and where you'll do all the script writing
     * It is in charge of pushing things out to the remote server 
 * The nodes are the servers to be configured. They are controlled by the local machine 
@@ -33,7 +33,7 @@
     * [Ansible Module Index](https://docs.ansible.com/ansible/2.9/modules/modules_by_category.html)
     * [Built in modules](https://docs.ansible.com/ansible/latest/collections/ansible/builtin/index.html)
 
-#### Inventory
+## Inventory
 * Can group servers into categories to help manage them easier 
     * The inventory file is usually located in `/etc/ansible/hosts`
     * ```ini
@@ -56,7 +56,7 @@
 
 
 
-### Playbooks 
+## Playbooks 
 * [Ansible playbooks notes / examples](https://spacelift.io/blog/ansible-playbooks)
 * Playbooks are the core of Ansible 
 * They are the instructions to define the architecture of your hardware 
@@ -84,10 +84,13 @@
       ```
 * **Running a playbook**: `ansible-playbook <path to playbook>` 
 
-#### YAML
+### YAML
 * YAML has strict indentation levels 
 
-### Running a playbook
+## Common module tasks 
+* `command`: run the specified command on the host; [docs link](https://docs.ansible.com/ansible/latest/collections/ansible/builtin/command_module.html)
+    * Ex: `command: mv /home/ec2-user/file1.txt /home/ec2-user/file2.txt`
+* 
 
 
 
