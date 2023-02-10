@@ -1,7 +1,9 @@
 #### Links
 * [Vue Youtube tutorial](https://www.youtube.com/playlist?list=PL4cUxeGkcC9hYYGbV60Vq3IXYNfDk8At1)
 * [Vue LinkedIn tutorial](https://www.linkedin.com/learning/vue-js-3-essential-training/emitting-updates?autoplay=true&u=2162610)
+* [Vue quick start docs](https://vuejs.org/guide/quick-start.html)
 * Vue Tutorial files: `/Users/rob/Vue-Tutorial`
+
 
 ### General Notes
 * Vue doesn't require semicolons, but you can still use them if you want 
