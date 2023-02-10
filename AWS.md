@@ -19,11 +19,22 @@ Links
     * EC2, ELB, ASG, S3, VPC, RDS
 * [Common service icons](https://www.cloudockit.com/the-25-most-used-aws-icons-explained/)
 
+## AWS CLI
+* [Prerequisites to use AWS CLI](https://docs.aws.amazon.com/cli/latest/userguide/getting-started-prereqs.html)
 
 ## Security groups
 * [Security groups docs](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_SecurityGroups.html#DefaultSecurityGroup)
 * Security groups act as a firewall to allow / disallow certain traffic based on different parameters (port, IP, etc.)
 * If you plan to launch EC2 instances in multiple regions, you need to create a security group for each region 
+
+## IAM (identity access management)
+* IAM is a permissions system that regulates access to AWS resources
+* It allows you to assign permissions to groups of users or specific users 
+* 4 key concepts
+    * Users: specific individuals, can receive personal logins (secret access keys)
+    * Groups: a collection of users with a common theme 
+    * Roles: a collection of policies (DB read, DB write)
+    * Policies: low level permission to resources (allow or deny)
 
 ## EC2 (Elastic Compute Cloud)
 * [EC2 tutorial video](https://www.youtube.com/watch?v=8TlukLu11Yo)
