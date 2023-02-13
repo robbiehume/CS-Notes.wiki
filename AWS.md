@@ -27,14 +27,18 @@ Links
 * Security groups act as a firewall to allow / disallow certain traffic based on different parameters (port, IP, etc.)
 * If you plan to launch EC2 instances in multiple regions, you need to create a security group for each region 
 
-## IAM (identity access management)
-* IAM is a permissions system that regulates access to AWS resources
+## IAM (identity & access management)
+* IAM is a permissions system that helps you control access to AWS **resources** (S3 bucket, EC2 instance, etc.)
+* Users attempt to perform **actions** on resources, i.e. S3::CreateBucket 
+* Authorization to perform and **action** depends on a **policy** 
 * It allows you to assign permissions to groups of users or specific users 
 * 4 key concepts
-    * Users: specific individuals, can receive personal logins (secret access keys)
-    * Groups: a collection of users with a common theme 
-    * Roles: a collection of policies (DB read, DB write)
-    * Policies: low level permission to resources (allow or deny)
+    * **Users**: specific individuals, can receive personal logins (secret access keys)
+    * **Groups**: a collection of users with a common theme 
+    * **Roles**: a collection of policies (DB read, DB write)
+    * **Policies**: low level permission to resources (allow or deny)
+        * They are JSON files that specify what actions a particular user or role can / can't do with a resource
+
 
 ## EC2 (Elastic Compute Cloud)
 * [EC2 tutorial video](https://www.youtube.com/watch?v=8TlukLu11Yo)
