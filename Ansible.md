@@ -92,5 +92,11 @@
     * Ex: `command: mv /home/ec2-user/file1.txt /home/ec2-user/file2.txt`
 * 
 
+## Handling module output (registers, loops)
+* Can use the `register` module to store the output of a module call
+    * `register: <reg_name>` // this goes in the same column as the module name 
+* Can loop through a list or dictionary, or from a module's register results 
+* Use `loop: {{ list_name }}` 
+    * This will store each list element into the `item` variable 
 
 
