@@ -107,4 +107,6 @@
 * Use `loop: {{ list_name }}` 
     * This will store each list element into the `item` variable 
 
-
+## Roles
+* [Roles documentation](https://docs.ansible.com/ansible/latest/playbook_guide/playbooks_reuse_roles.html)
+* Roles let you automatically load related vars, files, tasks, handlers, and other Ansible artifacts based on a known file structure
