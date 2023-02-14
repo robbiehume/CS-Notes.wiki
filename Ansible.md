@@ -11,6 +11,11 @@
     * Automatic deployment: applications are deployed automatically on a variety of environments 
 * Can use Ansible Tower to provide a GUI
 
+## AWS
+* [AWS module docs](https://docs.ansible.com/ansible/latest/collections/amazon/aws/docsite/guide_aws.html)
+* Need to install `boto3` on control machine and managed nodes
+* It's best to use the [aws_ec2 dynamic inventory plugin](https://docs.ansible.com/ansible/latest/inventory_guide/intro_dynamic_inventory.html#dynamic-inventory) instead of a static list of hostnames 
+
 ## Pull / push configuration
 * Pull configuration is where nodes check with the main server periodically and fetch configurations from it
     * Each server has client software to connect / communicate with the main server 
@@ -58,6 +63,7 @@
 
 ## Playbooks 
 * [Ansible playbooks notes / examples](https://spacelift.io/blog/ansible-playbooks)
+* [Playbook keywords](https://docs.ansible.com/ansible/latest/reference_appendices/playbooks_keywords.html)
 * Playbooks are the core of Ansible 
 * They are the instructions to define the architecture of your hardware 
 * They're written in YAML 
@@ -90,7 +96,9 @@
 ## Common module tasks 
 * `command`: run the specified command on the host; [docs link](https://docs.ansible.com/ansible/latest/collections/ansible/builtin/command_module.html)
     * Ex: `command: mv /home/ec2-user/file1.txt /home/ec2-user/file2.txt`
-* 
+* `debug`: 
+* `register`:
+* `loop`: 
 
 ## Handling module output (registers, loops)
 * Can use the `register` module to store the output of a module call
