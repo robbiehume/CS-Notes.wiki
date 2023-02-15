@@ -11,6 +11,24 @@
     * Automatic deployment: applications are deployed automatically on a variety of environments 
 * Can use Ansible Tower to provide a GUI
 
+
+## Install / setup Ansible
+* `python3 -m pip install --user ansible` 
+    * This puts it in user.site, run `python -m site --user-site` to see where exactly that is 
+* `pip3 install boto3` // for AWS modules 
+* To work with AWS, need to set up credentials / config in `~/.aws`
+    * ```ini
+      // ~/.aws/credentials
+      [default]
+      aws_access_key_id = YOUR_ACCESS_KEY_ID
+      aws_secret_access_key = YOUR_SECRET_ACCESS_KEY
+      ```
+    * ```ini
+      // ~/.aws/config
+      [default]
+      region = YOUR_PREFERRED_REGION
+      ```
+
 ## AWS
 * [AWS module docs](https://docs.ansible.com/ansible/latest/collections/amazon/aws/docsite/guide_aws.html)
 * Need to install `boto3` on control machine and managed nodes
