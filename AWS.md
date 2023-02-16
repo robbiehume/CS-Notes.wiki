@@ -24,6 +24,8 @@ Links
 ## AWS CLI
 * [Prerequisites to use AWS CLI](https://docs.aws.amazon.com/cli/latest/userguide/getting-started-prereqs.html)
 * Need to add user access keys or setup IAM roles for AWS CLI to work 
+* For access keys, create a key pair for a user and add them by running the `aws configure` command
+* For IAM roles, create a role with the specific permission polices and attach the role to the EC2
 
 ## Security groups
 * [Security groups docs](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_SecurityGroups.html#DefaultSecurityGroup)
