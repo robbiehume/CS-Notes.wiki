@@ -41,6 +41,19 @@ Links
     * **Policies**: low level permission to resources (allow or deny)
         * They are JSON files that specify what actions a particular user or role can / can't do with a resource
 
+## Snapshots vs AMI: 
+* [Comparison article](https://help.skeddly.com/en/articles/1295444-the-difference-between-ebs-snapshots-and-ami-images)
+* **EBS snapshot**:
+    * It's used as a backup of a single EBS volume attached to the EC2 instance 
+    * It's the better option when the instance contains multiple EBS volumes 
+    * Only play for the storage of the modified data 
+    * It is a non-bootable image on EBS volume 
+* **AMI**:
+    * It's used as a backup of an EC2 instance 
+    * An AMI uses a snapshot 
+    * It's used to replace a failed EC2 instance 
+    * Only pay for the storage that you use 
+    * It is a bootable image on an EC2 instance 
 
 ## EC2 (Elastic Compute Cloud)
 * [EC2 tutorial video](https://www.youtube.com/watch?v=8TlukLu11Yo)
@@ -86,17 +99,6 @@ Links
 * Benefits: 
     * Provides better fault tolerance, cost management, reliability, scalability, and availability 
 * Using snapshots or AMI allows you to launch multiple EC2 instances with minimum time and same configuration
-* **Snapshots vs AMI**: 
-    * **Snapshots**:
-        * It's used as a backup of a single EBS volume attached to the EC2 instance 
-        * It's the better option when the instance contains multiple EBS volumes 
-        * Only play for the storage of the modified data 
-        * It is a non-bootable image on EBS volume 
-    * **AMI**:
-        * It's used as a backup of an EC2 instance 
-        * It's used to replace a failed EC2 instance 
-        * Only pay for the storage that you use 
-        * It is a bootable image on an EC2 instance 
 * **Scaling plan**: helps a user configure a set of instructions for scaling based on software requirements 
     * Dynamic scaling: helps optimize resources (for availability and price) based on required metrics and thresholds 
     * Predictive scaling: predicts the future workload based on daily / weekly trends and regularly forecast future network traffic 
