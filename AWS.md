@@ -43,10 +43,13 @@ Links
 
 ## Snapshots vs AMI: 
 * [Comparison article](https://help.skeddly.com/en/articles/1295444-the-difference-between-ebs-snapshots-and-ami-images)
+* Summary:
+    * EBS snapshot is just a data backup 
+    * AMI is a representation of system state at specific time. You can also boot from it
 * **EBS snapshot**:
     * It's used as a backup of a single EBS volume attached to the EC2 instance 
     * It's the better option when the instance contains multiple EBS volumes 
-    * Only play for the storage of the modified data 
+    * Only play for the storage of the modified data (it's an incremental backup type)
     * It is a non-bootable image on EBS volume 
 * **AMI**:
     * It's used as a backup of an EC2 instance 
