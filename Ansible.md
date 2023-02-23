@@ -117,6 +117,7 @@
 * `debug`: 
 * `register`:
 * `loop`: 
+* [`set_fact`](https://docs.ansible.com/ansible/latest/collections/ansible/builtin/set_fact_module.html): allows you to set a variable that is accessible in all plays for that host in the playbook
 
 ## Handling module output (registers, loops)
 * Can use the `register` module to store the output of a module call
