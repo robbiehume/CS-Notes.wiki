@@ -119,6 +119,9 @@
 * `loop`: 
 * [`set_fact`](https://docs.ansible.com/ansible/latest/collections/ansible/builtin/set_fact_module.html): allows you to set a variable that is accessible in all plays for that host in the playbook
 
+## Specific tasks
+* **Looping over a dictionary**: `loop: "{{ lookup('dict', <dict_name>) }}"`
+
 ## Handling module output (registers, loops)
 * Can use the `register` module to store the output of a module call
     * `register: <reg_name>` // this goes in the same column as the module name 
