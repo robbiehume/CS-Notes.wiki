@@ -140,9 +140,14 @@ AWS API Gateway:
 
 ## S3 (simple storage service) buckets 
 * S3 buckets provides safe and secure object storage 
+* Can store all types of files, media, source code, spreadsheets, etc.
 * It automatically makes copies on multiple devices at multiple facilities 
 * Provides different storage classifications 
 * Also provides ACL
+* S3 buckets are useful in a variety of contexts:
+    * Website hosting: storing static content (HTML/CSS, JS, etc.)
+    * Database backups: store a snapshot of a database
+    * Data processing pipelines 
 
 ## VPC
 * [VPC basics](https://docs.aws.amazon.com/vpc/latest/userguide/configure-your-vpc.html#vpc-subnet-basics)
