@@ -29,6 +29,8 @@ Links:
 * If cloning to current directory, just do `git clone <url>`
 
 **Initialize local repository** (not cloning a remote repo): `git init`
+* Then `git remote add origin <repo_url>`
+* Then `git push -u origin main`
 
 **Setting up SSH keys**:
 * `ssh-keygen`
