@@ -32,6 +32,7 @@
 ## AWS
 * [AWS module docs](https://docs.ansible.com/ansible/latest/collections/amazon/aws/docsite/guide_aws.html)
 * Need to install `boto3` on control machine and managed nodes
+* Run `aws configure` to set up the access keys / region
 * It's best to use the [aws_ec2 dynamic inventory plugin](https://docs.ansible.com/ansible/latest/inventory_guide/intro_dynamic_inventory.html#dynamic-inventory) instead of a static list of hostnames 
 
 ## Pull / push configuration
