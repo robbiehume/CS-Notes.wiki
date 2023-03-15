@@ -1,4 +1,28 @@
-Links
+<details>
+  <summary>Bookmark links (Click me)</summary>
+
+#### Common AWS tutorials
+  * [Set up to use Amazon EC2 - Amazon Elastic Compute Cloud](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/get-set-up-for-amazon-ec2.html)
+  * [Connect to your Linux instance using SSH - Amazon Elastic Compute Cloud](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/AccessingInstancesLinux.html)
+  * [Tutorial: Create a Classic Load Balancer - Elastic Load Balancing](https://docs.aws.amazon.com/elasticloadbalancing/latest/classic/elb-getting-started.html)
+  * [Install a web server on your EC2 instance - Amazon Relational Database Service](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/CHAP_Tutorials.WebServerDB.CreateWebServer.html)
+  * [Connect to your Linux instance - Amazon Elastic Compute Cloud](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/AccessingInstances.html)
+  * [Control traffic to resources using security groups - Amazon Virtual Private Cloud](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_SecurityGroups.html#DefaultSecurityGroup)
+  * [Get started with Amazon VPC - Amazon Virtual Private Cloud](https://docs.aws.amazon.com/vpc/latest/userguide/vpc-getting-started.html#getting-started-launch-instance)
+  * [Getting set up with IAM - AWS Identity and Access Management](https://docs.aws.amazon.com/IAM/latest/UserGuide/getting-set-up.html#create-an-admin)
+  * [Creating an IAM user in your AWS account - AWS Identity and Access Management](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_users_create.html#id_users_create_console)
+  * [Create an Auto Scaling group using a launch template - Amazon EC2 Auto Scaling](https://docs.aws.amazon.com/autoscaling/ec2/userguide/create-asg-launch-template.html)
+
+#### Other docs / tutorials
+  * [Prerequisites to use the AWS CLI version 2 - AWS Command Line Interface](https://docs.aws.amazon.com/cli/latest/userguide/getting-started-prereqs.html)
+  * [Managing access keys for IAM users - AWS Identity and Access Management](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_access-keys.html)
+  * [Set Up an AWS Account and Create an Administrator User - Amazon Kinesis Data Streams](https://docs.aws.amazon.com/streams/latest/dev/setting-up.html)
+  * [Set up EC2 Instance Connect - Amazon Elastic Compute Cloud](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-instance-connect-set-up.html)
+
+</details>
+
+
+#### Links
 * [AWS Lambda & Serverless Framework](https://www.youtube.com/watch?v=71cd5XerKss)
 * [Serverless with Lambda & API Gateway | AWS BASICS](https://www.youtube.com/watch?v=CkbkMznVqQk)
 * [ELB with ASG for EC2](https://docs.aws.amazon.com/autoscaling/ec2/userguide/autoscaling-load-balancer.html)
