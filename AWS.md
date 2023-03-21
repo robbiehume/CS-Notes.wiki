@@ -89,6 +89,7 @@
 * [EC2 tutorial video](https://www.youtube.com/watch?v=8TlukLu11Yo)
 * Gives you bare servers to run software on
 * Can access an EC2 through putty (or similar ssh client) or AWS provides a browser CLI access page (select instance and click "connect")
+* SSH to EC2: `ssh -i <key_file> ec2-user@<public DNS>`
 * EC2 creation steps:
     1. Choose an AMI (Amazon Machine Image)
         * AMI is a template used to create a new instance / machine based on user requirement 
