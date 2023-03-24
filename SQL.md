@@ -7,13 +7,13 @@
 ## Joins (https://www.freecodecamp.org/news/sql-join-types-inner-join-vs-outer-join-example/)
 * The JOIN operator lets you combine related information from multiple tables into a new table
 * Inner join vs outer join
-    * Inner join: `JOIN`; keeps only the rows from both tables that's related to each other (in the resulting table)
-    * Outer joins: will also keep rows that are not related to the other table and missing data will be filled with NULL
-      * Left (outer) join: `LEFT JOIN`; keeps the unrelated data from the left (the first) table
+    * **Inner join**: `JOIN`; keeps only the rows from both tables that's related to each other (in the resulting table)
+    * **Outer joins**: will also keep rows that are not related to the other table and missing data will be filled with NULL
+      * **Left (outer) join**: `LEFT JOIN`; keeps the unrelated data from the left (the first) table
           * Keeps any rows from the first table that don't have a match with the second table
-      * Right (outer) join: `RIGHT JOIN`; keeps the unrelated data from the right (the second) table
+      * **Right (outer) join**: `RIGHT JOIN`; keeps the unrelated data from the right (the second) table
           * Keeps any rows from the second table that don't have a match with the first table
-      * Full (outer) join: `FULL JOIN`; keeps all rows from both tables
+      * **Full (outer) join**: `FULL JOIN`; keeps all rows from both tables
   * Syntax:
     * ```sql
          SELECT pets.name AS pet_name, owners.name AS owner
@@ -30,43 +30,43 @@
   ```
 
 ## Key types:
-* NOTE: only 3 types of keys are actually used in a database (primary, unique, and foreign). The rest are only concepts of RDBMS
-* Super key: a set of one or more than one key that can be used to identify a record uniquely in a table
+* **NOTE**: only 3 types of keys are actually used in a database (primary, unique, and foreign). The rest are only concepts of RDBMS
+* **Super key**: a set of one or more than one key that can be used to identify a record uniquely in a table
   * Primary key, unique key, and alternate key are a subset of super keys
   * A super key can contain multiple attributes that might not be able to identify tuples in a table independently, but when grouped with certain keys, they can identify tuples uniquely
-* Candidate key: a set of one or more fields/columns that can identify a record uniquely in a table
+* **Candidate key**: a set of one or more fields/columns that can identify a record uniquely in a table
   * There can be multiple candidate keys in one table and each candidate key can work as a primary key
-* Primary key: a set of one or more fields/columns of a table that can uniquely identify a record in a table
+* **Primary key**: a set of one or more fields/columns of a table that can uniquely identify a record in a table
   * There is only one chosen primary key
-* Alternate key: a candidate key that currently is not a primary key
-* Composite key: a combination of more than one field/column of a table
-* Unique key: a set of one or more fields/columns of a tale that uniquely identify a record in a table
+* **Alternate key**: a candidate key that currently is not a primary key
+* **Composite key**: a combination of more than one field/column of a table
+* **Unique key**: a set of one or more fields/columns of a tale that uniquely identify a record in a table
   * It's like a primary key, but it can accept only one NULLvalue and it can not have duplicate values, while PK doesn't allow any NULL or duplicate values
-* Foreign key: a field/column in the table that is the primary key in another table
+* **Foreign key**: a field/column in the table that is the primary key in another table
 
 
 ## Operators 
 
-**GROUP BY**:
+**`GROUP BY`**:
 * It's used with aggregate functions and used in collaboration with the SELECT statement to arrange identical data into groups
 * Can use column numbers (1, 2, etc.) instead of names. The numbers correspond to the order of the columns in the select statement
   * This is especially beneficial when a column in the select is an expression
  
-**ORDER BY**:
+**`ORDER BY`**:
 * You don't need to SELECT the column you're applying the ORDER BY to
 * Can order by multiple columns (will order by the first, and use the second column to order any rows that have the same first column value)
  
-**LIKE**:
+**`LIKE`**:
 * On some RDBMS, LIKE is case-sensitive; on others it's not
  
-**CASE**:
+**`CASE`**:
 *
  
-**COUNT()**:
+**`COUNT()`**:
 * By default, COUNT will include duplicate values in the count. It essentially counts all rows for which there is a non-null value in the column
 * If only wanting to count the unique values in a column you can do `COUNT(DISTINCT <col_name>)`
  
-**IN**:
+**`IN`**:
 * If you want to get rows that have certain values you can use IN instead of multiple = statements
 * Ex: WHERE color = 'red' AND color = 'blue'  -->  WHERE color IN ('red', 'blue')
 
@@ -101,15 +101,6 @@
 * Multirow subqueries: return either one column with multiple rows (i.e. a list of values) or multiple columns with multiple rows (i.e. tables)
 * Correlated subqueries: where the inner query relies on information from the outer query
 
-
-##Scenarios:
-* Find all rows that have the max value of a column
-  * ```sql
-       SELECT *
-       FROM table_name
-       WHERE col_name = (SELECT MAX(col_name) FROM table_name;
-    ```
-
 **CTEs (common table expressions)**
 * A CTE, also referred to as a WITH clause, is a temporary named result set that you can reference anywhere in your query
 * If possible, CTEs are better to use than subqueries 
@@ -120,7 +111,7 @@
 * SQLite: case-sensitive, ca use either "" or ''
 
 
-#### Complex Queries
+### Complex Queries
 * Start with the data model: 
 		Which tables store which data and the nature of relations b/w these tables
 * First step is to determine which tables will be used, determined by:
@@ -128,7 +119,7 @@
 		If any of these tables are not directly related, also include all tables between them and figure out how to join them correctly
 * Start with smaller/simpler queries and put them together, checking the results along the way
 
-#### [Approach to Complex SQL Queries](https://www.youtube.com/watch?v=Vy8NRI24aXg)
+### [Approach to Complex SQL Queries](https://www.youtube.com/watch?v=Vy8NRI24aXg)
 * 0.1. look at the question, what will I need?
     * What tables?
     * GROUP BY?
@@ -146,3 +137,12 @@
 * Add the having clause
 * Add the order by
 * Tidy up the code
+
+
+## Scenarios:
+* Find all rows that have the max value of a column
+  * ```sql
+       SELECT *
+       FROM table_name
+       WHERE col_name = (SELECT MAX(col_name) FROM table_name;
+    ```
