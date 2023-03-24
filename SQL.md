@@ -1,3 +1,125 @@
+## Links
+* https://content.codecademy.com/courses/sql-intensive/reference-guide-queries.pdf?_gl=1*1l6dyh6*_ga*NzA5ODM3ODEzMy4xNjc5NTgzMzE4*_ga_3LRZM6TM9L*MTY3OTU4MzMyNS4xLjEuMTY3OTU4MzYyMy41OC4wLjA.
+* https://www.codecademy.com/learn/learn-sql/modules/learn-sql-manipulation/cheatsheet
+* https://www.codecademy.com/resources/docs/sql/commands/group-by?page_ref=catalog
+ 
+
+## Joins (https://www.freecodecamp.org/news/sql-join-types-inner-join-vs-outer-join-example/)
+* The JOIN operator lets you combine related information from multiple tables into a new table
+* Inner join vs outer join
+    * Inner join: `JOIN`; keeps only the rows from both tables that's related to each other (in the resulting table)
+    * Outer joins: will also keep rows that are not related to the other table and missing data will be filled with NULL
+      * Left (outer) join: `LEFT JOIN`; keeps the unrelated data from the left (the first) table
+          * Keeps any rows from the first table that don't have a match with the second table
+      * Right (outer) join: `RIGHT JOIN`; keeps the unrelated data from the right (the second) table
+          * Keeps any rows from the second table that don't have a match with the first table
+      * Full (outer) join: `FULL JOIN`; keeps all rows from both tables
+  * Syntax:
+    * ```sql
+         SELECT pets.name AS pet_name, owners.name AS owner
+         FROM pets
+         JOIN owners
+         ON pets.owner_id = owners.id;  
+      ```
+  * Should use table aliases if joining a table with itself
+
+**Table alisases**:
+* ```sql
+     SELECT [t.id](http://t.id/)
+     FROM table_name t    // or FROM table_name AS t
+  ```
+
+## Key types:
+* NOTE: only 3 types of keys are actually used in a database (primary, unique, and foreign). The rest are only concepts of RDBMS
+* Super key: a set of one or more than one key that can be used to identify a record uniquely in a table
+  * Primary key, unique key, and alternate key are a subset of super keys
+  * A super key can contain multiple attributes that might not be able to identify tuples in a table independently, but when grouped with certain keys, they can identify tuples uniquely
+* Candidate key: a set of one or more fields/columns that can identify a record uniquely in a table
+  * There can be multiple candidate keys in one table and each candidate key can work as a primary key
+* Primary key: a set of one or more fields/columns of a table that can uniquely identify a record in a table
+  * There is only one chosen primary key
+* Alternate key: a candidate key that currently is not a primary key
+* Composite key: a combination of more than one field/column of a table
+* Unique key: a set of one or more fields/columns of a tale that uniquely identify a record in a table
+  * It's like a primary key, but it can accept only one NULLvalue and it can not have duplicate values, while PK doesn't allow any NULL or duplicate values
+* Foreign key: a field/column in the table that is the primary key in another table
+
+
+## Operators 
+
+**GROUP BY**:
+* It's used with aggregate functions and used in collaboration with the SELECT statement to arrange identical data into groups
+* Can use column numbers (1, 2, etc.) instead of names. The numbers correspond to the order of the columns in the select statement
+  * This is especially beneficial when a column in the select is an expression
+ 
+**ORDER BY**:
+* You don't need to SELECT the column you're applying the ORDER BY to
+* Can order by multiple columns (will order by the first, and use the second column to order any rows that have the same first column value)
+ 
+**LIKE**:
+* On some RDBMS, LIKE is case-sensitive; on others it's not
+ 
+**CASE**:
+*
+ 
+**COUNT()**:
+* By default, COUNT will include duplicate values in the count. It essentially counts all rows for which there is a non-null value in the column
+* If only wanting to count the unique values in a column you can do `COUNT(DISTINCT <col_name>)`
+ 
+**IN**:
+* If you want to get rows that have certain values you can use IN instead of multiple = statements
+* Ex: WHERE color = 'red' AND color = 'blue'  -->  WHERE color IN ('red', 'blue')
+
+## Database indexes:
+* https://www.codecademy.com/paths/analyze-data-with-sql/tracks/analyze-data-sql-get-started-with-sql/modules/analyze-data-sql-learn-manipulation-c4b/articles/sql-indexes
+* Indexes help speed up querying by providing a method to quickly lookup requested data
+* Simply put, an index is a pointer to data in a table. It's very similar to a index in the back of a book
+* Indexes serve as lookup tables that efficiently store data for quicker retrieval
+* A table can have multiple indexes
+* Updating a table that has indexes takes more time than updating one without (b/c the indexes also need an update)
+  * So only create indexes on columns that will be frequently searched against
+* Ex: getting records in the past 24 hours
+    * By indexing a timestamp column you could look at the timestamp and once there's one that is > 24 hours ago, you know you can stop looking
+    * Without indexing, you would have to look through ALL the records to check each timestamp and thus greatly increasing the time complexity
+
+
+## Subqueries (AKA nested query)
+* https://learnsql.com/blog/sql-subquery-types/
+* https://learnsql.com/blog/sql-subquery-examples/
+* A subquery is a query placed within another SQL query
+  * They can be included in the WHERE, FROM, or SELECT clauses of the main query
+* Scalar subqueries: return a single value, or exactly one row and exactly one column
+  * Ex: 
+    ```sql
+        SELECT name, listed_price
+        FROM paintings
+        WHERE listed_price > (
+            SELECT AVG(listed_price)
+            FROM paintings
+        );
+    ```
+* Multirow subqueries: return either one column with multiple rows (i.e. a list of values) or multiple columns with multiple rows (i.e. tables)
+* Correlated subqueries: where the inner query relies on information from the outer query
+
+
+##Scenarios:
+* Find all rows that have the max value of a column
+  * ```sql
+       SELECT *
+       FROM table_name
+       WHERE col_name = (SELECT MAX(col_name) FROM table_name;
+    ```
+
+**CTEs (common table expressions)**
+* A CTE, also referred to as a WITH clause, is a temporary named result set that you can reference anywhere in your query
+* If possible, CTEs are better to use than subqueries 
+ 
+**Syntax differences between MySQL (MariaDB), PostgreSQL, and SQLite**
+* MySQL: not case-sensitive, can use either "" or ''
+* PostgreSQL: case-sensitive, can only use ''
+* SQLite: case-sensitive, ca use either "" or ''
+
+
 #### Complex Queries
 * Start with the data model: 
 		Which tables store which data and the nature of relations b/w these tables
