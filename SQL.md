@@ -14,6 +14,7 @@
       * **Right (outer) join**: `RIGHT JOIN`; keeps the unrelated data from the right (the second) table
           * Keeps any rows from the second table that don't have a match with the first table
       * **Full (outer) join**: `FULL JOIN`; keeps all rows from both tables
+  * The ON clause is similar to WHERE for SELECT
   * Syntax:
     * ```sql
          SELECT pets.name AS pet_name, owners.name AS owner
@@ -22,6 +23,7 @@
          ON pets.owner_id = owners.id;  
       ```
   * Should use table aliases if joining a table with itself
+  * Can also do joins by having multiple tables in the FROM statement
 
 **Table alisases**:
 * ```sql
@@ -58,6 +60,9 @@
  
 **`LIKE`**:
 * On some RDBMS, LIKE is case-sensitive; on others it's not
+* Wildcard:
+  * _: exactly one character
+  * %: any number of characters
  
 **`CASE`**:
 *
@@ -66,9 +71,23 @@
 * By default, COUNT will include duplicate values in the count. It essentially counts all rows for which there is a non-null value in the column
 * If only wanting to count the unique values in a column you can do `COUNT(DISTINCT <col_name>)`
  
+**`UNION`**:
+
+
 **`IN`**:
 * If you want to get rows that have certain values you can use IN instead of multiple = statements
 * Ex: WHERE color = 'red' AND color = 'blue'  -->  WHERE color IN ('red', 'blue')
+
+**`EXISTS`**:
+* If the subquery returns rows, then the result from the outer query is added to the result set
+  * If it returns NULL, then it's not added (skipped)
+* Can use the NOT operator to inverse the EXISTS clause
+ 
+**`ANY`**
+* True if the comparison is true for ANY of the values of the subquery
+ 
+**`ALL`**
+* True if the comparison is true for ALL of the values of the subquery
 
 ## Database indexes:
 * https://www.codecademy.com/paths/analyze-data-with-sql/tracks/analyze-data-sql-get-started-with-sql/modules/analyze-data-sql-learn-manipulation-c4b/articles/sql-indexes
@@ -86,8 +105,11 @@
 ## Subqueries (AKA nested query)
 * https://learnsql.com/blog/sql-subquery-types/
 * https://learnsql.com/blog/sql-subquery-examples/
+* https://learnsql.com/blog/sql-subqueries/
 * A subquery is a query placed within another SQL query
   * They can be included in the WHERE, FROM, or SELECT clauses of the main query
+* Can use them with the ANY or ALL keywords if the subquery can return multiple rows
+* Can also use them with the IN operator
 * Scalar subqueries: return a single value, or exactly one row and exactly one column
   * Ex: 
     ```sql
@@ -100,11 +122,44 @@
     ```
 * Multirow subqueries: return either one column with multiple rows (i.e. a list of values) or multiple columns with multiple rows (i.e. tables)
 * Correlated subqueries: where the inner query relies on information from the outer query
+  * They refer to the table from the outer query
+  * Each subquery is processed one-by-one for each value in the outer query
+  * You can even use them in the SELECT statement of the outer query
+    * SELECT name,
+                                (SELECT AVG(age) FROM cats c2 WHERE [c2.name](http://c2.name/) = [c1.name](http://c1.name/))
+      FROM cats c1
+* Ex of subquery in FROM (find most number of cats in one breed)
+  * SELECT MAX(number_of_cats)
+                FROM (SELECT breed, COUNT(*) AS number_of_cats
+                                  FROM cat
+                                  GROUP BY breed) breed_count  // need this subquery table alias
 
 **CTEs (common table expressions)**
 * A CTE, also referred to as a WITH clause, is a temporary named result set that you can reference anywhere in your query
 * If possible, CTEs are better to use than subqueries 
+* Recursive CTE 
+
+**Subqueries vs CTEs**
+* https://learnsql.com/blog/sql-subquery-cte-difference/
+* https://learnsql.com/blog/reasons-to-use-ctes/
+* https://towardsdatascience.com/sql-for-data-analysis-subquery-vs-cte-699ef629d9eb
+* There are many cases where CTEs are better to use than subqueries 
+* From a performance standpoint, there's not much difference because CTEs run as subqueries
+* Main differences / benefits
+  * CTEs can be recursive
+  * CTEs are reusable
+  * CTEs can be more readable
+  * CTEs must always have a name
+* Benefits of subqueries:
+  * Can be used in the WHERE clause
+  * Can do correlated subqueries
  
+**Subqueries vs JOINs**
+* https://learnsql.com/blog/subquery-vs-join/
+* https://learnsql.com/blog/converting-subqueries-joins/
+* JOINs usually perform faster than subqueries, but subqueries can sometimes be more intuitive
+
+
 **Syntax differences between MySQL (MariaDB), PostgreSQL, and SQLite**
 * MySQL: not case-sensitive, can use either "" or ''
 * PostgreSQL: case-sensitive, can only use ''
