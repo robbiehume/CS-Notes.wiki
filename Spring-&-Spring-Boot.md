@@ -15,6 +15,7 @@
 * **AOP (aspect-oriented programming)** is a programming paradigm that aims to increase modularity by allowing the separation of cross-cutting concerns
 
 **Maven**:
+* [Maven directory structure](https://www.baeldung.com/maven-directory-structure)
 * Maven is a build tool that helps with building and documenting an Java project
     * A build tool generates source code, documentation from the code, compiles the code, and packages the compiled code into JAR files
         * A JAR (Java ARchive) file is the Java zip file format 
