@@ -30,6 +30,7 @@ Welcome to the CS-Notes wiki!
     * [pandas](https://github.com/robbiehume/CS-Notes/wiki/pandas-Notes)
 * [Java](https://github.com/robbiehume/CS-Notes/wiki/Java)
     * [Spring & Spring Boot](https://github.com/robbiehume/CS-Notes/wiki/Spring-&-Spring-Boot)
+    * [Tomcat](https://github.com/robbiehume/CS-Notes/wiki/Tomcat)
 * [SQL](https://github.com/robbiehume/CS-Notes/wiki/SQL)
 * [PHP](https://github.com/robbiehume/CS-Notes/wiki/PHP)
 * [bash scripting](https://github.com/robbiehume/CS-Notes/wiki/Bash-Scripting)
