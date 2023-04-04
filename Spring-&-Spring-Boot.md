@@ -53,6 +53,12 @@
         * Located in `src/main/resources`
     * `<ProjectName>Application.java`: contains the main() method
         * Located in `src/main/java/com/<ProjectName>`
+* You can put files in `src/main/webapp/` and Spring will know to look there for them 
+
+## Web app / page content
+* [Video: Spring Boot Web App](https://www.youtube.com/watch?v=nLbvzF1-vXY)
+* [Tutorial: Serving Web Content with Spring MVC](https://spring.io/guides/gs/serving-web-content/)
+
 
 ## Controllers
 * Spring controllers define endpoints and sends data in response to requests sent to those endpoints 
