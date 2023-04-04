@@ -18,6 +18,23 @@
 * Run: `java file_name`
 * [Compile multiple Java source files](https://www.baeldung.com/java-compile-multiple-files)
 
+## Advanced
+* Local variable type inference (introduced in Java 10)
+    * Allows you to create local variables without explicit type declarations (using the var keyword) 
+    * The compiler will figure out the types based on the variable's initial values 
+
+## JDK vs JVM vs JRE 
+* https://www.digitalocean.com/community/tutorials/difference-jdk-vs-jre-vs-jvm)
+* **JDK **(develop / compile programs)
+    * Provides all the tools, executables, and binaries required to compile, debug, and execute a Java Program
+    * JDK contains JRE with Java compiler, debugger, and core classes; it's a superset of JRE
+* **JVM**
+    * Responsible for converting the byte code to the machine-specific code
+    * Provides core Java functions (mem management, garbage collection, security, etc.)
+    * JVM is platform-dependent 
+* **JRE **(run program with JVM)
+    * JRE is the implementation of JVM; it provides a platform to execute Java programs 
+
 ### Naming conventions
 * camelCase for variables and methods
 * PascalCase for classes and interfaces 
@@ -247,3 +264,6 @@ Abstraction can be achieved with either abstract classes or interfaces
     * **Complement**: remove any overlapping values
         * `set1.removeAll(set2);`  // set1 will remove any values that were in set2
 
+## Memory management / garbage collector
+* An object will be in memory until there are no longer any variables referencing it
+* ? You can also set the variable to null and the garbage collector will take care of it ?
