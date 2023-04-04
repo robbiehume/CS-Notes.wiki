@@ -2,10 +2,8 @@
 * [Spring boot quick intro tutorial](https://spring.io/guides/gs/rest-service)
 
 **Codecademy Cheatsheets**
-* [How Spring Works](https://www.codecademy.com/learn/paths/create-rest-apis-with-spring-and-java/tracks/spring-apis-web-and-spring-basics/modules/how-spring-works/cheatsheet)
-* [Spring Controllers](https://www.codecademy.com/learn/paths/create-rest-apis-with-spring-and-java/tracks/spring-apis-responding-to-requests/modules/spring-controllers/cheatsheet)
-* [Boots and Beans](https://www.codecademy.com/learn/paths/create-rest-apis-with-spring-and-java/tracks/spring-apis-spring-context/modules/boots-and-beans/cheatsheet)
-* [Data with JPA](https://www.codecademy.com/learn/paths/create-rest-apis-with-spring-and-java/tracks/spring-apis-data-with-jpa/modules/data-strategies/cheatsheet)
+* [How Spring Works; Spring Controllers; Boots and Beans; Data with JPA](https://www.codecademy.com/learn/learn-spring/modules/how-spring-works/cheatsheet)
+
 
 **General notes**
 * Spring is an open-source Java framework that can be used to build RESTful web applications 
