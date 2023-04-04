@@ -4,7 +4,6 @@
 **Codecademy Cheatsheets**
 * [How Spring Works; Spring Controllers; Boots and Beans; Data with JPA](https://www.codecademy.com/learn/learn-spring/modules/how-spring-works/cheatsheet)
 
-
 **General notes**
 * Spring is an open-source Java framework that can be used to build RESTful web applications 
 * It can be used for the MVC design pattern 
@@ -65,7 +64,8 @@
 #### `@RestController` annotation 
 * Used to declare a class as a controller that can provide application-specific types of data as part of an HTTP response 
 * To use it, `import org.springframework.web.bind.annotation.RestController;`      
-* It should be added to each class that will handle responses to HTTP requests 
+* It should be added to each class that will handle responses to HTTP REST API requests 
+* Don't use it if not doing a REST API and instead want to return something else (HTML page, file, etc.). Just use `@Controller'
 * It combines the functionality of two separate annotations: `@Controller` and `@ResponseBody`
     * `@Controller` is used to make a class identifiable to Spring as a component of the web app
     * `@ResponseBody` tells Spring to convert the return values of a controller's methods to JSON and bind that JSON to the HTTP response body 
