@@ -25,14 +25,14 @@
 
 ## JDK vs JVM vs JRE 
 * https://www.digitalocean.com/community/tutorials/difference-jdk-vs-jre-vs-jvm)
-* **JDK **(develop / compile programs)
+* **JDK** (develop / compile programs)
     * Provides all the tools, executables, and binaries required to compile, debug, and execute a Java Program
     * JDK contains JRE with Java compiler, debugger, and core classes; it's a superset of JRE
 * **JVM**
     * Responsible for converting the byte code to the machine-specific code
     * Provides core Java functions (mem management, garbage collection, security, etc.)
     * JVM is platform-dependent 
-* **JRE **(run program with JVM)
+* **JRE** (run program with JVM)
     * JRE is the implementation of JVM; it provides a platform to execute Java programs 
 
 ### Naming conventions
@@ -183,6 +183,7 @@ Abstraction can be achieved with either abstract classes or interfaces
 * **String object**: an instance of the String class
     * `String str = new String("Hello");`
 * **String concatenation**: use `+` operator
+    * If doing a lot of repeated concatenation (such as in a for loop), `StringBuilder` is preferred because it will take up less memory 
 * Strings are immutable objects so any string methods don't actually change a String object
 * String methods:
     * **Get total number of characters**: `str.length()` // 5
