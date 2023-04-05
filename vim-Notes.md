@@ -7,7 +7,7 @@ Copy lines without line numbers (due to mouse=a not allowing copy select):
 * Hold Alt and start selecting from the beginning of line (for Mac, use Ctrl instead)
   * Or Shift+Alt on Windows?
 * Or just turn off line numbers (`:set nonu`)
-  * Add `nu` and `nonu` shortcuts 
+  * Add `nu` and `nnu` shortcuts in vimrc
 
 <br/>
 
