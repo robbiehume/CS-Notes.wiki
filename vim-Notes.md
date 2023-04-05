@@ -3,9 +3,11 @@ Comment multiple lines:
 * Shift+i to enter INSERT mode, then type #
 * Then hit ESC
 
-Copy lines without line numbers:
+Copy lines without line numbers (due to mouse=a not allowing copy select):
 * Hold Alt and start selecting from the beginning of line (for Mac, use Ctrl instead)
-* Or just turn off line numbers (:set nonu)
+  * Or Shift+Alt on Windows?
+* Or just turn off line numbers (`:set nonu`)
+  * Add `nu` and `nonu` shortcuts 
 
 <br/>
 
