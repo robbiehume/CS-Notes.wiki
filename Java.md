@@ -177,6 +177,10 @@ Abstraction can be achieved with either abstract classes or interfaces
     * `boolean` is the primitive type and therefore uses much less memory
     * `Boolean` is a wrapper class and give more useful methods 
 
+
+<details>
+  <summary> <h2> Strings </h2> </summary>
+
 ## Strings
 * **String literal**: any sequence of characters enclosed in double-quotes ("")
     * `String str_lit = "Hello";`
@@ -206,6 +210,8 @@ Abstraction can be achieved with either abstract classes or interfaces
         * **Get all uppercase**: `str.toUpperCase();` // "HELLO"
         * **Get all lowercase**: `str.toLowerCase();` // "hello"
 
+</details>
+
 ## Arrays
 * Should import Arrays package: `import java.util.Arrays;`
 * `int[] nums = {1, 2, 3}`
@@ -213,6 +219,10 @@ Abstraction can be achieved with either abstract classes or interfaces
 * **Creating an empty array**: `String[] names = new String[5]`
     * Then can set each element: `names[0] = "Robbie"`
 * **Get length of array**: `names.length`
+
+
+<details>
+  <summary> <h2> ArrayLists </h2> </summary>
 
 ## ArrayLists
 * **ArrayLists** allow us to create mutable and dynamic lists, unlike regular arrays
@@ -234,6 +244,12 @@ Abstraction can be achieved with either abstract classes or interfaces
 * **Get an elements index**: `ages.indexOf(25);`
 * **Get size**: `ages.size();`
 
+</details>
+
+---
+
+<details>
+  <summary> <h2> HashMap </h2> </summary>
 
 ## HashMap
 * `import java.util.HashMap` in order to use it 
@@ -246,6 +262,12 @@ Abstraction can be achieved with either abstract classes or interfaces
 * **Traverse HashMap**: `for (String key : str_num.keySet()){...`
 * **Additional methods**: `.containsKey()`, `.replace()`, `.values()`
 
+</details>
+
+<details>
+  <summary> <h2> Set </h2> </summary>
+
+---
 
 ## Set
 * `import java.util.Set` to use it; need to import the other Set class implementations if using them 
@@ -264,6 +286,7 @@ Abstraction can be achieved with either abstract classes or interfaces
         * `set1.retainAll(set2);`  // set1 gets updated with the intersection of the two sets
     * **Complement**: remove any overlapping values
         * `set1.removeAll(set2);`  // set1 will remove any values that were in set2
+</details>
 
 ## Memory management / garbage collector
 * An object will be in memory until there are no longer any variables referencing it
