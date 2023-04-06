@@ -192,7 +192,8 @@ Abstraction can be achieved with either abstract classes or interfaces
 * **String concatenation**: use `+` operator
     * If doing a lot of repeated concatenation (such as in a for loop), `StringBuilder` is preferred because it will take up less memory 
 * Strings are immutable objects so any string methods don't actually change a String object
-* String methods:
+* **String interning**: because of this immutability, the JVM can store only one reference to multiple variables of the same string value
+* **String methods**:
     * **Get total number of characters**: `str.length()` // 5
     * **Concatenate two strings**: `str = str.concat(" World);` // "Hello World"
         * Need to reassign str value if wanting to store concatenated string
