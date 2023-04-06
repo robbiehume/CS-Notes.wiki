@@ -74,7 +74,9 @@
 * If `final` keyword is added after a parent class method's access modifier, we disallow any child classes from changing that method
     * Ex: `public final void printVar(){}`
 
-### Abstraction (Abstract Classes vs Interfaces):
+<details>
+  <summary> <h3> Abstraction (Abstract Classes vs Interfaces): </h3> </summary>
+
 * Data **abstraction** is the process of hiding certain details and showing only essential information to the user.
 Abstraction can be achieved with either abstract classes or interfaces 
 * [Abstract class vs interface in Java](https://www.geeksforgeeks.org/difference-between-abstract-class-and-interface-in-java/)
@@ -93,9 +95,11 @@ Abstraction can be achieved with either abstract classes or interfaces
 * When to use each:
     * Consider **using abstract classes and inheritance** when our problem makes the evidence “A is a B”. For example, “Dog is an Animal”, “Lamborghini is a Car”, etc.
     * Consider **using the interface** when our problem makes the statement “A is capable of [doing this]”. For example, “Clonable is capable of cloning an object”, “Drawable is capable of drawing a shape”, etc.
+</details>
 
+<details>
+  <summary> <h3> Polymorphism: </h3> </summary>
 
-### Polymorphism
 * **Polymorphism** allows a child class to share the info and behavior of its parent class while also incorporating its own functionality 
 * One common use of polymorphism is overriding parent class methods in a child class and can give a single method slightly different meanings for different subclasses 
     * The override method in the child class should have the same name, return type, and parameters as the parent method
@@ -109,7 +113,7 @@ Abstraction can be achieved with either abstract classes or interfaces
     * If explicit instantiation is used, then if the child has a method that the parent doesn't, then it won't be able to use it; i.e. it views it as if it is an instance of the parent object 
 * **Child classes in Arrays and ArrayLists**:
     * Usually when all items of an array or ArrayList need to be the same type, but polymorphism allows instances of different classes that share a parent class to be allowed to be put in the same array or ArrayList
-
+</details>
 
 
 ### Access modifiers (public, private, protected):
