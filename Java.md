@@ -10,6 +10,10 @@
 
 ---
 
+## Things to look into
+* Package vs module vs library
+* How multiple files are compiled together 
+
 ## General
 * JVM (Java Virtual Machine) ensures the same Java code can be run on different OS and platforms 
 * Java is a compiled language, the source code is transformed to byte code by a compiler before being executed by the JVM
@@ -53,6 +57,10 @@
 * Package naming conventions
     * Packages are named in reverse order of domain names, i.e., org.geeksforgeeks.practice
     * The package name should be lowercase to avoid conflict with class names 
+
+## How to do specific things
+* **Get user input**: use `Scanner` class
+
 
 ## Classes
 * Every app has a main() method: `public static void main(String[] args)`
