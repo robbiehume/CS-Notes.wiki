@@ -69,6 +69,7 @@ Links:
 
 
 ## Branching:
+* `git switch` can now be used to checkout a branch ([link](https://www.infoq.com/news/2019/08/git-2-23-switch-restore/)
 * **Create new branch**: `git checkout -b <new_branch_name>`
     * **Push new branch to remote**: `git push -u origin <branch_name>`
 * **Checkout branch**: `git checkout <branch_name>`
