@@ -22,6 +22,11 @@
 * **Run**: `java file_name`
 * [Compile multiple Java source files](https://www.baeldung.com/java-compile-multiple-files)
 
+### Naming conventions
+* camelCase for variables and methods
+* PascalCase for classes and interfaces 
+* SNAKE_CASE (uppercase) for constants 
+
 ## Advanced
 * Local variable type inference (introduced in Java 10)
     * Allows you to create local variables without explicit type declarations (using the var keyword) 
@@ -39,10 +44,6 @@
 * **JRE** (run program with JVM)
     * JRE is the implementation of JVM; it provides a platform to execute Java programs 
 
-### Naming conventions
-* camelCase for variables and methods
-* PascalCase for classes and interfaces 
-* SNAKE_CASE (uppercase) for constants 
 
 ## Program file structure
 * Most Java programs utilize multiple classes 
