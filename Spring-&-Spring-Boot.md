@@ -17,6 +17,7 @@
 **Maven**:
 * [Maven directory structure](https://www.baeldung.com/maven-directory-structure); &ensp; [Introduction to the Maven Standard Directory Layout](https://maven.apache.org/guides/introduction/introduction-to-the-standard-directory-layout.html)
 * [Maven quick overview](https://maven.apache.org/guides/getting-started/maven-in-five-minutes.html)
+* [Building Java Projects with Maven](https://spring.io/guides/gs/maven/)
 * Maven is a build tool that helps with building and documenting an Java project
     * A build tool generates source code, documentation from the code, compiles the code, and packages the compiled code into JAR files
         * A JAR (Java ARchive) file is the Java zip file format 
