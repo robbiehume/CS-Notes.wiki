@@ -9,6 +9,9 @@ Copy lines without line numbers (due to mouse=a not allowing copy select):
 * Or just turn off line numbers (`:set nonu`)
   * Add `nu` and `nnu` shortcuts in vimrc
 
+To paste with mouse=a
+* `Shift-right_click` (or Shift-<mouse scroll wheel click>)
+
 <br/>
 
 **Save and run script:** `:w|!%:p`
