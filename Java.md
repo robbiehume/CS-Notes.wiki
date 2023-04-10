@@ -181,6 +181,25 @@ Abstraction can be achieved with either abstract classes or interfaces
   }
   ```
 
+### Switch statement
+* **Switch vs if-else-if**: if-else-if checks if the condition is true, while switch checks for equality 
+* If the first matching statement has a break, then it will stop and exit
+    * If no breaks then it will keep checking cases and enter any that match 
+* Ex: 
+  ```java
+     String s = "T"
+     String result;
+     switch(s){
+         case "T":
+            result = "Tails";
+            break;
+         case "H":
+            result = "Heads";
+            break;
+         default:
+            result = "Error, please provide T or H";
+  ```
+
 ## Built-in functions
 * Printing: `System.out.println()` or `System.out.print()`
 * `.forEach(<action>)`: performs a provided action on each element of the iterable  
