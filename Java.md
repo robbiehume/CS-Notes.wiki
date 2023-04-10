@@ -335,3 +335,20 @@ Abstraction can be achieved with either abstract classes or interfaces
 ## Memory management / garbage collector
 * An object will be in memory until there are no longer any variables referencing it
 * ? You can also set the variable to null and the garbage collector will take care of it ?
+
+
+## Errors & exception handling 
+**Try/catch**:
+* Code in the try block will run and if an error occurs the catch block can be executed 
+* Ex: 
+  ```java
+     try {
+         <statement to try to run>
+     } catch (Exception e) {
+         <statement to run if the Exception occurs>
+     }
+  ```
+* Can specify specific exceptions to try to catch (e.g. catch (ArrayIndexOutOfBoundsException e))
+    * Can also have multiple catch statements for different exceptions 
+* Can add a `finally` block at the end that will get executed no matter what 
+* Can use the `throw` keyword to purposefully invoke an exception (e.g. `throw new IOException("Only supported for index 0 to 10");`)
