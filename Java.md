@@ -52,7 +52,7 @@
 
 ### Packages: [link](https://www.javatpoint.com/package#packageex)
 * A package in Java is a namespace used to group related classes and interfaces
-* The package name matches the directory / folder path hierarchy starting from the project root directory  
+* The package name matches the directory / folder path hierarchy starting from the project root directory, with each directory separated by a `.`
 * Think of it as a folder in a file directory
    * Each part of a package path corresponds to a subdirectory 
 * There are built-in packages (packages from the Java API), and user-defined packages 
