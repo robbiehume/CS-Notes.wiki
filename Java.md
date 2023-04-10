@@ -57,7 +57,7 @@
 * There are built-in packages (packages from the Java API), and user-defined packages 
 * Package naming conventions
     * Packages are named in reverse order of domain names, i.e., org.geeksforgeeks.practice
-    * The package name should be lowercase to avoid conflict with class names 
+    * The package name should be all lowercase to avoid conflict with class names (ex: package_name)
 
 ## How to do specific things
 * **Get user input**: use `Scanner` class
