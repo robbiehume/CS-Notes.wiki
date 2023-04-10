@@ -162,6 +162,7 @@ Abstraction can be achieved with either abstract classes or interfaces
               obj.num = 1;              // will be reflected in the variable object that was passed to func()
               obj = new MyObject(2);    // won't be reflected in the variable object that was passed to func()
           ```
+* **Pass an unspecified number of variables**: `func(String ... values)`
 
 ### Static methods and variables
 * **static methods** are methods that belong to an entire class, not a specific object of the class
