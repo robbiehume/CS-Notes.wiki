@@ -58,6 +58,7 @@
 * Package naming conventions
     * Packages are named in reverse order of domain names, i.e., org.geeksforgeeks.practice
     * The package name should be all lowercase to avoid conflict with class names (ex: package_name)
+* Each class file that's in a package must define the package on the first line
 
 ## How to do specific things
 * **Get user input**: use `Scanner` class
@@ -75,6 +76,14 @@
 * **Packages**:
     * A package in Java is a namespace that organizes a set of related classes and interfaces
 * [Multiple & nested classes in one file](https://www.scaler.com/topics/a-single-java-program-can-contain-how-many-classes/)
+
+### Records
+* Records are a special type of class that's great for simple objects that will only need fields and methods to access those fields 
+* All getters / setters are automatically created, but you can also add additional methods 
+* Ex: 
+  ```java
+     public record Account (int id, int customerId, double balance){}
+  ```
 
 ### Inheritance: 
 * Use `extends` keyword: `class Triangle extends Shape` 
