@@ -338,6 +338,7 @@ Abstraction can be achieved with either abstract classes or interfaces
 
 
 ## Errors & exception handling 
+* [Java exception handling overview](https://www.digitalocean.com/community/tutorials/exception-handling-in-java)
 **Try/catch**:
 * Code in the try block will run and if an error occurs the catch block can be executed 
 * Ex: 
