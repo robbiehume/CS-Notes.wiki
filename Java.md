@@ -200,6 +200,10 @@ Abstraction can be achieved with either abstract classes or interfaces
             result = "Error, please provide T or H";
   ```
 
+### Switch expressions (introduced in Java 12)
+* Switch expressions provide a cleaner way to write switch statements 
+* [Java switch expression overview](https://www.happycoders.eu/java/switch-expression/)
+
 ## Built-in functions
 * Printing: `System.out.println()` or `System.out.print()`
 * `.forEach(<action>)`: performs a provided action on each element of the iterable  
