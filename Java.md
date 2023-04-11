@@ -11,7 +11,7 @@
 ---
 
 ## Things to look into
-* Package vs module vs library
+* Method references 
 * How multiple files are compiled together 
 
 ## General
@@ -48,6 +48,8 @@
 ## Program file structure
 * Most Java programs utilize multiple classes 
 * Each class has its own file, but even though they are in different files, various classes can have access to each other 
+    * Can have multiple classes in a .java file, but only one **public _top-level_** class (which would need to be the same name as the file)
+    * There can be as many **public _inner_** classes as you want though 
 * Only one class file in an app / program needs a `main()` method, that's the file to run 
 
 ### Packages vs Modules vs Libraries
