@@ -175,7 +175,8 @@ Abstraction can be achieved with either abstract classes or interfaces
     * Non-static methods can interact with static variables though 
 
 ## Java Generics
-* [Java Generics Overview](https://www.programiz.com/java-programming/generics)
+* [Java Generics (Programiz)](https://www.programiz.com/java-programming/generics)
+* [Java Generics (Digital Ocean)](https://www.digitalocean.com/community/tutorials/java-generics-example-method-class-interface#2-java-generic-class)
 * Java Generics allows us to create a single class, interface, or method that can be used with different types of data (objects), which helps us reuse code 
 * Use the **type parameter** (usually `T`) to indicate that it is a generic and can accept any data type
 
