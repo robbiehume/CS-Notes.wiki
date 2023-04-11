@@ -81,14 +81,14 @@
 ### Records
 * Records are a special type of class that's great for simple objects that will only need fields and methods to access those fields 
 * All getter methods are automatically created, but you can also add additional methods 
-    * Instead of <record_name>.get_<record_variable>(), you call <record_name>.<record_variable>()
+    * Instead of <record_name>.get<Record_variable>(), you call <record_name>.<record_variable>()
 * Records are immutable and can't be changed after creation 
 * Ex: 
   ```java
      public record Account (int id, int customerId, double balance){}
 
      Account account = new Account(1, 100, 432.45);
-     account.balance();  // instead of account.get_balance()
+     account.balance();  // instead of account.getBalance()
   ```
 
 ### Inheritance: 
