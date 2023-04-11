@@ -136,7 +136,7 @@ Abstraction can be achieved with either abstract classes or interfaces
     * Even if `triangle` was instantiated normally as a `Triangle` object, it could still be used whenever a `Shape` object is expected, but the explicit child as parent syntax above is most helpful when we want to declare objects in bulk
     * If explicit instantiation is used, then if the child has a method that the parent doesn't, then it won't be able to use it; i.e. it views it as if it is an instance of the parent object 
 * **Child classes in Arrays and ArrayLists**:
-    * Usually when all items of an array or ArrayList need to be the same type, but polymorphism allows instances of different classes that share a parent class to be allowed to be put in the same array or ArrayList
+    * Usually all items of an array or ArrayList need to be the same type, but polymorphism allows instances of different classes that share a parent class to be allowed to be put in the same array or ArrayList with the type being the parent object
 </details>
 
 
