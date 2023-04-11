@@ -9,6 +9,7 @@
 * Maven is based on the POM (project object model)
     * POM is an XML file that has all the info regarding project and config details
     * It also includes the code and plugins used by Maven in a project 
+    * `pom.xml`: specifies and loads important project data, such as configuration, build profiles, and dependencies 
 * Problems Maven solves:
     * Getting the right JAR files for each project, as there may be different versions of separate packages
     * Prevents us from having to manually download dependencies from its official website 
