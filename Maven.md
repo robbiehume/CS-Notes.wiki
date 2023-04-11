@@ -14,3 +14,4 @@
     * Prevents us from having to manually download dependencies from its official website 
     * Also helps create the right project structure which is essential for execution
     * Helps with building and deploying the project to make it work 
+* Can go to www.mvnrepository.com to see list of dependencies 
