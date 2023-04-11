@@ -52,6 +52,9 @@
     * There can be as many **public _inner_** classes as you want though 
 * Only one class file in an app / program needs a `main()` method, that's the file to run 
 
+### Compiling
+* [Compile multiple java source files on the command line](https://www.baeldung.com/java-compile-multiple-files)
+
 ### Packages vs Modules vs Libraries
 * [Comparison overview](https://web3usecase.co/java-what-is-the-difference-between-a-module-a-library-and-a-package-468aeae4e79)
 * A **package** contains many classes, a **module** contains many packages, and a **library** contains many modules 
