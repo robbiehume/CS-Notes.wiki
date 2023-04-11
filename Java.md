@@ -174,6 +174,33 @@ Abstraction can be achieved with either abstract classes or interfaces
     * Additionally, the `this` keyword can't be used by a static method since static methods are associated with an entire class, not a specific object of that class 
     * Non-static methods can interact with static variables though 
 
+## Java Generics
+* [Java Generics Overview](https://www.programiz.com/java-programming/generics)
+* Java Generics allows us to create a single class, interface, or method that can be used with different types of data (objects), which helps us reuse code 
+* Use the **type parameter** (`T`) to indicate that it is a generic and can accept any data type
+
+**Generics class**:
+* ```java
+     class GenericsClass<T> {
+       private T data; // variable of T type
+       public GenericsClass(T data) {this.data = data;}
+       public T getData() {  // method that return T type variable
+         return this.data;
+       }
+     }
+     GenericsClass<Integer> intObj = new GenericsClass<>(5);  // need to specify the type when initializing the object 
+  ```
+
+**Generics method**:
+* [Java tutorials link](https://docs.oracle.com/javase/tutorial/extra/generics/methods.html)
+* ```java
+     public <T> void genericsMethod(T data) {System.out.println("Data Passed: " + data);}  // imagine this being in DemoClass 
+     // Imagine this part being in a Main class
+     DemoClass demo = new DemoClass();
+     demo.genericsMethod("Java Programming");
+     demo.<Integer>genericMethod(25);  
+  ```
+
 ## Control flow statements 
 * Any variable defined in a control statement is only accessible in that scope 
 ### For(-each) loop:
