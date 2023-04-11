@@ -50,6 +50,10 @@
 * Each class has its own file, but even though they are in different files, various classes can have access to each other 
 * Only one class file in an app / program needs a `main()` method, that's the file to run 
 
+### Packages vs Modules vs Libraries
+* [Comparison overview](https://web3usecase.co/java-what-is-the-difference-between-a-module-a-library-and-a-package-468aeae4e79)
+* A **package** contains many classes, a **module** contains many packages, and a **library** contains many modules 
+
 ### Packages: [link](https://www.javatpoint.com/package#packageex)
 * A package in Java is a namespace used to group related classes and interfaces
 * The package name matches the directory / folder path hierarchy starting from the project root directory, with each directory separated by a `.`
