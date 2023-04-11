@@ -177,7 +177,7 @@ Abstraction can be achieved with either abstract classes or interfaces
 ## Java Generics
 * [Java Generics Overview](https://www.programiz.com/java-programming/generics)
 * Java Generics allows us to create a single class, interface, or method that can be used with different types of data (objects), which helps us reuse code 
-* Use the **type parameter** (`T`) to indicate that it is a generic and can accept any data type
+* Use the **type parameter** (usually `T`) to indicate that it is a generic and can accept any data type
 
 **Generics class**:
 * ```java
