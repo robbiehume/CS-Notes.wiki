@@ -316,6 +316,7 @@ Abstraction can be achieved with either abstract classes or interfaces
     * The `<` `>` (angle brackets) are used for **generics**, which are a Java construct that allows us to define classes and objects as parameters of an ArrayList
     * For that reason, can't use primitive types in an ArrayList
         * int, double, and char need to Integer, Double, or Char type inside the angle brackets 
+* **Create ArrayList with values**: `ArrayList<Integer> ages = new ArrayList<>(Arrays.asList(21, 23, 31, 44));`
 * **Add item**: 
     * **Add to end**: `ages.add(21);`
     * **Add to specific index**: `ages.add(1, 21);`
