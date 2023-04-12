@@ -94,6 +94,9 @@ Links:
 #### Fetching 
 * **Update remote branches**: `git fetch`
 
+#### Upstream (-u)
+* [Git upstream and downstream explanation](https://www.javatpoint.com/git-upstream-and-downstream)
+
 
 ## Merging
 * Selectively merge certain files: [link](https://stackoverflow.com/questions/449541/how-can-i-selectively-merge-or-pick-changes-from-another-branch-in-git)
