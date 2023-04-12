@@ -80,7 +80,7 @@ Links:
     * **Delete branch locally**: `git branch -d <branch_name>`
     * **Delete branch from remote repo**: `git push -d origin <branch_name>`
 
-#### HEAD is a pointer to a branch, it tells you what is checked out
+#### HEAD is a pointer to the most recent commit on the current branch, it tells you what is checked out
 
 
 ## Pushing / Pulling / Fetching
