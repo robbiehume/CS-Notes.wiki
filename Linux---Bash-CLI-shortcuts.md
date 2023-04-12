@@ -1,5 +1,6 @@
 ### Misc. Helpful Links
 * [Sourcing a .bashrc](https://stackoverflow.com/questions/2518127/how-to-reload-bashrc-settings-without-logging-out-and-back-in-again)
+* [Explain a shell command](https://explainshell.com/)
   
 ___
 
