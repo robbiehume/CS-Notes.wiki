@@ -2,6 +2,7 @@ Links:
 * [Git commands that will make you look like a senior developer](https://levelup.gitconnected.com/using-git-commands-that-will-make-you-look-like-a-senior-developer-14247f4aca3b)
 * [10 Must Know Git Commands That Almost Nobody Knows](https://blog.webdevsimplified.com/2021-10/advanced-git-commands/)
 * [git Colab Notes](https://colab.research.google.com/drive/1GYb3Tw7fBqI28w71qUocFRoz7jWvms0R)
+* [Pro Git Book](https://git-scm.com/book/en/v2)
 
 ---
 
