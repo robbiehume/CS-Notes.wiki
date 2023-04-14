@@ -1,5 +1,6 @@
 **Links**:
 * [Spring boot quick intro tutorial](https://spring.io/guides/gs/rest-service)
+* [List of DigitalOcean Spring tutorial pages](https://www.digitalocean.com/community/tutorials/spring-tutorial-spring-core-tutorial)
 
 **Codecademy Cheatsheets**
 * [How Spring Works; Spring Controllers; Boots and Beans; Data with JPA](https://www.codecademy.com/learn/learn-spring/modules/how-spring-works/cheatsheet)
