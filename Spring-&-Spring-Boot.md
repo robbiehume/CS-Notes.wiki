@@ -16,7 +16,9 @@
 
 **Annotations**:
 * Annotations (used by the `@` symbol), are built-in units of Spring code that make complex functionality readily available 
-* For example, `@GetMapping("/helloworld")` annotation means that the annotated method will be executed every time the app receives a GET request to the `/helloworld` endpoint
+* For example, `@GetMapping("/helloworld")` annotation means that the annotated method will be executed every time the app receives a GET request to the `/helloworld` endpoint 
+
+#### Dependency injections ([link](https://www.digitalocean.com/community/tutorials/spring-dependency-injection))
 
 ## Java Web Apps 
 * [Java servlets vs Spring MVC](https://stackoverflow.com/questions/10775522/raw-servlet-vs-spring-mvc)
