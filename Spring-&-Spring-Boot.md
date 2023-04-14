@@ -21,9 +21,16 @@
 
 #### Dependency injections ([link](https://www.digitalocean.com/community/tutorials/spring-dependency-injection))
 
+## Spring core concepts (DI, IoC, AOP)
+* **IoC (inversion of control)**: the principle of OOP, in which objects of the program do not depend on concrete implementations of other objects, but may have knowledge about their abstractions (interfaces) for later interaction 
+* **DI (dependency injection)**: for each function of the application there is one independent object (service) that can have the need to use other objects (dependencies) known to it by interfaces
+    * Dependencies are transferred (implemented) to the service at the time of its creation. This is a situation where we introduce an element of one class into another.
+    * In practice, DI is implemented by passing parameters to the constructor or using setters
+* **AOP (aspect oriented programming)**: 
+
 ## Java Web Apps 
 * [Java servlets vs Spring MVC](https://stackoverflow.com/questions/10775522/raw-servlet-vs-spring-mvc)
-* [Tomcat vs Apache http server](https://www.theserverside.com/video/Tomcat-vs-Apache-HTTP-Server-Whats-the-difference)
+* [Tomcat vs Apache HTTP server](https://www.theserverside.com/video/Tomcat-vs-Apache-HTTP-Server-Whats-the-difference)
 * Tomcat allows us to have dynamic content from Java programs 
 <img src="https://cdn.ttgtmedia.com/rms/onlineimages/serverside-three_tier_arch-f.png" width="500">
 
