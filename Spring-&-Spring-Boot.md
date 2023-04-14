@@ -13,7 +13,7 @@
 * Spring contains templates for many different kinds of applications (Spring Cloud, Spring Web, Spring Services, Spring Boot, etc.)
 * Spring Boot is an extension of the Spring framework, and it eliminates the boilerplate configurations required for setting up a Spring app and allows for quick development 
 * Spring uses the IoC (inversion of control) container to handle the flow instead of the developer having to manage it
-* **AOP (aspect-oriented programming)** is a programming paradigm that aims to increase modularity by allowing the separation of cross-cutting concerns
+* **AOP (aspect-oriented programming)** is a programming paradigm that aims to increase modularity by allowing the separation of cross-cutting concerns (aspects of a program that affect several modules, without the possibility of being encapsulated in any of them)
 
 **Annotations**:
 * Annotations (used by the `@` symbol), are built-in units of Spring code that make complex functionality readily available 
@@ -26,7 +26,8 @@
 * **DI (dependency injection)**: for each function of the application there is one independent object (service) that can have the need to use other objects (dependencies) known to it by interfaces
     * Dependencies are transferred (implemented) to the service at the time of its creation. This is a situation where we introduce an element of one class into another.
     * In practice, DI is implemented by passing parameters to the constructor or using setters
-* **AOP (aspect oriented programming)**: 
+* **AOP (aspect oriented programming)**: a programming paradigm that aims to increase modularity by allowing the separation of cross-cutting concerns (aspects of a program that affect several modules, without the possibility of being encapsulated in any of them)
+    * An **aspect** is a class that implements enterprise application concerns that cut across multiple classes 
 
 ## Java Web Apps 
 * [Java servlets vs Spring MVC](https://stackoverflow.com/questions/10775522/raw-servlet-vs-spring-mvc)
