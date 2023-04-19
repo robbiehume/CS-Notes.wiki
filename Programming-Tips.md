@@ -6,5 +6,5 @@
   * Guard clauses check if a condition is met and terminates if it isn't 
   * They help you see where the core logic is and doesn't enter into it unnecessarily 
 * Group conditions together and reduce nesting 
-* Check / handle inputs
-  * Assume that the inputs aren't always going to be correct, and have cases to handle when they aren't 
+* Validate / handle inputs
+  * Assume that the inputs aren't always going to be correct, and have cases to validate and handle them when they aren't 
