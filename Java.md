@@ -301,7 +301,9 @@ Abstraction can be achieved with either abstract classes or interfaces
         * **Get all lowercase**: `str.toLowerCase();` // "hello"
 </details><hr>
 
-## Arrays
+<details>
+  <summary> <h2> Arrays </h2> </summary>
+
 * Should import Arrays package: `import java.util.Arrays;` if wanting to use helper methods (like `.toString()`, `.copyOf()`, etc.)
 * `int[] nums = {1, 2, 3}`
 * Can use an array of type Object to create an array with different data types ([link](https://stackoverflow.com/questions/16363547/how-to-declare-an-array-of-different-data-types))
@@ -309,7 +311,7 @@ Abstraction can be achieved with either abstract classes or interfaces
 * **Creating an empty array**: `String[] names = new String[5]`
     * Then can set each element: `names[0] = "Robbie"`
 * **Get length of array**: `names.length`
-
+</details><hr>
 
 <details>
   <summary> <h2> ArrayLists </h2> </summary>
@@ -352,7 +354,7 @@ Abstraction can be achieved with either abstract classes or interfaces
 </details><hr>
 
 <details>
-  <summary> <h2> Set </h2> </summary><hr>
+  <summary> <h2> Set </h2> </summary>
 
 * `import java.util.Set` to use it; need to import the other Set class implementations if using them 
 * Multiple implementations: `HashSet`, `TreeSet`, `LinkedHashSet`
