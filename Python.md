@@ -22,4 +22,5 @@ General resource websites:
     * Any reassignment will not be reflected in the original variable 
 * When passing a variable of a mutable object (list, dict, set, classes, etc.), make sure that you pass a copy if you don't want the original variable object to be modified by any changes in the function 
 
-### Magic / Dunder Methods 
+### Dunder Methods (aka Magic Methods)
+* Dunder methods are methods that allow instances of a class to interact with the built-in functions and operators of the language
