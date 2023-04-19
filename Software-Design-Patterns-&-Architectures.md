@@ -26,3 +26,6 @@ Links
         * Because they are independent components, they can be deployed at different times
         * If one microservice goes down, the rest of the app is still functional 
         * Can scale each component individually 
+
+## Singleton Pattern
+* [Singleton Design Pattern Overview (Digital Ocean)](https://www.digitalocean.com/community/tutorials/java-singleton-design-pattern-best-practices-examples)
