@@ -28,12 +28,19 @@
 * SNAKE_CASE (uppercase) for constants 
 
 ## Advanced
-* Local variable type inference (introduced in Java 10)
+* **Local variable type inference** (introduced in Java 10)
     * Allows you to create local variables without explicit type declarations (using the var keyword) 
     * The compiler will figure out the types based on the variable's initial values 
-* Ternary operator 
+* **Ternary operator** 
     * `<condition> ? <value if true> : <value if false>
     * Ex: `person = age >= 18 ? "Adult" : "Child"`
+* **"Try-with-resources"**
+    * Can have a file be closed automatically, by opening it using a try statement
+    * ```java
+      try(FileInputStream input = new FileInputStream("file.txt")) {
+          ... // working with file data 
+      }
+      ```
 
 ## JDK vs JVM vs JRE 
 * https://www.digitalocean.com/community/tutorials/difference-jdk-vs-jre-vs-jvm)
