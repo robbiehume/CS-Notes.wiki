@@ -13,6 +13,7 @@
 ## Things to look into
 * Method references 
 * How multiple files are compiled together 
+* Streams
 
 ## General
 * JVM (Java Virtual Machine) ensures the same Java code can be run on different OS and platforms 
@@ -41,6 +42,7 @@
           ... // working with file data 
       }
       ```
+* **Streams**
 
 ## JDK vs JVM vs JRE 
 * https://www.digitalocean.com/community/tutorials/difference-jdk-vs-jre-vs-jvm)
