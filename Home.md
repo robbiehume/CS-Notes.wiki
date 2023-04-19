@@ -11,6 +11,7 @@ Welcome to the CS-Notes wiki!
 * [AWS](https://github.com/robbiehume/CS-Notes/wiki/AWS)
 
 **Programming Concepts**
+* [Programming Tips](https://github.com/robbiehume/CS-Notes/wiki/Programming-Tips)
 * [General Programming Notes](https://github.com/robbiehume/CS-Notes/wiki/General-Programming-Notes)
 * [Program Characteristics](https://github.com/robbiehume/CS-Notes/wiki/Program-Characteristics)
 * [Programming Techniques](https://github.com/robbiehume/CS-Notes/wiki/Programming-Techniques)
