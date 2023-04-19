@@ -405,3 +405,11 @@ Abstraction can be achieved with either abstract classes or interfaces
     * Can also have multiple catch statements for different exceptions 
 * Can add a `finally` block at the end that will get executed no matter what 
 * Can use the `throw` keyword to purposefully invoke an exception (e.g. `throw new IOException("Only supported for index 0 to 10");`)
+
+## Logging
+* Log4j
+
+## Databases
+* JDBC
+* ORM
+  * JPA, Hibernate, Spring Data JPA
