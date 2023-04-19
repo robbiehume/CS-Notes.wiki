@@ -317,11 +317,11 @@ Abstraction can be achieved with either abstract classes or interfaces
 * **ArrayLists** allow us to create mutable and dynamic lists, unlike regular arrays
 * It inherits from the `List` interface 
 * Import ArrayList package: `import java.util.ArrayList;`
-* **Create ArrayList**: `ArrayList<Integer> ages = new ArrayList<>();`
+* **Create ArrayList**: `List<Integer> ages = new ArrayList<>();`
     * The `<` `>` (angle brackets) are used for **generics**, which are a Java construct that allows us to define classes and objects as parameters of an ArrayList
     * For that reason, can't use primitive types in an ArrayList
         * int, double, and char need to Integer, Double, or Char type inside the angle brackets 
-* **Create ArrayList with values**: `ArrayList<Integer> ages = new ArrayList<>(Arrays.asList(21, 23, 31, 44));`
+* **Create ArrayList with values**: `List<Integer> ages = new ArrayList<>(Arrays.asList(21, 23, 31, 44));`
 * **Add item**: 
     * **Add to end**: `ages.add(21);`
     * **Add to specific index**: `ages.add(1, 21);`
