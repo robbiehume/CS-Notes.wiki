@@ -225,7 +225,7 @@ Abstraction can be achieved with either abstract classes or interfaces
 ### Switch statement
 * **Switch vs if-else-if**: if-else-if checks if the condition is true, while switch checks for equality 
 * If the first matching statement has a break, then it will stop and exit
-    * If no breaks then it will keep checking cases and enter any that match 
+    * If no break in the matching case statement, it will keep going into the next cases until it hits a break;
 * Ex: 
   ```java
      String s = "T"
