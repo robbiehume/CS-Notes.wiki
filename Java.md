@@ -31,6 +31,9 @@
 * Local variable type inference (introduced in Java 10)
     * Allows you to create local variables without explicit type declarations (using the var keyword) 
     * The compiler will figure out the types based on the variable's initial values 
+* Ternary operator 
+    * `<condition> ? <value if true> : <value if false>
+    * Ex: `person = age >= 18 ? "Adult" : "Child"`
 
 ## JDK vs JVM vs JRE 
 * https://www.digitalocean.com/community/tutorials/difference-jdk-vs-jre-vs-jvm)
