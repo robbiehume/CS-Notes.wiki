@@ -1,3 +1,12 @@
+
+<script> document.body.querySelectorAll('details')
+  .forEach((e) => {(e.hasAttribute('open')) ?
+    e.removeAttribute('open') : e.setAttribute('open',true);
+    console.log(e.hasAttribute('open'))
+  });
+</script>
+
+
 ### Links
 * [OOP Notes Wiki Page](https://github.com/robbiehume/CS-Notes/wiki/OOP-Notes)
 * [Java Refresher](https://web.stanford.edu/class/archive/cs/cs108/cs108.1092/JavaBasicRefresher.pdf)
