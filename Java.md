@@ -32,7 +32,7 @@
     * Allows you to create local variables without explicit type declarations (using the var keyword) 
     * The compiler will figure out the types based on the variable's initial values 
 * **Ternary operator** 
-    * `<condition> ? <value if true> : <value if false>
+    * `<condition> ? <value if true> : <value if false>`
     * Ex: `person = age >= 18 ? "Adult" : "Child"`
 * **"Try-with-resources"**
     * Can have a file be closed automatically, by opening it using a try statement
