@@ -4,7 +4,7 @@
 * [Building Java Projects with Maven](https://spring.io/guides/gs/maven/)
 * Maven is a build tool that helps with building and documenting an Java project
     * A build tool generates source code, documentation from the code, compiles the code, and packages the compiled code into JAR files
-        * A JAR (Java ARchive) file is the Java zip file format 
+        * JAR (Java ARchive) file is the Java zip file format 
     * A build tool also installs packaged code in repositories (local, server, or central)
 * Maven is based on the POM (project object model)
     * POM is an XML file that has all the info regarding project and config details
