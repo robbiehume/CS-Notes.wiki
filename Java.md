@@ -413,3 +413,6 @@ Abstraction can be achieved with either abstract classes or interfaces
 * JDBC
 * ORM
   * JPA, Hibernate, Spring Data JPA
+
+## Testing
+* JUnit
