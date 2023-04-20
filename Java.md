@@ -389,6 +389,7 @@ Abstraction can be achieved with either abstract classes or interfaces
 <details>
   <summary> <h2> Optionals </h2> </summary>
 
+* [Optionals video](https://www.youtube.com/watch?v=vKVzRbsMnTQ)
 * An Optional is a container that either has something in it, or doesn't 
 * The main purpose of an Optional is to explicitly tell the user of a method that the value that they're looking for might not exist, and they have to account for that possibility 
 * Optionals are useful when you have a method that may return null because there's no valid object to return 
@@ -400,7 +401,10 @@ Abstraction can be achieved with either abstract classes or interfaces
   * If it's true, can then get the object with `optionalObject.get()`
 * A better way is to use the `.orElse()` method
   * This will return the object if the Optional contains it, and if not then it will return the value that you return as a parameter 
-  * Ex: `Cat myCat = optionalCat.orElse(new Cat("Unknown"))` // Cat accepts a name parameter 
+  * Ex: `Cat myCat = optionalCat.orElse(new Cat("Unknown", 0))` // Cat accepts a name and age parameter 
+* Convert Optional from one type to another: `.map()`
+  * Can pass in a method to .map(), which it will apply to the Optional to get a different value
+  * ex: `optionalCat.map(Cat::getAge)` // this returns an Optional containing the result of calling the getAge() on the Cat object contained inside optionalCat
 </details><hr>
 
 ## Memory management / garbage collector
