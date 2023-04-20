@@ -7,6 +7,7 @@
 
 ### Java tips and tricks
 * [How to make System.out.println() shorter](https://stackoverflow.com/questions/3320764/how-to-make-system-out-println-shorter)
+* Print collection elements one by one: `numList.forEach(num -> System.out.println(num))`
 
 ---
 
@@ -411,12 +412,15 @@ Abstraction can be achieved with either abstract classes or interfaces
 * [Streams tutorial article](https://stackify.com/streams-guide-java-8/)
 * Java Streams gives us a set of functions that we can perform on certain data structures
 * They allow us to quickly and conveniently perform bulk operations on them 
+* Also allow us to not have to write extensive for-loops 
 * Streams themselves aren't a data structure, nor do they modify the underlying data structure they're operating on 
 * Stream functions: 
   * `filter()`: allows you to get only items that meet a specific criteria
     * Ex: `peopleList.stream().filter(person -> person.age > 18).collect(Collectors.toList())` // get List of all people older than 18
   * `sorted()`: sort the data by a specified field 
     * Ex: `peopleList.stream().sorted(Comparator.comparing(p -> p.age)).collect(Collectors.toList())` // sort by lowest to highest age
+* Can chain stream functions together:
+  * EX: `peopleList.stream().filter(p -> p.age > 18).sorted(Comparator.comparing(p -> p.age)).collect(Collectors.toList())`
 
 
 ## Logging
