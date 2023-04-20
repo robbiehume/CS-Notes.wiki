@@ -407,7 +407,7 @@ Abstraction can be achieved with either abstract classes or interfaces
 * Can add a `finally` block at the end that will get executed no matter what 
 * Can use the `throw` keyword to purposefully invoke an exception (e.g. `throw new IOException("Only supported for index 0 to 10");`)
 
-## **Streams**
+## Streams
 * [Streams tutorial article](https://stackify.com/streams-guide-java-8/)
 * Java Streams gives us a set of functions that we can perform on certain data structures
 * They allow us to quickly and conveniently perform bulk operations on them 
