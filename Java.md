@@ -414,13 +414,19 @@ Abstraction can be achieved with either abstract classes or interfaces
 * They allow us to quickly and conveniently perform bulk operations on them 
 * Also allow us to not have to write extensive for-loops 
 * Streams themselves aren't a data structure, nor do they modify the underlying data structure they're operating on 
-* Stream functions: 
+* Stream intermediate functions: 
   * `filter()`: allows you to get only items that meet a specific criteria
     * Ex: `peopleList.stream().filter(person -> person.age > 18).collect(Collectors.toList())` // get List of all people older than 18
   * `sorted()`: sort the data by a specified field 
     * Ex: `peopleList.stream().sorted(Comparator.comparing(p -> p.age)).collect(Collectors.toList())` // sort by lowest to highest age
+* Stream terminal functions: 
+  * `collect()`: converts the manipulated stream data to a collection
+  * `min()` / `max()`: get min or max value of the stream
+  * `reduce()`: combines all the stream values to a single value according to a provided accumulation method (Integer::sum, String::concat, etc.). Can also pass your own lambda
+    * Ex: `.reduce(0, `
 * Can chain stream functions together:
   * EX: `peopleList.stream().filter(p -> p.age > 18).sorted(Comparator.comparing(p -> p.age)).collect(Collectors.toList())`
+* Be cognizant of the order you chain them. For example, if you're filtering and sorting, then you should filter first so that you can decrease the sorting runtime 
 
 
 ## Logging
