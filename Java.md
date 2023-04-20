@@ -385,6 +385,16 @@ Abstraction can be achieved with either abstract classes or interfaces
         * `set1.removeAll(set2);`  // set1 will remove any values that were in set2
 </details><hr>
 
+## Optional
+* An Optional is a container that either has something in it, or doesn't 
+* The main purpose of an Optional is to explicitly tell the user of a method that the value that they're looking for might not exist, and they have to account for that possibility 
+* Optionals are useful when you have a method that may return null because there's no valid object to return 
+  * Instead of checking if the value you got from the method is null, you can just have the method return and Optional and check the Optional if it contains a value or not 
+* Can think of Optionals as box, where instead of returning the Cat object itself or null, if it retrieves a valid Cat then it puts it in the box (Optional) and returns it and if not it returns the empty box (Optional). Then the code processing the returned value can just "ask" the Optional if it has the value or not and then take different action depending on if it does or not 
+* Syntax: `Optional<Class>`
+* To create an Optional, do `Optional.ofNullable(<object to make Optional>)`
+
+
 ## Memory management / garbage collector
 * An object will be in memory until there are no longer any variables referencing it
 * ? You can also set the variable to null and the garbage collector will take care of it ?
