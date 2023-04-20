@@ -42,7 +42,6 @@
           ... // working with file data 
       }
       ```
-* **Streams**
 
 ## JDK vs JVM vs JRE 
 * https://www.digitalocean.com/community/tutorials/difference-jdk-vs-jre-vs-jvm)
@@ -407,6 +406,18 @@ Abstraction can be achieved with either abstract classes or interfaces
     * Can also have multiple catch statements for different exceptions 
 * Can add a `finally` block at the end that will get executed no matter what 
 * Can use the `throw` keyword to purposefully invoke an exception (e.g. `throw new IOException("Only supported for index 0 to 10");`)
+
+## **Streams**
+* [Streams tutorial article](https://stackify.com/streams-guide-java-8/)
+* Java Streams gives us a set of functions that we can perform on certain data structures
+* They allow us to quickly and conveniently perform bulk operations on them 
+* Streams themselves aren't a data structure, nor do they modify the underlying data structure they're operating on 
+* Stream functions: 
+  * `filter()`: allows you to get only items that meet a specific criteria
+    * Ex: `peopleList.stream().filter(person -> person.age > 18).collect(Collectors.toList())` // get List of all people older than 18
+  * `sorted()`: sort the data by a specified field 
+    * Ex: `peopleList.stream().sorted(Comparator.comparing(p -> p.age)).collect(Collectors.toList())` // sort by lowest to highest age
+
 
 ## Logging
 * Log4j
