@@ -179,7 +179,7 @@ Abstraction can be achieved with either abstract classes or interfaces
 * Implementing it with lambdas is much cleaner and simpler because you don't have to create a class
 * Providing the lambda automatically applies it to the abstract method of the functional interface
 * Ex: 
-  ```
+  ```java
   Function<Integer, Integer> add3 = (value) -> value + 3;   // Function interface has an input type and return type
   Integer result = add3.apply(4);   // 7
   ```
