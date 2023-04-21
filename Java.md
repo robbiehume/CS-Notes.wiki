@@ -12,9 +12,11 @@
 ---
 
 ## Things to look into
-* Method references 
 * How multiple files are compiled together 
 * Streams
+* Lambdas
+* Functional interfaces (Function interface)
+* Method references 
 
 ## General
 * JVM (Java Virtual Machine) ensures the same Java code can be run on different OS and platforms 
