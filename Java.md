@@ -171,6 +171,17 @@ Abstraction can be achieved with either abstract classes or interfaces
 * `default` (no modifier provided): can be accessed by class or package
 * <img src="https://user-images.githubusercontent.com/64663489/197614141-cb181deb-b432-462b-a7f7-ed2f7ed7f34d.png" width="400">
   
+## Functional interfaces / lambda expressions 
+### Functional interfaces: [link](https://jenkov.com/tutorials/java-functional-programming/functional-interfaces.html)
+* A functional interface in Java is an interface that contains only a single abstract (unimplemented) method
+    * It can also contain default and static methods which do have an implementation, in addition to the single unimplemented method
+* The functional interface can be implemented by providing a definition for the abstract method in a class or lambda expression 
+* Implementing it with lambdas is much cleaner and simpler because you don't have to create a class
+* Providing the lambda automatically applies it to the abstract method of the functional interface
+* Ex: 
+
+### Lambda expressions 
+
 
 ## Methods (functions):
 * public, static, void
