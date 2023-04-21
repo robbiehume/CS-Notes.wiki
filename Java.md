@@ -24,6 +24,7 @@
 * **Compile**: `javac file_name.java`
     * It will compile the executable as `file_name.class`
 * **Run**: `java file_name`
+* **Maven** can also be used to build Java code; [Maven notes wiki](https://github.com/robbiehume/CS-Notes/wiki/Maven)
 * [Compile multiple Java source files](https://www.baeldung.com/java-compile-multiple-files)
 
 ### Naming conventions
