@@ -2,7 +2,7 @@ Links:
 * [Git commands that will make you look like a senior developer](https://levelup.gitconnected.com/using-git-commands-that-will-make-you-look-like-a-senior-developer-14247f4aca3b)
 * [10 Must Know Git Commands That Almost Nobody Knows](https://blog.webdevsimplified.com/2021-10/advanced-git-commands/)
 * [git Colab Notes](https://colab.research.google.com/drive/1GYb3Tw7fBqI28w71qUocFRoz7jWvms0R)
-* [Pro Git Book](https://git-scm.com/book/en/v2)
+* [Pro Git Book (PDF)](https://git-scm.com/book/en/v2)
 
 ---
 
@@ -94,6 +94,9 @@ Links:
 
 #### Fetching 
 * **Update remote branches**: `git fetch`
+
+#### Pulling
+* [Difference between 'git pull' and 'git pull origin master'](https://stackoverflow.com/questions/52108832/what-is-the-difference-between-git-pull-and-git-pull-origin-master)
 
 #### Upstream (-u)
 * [Git upstream and downstream explanation](https://www.javatpoint.com/git-upstream-and-downstream)
