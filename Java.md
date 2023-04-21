@@ -95,7 +95,7 @@
 * Because of **constructor overloading**, a class can have multiple constructors as long as they have different parameter value types
 * An object instance of a class is created with the `new` keyword: `Car ferrari = new Car("Ferrari")`
     * This creates a reference data type, which holds the value of the instance's memory address
-* In order to print out an object, it should have a `toString()` method that will be called when the object is passed to  print() or println()
+* In order to print out an object, it should have a `toString()` method that will automatically be called when the object is passed to `print()` or `println()`
 * `this` keyword can be used to reference attributes and methods of the current object 
 * **Packages**:
     * A package in Java is a namespace that organizes a set of related classes and interfaces
