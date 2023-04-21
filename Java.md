@@ -189,6 +189,8 @@ Abstraction can be achieved with either abstract classes or interfaces
 * [Java Lambda Expressions Tutorial (Programiz)](https://www.programiz.com/java-programming/lambda-expression)
 * Syntax: `(p1, p2, ...) -> <return body>`
     * They don't have to have a parameter though: `() -> System.out.println("Lambdas are great")`
+    * Don't need the () if it's only one parameter: `x -> x + 1`
+    * Can also have a lambda body with multiple lines, enclosed in {}
 
 
 ## Methods (functions):
