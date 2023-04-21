@@ -28,9 +28,9 @@
 * [Compile multiple Java source files](https://www.baeldung.com/java-compile-multiple-files)
 
 ### Naming conventions
-* camelCase for variables and methods
-* PascalCase for classes and interfaces 
-* SNAKE_CASE (uppercase) for constants 
+* `camelCase` for variables and methods
+* `PascalCase` for classes and interfaces 
+* `SNAKE_CASE` (uppercase) for constants 
 
 ## Advanced
 * **Local variable type inference** (introduced in Java 10)
