@@ -188,6 +188,7 @@ Abstraction can be achieved with either abstract classes or interfaces
 ### Lambda expressions (anonymous methods)
 * [Java Lambda Expressions Tutorial (Programiz)](https://www.programiz.com/java-programming/lambda-expression)
 * Syntax: `(p1, p2, ...) -> <return body>`
+    * They don't have to have a parameter though: `() -> System.out.println("Lambdas are great")`
 
 
 ## Methods (functions):
