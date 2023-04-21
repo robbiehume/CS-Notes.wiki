@@ -184,7 +184,9 @@ Abstraction can be achieved with either abstract classes or interfaces
   Integer result = add3.apply(4);   // 7
   ```
 
-### Lambda expressions 
+### Lambda expressions (anonymous methods)
+* [Java Lambda Expressions Tutorial (Programiz)](https://www.programiz.com/java-programming/lambda-expression)
+* Syntax: `(p1, p2, ...) -> <return body>`
 
 
 ## Methods (functions):
