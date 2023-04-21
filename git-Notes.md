@@ -79,6 +79,8 @@ Links:
 * **See all branches**: `git branch -a`
 * **Delete branch**: 
     * **Delete branch locally**: `git branch -d <branch_name>`
+      * `-d` deletes the local branch only if you have already pushed and merged it with your remote branches
+      * Can use `-D` (-d --force) to delete the branch regardless of its push and merge status
     * **Delete branch from remote repo**: `git push -d origin <branch_name>`
 
 #### HEAD is a pointer to the most recent commit on the current branch, it tells you what is checked out
