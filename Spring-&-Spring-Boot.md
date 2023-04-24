@@ -24,6 +24,7 @@
 ## Spring core concepts (DI, IoC, AOP)
 * **IoC (inversion of control)**: the principle of OOP, in which objects of the program do not depend on concrete implementations of other objects, but may have knowledge about their abstractions (interfaces) for later interaction 
 * **DI (dependency injection)**: for each function of the application there is one independent object (service) that can have the need to use other objects (dependencies) known to it by interfaces
+    * [Java DI Notes (wiki)](https://github.com/robbiehume/CS-Notes/wiki/Java#dependency-injection-di)
     * Dependencies are transferred (implemented) to the service at the time of its creation. This is a situation where we introduce an element of one class into another.
     * In practice, DI is implemented by passing parameters to the constructor or using setters
 * **AOP (aspect oriented programming)**: a programming paradigm that aims to increase modularity by allowing the separation of cross-cutting concerns (aspects of a program that affect several modules, without the possibility of being encapsulated in any of them)
@@ -173,9 +174,11 @@
 ## Spring Beans
 * Spring beans allow us to have code reusability 
 * A Spring bean is an instance of a class managed by the **Spring Inversion of Control (IoC) container**
+    * It will be instantiated for us 
 * The Spring IoC container's management of beans includes bean instantiation / assembly and the management of dependency injections 
 * Can mark a class as a Spring bean using the `@Component` annotation
-* Can instantiate these class objects in another class with the `@Autowired` annotation
+* Can instantiate these dependency class objects in another class with the `@Autowired` annotation
+    * It tells the IoC that it needs to instantiate an instance of the dependency class (bean) for the dependent class to use 
 * Ex: 
     * ```java
       @Component
