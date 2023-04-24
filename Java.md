@@ -180,7 +180,7 @@ Abstraction can be achieved with either abstract classes or interfaces
 * With dependency injection, the class gets provided with the dependency objects in its constructor 
     * These dependency objects can be instantiated manually (usually in main()) or automatically by a dependency injector framework 
 * DI allows for classes to be loosely coupled which means a class may be able to still partially work even if one of the dependencies are broken. 
-* Also makes testing easier and allows you to test each component (class) individually, which is the preferred way of testing 
+* Also makes testing easier and allows you to test each component (class) individually, which you should do in addition to testing the program as a whole
 * Singleton pattern:
     * With a large codebase, instantiating many classes can take up a lot of heap space and lots of code lines 
     * So if multiple classes use a class, you can make use of the singleton pattern where they all use the same instance of that class instead of each creating / using a new instance that takes up memory 
