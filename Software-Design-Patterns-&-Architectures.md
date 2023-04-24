@@ -29,3 +29,15 @@ Links
 
 ## Singleton Pattern
 * [Singleton Design Pattern Overview (Digital Ocean)](https://www.digitalocean.com/community/tutorials/java-singleton-design-pattern-best-practices-examples)
+
+## Loose-coupling vs Tight-coupling
+* Loose-coupling is where one object is not totally dependent on another object and it could be replaced easily in the future 
+    * It is the preferred way 
+    * Ex: you have a Computer class and need a hard drive
+        * Instead of using a specified class, use a higher-level HardDrive parent class. This makes it easier if we want to swap the hard drive in the future 
+      ```java
+         // this is better                                         // this is worse
+         class Computer {                                          class Computer {
+             HardDrive hd = new SamsungHardDrive();                    SamsungHardDrive shd = new SamsungHardDrive();
+         }                                                         }
+      ```
