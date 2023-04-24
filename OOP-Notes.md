@@ -3,7 +3,7 @@
 * It is also easier to maintain, because with abstraction you don't have to worry as much about changes affecting other parts of code that use that objects methods since there are limited parameters passed compared to a procedural language
 
 ## Tips
-**Loosely-coupled / abstraction**
+**Abstraction**
 * Sometimes when using a class inside another it's best to use a higher-level class and create child classes, that way you can accept the parent class and if you want to change the child class later on it's a lot easier 
     * Ex: you have a Computer class and need a hard drive
         * Instead of using a specified class, use a higher-level HardDrive parent class. This makes it easier if we want to swap the hard drive in the future 
