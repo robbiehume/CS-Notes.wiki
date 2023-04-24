@@ -174,6 +174,7 @@ Abstraction can be achieved with either abstract classes or interfaces
 
 
 ### Dependency Injection (DI)
+* [Dependency Injection (YouTube)](https://www.youtube.com/watch?v=eQ90v7HQT-Q)
 * Dependencies are other classes (or packages) that a class needs in order to run
 * It's best to not instantiate these dependencies within the class itself that uses them 
 * With dependency injection, the class gets provided with the dependency objects in its constructor 
@@ -181,7 +182,7 @@ Abstraction can be achieved with either abstract classes or interfaces
 * DI allows for classes to be loosely coupled which means a class may be able to still partially work even if one of the dependencies are broken. 
 * Also makes testing easier and allows you to test each component (class) individually, which is the preferred way of testing 
 * Singleton pattern:
-    * With a large codebase, instantiating many classes can take up a lot of heap space
+    * With a large codebase, instantiating many classes can take up a lot of heap space and lots of code lines 
     * So if multiple classes use a class, you can make use of the singleton pattern where they all use the same instance of that class instead of each creating / using a new instance that takes up memory 
 
   
