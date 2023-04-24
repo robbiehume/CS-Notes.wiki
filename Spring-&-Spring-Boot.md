@@ -178,6 +178,7 @@
     * It will be instantiated for us 
 * The Spring IoC container's management of beans includes bean instantiation / assembly and the management of dependency injections 
 * Can mark a class as a Spring bean using the `@Component` annotation
+    * Use `@Bean` for methods 
 * Can instantiate these dependency class objects in another class with the `@Autowired` annotation
     * It tells the IoC that it needs to instantiate an instance of the dependency class (bean) for the dependent class to use 
 * Ex: 
