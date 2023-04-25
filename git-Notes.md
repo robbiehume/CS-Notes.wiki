@@ -44,13 +44,16 @@ Links:
 * **Add and commit all modified files:** `git commit -am "Message"`
     * Only adds modified files and not new or deleted files
 * **Add all modified, new, and deleted files:** `git add -A` ?
-* **Remove file from staging area** (un-add file): `git reset <file>`
+* **Remove file from staging area** (un-add file): 
+    * `git restore --staged <file>`
+    * `git reset <file>`
 * **Unstage all files:** `git reset`
+* **Discard file changes in working directory**: `git restore <file>`
 * **Reset back to most recent commit and erase all current changes:** `git reset --hard HEAD`
 * **Deleting (removing) file**:
-    * Use `git rm <file>`
-    * If you just do `rm <file>` you'll also have to do `git add <file>`
-    * `git rm --cached <file>`: Remove file from index (staging it for deletion on the next commit), but keep file copy in local file system
+    * Use `git rm <file>`: Remove file from index and working directory. And stage it for deletion on the next commit
+        * If you just do `rm <file>` you'll also have to do `git add <file>`
+    * `git rm --cached <file>`: Remove file from index (staging it for deletion on the next commit), but keep file copy in local file system (working directory)
 * ["git reset" vs "git rm --cached"](https://linuxhint.com/difference-between-git-rm-cached-and-git-reset-file/)
 * ["git restore --staged" vs "git reset" vs "git rm --cached"](https://stackoverflow.com/questions/65434544/whats-the-difference-between-git-rm-cached-git-restore-staged-and-gi)
 
