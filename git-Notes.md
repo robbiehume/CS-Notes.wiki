@@ -63,6 +63,7 @@ Links:
     * `git rm --cached <file>`: Remove file from index (staging it for deletion on the next commit), but keep file copy in local file system (working directory)
 * [Difference between "git restore" and "git reset"](https://allthedifferences.com/git-restore-vs-git-reset/); &emsp; ["git reset" vs "git rm --cached"](https://linuxhint.com/difference-between-git-rm-cached-and-git-reset-file/); &emsp; [Difference between "git restore --staged" and "git rm --cached"](https://kodekloud.com/community/t/git-restore-vs-git-rm/215278)
 * ["git restore --staged" vs "git reset" vs "git rm --cached"](https://stackoverflow.com/questions/65434544/whats-the-difference-between-git-rm-cached-git-restore-staged-and-gi)
+* [](https://stackoverflow.com/questions/58003030/what-is-the-git-restore-command-and-what-is-the-difference-between-git-restor)
 
 ## Seeing file differences (`git diff`)
 * ["What are the differences between these git diff commands?"](https://stackoverflow.com/questions/3686452/what-are-the-differences-between-these-git-diff-commands)
