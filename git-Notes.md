@@ -18,8 +18,11 @@ Links:
 * **Show commit graph:** `git log --all --decorate --oneline --graph`
 * **Get help with a command:** `git help <command>`
 * [Git head and refs overview](https://initialcommit.com/blog/what-is-git-head)
-
 * HEAD is the commit on which you based the changes in the working tree? ([link](https://stackoverflow.com/questions/3293607/difference-between-git-head-and-the-current-project-state/3293804#3293804))
+* Can use `git show` to see commit info
+    * **See the commit info and file diffs**: `git show <commit ID>`
+        * Can also use HEAD~<number of commits back>; ex: git show HEAD~2 (to see 2 commits back)
+    * **See full version of file in commit**: `git show <commit ID>:<file path (relative)>`
 
 ## Setup
 
