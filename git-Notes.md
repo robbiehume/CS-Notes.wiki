@@ -61,7 +61,7 @@ Links:
     * Use `git rm <file>`: Remove file from index and working directory. And stage it for deletion on the next commit
         * If you just do `rm <file>` you'll also have to do `git add <file>`
     * `git rm --cached <file>`: Remove file from index (staging it for deletion on the next commit), but keep file copy in local file system (working directory)
-* ["git reset" vs "git rm --cached"](https://linuxhint.com/difference-between-git-rm-cached-and-git-reset-file/)
+* [Difference between "git restore" and "git reset"](https://allthedifferences.com/git-restore-vs-git-reset/); &emsp; ["git reset" vs "git rm --cached"](https://linuxhint.com/difference-between-git-rm-cached-and-git-reset-file/); &emsp; [Difference between "git restore --staged" and "git rm --cached"](https://kodekloud.com/community/t/git-restore-vs-git-rm/215278)
 * ["git restore --staged" vs "git reset" vs "git rm --cached"](https://stackoverflow.com/questions/65434544/whats-the-difference-between-git-rm-cached-git-restore-staged-and-gi)
 
 ## Seeing file differences (`git diff`)
