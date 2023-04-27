@@ -56,6 +56,7 @@ Links:
 * **Unstage all files:** `git reset`
 * **Discard file changes in working directory**: `git restore <file>`
 * **Reset back to most recent commit and erase all current changes:** `git reset --hard HEAD`
+* **Restore file state from previous commit**: `git restore --source=<commit ID> <file path>`
 * **Deleting (removing) file**:
     * Use `git rm <file>`: Remove file from index and working directory. And stage it for deletion on the next commit
         * If you just do `rm <file>` you'll also have to do `git add <file>`
