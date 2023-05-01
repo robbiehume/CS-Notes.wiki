@@ -144,6 +144,8 @@ Links:
 
 #### Check if branch is merged: `git branch --merged`
 
+#### Rebase:
+
 
 ## Merge situations
 
@@ -163,9 +165,9 @@ Links:
 * Checkout local master and merge in dev, then push to remote master 
 * Checkout local dev again and the repeat process when new changes are made to master 
 
-#### ??? Rebase: ???
 
-Use this sequence -> if local changes conflict with the upstream changes and git pull refuses to overwrite your changes.  In that case, you can stash your changes away, perform a pull, and then unstash
+#### If local changes conflict with the upstream changes and git pull refuses to overwrite your changes
+&ensp; In that case, you can stash your changes away, perform a pull, and then unstash
 * `git stash`
 * `git pull`
 * `git stash pop`
