@@ -77,6 +77,8 @@ Links:
         * [link](https://stackoverflow.com/questions/21101572/difference-between-file-in-local-repository-and-origin); master could be replaced in the example with any branch name 
 * **See changes between staged file and another branch**: `git diff --cached <other_branch> -- <file_path>`
     * If --cached not added, then it'll compare against the file in the working directory
+* **See changes between branches**: `git diff branch1..branch2`
+    * Ex: `git diff dev_branch..origin/main`; see differences between local dev branch and remote main branch 
 
 ![image](https://user-images.githubusercontent.com/64663489/194370991-790f5286-afc2-4e5a-b865-ca568f9eb3a0.png)
 
