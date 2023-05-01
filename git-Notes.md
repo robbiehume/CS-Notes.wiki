@@ -47,9 +47,8 @@ Links:
 * **See shortened status**: `git status -s`
     * The first column is the staging area / index, the second is the working directory 
 * **Add all modified files:** `git add .`
-* **Add and commit all modified files:** `git commit -am "Message"`
-    * Only adds modified files and not new or deleted files
-* **Add all modified, new, and deleted files:** `git add -A` ?
+* **Add and commit all modified and deleted files:** `git commit -am "Message"`
+* **Add all changes** (modified, new, and deleted files): `git add -A`
 * **Remove file from staging area** (un-add file): 
     * `git restore --staged <file>`
     * `git reset <file>`
