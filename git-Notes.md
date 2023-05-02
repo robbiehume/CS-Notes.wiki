@@ -40,6 +40,7 @@ Links:
 
 **Setting up SSH keys**:
 * `ssh-keygen`
+    * Hit enter for the default location, and type a password or hit enter for no password 
 * Add key (`cat .ssh/id_rsa.pub`) to GitLab/GitHub account 
 
 
