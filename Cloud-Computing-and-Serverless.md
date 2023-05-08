@@ -31,12 +31,41 @@ AWS API Gateway:
     * Ex: can setup an API that runs a Lambda function when you make a certain HTTP request (GET, POST, etc.)
 
 
-## Cloud Computing
+## AWS Lambdas
+* Lambdas automatically run our code without requiring us to provision or manage any servers
+* Lambdas also automatically scale our applications by running code in response to each trigger. Our code runs in parallel and processes each trigger individually, scaling precisely with the size of the workload 
+* They can take in data and take action on / with it
+* You only pay for the amount of time that your code is running 
+* Lambdas can execute code for any type of application 
+* Lambdas can handle multiple requests by provisioning containers to run them in 
+* Lambdas are region-specific 
+
+### EC2 vs Lambda
+* Lambdas have low maintenance, but lower flexibility
+* EC2s have high flexibility, but higher maintenance
+* Lambdas abstract load balancing, auto scaling, sercurity, OS management, etc. that come with EC2
+
+### Lambda code / function
+* Need a handler function that will be be executed upon invocation
+* The handler will receive an Event and Context object
+  * Event object: relevant data sent during Lambda function invocation
+  * Context object: methods available to interact with runtime information (request ID, log group, etc.)
+
+### Lambda runtime API and layers
+* Runtime API enables developers to use Lambda with any programming language
+* Layers allow you to easily share code; upload a layer once and be able to reference it within any function
+  * Layers also provide separation of responsibilities  
+
+### Lambda execution models 
+* **Synchronous (push)**: a request is made and a response is returned 
+  * Ex: an API call is made to a specific endpoint
+* **Asynchronous (event)**: takes actions that don't need to happen in a specific order; the client isn't expecting anything in return 
+  * Ex: do something when an object is uploaded to an S3 bucket
+* **Poll-based**: constantly look for messages in a stream, and then pass them into a Lambda function 
+
+### AWS Step Functions
+* Allows you to limit orchestration and having multiple Lambda functions call each other 
+* 
 
 
-## AWS S3 (simple storage service) buckets 
-* S3 buckets provides safe and secure object storage 
-* It automatically makes copies on multiple devices at multiple facilities 
-* Provides different storage classifications 
-* Also provides ACL
 
