@@ -178,6 +178,34 @@ Links:
 * **See list of git branches ordered by commit time**: `git for-each-ref --sort=-committerdate`
     * Add `refs/heads/` to end of command if only want to see remote branches
 
+## Extra notes from SC trip
+* Organize related files into different commits 
+  * If you have multiple modified files that aren't all related, then it's best to group them into separate commits
+* Can do `git add -p <file>` to stage only certain changes within a file 
+
+### Branching strategy
+* It's good to have a written best practice for a branching strategy  
+
+Two strategies
+* GitHub Flow
+  * Have a main branch and use short-lived branches for features / bug fixes
+
+* GitFlow
+  * Have a main, develop, release, and feature branch
+  * Feature and release branches get deleted when done
+
+
+Can undo a merge if there is a conflict: `git merge --abort`
+
+Rebase
+* Rebase doesn't have a merge commit; it rewrites commit history
+* Steps (rebase dev)
+  * First git will remove all the commits on dev branch that happened after the common ancestor commit
+  * Then it will apply the new commits from the main branch 
+  * Then it will apply the commits that were removed in the first step, on top of the new commits from main  
+* Never rebase commits that you've already pushed/shared on a remote repository 
+  * Instead, use rebase for cleaning up your local commit history before merging it into a shared team branch 
+
 ---
 
 ![image](https://user-images.githubusercontent.com/64663489/160008726-f3378170-abe7-40dd-92f1-f748d4e6daf2.png)
