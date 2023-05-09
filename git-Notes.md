@@ -3,6 +3,7 @@ Links:
 * [10 Must Know Git Commands That Almost Nobody Knows](https://blog.webdevsimplified.com/2021-10/advanced-git-commands/)
 * [git Colab Notes](https://colab.research.google.com/drive/1GYb3Tw7fBqI28w71qUocFRoz7jWvms0R)
 * [Pro Git Book (PDF)](https://git-scm.com/book/en/v2)
+* [Git branching strategy](https://nvie.com/posts/a-successful-git-branching-model/)
 
 ---
 
