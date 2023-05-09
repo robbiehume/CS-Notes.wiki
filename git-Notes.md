@@ -3,7 +3,6 @@ Links:
 * [10 Must Know Git Commands That Almost Nobody Knows](https://blog.webdevsimplified.com/2021-10/advanced-git-commands/)
 * [git Colab Notes](https://colab.research.google.com/drive/1GYb3Tw7fBqI28w71qUocFRoz7jWvms0R)
 * [Pro Git Book (PDF)](https://git-scm.com/book/en/v2)
-* [Git branching strategy](https://nvie.com/posts/a-successful-git-branching-model/)
 
 ---
 
@@ -99,6 +98,9 @@ Links:
       * `-d` deletes the local branch only if you have already pushed and merged it with your remote branches
       * Can use `-D` (-d --force) to delete the branch regardless of its push and merge status
     * **Delete branch from remote repo**: `git push -d origin <branch_name>`
+* Branching strategies
+    * [Git Flow](https://nvie.com/posts/a-successful-git-branching-model/)
+    * [GitHub Flow](https://docs.github.com/en/get-started/quickstart/github-flow)
 
 #### HEAD is a pointer to the most recent commit on the current branch, it tells you what is checked out
 
