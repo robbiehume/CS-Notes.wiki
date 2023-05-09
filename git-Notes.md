@@ -16,7 +16,7 @@ Links:
     * On the feature branch, you can still continuously update it with the most recent updates from master 
 * **Staging area** (AKA index): place to temporarily adding files to be included in the next commit
 * **Show commit graph:** `git log --all --decorate --oneline --graph`
-    * Or just do `git log --oneline`
+    * Or just do `git log --oneline` for a simpler version 
 * **Get help with a command:** `git help <command>`
 * [Git head and refs overview](https://initialcommit.com/blog/what-is-git-head)
 * HEAD is the commit on which you based the changes in the working tree? ([link](https://stackoverflow.com/questions/3293607/difference-between-git-head-and-the-current-project-state/3293804#3293804))
