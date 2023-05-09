@@ -357,6 +357,7 @@ Abstraction can be achieved with either abstract classes or interfaces
 
 * Should import Arrays package: `import java.util.Arrays;` if wanting to use helper methods (like `.toString()`, `.copyOf()`, etc.)
 * `int[] nums = {1, 2, 3}`
+* Use Arrays over ArrayLists when you know your Array will be fixed size, or if you want to use primitive data types 
 * Can use an array of type Object to create an array with different data types ([link](https://stackoverflow.com/questions/16363547/how-to-declare-an-array-of-different-data-types))
 * **Get array output**: `Arrays.toString(nums)`
 * **Creating an empty array**: `String[] names = new String[5]`
