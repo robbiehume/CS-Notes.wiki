@@ -220,7 +220,8 @@ Abstraction can be achieved with either abstract classes or interfaces
               obj.num = 1;              // will be reflected in the variable object that was passed to func()
               obj = new MyObject(2);    // won't be reflected in the variable object that was passed to func()
           ```
-* **Pass an unspecified number of variables**: `func(String ... values)`
+**Varargs** (passing an unspecified number of variables)
+* Can do it with **...** : `func(String ... values)`
     * It will store all the provided arguments as an array (in this case as the values variable)
     * Valid calls: func("str1"), func("str1", "str2"), func(new String[]{"str1", "str2"}), etc. 
 
