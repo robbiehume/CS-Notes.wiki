@@ -81,6 +81,8 @@ Links:
 * **See changes between branches**: `git diff branch1..branch2`
     * Ex: `git diff dev_branch..origin/main`; see differences between local dev branch and remote main branch 
     * Can also do it for commits: `git diff commitID1..commitID2`
+* **See commit changes between branches**: `git log branch1..branch2`
+
 ![image](https://user-images.githubusercontent.com/64663489/194370991-790f5286-afc2-4e5a-b865-ca568f9eb3a0.png)
 
 
