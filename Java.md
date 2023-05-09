@@ -102,7 +102,7 @@
     * A package in Java is a namespace that organizes a set of related classes and interfaces
 * [Multiple & nested classes in one file](https://www.scaler.com/topics/a-single-java-program-can-contain-how-many-classes/)
 
-### Records
+### Records (Java 14 and later)
 * Records are a special type of class that's great for simple objects that will only need fields and methods to access those fields 
 * All getter methods are automatically created, but you can also add additional methods 
     * Instead of <record_name>.get<Record_variable>(), you call <record_name>.<record_variable>()
