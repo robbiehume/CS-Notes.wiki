@@ -3,6 +3,7 @@ Welcome to the CS-Notes wiki!
 * [Misc. Links](https://github.com/robbiehume/CS-Notes/wiki/Misc.-Links)
 * [Code Visualizer](https://pythontutor.com/render.html#mode=display)
 * [Refactoring Resource](https://refactoring.com/catalog/)
+* [Code Smalls Catalog](https://luzkan.github.io/smells/)
 
 **Networking / Web**
 * [TCP / IP Notes](https://github.com/robbiehume/CS-Notes/wiki/TCP-%5C---IP-Notes)
