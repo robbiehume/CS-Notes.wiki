@@ -9,6 +9,7 @@ Welcome to the CS-Notes wiki!
 * [TCP / IP Notes](https://github.com/robbiehume/CS-Notes/wiki/TCP-%5C---IP-Notes)
 * [REST API & HTTP](https://github.com/robbiehume/CS-Notes/wiki/REST-API-&-HTTP)
 * [Web Apps & Servers](https://github.com/robbiehume/CS-Notes/wiki/Web-Apps-&-Servers)
+    * [Apache Notes](Apache-notes)
 * [Cloud Computing and Serverless](https://github.com/robbiehume/CS-Notes/wiki/Cloud-Computing-and-Serverless)
 * [AWS](https://github.com/robbiehume/CS-Notes/wiki/AWS)
 
