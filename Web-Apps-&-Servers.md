@@ -33,15 +33,6 @@ Misc.
 * The server will return the necessary resource 
     * There may also be an application server that holds servlets that the web server can retrieve to handle a request by the client 
 
-
-
-## Apache Web Server 
-* [Install Apache Web Server on CentOS](https://www.digitalocean.com/community/tutorials/how-to-install-the-apache-web-server-on-centos-8)
-* Most popular web server software (around 60% of web servers)
-* Uses Apache httpd (apache2) to listen and respond to network requests
-*
-
-
 ## API vs Web Services vs Microservices
 * [Link](https://www.decipherzone.com/blog-detail/api-vs-web-services-vs-microservices)
 * **Web services**:
