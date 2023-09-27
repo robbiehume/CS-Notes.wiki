@@ -8,6 +8,7 @@
 ### Java tips and tricks
 * [How to make System.out.println() shorter](https://stackoverflow.com/questions/3320764/how-to-make-system-out-println-shorter)
 * Print collection elements one by one: `numList.forEach(num -> System.out.println(num))`
+* Can use lombok Getter / Setter annotations to automatically create getters and or setters without having to write them out and take up code space; [link](https://projectlombok.org/features/GetterSetter)
 
 ---
 
