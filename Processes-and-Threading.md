@@ -1,5 +1,7 @@
 [Comparison with visuals (Jupyter nb)](https://github.com/nikhilkumarsingh/concurrent-programming-in-python/blob/master/asyncio-tut.ipynb)
 
+[Linus Torvaldes' view on processes vs threads](https://lkml.iu.edu/hypermail/linux/kernel/9608/0191.html)
+
 * **Process**: a program executing on your computer
     * A process is just a construct/abstraction an OS uses
     * A program is a passive entity, a process is an active entity
