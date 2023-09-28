@@ -40,6 +40,10 @@
 
 ---
 
+## Look into
+* Proxy S3 and lambda from nginx
+* API Gateway and authorizers
+
 ## AWS Overview
 * AWS provides a lot of different services 
     * EC2, ELB, ASG, S3, VPC, RDS
