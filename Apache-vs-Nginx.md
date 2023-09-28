@@ -1,3 +1,6 @@
+# Apache vs Nginx
+* https://kinsta.com/blog/nginx-vs-apache/
+
 # Apache
 
 ## General notes
@@ -5,3 +8,6 @@
 * Most popular web server software (around 60% of web servers)
 * Uses Apache httpd (apache2) to listen and respond to network requests
 *
+
+# Nginx
+* 
