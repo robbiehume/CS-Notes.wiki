@@ -43,6 +43,7 @@
 ## Look into
 * Proxy S3 and lambda from nginx
 * API Gateway and authorizers
+* https://www.youtube.com/watch?v=uFsaiEhr1zs
 
 ## AWS Overview
 * AWS provides a lot of different services 
