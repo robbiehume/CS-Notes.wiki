@@ -162,6 +162,15 @@ Pros and Cons of Severless:
 ### AWS API Gateway:
 * Allows you to create a RESTful API for AWS services (Lambda, EC2, etc.)
     * Ex: can setup an API that runs a Lambda function when you make a certain HTTP request (GET, POST, etc.)
+* API lambda integration type
+    * Lambda proxy integration:
+        * Supports a streamlined integration setup with a single Lambda function
+        * The setup is simple and can evolve with the backend without having to tear down the existing setup
+        * It is the better option in most cases
+    * Lambda custom (non-proxy) integration:
+        * Allows for reuse of configured mapping templates for various integration endpoints that have similar requirements of the input and output data formats
+        * This option is more involved and is recommended for more advanced application scenarios 
+        
 
 ### AWS Lambda Functions:
 * Event-driven approach; code functions only run when a trigger occurs
