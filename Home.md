@@ -5,6 +5,10 @@ Welcome to the CS-Notes wiki!
 * [Refactoring Resource](https://refactoring.com/catalog/)
 * [Code Smalls Catalog](https://luzkan.github.io/smells/)
 
+**Look into:**
+* Processes and threads 
+* how nginx / apache work
+
 **Networking / Web**
 * [TCP / IP Notes](https://github.com/robbiehume/CS-Notes/wiki/TCP-%5C---IP-Notes)
 * [REST API & HTTP](https://github.com/robbiehume/CS-Notes/wiki/REST-API-&-HTTP)
