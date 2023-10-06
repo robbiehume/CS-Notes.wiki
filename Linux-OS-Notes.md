@@ -27,7 +27,7 @@
 * `/var`: contains variable files, i.e. files whose content is expected to continually change during normal operation of the system, such as logs and temporary e-mail files 
 
 
-## systemd and systemctl 
+## systemd and systemctl and service
 ### systemctl
 * [using systemctl to manage systems services](https://www.digitalocean.com/community/tutorials/how-to-use-systemctl-to-manage-systemd-services-and-units)
 * Service application actions
@@ -35,8 +35,20 @@
     * Stopping: `sudo systemctl stop <application>`
     * Start on boot: `sudo systemctl enable <application>` // run disable to no longer start at boot 
     * Restart: `sudo systemctl restart <application>`
+    * Reload: `sudo systemctl reload <application>`
     * Reload config w/o restarting if possible, if not then restart: `sudo systemctl reload-or-restart <application>`
+### service
+* Can do same commands as systemctl^
 
 ### systemd 
 * [systemd essentials](https://www.digitalocean.com/community/tutorials/systemd-essentials-working-with-services-units-and-the-journal)
 * [understanding systems units and unit files (more recently updated)](https://www.digitalocean.com/community/tutorials/understanding-systemd-units-and-unit-files)
+
+### Processes & Jobs
+Processes
+* `ps aux`: see list of all running processes
+
+Jobs
+* `jobs`: see list of current jobs
+* Jobs have three possible states in Linux: foreground, background, and stopped
+Processes
