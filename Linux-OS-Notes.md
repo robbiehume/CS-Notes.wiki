@@ -38,6 +38,7 @@
     * Restart: `sudo systemctl restart <application>`
     * Reload: `sudo systemctl reload <application>`
     * Reload config w/o restarting if possible, if not then restart: `sudo systemctl reload-or-restart <application>`
+        * Some services don't support reload, so this is a good command if you're not sure if it does or doesn't 
 ### service
 * Can do similar commands as systemctl^ (start, stop, restart, try-restart, reload, force-reload, status)
 * Syntax is `sudo service <application> <command>`
