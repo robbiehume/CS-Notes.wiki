@@ -1,6 +1,7 @@
 Links
 * [Web Server Concepts and Example](https://www.youtube.com/watch?v=9J1nJOivdyw)
 * [How the Web Works (Article)](https://academind.com/tutorials/how-the-web-works)
+* [Using a web server in front of application server](https://medium.com/analytics-vidhya/why-use-nginx-for-flask-django-ror-d31a00de2141)
 * https://github.com/robbiehume/CS-Notes/wiki/REST-API-&-HTTP
 
 
