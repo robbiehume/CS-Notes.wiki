@@ -56,3 +56,4 @@ ___
 * **Create symlink**:
     * Go to directory where you want to create link
     * `ln -s <source_file_path> <sym_link_name>`
+* **Run a command / process in the background** (return control to the bash terminal): `sh script.sh &`
