@@ -1,3 +1,7 @@
+## General
+* [Using a web server in front of application server](https://medium.com/analytics-vidhya/why-use-nginx-for-flask-django-ror-d31a00de2141)
+
+# Django
 * Uses a design similar to MVC, called MVT (model, view, template)
 * Benefits of Django: rapid development, provides extensive library (security, sessions, authentication, etc.), it's very scalable 
 
@@ -8,4 +12,5 @@ Components:
 * **URL Routing:** to handle URL routing in a Django app, you create URL patterns in a list and attach different paths to those views
     * This is how Django knows which view to fire off when a user visits a URL on the website
 
-  
+# Flask
+* d
