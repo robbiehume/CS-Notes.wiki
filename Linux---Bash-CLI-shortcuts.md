@@ -56,4 +56,9 @@ ___
 * **Create symlink**:
     * Go to directory where you want to create link
     * `ln -s <source_file_path> <sym_link_name>`
+
 * **Run a command / process in the background** (return control to the bash terminal): `sh script.sh &`
+
+* **Find where an alias is set**: 
+    * `PS4='${BASH_ALIASES["ll"]+"The ll alias has been defined before"} ${BASH_SOURCE}:$LINENO ' bash -lixc : |& grep 'll alias' -m1 -B1`
+    * [Stack Exchange answer](https://unix.stackexchange.com/questions/322459/is-it-possible-to-check-where-an-alias-was-defined)
