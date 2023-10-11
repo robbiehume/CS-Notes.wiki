@@ -1,6 +1,8 @@
 ## General
 * [Using a web server in front of application server](https://medium.com/analytics-vidhya/why-use-nginx-for-flask-django-ror-d31a00de2141)
 
+# WSGI (Web Server Gateway Interface)
+
 # Django
 * Uses a design similar to MVC, called MVT (model, view, template)
 * Benefits of Django: rapid development, provides extensive library (security, sessions, authentication, etc.), it's very scalable 
