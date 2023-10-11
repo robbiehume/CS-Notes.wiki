@@ -1,6 +1,6 @@
 # Apache vs Nginx
 Links
-* https://kinsta.com/blog/nginx-vs-apache/
+* [Nginx vs Apache](https://kinsta.com/blog/nginx-vs-apache/)
 * [In-depth comparison](https://www.hostinger.com/tutorials/nginx-vs-apache-what-to-use/)
 * [Apache vs Nginx: Practical Considerations (Digital Ocean)](https://www.digitalocean.com/community/tutorials/apache-vs-nginx-practical-considerations)
 * [Comparison (with good diagrams)](https://hackr.io/blog/nginx-vs-apache)
