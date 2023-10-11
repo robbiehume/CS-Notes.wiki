@@ -49,5 +49,16 @@ Misc.
   * To track sessions, a web session ID is stored in a visitor's browser. This session ID is passed along with any HTTP requests the visitor makes while on the site (e.g., clicking a link)
   * The code that initializes a session also includes an expiration, so a single session never lasts beyond a certain duration, at least as far as the web property is concerned. Depending on the site, a developer may make it as short as 5 minutes or as long as 1,440 minutes (an entire day) 
   * <img src="https://hazelcast.com/wp-content/uploads/2021/12/diagram-Web-Sessions.png" width="400">
-* **Cookies**:
-* 
+* **Cookie**: a small piece of data from a website that is stored on a visitor's browser to help the website track the visitor's activity on the website
+  * Sessions and cookies are sometimes conflated. While they are closely related, they are not the same thing
+  * A cookie identifies, often anonymously, a specific visitor or a specific computer
+  * Cookies can be used for authentication, storing site preferences, saving shopping carts, and server session identification
+* **Use of Sessions and Cookies**:
+  * By knowing who is visiting a site and what they've done before, web developers can customize pages to create a personalized web experience
+  * For example, a cookie may store information such as your name and preferences that it gathered when you filled out a form, then use that information to populate pages you visit throughout one or multiple web sessions
+  * A web session ID is unique to a specific visit, while a cookie is unique to a specific visitor and thus (developers hope) remains the same through multiple web sessions 
+      * By mapping a single cookie ID to multiple session IDs, developers and analysts can get a clearer picture of how visitors interact with their web application 
+  * Use case examples:
+      * To avoid storing massive amounts of information in-browser, developers use session IDs to store information server-side while enabling user privacy. Every time a user takes an action or makes a request on a web application, the application sends the session ID and cookie ID back to the server, along with a description of the action itself
+      * Once a web developer accrues enough information on how users traverse their site, they can start to create very personalized, engaging experiences
+      * Web developers often cache web session information using fast, scalable [in-memory processing](https://hazelcast.com/glossary/in-memory-processing/) technologies to ensure that their web sites deliver a very responsive personalized experience for many visitors at the same time
