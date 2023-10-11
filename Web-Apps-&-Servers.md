@@ -42,4 +42,12 @@ Misc.
     * Microservices are architectural styles used in modern web apps that require more fragmented functionality 
     * Each service is a modular, unique process that can be deployed independently 
 
-
+## Sessions and cookies
+* **Web session**: a series of contiguous actions by a visitor on an individual website within a given time frame
+  * This could include your search engine searches, filling out a form to receive content, scrolling on a website page, adding items to a shopping cart, researching airfare, or which pages you viewed on a single website
+  * Any interaction that you have with a single website is recorded as a web session to that website property 
+  * To track sessions, a web session ID is stored in a visitor's browser. This session ID is passed along with any HTTP requests the visitor makes while on the site (e.g., clicking a link)
+  * The code that initializes a session also includes an expiration, so a single session never lasts beyond a certain duration, at least as far as the web property is concerned. Depending on the site, a developer may make it as short as 5 minutes or as long as 1,440 minutes (an entire day) 
+  * <img src="https://hazelcast.com/wp-content/uploads/2021/12/diagram-Web-Sessions.png" width="400">
+* **Cookies**:
+* 
