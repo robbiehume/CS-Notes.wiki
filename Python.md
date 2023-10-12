@@ -15,6 +15,18 @@ General resource websites:
 
 ---
 
+# Python Environment Notes
+### pip
+* PyPI is the central repository of software that pip uses to download from 
+* pip installs packages, which are usually bunded into 'wheels' (.whl) prior to installation 
+* A wheel is a zip-style archive that contains all the files necessary for a typical package installation 
+
+### Wheel files (.whl)
+
+### Virtual environments (venv)
+
+
+# Python Language Notes
 ### Variables and parameter passing
 * [Deep dive into variables in Python](https://medium.com/swlh/a-deep-dive-into-variables-in-python-8f55f69c3653)
 * Python uses pass-by-object-reference for function parameter passing
