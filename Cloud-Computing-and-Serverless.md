@@ -1,6 +1,7 @@
 Links
 * [AWS Lambda & Serverless Framework](https://www.youtube.com/watch?v=71cd5XerKss)
 * [Serverless with Lambda & API Gateway | AWS BASICS](https://www.youtube.com/watch?v=CkbkMznVqQk)
+* [EC2 vs containers](https://www.reddit.com/r/aws/comments/y1h80w/ec2_vs_containers_pods_kubernetes_etc_use_cases/)
 
 ***
 
