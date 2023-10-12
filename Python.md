@@ -20,10 +20,14 @@ General resource websites:
 * PyPI is the central repository of software that pip uses to download from 
 * pip installs packages, which are usually bunded into 'wheels' (.whl) prior to installation 
 * A wheel is a zip-style archive that contains all the files necessary for a typical package installation 
+* It may be best to run it as `python3 -m pip` instead of using the system-installed pip
+    * This uses executes pip using the Python interpreter you specified as python
+    * This is beneficial so you know what pip version is being used if you have multiple python versions installed 
 
 ### Wheel files (.whl)
 
 ### Virtual environments (venv)
+* Virtual environments are used when you want to be more explicit and limit packages to a specific project
 
 # Version features 
 * ### 3.9
