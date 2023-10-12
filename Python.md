@@ -25,7 +25,11 @@ General resource websites:
 
 ### Virtual environments (venv)
 
-
+# Version features 
+* ### 3.9
+    * Dictionary unions: `d1 | d2` results in new dictionary resulting from the union of d1 and d2
+        * Can use `|=` to do an in-place union: `d1 |= d2` // will make d1 equal to the resulting union 
+    * String methods to remove prefix and suffixes: `.removeprefix()` and `.removesuffix()`
 # Python Language Notes
 ### Variables and parameter passing
 * [Deep dive into variables in Python](https://medium.com/swlh/a-deep-dive-into-variables-in-python-8f55f69c3653)
