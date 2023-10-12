@@ -28,6 +28,8 @@ General resource websites:
 
 ### Virtual environments (venv)
 * Virtual environments are used when you want to be more explicit and limit packages to a specific project
+* You should never install stuff into your global Python interpreter when you develop locally
+* To create an environment: `python -m venv`
 
 # Version features 
 * ### 3.9
