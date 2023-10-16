@@ -21,13 +21,19 @@ ___
 * `Ctrl-K` : delete all characters after cursor 
 * `Ctrl-W` : delete previous word 
     * Can also do ALT-BACKSPACE
+* `Ctrl-Y`: output the characters / line deleted with the commands above^
 * `Ctrl-L` : clear the screen 
 * `Alt-T` : swap current word with the previous word
 * `Ctrl-_` : undo last key press 
 * `Ctrl-P` : select previous command from history
     * This is quicker than !!
     * `Ctrl-N` to do next command
-	
+* `!<character(s)>`: run last command that starts with character(s)
+* Moving cursor
+    * `Ctrl-A`: go to beginning of line (Home)
+    * `Ctrl-E`: go to end of line (End)
+    * `Alt-B`: go back (left) one word
+    * `Alt-F`: go forward (right) one word	
 
 ## Commands	
 * **grep**:
