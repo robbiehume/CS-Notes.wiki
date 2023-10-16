@@ -27,7 +27,8 @@
 * `/var`: contains variable files, i.e. files whose content is expected to continually change during normal operation of the system, such as logs and temporary e-mail files 
 
 
-## systemd and systemctl and service
+## systemd, systemctl, and service
+* [systemctl vs service command](https://www.makeuseof.com/service-vs-systemctl-in-linux/)
 ### systemctl
 * [using systemctl to manage systems services](https://www.digitalocean.com/community/tutorials/how-to-use-systemctl-to-manage-systemd-services-and-units)
 * Service application actions
