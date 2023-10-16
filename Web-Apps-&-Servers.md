@@ -64,4 +64,4 @@ Misc.
   * Use case examples:
       * To avoid storing massive amounts of information in-browser, developers use session IDs to store information server-side while enabling user privacy. Every time a user takes an action or makes a request on a web application, the application sends the session ID and cookie ID back to the server, along with a description of the action itself
       * Once a web developer accrues enough information on how users traverse their site, they can start to create very personalized, engaging experiences
-      * Web developers often cache web session information using fast, scalable [in-memory processing](https://hazelcast.com/glossary/in-memory-processing/) technologies to ensure that their web sites deliver a very responsive personalized experience for many visitors at the same time
+      * Web developers often cache web session information using fast, scalable in-memory processing technologies to ensure that their web sites deliver a very responsive personalized experience for many visitors at the same time
