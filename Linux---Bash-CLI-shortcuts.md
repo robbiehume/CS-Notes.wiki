@@ -66,3 +66,5 @@ ___
 * **Copy files between machines**:
     * **Copy from local to remote**: `scp <local_file_path> user@remote_host:/<remote_dir_path>`
     * **Copy from remote to local**: `scp user@remotehost:/<remote_file_path> .`
+
+* **See file contents as it changes**: `tail -F file_name`
