@@ -62,3 +62,7 @@ ___
 * **Find where an alias is set**: 
     * `PS4='${BASH_ALIASES["ll"]+"The ll alias has been defined before"} ${BASH_SOURCE}:$LINENO ' bash -lixc : |& grep 'll alias' -m1 -B1`
     * [Stack Exchange answer](https://unix.stackexchange.com/questions/322459/is-it-possible-to-check-where-an-alias-was-defined)
+
+* **Copy files between machines**:
+    * **Copy from local to remote**: `scp <local_file_path> user@remote_host:/<remote_dir_path>`
+    * **Copy from remote to local**: `scp user@remotehost:/<remote_file_path> .`
