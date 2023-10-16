@@ -44,6 +44,8 @@ Misc.
     * Each service is a modular, unique process that can be deployed independently 
 
 ## Sessions and cookies
+* [Web sessions and cookies](https://hazelcast.com/glossary/web-session/)
+* [Stack overflow comparison](https://stackoverflow.com/questions/3804209/what-are-sessions-how-do-they-work)
 * **Web session**: a series of contiguous actions by a visitor on an individual website within a given time frame
   * This could include your search engine searches, filling out a form to receive content, scrolling on a website page, adding items to a shopping cart, researching airfare, or which pages you viewed on a single website
   * Any interaction that you have with a single website is recorded as a web session to that website property 
