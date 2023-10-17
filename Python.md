@@ -21,6 +21,7 @@ General resource websites:
 * pip installs packages, which are usually bunded into 'wheels' (.whl) prior to installation 
 * A wheel is a zip-style archive that contains all the files necessary for a typical package installation 
 * It may be best to run it as `python3 -m pip` instead of using the system-installed pip
+    * [Why you should use `python -m pip`](https://snarky.ca/why-you-should-use-python-m-pip/)
     * This uses executes pip using the Python interpreter you specified as python
     * This is beneficial so you know what pip version is being used if you have multiple python versions installed 
 
