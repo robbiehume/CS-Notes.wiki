@@ -1,15 +1,22 @@
-Comment multiple lines:
+**Comment multiple lines**:
 * Ctrl+V to enter 'visual block mode, then select first character of lines you want to comment out
 * Shift+i to enter INSERT mode, then type #
 * Then hit ESC
 
-Copy lines without line numbers (due to mouse=a not allowing copy select):
+**Find and replace (like Ctrl-D in VScode)**
+* [Find and replace instructions](https://medium.com/@schtoeffel/you-don-t-need-more-than-one-cursor-in-vim-2c44117d51db)
+* [Find and replace details](https://mmmnnnmmm.com/vim-repeatedly-find-replace-text-with-cgn.html)
+* Search for a word, highlight and delete it, then replace it, enter Normal mode and press `.` to replace the next occurrence
+* Can press `n` to go to the next highlighted occurrence and skip the current one without replacing it  
+
+
+**Copy lines without line numbers (due to mouse=a not allowing copy select):**
 * Hold Alt and start selecting from the beginning of line (for Mac, use Ctrl instead)
   * Or Shift+Alt on Windows?
 * Or just turn off line numbers (`:set nonu`)
   * Add `nu` and `nnu` shortcuts in vimrc
 
-To paste with mouse=a
+**To paste with mouse=a**
 * `Shift-right_click` (or Shift-<mouse scroll wheel click>)
 
 <br/>
@@ -17,3 +24,9 @@ To paste with mouse=a
 **Save and run script:** `:w|!%:p`
 
 ![image](https://user-images.githubusercontent.com/64663489/160405793-80e31be6-93c1-4803-9880-b63102f528a6.png)
+
+
+## Keyboard shortcuts
+* `I`: insert before the first non-blank character of the line
+
+
