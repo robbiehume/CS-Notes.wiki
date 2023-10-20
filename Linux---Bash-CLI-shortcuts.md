@@ -74,3 +74,5 @@ ___
     * **Copy from remote to local**: `scp user@remotehost:/<remote_file_path> .`
 
 * **See file contents as it changes**: `tail -F file_name`
+
+* **See size of directory**: `du -sh <file_path>` ex: `du -sh .` for current directory 
