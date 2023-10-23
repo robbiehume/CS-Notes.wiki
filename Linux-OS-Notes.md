@@ -49,6 +49,8 @@
 * [understanding systems units and unit files (more recently updated)](https://www.digitalocean.com/community/tutorials/understanding-systemd-units-and-unit-files)
 
 ### Processes & Jobs
+* [Linux processes overview (with good diagrams)](https://devconnected.com/understanding-processes-on-linux/)
+
 Processes
 * `ps aux`: see list of all running processes
 
