@@ -26,8 +26,10 @@ General resource websites:
     * This is beneficial so you know what pip version is being used if you have multiple python versions installed 
 
 ### Wheel files (.whl)
+* [What are python wheels](https://realpython.com/python-wheels/)
 
 ### Virtual environments (venv)
+* [Complete guide to python virtual environments](https://www.dataquest.io/blog/a-complete-guide-to-python-virtual-environments/)
 * Virtual environments are used when you want to be more explicit and limit packages to a specific project
 * You should never install stuff into your global Python interpreter when you develop locally
 * To create an environment: `python -m venv`
