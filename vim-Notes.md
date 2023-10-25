@@ -2,6 +2,7 @@
 * [vim reference guide (normal mode)](https://learnbyexample.github.io/vim_reference/Introduction.html)
 * [vim reference guide (normal mode)](https://learnbyexample.github.io/vim_reference/Normal-mode.html)
 * [Mapping explanations](https://dev.to/iggredible/basic-vim-mapping-5ahj)
+* [vim cheatsheet](https://www.fprintf.net/vimCheatSheet.html)
 
 **Comment multiple lines**:
 * Ctrl+V to enter 'visual block mode, then select first character of lines you want to comment out
