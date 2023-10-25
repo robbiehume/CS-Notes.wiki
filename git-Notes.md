@@ -76,11 +76,14 @@ Links:
     * If comparing a remote branch, run `git fetch` first to make sure it's updated
     * **See differences between remote master and local branch**: `git diff origin/master -- <file_path>` // fetch master first before running. 
         * [link](https://stackoverflow.com/questions/21101572/difference-between-file-in-local-repository-and-origin); master could be replaced in the example with any branch name 
-* **See changes between staged file and another branch**: `git diff --cached <other_branch> -- <file_path>`
-    * If --cached not added, then it'll compare against the file in the working directory
+* **See changes between staged file(s) and another branch**: 
+    * **Compare specific file**: `git diff --cached <other_branch> -- <file_path>`
+    * **Compare all staged files**: `git diff --cached <other_branch>`
+    * If --cached not added, then it'll compare against the file(s) in the working directory
 * **See changes between branches**: `git diff branch1..branch2`
     * Ex: `git diff dev_branch..origin/main`; see differences between local dev branch and remote main branch 
     * Can also do it for commits: `git diff commitID1..commitID2`
+
 * **See commit changes between branches**: `git log branch1..branch2`
 
 ![image](https://user-images.githubusercontent.com/64663489/194370991-790f5286-afc2-4e5a-b865-ca568f9eb3a0.png)
