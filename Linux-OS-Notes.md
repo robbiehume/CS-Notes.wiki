@@ -29,6 +29,8 @@
 
 ## systemd, systemctl, and service
 * [systemctl vs service command](https://www.makeuseof.com/service-vs-systemctl-in-linux/)
+* [systemd service unit files](https://www.freedesktop.org/software/systemd/man/latest/systemd.exec.html)
+
 ### systemctl
 * [using systemctl to manage systems services](https://www.digitalocean.com/community/tutorials/how-to-use-systemctl-to-manage-systemd-services-and-units)
 * Service application actions
