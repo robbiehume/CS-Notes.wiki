@@ -78,3 +78,7 @@ ___
 * **See size of directory**: `du -sh <file_path>` ex: `du -sh .` for current directory 
 
 * **See where bash function is located / defined**: `shopt -s extdebug; declare -F <func_name>`
+
+* **shopt**:
+    * Enable (set) option: `shopt -s <opt>`; Disable (unset) option: `shopt -u <opt>`
+    * `globstar`: [globstar stack exchange discussion](https://unix.stackexchange.com/questions/117826/bash-globstar-matching)
