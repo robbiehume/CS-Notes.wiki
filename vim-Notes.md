@@ -3,6 +3,7 @@
 * [vim reference guide (normal mode)](https://learnbyexample.github.io/vim_reference/Normal-mode.html)
 * [Mapping explanations](https://dev.to/iggredible/basic-vim-mapping-5ahj)
 * [vim cheatsheet](https://www.fprintf.net/vimCheatSheet.html)
+* Moving around in normal mode: [link1](https://vim.fandom.com/wiki/Moving_around), [link2](https://www.barbarianmeetscoding.com/boost-your-coding-fu-with-vscode-and-vim/moving-blazingly-fast-with-the-core-vim-motions/)
 
 **Comment multiple lines**:
 * Ctrl+V to enter 'visual block mode, then select first character of lines you want to comment out
