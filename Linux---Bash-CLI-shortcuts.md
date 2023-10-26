@@ -76,3 +76,5 @@ ___
 * **See file contents as it changes**: `tail -F file_name`
 
 * **See size of directory**: `du -sh <file_path>` ex: `du -sh .` for current directory 
+
+* **See where bash function is located / defined**: `shopt -s extdebug; declare -F <func_name>`
