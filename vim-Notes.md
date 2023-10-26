@@ -24,7 +24,7 @@
   * Add `nu` and `nnu` shortcuts in vimrc
 
 **To paste with mouse=a**
-* `Shift-right_click` (or Shift-<mouse scroll wheel click>)
+* `Shift-right_click` (or Shift-\<mouse scroll wheel click\>)
 
 <br/>
 
