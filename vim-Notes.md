@@ -34,6 +34,7 @@
 
 
 ## Keyboard shortcuts
-* `I`: insert before the first non-blank character of the line
+* `I` (in insert mode): insert before the first non-blank character of the line
+* `*` (in normal mode): go to next occurrence of word
 
 
