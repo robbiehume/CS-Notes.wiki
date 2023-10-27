@@ -49,3 +49,6 @@ General resource websites:
 
 ### Dunder Methods (aka Magic Methods)
 * Dunder methods are methods that allow instances of a class to interact with the built-in functions and operators of the language
+
+## Add to google colab:
+* **String methods**: `.startswith()` and `.endswith()` instead of string slicing
