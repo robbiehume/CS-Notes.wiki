@@ -26,6 +26,12 @@
 * Tests include `assert` statements
 
 #### assert statements
-* Equals: `assert get_words("hello world"]) == ['hello', 'world']
-* hasattr: check if a class has a specific attribute
+* A string can be added to be outputted if the assertion fails: `assert x % 2 == 0, "Value was odd, should be even"
+* **Equals**: `assert get_words("hello world"]) == ['hello', 'world']
+* **hasattr**: check if a class has a specific attribute
     * `assert hasattr(Dog, "breed")  
+* **Exceptions**: `with pytest.raises(ZeroDivisionError) as excinfo:`
+    * Can provide a specific error or just `Exception` for all errors 
+
+#### Additional notes
+* 
