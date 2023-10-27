@@ -1,7 +1,7 @@
 ### Misc. Helpful Links
 * [Sourcing a .bashrc](https://stackoverflow.com/questions/2518127/how-to-reload-bashrc-settings-without-logging-out-and-back-in-again)
 * [Explain a shell command](https://explainshell.com/)
-  
+* [Bash reference manual](https://www.gnu.org/software/bash/manual/bash.html#Process-Substitution)
 ___
 
 ### Terminal vs shell (bash) vs CLI vs Command Prompt
