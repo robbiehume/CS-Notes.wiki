@@ -82,3 +82,4 @@ ___
 * **shopt**:
     * Enable (set) option: `shopt -s <opt>`; Disable (unset) option: `shopt -u <opt>`
     * `globstar`: [globstar stack exchange discussion](https://unix.stackexchange.com/questions/117826/bash-globstar-matching)
+* **Pipe output to vim**: `vim <(<command>)`; ex: vim <(man grep)
