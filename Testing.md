@@ -13,6 +13,6 @@
 ## Python (pytest)
 * pytest needs to be downloaded (`python -m pip install pytest`)
 * You must import pytest to any file you want it to run
-* The pytest command can accept one or more test files. If none are provided it will run any tests it finds in the current directory
+* The pytest command can accept one or more test files. Or can tell it all files in current directory: `pytest ./*`
 * It will look for any python functions that start with `test`
 
