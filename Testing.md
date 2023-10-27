@@ -11,8 +11,14 @@
 * Mock objects have the same interface as the real objects they mimic, allowing a client object to remain unaware of whether it is using a real object or a mock object
 
 ## Python (pytest)
-* pytest needs to be downloaded (`python -m pip install pytest`)
-* You must import pytest to any file you want it to run
-* The pytest command can accept one or more test files. Or can tell it all files in current directory: `pytest ./*`
-* It will look for any python functions that start with `test`
+Links:
+* [How to pass arguments to pytest on CLI](https://stackoverflow.com/questions/40880259/how-to-pass-arguments-in-pytest-by-command-line)
+* [What is the conftest.py for pytest?](https://stackoverflow.com/questions/40880259/how-to-pass-arguments-in-pytest-by-command-line)
+
+General info:
+* pytest needs to be downloaded (`python -m pip install pytest`) and must be imported to any file you want it to run
+* The pytest command can accept one or more test files, or you can tell it all files in current directory: `pytest ./*`
+* It will look for any python files and functions that start with `test`
+* Can add CLI arguments for pytest to pass to any test functions it finds that has a parameter of the same name
+    * Look at [pytest example code](https://github.com/robbiehume/CS-Notes/tree/main/test/pytest) in the repo for an example
 
