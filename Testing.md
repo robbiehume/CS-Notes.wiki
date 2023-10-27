@@ -9,3 +9,10 @@
     * It would have to include information and methods exclusively for testing purposes (and not for its actual task)
 * For example, an alarm clock program which causes a bell to ring at a certain time might get the current time from a time service. To test this, the test must wait until the alarm time to know whether it has rung the bell correctly. If a mock time service is used in place of the real time service, it can be programmed to provide the bell-ringing time (or any other time) regardless of the real time, so that the alarm clock program can be tested in isolation.
 * Mock objects have the same interface as the real objects they mimic, allowing a client object to remain unaware of whether it is using a real object or a mock object
+
+## Python (pytest)
+* pytest needs to be downloaded (`python -m pip install pytest`)
+* You must import pytest to any file you want it to run
+* The pytest command can accept one or more test files. If none are provided it will run any tests it finds in the current directory
+* It will look for any python functions that start with `test`
+
