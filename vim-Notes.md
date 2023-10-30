@@ -36,5 +36,5 @@
 ## Keyboard shortcuts
 * `I` (in insert mode): insert before the first non-blank character of the line
 * `*` (in normal mode): go to next occurrence of word
-
+* `Ctrl-R-"` (in insert mode): paste from vim register
 
