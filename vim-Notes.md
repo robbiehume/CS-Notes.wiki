@@ -39,3 +39,6 @@
 * `Ctrl-R-"` (in insert mode): paste from vim register
 * `".[p / P]` (in normal mode): paste last inserted text
 
+#### vimdiff
+* `Ctrl-W-W`: move between windows
+
