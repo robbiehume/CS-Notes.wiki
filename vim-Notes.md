@@ -41,4 +41,6 @@
 
 #### vimdiff
 * `Ctrl-W-W`: move between windows
+* `Ctrl-W-=`: set window sizes equal 
+* When `:set mouse=a` is set, you can use the mouse to move the divider 
 
