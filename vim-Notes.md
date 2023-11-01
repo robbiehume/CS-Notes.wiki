@@ -34,10 +34,12 @@
 
 
 ## Keyboard shortcuts
-* `I` (in insert mode): insert before the first non-blank character of the line
+* `I` (in normal mode): insert before the first non-blank character of the line
+* `S` (in normal mode): forward delete one character and enter insert mode
 * `*` (in normal mode): go to next occurrence of word
 * `Ctrl-R-"` (in insert mode): paste from vim register
 * `".[p / P]` (in normal mode): paste last inserted text
+
 
 #### vimdiff
 * `Ctrl-W-W`: move between windows
