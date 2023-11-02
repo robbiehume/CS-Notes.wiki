@@ -17,6 +17,7 @@
 * Can press `n` to go to the next highlighted occurrence and skip the current one without replacing it  
 
 
+
 **Copy lines without line numbers (due to mouse=a not allowing copy select):**
 * Hold Alt and start selecting from the beginning of line (for Mac, use Ctrl instead)
   * Or Shift+Alt on Windows?
@@ -39,7 +40,7 @@
 * `*` (in normal mode): go to next occurrence of word
 * `Ctrl-R-"` (in insert mode): paste from vim register
 * `".[p / P]` (in normal mode): paste last inserted text
-
+* `x / X` (in normal mode): delete one character forward / back and stay in normal mode
 
 #### vimdiff
 * `Ctrl-W-W`: move between windows
