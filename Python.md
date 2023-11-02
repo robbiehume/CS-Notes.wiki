@@ -52,3 +52,4 @@ General resource websites:
 
 ## Add to google colab:
 * **String methods**: `.startswith()` and `.endswith()` instead of string slicing
+* **Create dictionary from two diffferent sequences / collections**: `dict(zip(list1, list2))`
