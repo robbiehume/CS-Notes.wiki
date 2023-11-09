@@ -12,6 +12,7 @@
   * [Getting set up with IAM - AWS Identity and Access Management](https://docs.aws.amazon.com/IAM/latest/UserGuide/getting-set-up.html#create-an-admin)
   * [Creating an IAM user in your AWS account - AWS Identity and Access Management](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_users_create.html#id_users_create_console)
   * [Create an Auto Scaling group using a launch template - Amazon EC2 Auto Scaling](https://docs.aws.amazon.com/autoscaling/ec2/userguide/create-asg-launch-template.html)
+  * [Getting started with API Gateway](https://docs.aws.amazon.com/apigateway/latest/developerguide/getting-started.html)
 
 #### Other docs / tutorials
   * [Prerequisites to use the AWS CLI version 2 - AWS Command Line Interface](https://docs.aws.amazon.com/cli/latest/userguide/getting-started-prereqs.html)
@@ -160,6 +161,7 @@ Pros and Cons of Severless:
 * **Con**: typically no access to a file system, so can't keep a state in memory 
 
 ### AWS API Gateway:
+* [Getting started with the REST API console](https://docs.aws.amazon.com/apigateway/latest/developerguide/getting-started-rest-new-console.html)
 * Allows you to create a RESTful API for AWS services (Lambda, EC2, etc.)
     * Ex: can setup an API that runs a Lambda function when you make a certain HTTP request (GET, POST, etc.)
 * API lambda integration type
