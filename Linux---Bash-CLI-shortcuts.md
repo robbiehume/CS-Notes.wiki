@@ -83,3 +83,15 @@ ___
     * Enable (set) option: `shopt -s <opt>`; Disable (unset) option: `shopt -u <opt>`
     * `globstar`: [globstar stack exchange discussion](https://unix.stackexchange.com/questions/117826/bash-globstar-matching)
 * **Pipe output to vim**: `vim <(<command>)`; ex: vim <(man grep)
+
+* **See file line changes by word**:
+    * Install diff-highlight: `python3 -m pip install diff-highlight`
+    * Add it to your `~/.gitconfig`:
+        * ```ini
+          [pager]
+              log = diff-highlight | less
+              show = diff-highlight | less
+              diff = diff-highlight | less
+      ```
+
+
