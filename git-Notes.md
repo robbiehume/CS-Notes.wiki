@@ -86,6 +86,7 @@ Links:
     * Can also do it for commits: `git diff commitID1..commitID2`
 
 * **See commit changes between branches**: `git log branch1..branch2`
+* **Ignore white space**: `git diff -w`...
 
 ![image](https://user-images.githubusercontent.com/64663489/194370991-790f5286-afc2-4e5a-b865-ca568f9eb3a0.png)
 
