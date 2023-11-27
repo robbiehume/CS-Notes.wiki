@@ -33,6 +33,9 @@
 
 ![image](https://user-images.githubusercontent.com/64663489/160405793-80e31be6-93c1-4803-9880-b63102f528a6.png)
 
+**Stop and resume vim**: 
+    * Stop: `Ctrl-Z`
+    * Resume: `fg`
 
 ## Keyboard shortcuts
 * `I` (in normal mode): insert before the first non-blank character of the line
@@ -46,4 +49,6 @@
 * `Ctrl-W-W`: move between windows
 * `Ctrl-W-=`: set window sizes equal 
 * When `:set mouse=a` is set, you can use the mouse to move the divider 
+
+
 
