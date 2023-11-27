@@ -1,3 +1,4 @@
+## General
 - **Variable**
     - Can do: `my name is $NAME_VAR` or `my name is ${NAME_VAR}`
 - **Increment number variable**
@@ -84,3 +85,11 @@
 		
       sayHello "Robbie"
       ```
+### String manipulation
+* **Uppercase first letter**: `"${str_var^}"`
+* **All uppercase**: `"${str_var^^}"`
+* **All lowercase**: `"${str_var,,}"`
+
+### Misc.
+* **Dynamic variable names**: [link](https://stackoverflow.com/questions/16553089/dynamic-variable-names-in-bash)
+
