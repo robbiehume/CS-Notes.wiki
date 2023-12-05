@@ -3,7 +3,7 @@ Welcome to the CS-Notes wiki!
 * [Misc. Links](https://github.com/robbiehume/CS-Notes/wiki/Misc.-Links)
 * [Code Visualizer](https://pythontutor.com/render.html#mode=display)
 * [Refactoring Resource](https://refactoring.com/catalog/)
-* [Code Smalls Catalog](https://luzkan.github.io/smells/)
+* [Code Smells Catalog](https://luzkan.github.io/smells/)
 
 **Look into:**
 * Processes and threads 
@@ -57,5 +57,6 @@ Welcome to the CS-Notes wiki!
 * [Doxygen / LaTeX](https://github.com/robbiehume/CS-Notes/wiki/Doxygen-%5C-LaTeX)
 * [IDE Notes (VS Code, IntelliJ)](https://github.com/robbiehume/CS-Notes/wiki/IDE-Notes)
 * [Ansible](https://github.com/robbiehume/CS-Notes/wiki/Ansible)
-* [Testing](https://github.com/robbiehume/CS-Notes/wiki/Testing)
+* [Testing](https://github.com/robbiehume/CS-Notes/wiki/Testing)\
+* [Refactoring](https://github.com/robbiehume/CS-Notes/wiki/Refactoring)
 
