@@ -95,4 +95,5 @@
 * **Evaluating variables in a string**: [link](https://stackoverflow.com/questions/18219262/evaluating-variables-in-a-string-in-bash)
 * **Understanding backtick**: [link](https://unix.stackexchange.com/questions/48392/understanding-backtick)
 * **eval command**: [link](https://phoenixnap.com/kb/bash-evalhttps://phoenixnap.com/kb/bash-eval)
+* **Run command as root with login environment**: `sudo bash -lc "<command>"`
 
