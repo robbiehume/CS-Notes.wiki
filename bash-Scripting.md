@@ -96,4 +96,4 @@
 * **Understanding backtick**: [link](https://unix.stackexchange.com/questions/48392/understanding-backtick)
 * **eval command**: [link](https://phoenixnap.com/kb/bash-evalhttps://phoenixnap.com/kb/bash-eval)
 * **Run command as root with login environment**: `sudo bash -lc "<command>"`
-* **Run a bash script with current environment**: `. <script_name>`
+* **Run a bash script with current environment** ([link](https://stackoverflow.com/questions/14744904/how-to-execute-script-in-the-current-shell-on-linux)): `. <script_name>`
