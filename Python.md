@@ -39,7 +39,8 @@ General resource websites:
 * Assignment Expressions ([link](https://www.digitalocean.com/community/tutorials/how-to-use-assignment-expressions-in-python)): can use `:=` in an expression in a while loop or if statement to assign and evaluate it
     * Ex: `if (y := 2) > 1:` # sets y = 2 and evaluates the expression as 2 > 1
     * Ex: `while (user_input := input("Enter text: ")) != "stop":` # keeps getting user input until "stop" is entered 
-    * Can also use it in list comprehensions: 
+    * Can also use it in list comprehensions: `[result for i in range(5) if (result := func(i)) == True]`
+        * It is more efficient because it potentially only makes half the func() calls compared to `[func(i) for i in range(5) if func(i) == True]`
 ### 3.9
 * Dictionary unions: `d1 | d2` results in new dictionary resulting from the union of d1 and d2
     * Can use `|=` to do an in-place union: `d1 |= d2` // will make d1 equal to the resulting union 
