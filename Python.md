@@ -35,13 +35,16 @@ General resource websites:
 * To create an environment: `python -m venv`
 
 # Version features 
-* ### 3.8
-    * Assignment Expressions: can use `:=` in an expression statement to assign and evaluate it
+### 3.8
+* Assignment Expressions ([link](https://www.digitalocean.com/community/tutorials/how-to-use-assignment-expressions-in-python)): can use `:=` in an expression in a while loop or if statement to assign and evaluate it
     * Ex: `if (y := 2) > 1:` # sets y = 2 and evaluates the expression as 2 > 1
-* ### 3.9
-    * Dictionary unions: `d1 | d2` results in new dictionary resulting from the union of d1 and d2
-        * Can use `|=` to do an in-place union: `d1 |= d2` // will make d1 equal to the resulting union 
-    * String methods to remove prefix and suffixes: `.removeprefix()` and `.removesuffix()`
+    * Ex: `while (user_input := input("Enter text: ")) != "stop":` # keeps getting user input until "stop" is entered 
+    * Can also use it in list comprehensions: 
+### 3.9
+* Dictionary unions: `d1 | d2` results in new dictionary resulting from the union of d1 and d2
+    * Can use `|=` to do an in-place union: `d1 |= d2` // will make d1 equal to the resulting union 
+* String methods to remove prefix and suffixes: `.removeprefix()` and `.removesuffix()`
+
 # Python Language Notes
 ### Variables and parameter passing
 * [Deep dive into variables in Python](https://medium.com/swlh/a-deep-dive-into-variables-in-python-8f55f69c3653)
