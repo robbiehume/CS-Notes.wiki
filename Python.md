@@ -35,6 +35,9 @@ General resource websites:
 * To create an environment: `python -m venv`
 
 # Version features 
+* ### 3.8
+    * Assignment Expressions: can use `:=` in an expression statement to assign and evaluate it
+    * Ex: `if (y := 2) > 1:` # sets y = 2 and evaluates the expression as 2 > 1
 * ### 3.9
     * Dictionary unions: `d1 | d2` results in new dictionary resulting from the union of d1 and d2
         * Can use `|=` to do an in-place union: `d1 |= d2` // will make d1 equal to the resulting union 
