@@ -14,6 +14,7 @@ Welcome to the CS-Notes wiki!
 * [REST API & HTTP](https://github.com/robbiehume/CS-Notes/wiki/REST-API-&-HTTP)
 * [Web Apps & Servers](https://github.com/robbiehume/CS-Notes/wiki/Web-Apps-&-Servers)
     * [Apache vs Nginx](https://github.com/robbiehume/CS-Notes/wiki/Apache-vs-Nginx)
+    * [Nginx notes](https://github.com/robbiehume/CS-Notes/wiki/Nginx-notes)
 * [Cloud Computing and Serverless](https://github.com/robbiehume/CS-Notes/wiki/Cloud-Computing-and-Serverless)
 * [AWS](https://github.com/robbiehume/CS-Notes/wiki/AWS)
 
