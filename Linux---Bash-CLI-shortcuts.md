@@ -19,11 +19,13 @@ ___
 ## Keyboard Shortcuts
 * `Ctrl-U` : delete all characters before cursor 
 * `Ctrl-K` : delete all characters after cursor 
-* `Ctrl-W` : delete previous word 
+* `Ctrl-W` : delete from cursor to beginning of word 
+* `Alt-D` : delete from cursor to end of word 
     * Can also do ALT-BACKSPACE
 * `Ctrl-Y`: output the characters / line deleted with the commands above^
 * `Ctrl-L` : clear the screen 
 * `Alt-T` : swap current word with the previous word
+* `Ctrl-T` : swap current character with the previous character
 * `Ctrl-_` : undo last key press 
 * `Ctrl-P` : select previous command from history
     * This is quicker than !!
@@ -34,6 +36,9 @@ ___
     * `Ctrl-E`: go to end of line (End)
     * `Alt-B`: go back (left) one word
     * `Alt-F`: go forward (right) one word	
+    * `Ctrl-B`: go back one character 
+    * `Ctrl-F`: go forward one character
+    * `Ctrl-XX` move between start of command line and current cursor position (and back again)
 
 ## Commands	
 * **grep**:
