@@ -1,4 +1,7 @@
-## General
+## General notes
+* When calling a function within a script, have the callee function echo the response and the caller function call it as `ret_val=$(callee_func $var1)`
+
+## Specific notes
 - **Variable**
     - Can do: `my name is $NAME_VAR` or `my name is ${NAME_VAR}`
 - **Increment number variable**
