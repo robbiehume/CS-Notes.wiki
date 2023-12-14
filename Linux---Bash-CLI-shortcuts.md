@@ -17,6 +17,7 @@ ___
     * It's built / defined in the shell
 
 ## Keyboard Shortcuts
+* `Ctrl-D` : delete character under cursor
 * `Ctrl-U` : delete all characters before cursor 
 * `Ctrl-K` : delete all characters after cursor 
 * `Ctrl-W` : delete from cursor to beginning of word 
