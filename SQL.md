@@ -3,6 +3,8 @@
 * https://www.codecademy.com/learn/learn-sql/modules/learn-sql-manipulation/cheatsheet
 * https://www.codecademy.com/resources/docs/sql/commands/group-by?page_ref=catalog
  
+### SQL software
+  * Squirrel, toad 
 
 ## Joins (https://www.freecodecamp.org/news/sql-join-types-inner-join-vs-outer-join-example/)
 * The JOIN operator lets you combine related information from multiple tables into a new table
