@@ -25,6 +25,10 @@ General resource websites:
     * This uses executes pip using the Python interpreter you specified as python
     * This is beneficial so you know what pip version is being used if you have multiple python versions installed 
 
+#### Tips
+* **See package dependencies**: `pipdeptree`
+    * Install it first with `pip install pipdeptree`
+
 ### Wheel files (.whl)
 * [What are python wheels](https://realpython.com/python-wheels/)
 
