@@ -101,6 +101,7 @@ ___
               show = diff-highlight | less
               diff = diff-highlight | less
       ```
+* **Convert binary file to text file**: `strings <path_to_file>`
 * **Run command as root with login environment**: `sudo bash -lc "<command>"`
 * **Run command as different user** `sudo -u <user>`
 * **Run a bash script with current environment** ([link](https://stackoverflow.com/questions/14744904/how-to-execute-script-in-the-current-shell-on-linux)): `. <script_name>`
