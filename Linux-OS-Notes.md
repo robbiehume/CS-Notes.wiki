@@ -60,3 +60,6 @@ Jobs
 * `jobs`: see list of current jobs
 * Jobs have three possible states in Linux: foreground, background, and stopped
 Processes
+
+## logrotate
+* Should use copytruncate instead of (or with?) create so that the programs writing to the file don't potentially get thrown off with a file descriptor change 
