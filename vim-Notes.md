@@ -37,6 +37,14 @@
     * Stop: `Ctrl-Z`
     * Resume: `fg`
 
+**To 'unset' an option, just do** `:set <option>!`
+
+**Replace all tabs with spaces**: `:%retab`
+    * Must have: `set expandtab ts=4 sw=4 ai`
+
+**To indent multiple lines**: enter visual mode then select the lines the do `>`
+    * Can do `2>` or any other number to do multiple tabs
+
 ## Keyboard shortcuts
 * `I` (in normal mode): insert before the first non-blank character of the line
 * `S` (in normal mode): forward delete one character and enter insert mode
