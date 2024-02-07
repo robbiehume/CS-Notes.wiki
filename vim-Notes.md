@@ -44,6 +44,7 @@
 
 **To indent multiple lines**: enter visual mode then select the lines the do `>`
     * Can do `2>` or any other number to do multiple tabs
+    * Can also just do `2>>` (no visual mode) to tab 2 lines starting from the current one (current + next)
 
 ## Keyboard shortcuts
 * `I` (in normal mode): insert before the first non-blank character of the line
