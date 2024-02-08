@@ -100,9 +100,10 @@ ___
               log = diff-highlight | less
               show = diff-highlight | less
               diff = diff-highlight | less
-      ```
+          ```
 * **Convert binary file to text file**: `strings <path_to_binary_file>`
 * **Run command as root with login environment**: `sudo bash -lc "<command>"`
 * **Run command as different user** `sudo -u <user>`
 * **Run a bash script with current environment** ([link](https://stackoverflow.com/questions/14744904/how-to-execute-script-in-the-current-shell-on-linux)): `. <script_name>`
+* **zip directory without including the directory name ([link]((https://unix.stackexchange.com/questions/245856/zip-a-file-without-including-the-parent-directory)): `zip -j <name to give zip file> <path to zip>`
 
