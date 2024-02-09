@@ -53,11 +53,12 @@ Welcome to the CS-Notes wiki!
 **Single topic pages**
 * [git notes](https://github.com/robbiehume/CS-Notes/wiki/Git-Notes)
 * [vim notes](https://github.com/robbiehume/CS-Notes/wiki/vim-notes)
+* [Regular Expressions](https://github.com/robbiehume/CS-Notes/wiki/Regular-Expressions-(regex))
 * [Linux / Bash CLI shortcuts](https://github.com/robbiehume/CS-Notes/wiki/Linux---Bash-CLI-shortcuts)
 * [MS Windows Shortcuts](https://github.com/robbiehume/CS-Notes/wiki/Microsoft-Windows-Shortcuts)
 * [Doxygen / LaTeX](https://github.com/robbiehume/CS-Notes/wiki/Doxygen-%5C-LaTeX)
 * [IDE Notes (VS Code, IntelliJ)](https://github.com/robbiehume/CS-Notes/wiki/IDE-Notes)
 * [Ansible](https://github.com/robbiehume/CS-Notes/wiki/Ansible)
-* [Testing](https://github.com/robbiehume/CS-Notes/wiki/Testing)\
+* [Testing](https://github.com/robbiehume/CS-Notes/wiki/Testing)
 * [Refactoring](https://github.com/robbiehume/CS-Notes/wiki/Refactoring)
 
