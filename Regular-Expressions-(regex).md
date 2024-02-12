@@ -29,6 +29,7 @@ Notes
 * `\S`: any non-whitespace character
 * `\b`: word boundary character; helps find words starting or ending with certain characters 
     * For vim search, it uses `\<` and `\>` instead
+    * Ex: `\b[Aa]uth` finds any word starting with "Auth" or "auth"
 * `^`: starts with; is different than the ^ in [^abc]
     * Ex. `^Hello`: only lines that start "Hello" 
 * `$`: ends with
