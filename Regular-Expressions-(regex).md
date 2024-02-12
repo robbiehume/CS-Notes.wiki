@@ -26,6 +26,8 @@ Notes
 * `\s`: any whitespace character (space, tab, newline, etc.)
     * Ex. `.*`: any amount of whitespace
 * `\S`: any non-whitespace character
+* `\b`: word boundary character; helps find words starting or ending with certain characters 
+    * For vim search, it uses `\<` and `\>` instead
 * `^`: starts with; is different than the ^ in [^abc]
     * Ex. `^Hello`: only lines that start "Hello" 
 * `$`: ends with
