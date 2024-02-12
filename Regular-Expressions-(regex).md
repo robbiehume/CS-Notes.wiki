@@ -41,6 +41,7 @@ Notes
     * Ex: `(\w+ (\d+))` turns Jan 1999 into 2 groups: Jan 1999 and 1999
 * `|`: can use a pipe to specify multiple different options
     * Ex: `(cats|dogs)$` matches "I love cats" and "I love dogs"
+* `(?i)`: case-insensitive mode; add it to beginning of regex
 
 
 
