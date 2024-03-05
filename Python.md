@@ -15,6 +15,18 @@ General resource websites:
 * [Python testing notes](https://github.com/robbiehume/CS-Notes/wiki/Testing#python-pytest)
 ---
 
+## General Notes
+* Check if variable or attribute exists, without causing an error if it doesn't:
+    * ```python
+      if 'myVar' in locals():
+          # myVar exists in local scope
+      if 'myVar' in globals():
+          # myVar exists in global scope
+      if hasattr(obj, 'attr_name'):
+          # obj.attr_name exists
+      ```
+
+
 # Python Environment Notes
 ### pip
 * PyPI is the central repository of software that pip uses to download from 
@@ -49,6 +61,7 @@ General resource websites:
 * Dictionary unions: `d1 | d2` results in new dictionary resulting from the union of d1 and d2
     * Can use `|=` to do an in-place union: `d1 |= d2` // will make d1 equal to the resulting union 
 * String methods to remove prefix and suffixes: `.removeprefix()` and `.removesuffix()`
+
 
 # Python Language Notes
 ### Variables and parameter passing
