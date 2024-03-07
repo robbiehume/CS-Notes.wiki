@@ -49,6 +49,7 @@
 ### systemd 
 * [systemd essentials](https://www.digitalocean.com/community/tutorials/systemd-essentials-working-with-services-units-and-the-journal)
 * [understanding systems units and unit files (more recently updated)](https://www.digitalocean.com/community/tutorials/understanding-systemd-units-and-unit-files)
+* [systemd service unit files](https://www.freedesktop.org/software/systemd/man/latest/systemd.exec.html)
 
 ### Processes & Jobs
 * [Linux processes overview (with good diagrams)](https://devconnected.com/understanding-processes-on-linux/)
