@@ -79,3 +79,6 @@ General resource websites:
 * **Create dictionary from two diffferent sequences / collections**: `dict(zip(list1, list2))`
 * **Update multiple key/value pairs in a dticitonary**: `d1.update(key1=val1, key2=val2)` or `d1.update({'key1': 'val1', 'key2': 'val2'})`
     * Ex: `class_grades.update(algebra='A', english='B')`
+
+### Dictionaries:
+* [setdefault()](https://www.programiz.com/python-programming/methods/dictionary/setdefault)
