@@ -81,4 +81,5 @@ General resource websites:
     * Ex: `class_grades.update(algebra='A', english='B')`
 
 ### Dictionaries:
+* [Dictionary methods](https://www.programiz.com/python-programming/methods/dictionary)
 * [setdefault()](https://www.programiz.com/python-programming/methods/dictionary/setdefault)
