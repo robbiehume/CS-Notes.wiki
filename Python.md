@@ -40,6 +40,7 @@ General resource websites:
 #### Tips
 * **See package dependencies**: `pipdeptree`
     * Install it first with `pip install pipdeptree`
+* **Loop through n first elements in list** [link](https://stackoverflow.com/questions/2688079/how-to-iterate-over-the-first-n-elements-of-a-list): `for item in itertools.islice(my_list, n)`
 
 ### Wheel files (.whl)
 * [What are python wheels](https://realpython.com/python-wheels/)
