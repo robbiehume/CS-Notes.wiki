@@ -84,3 +84,6 @@ General resource websites:
 ### Dictionaries:
 * [Dictionary methods](https://www.programiz.com/python-programming/methods/dictionary)
 * [setdefault()](https://www.programiz.com/python-programming/methods/dictionary/setdefault)
+
+### Generators:
+* (Generators (Real Python))[https://realpython.com/introduction-to-python-generators/#building-generators-with-generator-expressions]
