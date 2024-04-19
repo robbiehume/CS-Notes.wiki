@@ -65,3 +65,6 @@ Processes
 ## logrotate
 * Should use copytruncate instead of (or with?) create so that the programs writing to the file don't potentially get thrown off with a file descriptor change 
 * https://www.digitalocean.com/community/tutorials/how-to-manage-logfiles-with-logrotate-on-ubuntu-20-04
+
+## Crons
+* https://phoenixnap.com/kb/how-to-list-display-view-all-cron-jobs-linux
