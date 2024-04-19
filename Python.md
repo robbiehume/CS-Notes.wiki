@@ -15,6 +15,11 @@ General resource websites:
 * [Python testing notes](https://github.com/robbiehume/CS-Notes/wiki/Testing#python-pytest)
 ---
 
+
+## Look into
+* **funcy**: https://funcy.readthedocs.io/en/stable/overview.html
+* **pprint**: https://docs.python.org/3/library/pprint.html
+
 ## General Notes
 * Check if variable or attribute exists, without causing an error if it doesn't:
     * ```python
