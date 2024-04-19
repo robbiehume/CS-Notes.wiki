@@ -7,6 +7,7 @@ Colab Notebooks
 Links
 * [Python Functions: Lambdas, Closures, Decorators, and Currying](https://betterprogramming.pub/python-functions-lambdas-closures-decorators-and-currying-83165d099abe)
 * [Intro to Advanced Python Topics](https://python-course.eu/advanced-python/)
+* [Good example project](https://realpython.com/site-connectivity-checker-python/)
 
 General resource websites:
 * [Real Python](https://realpython.com)
