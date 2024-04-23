@@ -47,7 +47,11 @@ ___
 * **grep**:
     * **Find word in files of local directory:** `grep <word> ./*`
         * Can add flags:
-            * `-i`: ignore case; `-r`: recursive; `-n`:include line number; `-l`: only show filename 
+            * `-i`: ignore case
+            * `-v`: inverse
+            * `-r`: recursive 
+            * `-n`: include line number
+            * `-l`: only show filename 
 
 * **find:** `find <path> -name <file_name>`
     * **Find file starting from current directory**: `find . -name file.*`
