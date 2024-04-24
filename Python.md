@@ -31,6 +31,8 @@ General resource websites:
       if hasattr(obj, 'attr_name'):
           # obj.attr_name exists
       ```
+* Convert str to json, only if it exists
+    * `data = json.loads(body) if (body := event.get("body")) else body`
 
 
 # Python Environment Notes
