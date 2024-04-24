@@ -53,6 +53,8 @@
 * `Ctrl-R-"` (in insert mode): paste from vim register
 * `".[p / P]` (in normal mode): paste last inserted text
 * `x / X` (in normal mode): delete one character forward / back and stay in normal mode
+* `Ctrl-V`: record keystroke to get exact key binding
+    * Example: converts "Ctrl-S" to "^S"
 
 #### vimdiff
 * `Ctrl-W-W`: move between windows
