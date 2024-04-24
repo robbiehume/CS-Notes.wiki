@@ -189,6 +189,16 @@ Pros and Cons of Severless:
     * Website hosting: storing static content (HTML/CSS, JS, etc.)
     * Database backups: store a snapshot of a database
     * Data processing pipelines 
+* S3 bucket static website hosting
+    * Inside the bucket go to the 'Properties' tab and go to the bottom and click the edit button in Static website hosting
+    * Click 'Enable' under static website hosting 
+    * Choose 'Host a static website'
+    * Set index.html as the index document
+    * Then go to the permissions tab and turn on 'Block all public access'
+    * Then edit the bucket policy:
+        * ```json
+          {"Sid": "Access-to-specific-VPCE-only", "Effect": "Allow", "Principal": "*", "Action": "s3:GetObject", "Resource": ["<bucket ARN>/*",	"<bucket ARN>"], "Condition": {"StringEquals": {"aws:sourceVpc": ["vpc-123abc"]}}}
+          ```
 
 ## VPC
 * [VPC basics](https://docs.aws.amazon.com/vpc/latest/userguide/configure-your-vpc.html#vpc-subnet-basics)
