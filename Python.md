@@ -83,6 +83,9 @@ General resource websites:
 ### Dunder Methods (aka Magic Methods)
 * Dunder methods are methods that allow instances of a class to interact with the built-in functions and operators of the language
 
+### ** (un)packing
+* [Use of double asterisk (**) in python](https://gaurav-patil21.medium.com/use-of-double-asterisk-in-python-962e83b63768)
+
 ## Add to google colab:
 * **String methods**: `.startswith()` and `.endswith()` instead of string slicing
     * [List of string methods](https://www.programiz.com/python-programming/methods/string)
