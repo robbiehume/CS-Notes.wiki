@@ -29,7 +29,7 @@
 
 **Table alisases**:
 * ```sql
-     SELECT [t.id](http://t.id/)
+     SELECT t.id
      FROM table_name t    // or FROM table_name AS t
   ```
 
