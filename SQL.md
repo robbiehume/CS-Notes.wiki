@@ -55,6 +55,7 @@
 * It's used with aggregate functions and used in collaboration with the SELECT statement to arrange identical data into groups
 * Can use column numbers (1, 2, etc.) instead of names. The numbers correspond to the order of the columns in the select statement
   * This is especially beneficial when a column in the select is an expression
+* When doing a `COUNT()` on a query with a `GROUP BY`, it will give a count for each of the groups
  
 **`ORDER BY`**:
 * You don't need to SELECT the column you're applying the ORDER BY to
@@ -72,6 +73,7 @@
 **`COUNT()`**:
 * By default, COUNT will include duplicate values in the count. It essentially counts all rows for which there is a non-null value in the column
 * If only wanting to count the unique values in a column you can do `COUNT(DISTINCT <col_name>)`
+* When doing a `COUNT()` on a query with a `GROUP BY`, it will give a count for each of the groups
  
 **`UNION`**:
 
