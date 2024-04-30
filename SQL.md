@@ -49,6 +49,11 @@
 * **Foreign key**: a field/column in the table that is the primary key in another table
 
 
+## General Notes
+* **`explain`**: In MySQL / MariaDB (different keyword in others?), you can add "explain" to the beginning of the query to see each step it takes
+    * If any of the query steps say "Using full table", then it's potentially making your query slower
+
+
 ## Operators 
 
 **`GROUP BY`**:
