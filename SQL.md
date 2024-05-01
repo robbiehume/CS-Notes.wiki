@@ -52,6 +52,7 @@
 ## General Notes
 * **`explain`**: In MySQL / MariaDB (different keyword in others?), you can add "explain" to the beginning of the query to see each step it takes
     * If any of the query steps say "Using full table", then it's potentially making your query slower
+* **`\G`**: in MySQL / MariaDB can add `\G` to the end before (or instead of) the semicolon to display a better row format for the results
 
 
 ## Operators 
