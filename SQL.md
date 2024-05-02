@@ -2,6 +2,7 @@
 * https://content.codecademy.com/courses/sql-intensive/reference-guide-queries.pdf?_gl=1*1l6dyh6*_ga*NzA5ODM3ODEzMy4xNjc5NTgzMzE4*_ga_3LRZM6TM9L*MTY3OTU4MzMyNS4xLjEuMTY3OTU4MzYyMy41OC4wLjA.
 * https://www.codecademy.com/learn/learn-sql/modules/learn-sql-manipulation/cheatsheet
 * https://www.codecademy.com/resources/docs/sql/commands/group-by?page_ref=catalog
+* [Write SQL like a pro](https://medium.com/learning-sql/writing-sql-like-a-pro-advanced-techniques-showcased-in-a-real-life-scenario-2811a848d34a)
  
 ### SQL software
   * Squirrel, toad 
