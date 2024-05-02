@@ -16,6 +16,11 @@
 * Search for a word, highlight and delete it, then replace it, enter Normal mode and press `.` to replace the next occurrence
 * Can press `n` to go to the next highlighted occurrence and skip the current one without replacing it  
 
+**Find and replace current or multiple lines** ([Link](https://www.baeldung.com/linux/vim-search-replace))
+* **Current line**: `s/<search_term>/<replace_term>/g`
+* **Current line and n lines after**: `s/<search_term>/<replace_term>/g n`
+* **Range of lines**: `start_line_number, end_line_number s/<search_term>/<replace_term>/g`
+
 
 
 **Copy lines without line numbers (due to mouse=a not allowing copy select):**
