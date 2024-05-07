@@ -177,6 +177,7 @@ Pros and Cons of Severless:
 ### AWS Lambda Functions:
 * Event-driven approach; code functions only run when a trigger occurs
     * Ex: if a file is uploaded to an S3 storage bucket, take a certain action
+* [AWS CLI download lambda](https://stackoverflow.com/questions/41205890/download-an-already-uploaded-lambda-function)
 
 
 ## S3 (simple storage service) buckets 
