@@ -222,24 +222,24 @@
 * In order to build a string with substitutions
 
 ```python
-    def insert_keywords(cursor, r_id, keywords):
-        keyword_list = ''
-        sql = "INSERT INTO phrases (p_id, p_text) SELECT uuid(), kw.txt FROM phrases p RIGHT OUTER JOIN ("
-        sql_dict = {}
-        for keyword in keywords.split(','): 
-            kw_trimmed = ' '.join(keyword.strip().split())
-            if not kw_trimmed:
-                continue
-            keyword_list += f'%({kw_trimmed})s, '
-            sql += f'(SELECT %({kw_trimmed})s AS txt) union '
-            sql_dict[f'{kw_trimmed}'] = kw_trimmed
-        sql = sql[0:-7]
-        sql += ") kw ON lower(p.p_text) = lower(kw.txt) WHERE p.p_id is null"
-        
-        cursor.execute(sql, sql_dict)
-        
-        cursor.execute(f''' INSERT INTO r_phrases (r_id, p_id) 
-                                SELECT %(r_id)s, p_id
-                                FROM phrases WHERE p_text IN ({keyword_list[:-2]}) '''
-                                , { 'r_id': r_id, **sql_dict})
+def insert_keywords(cursor, r_id, keywords):
+    keyword_list = ''
+    sql = "INSERT INTO phrases (p_id, phrase_text) SELECT uuid(), kw.txt FROM phrases p RIGHT OUTER JOIN ("
+    sql_dict = {}
+    for keyword in keywords.split(','): 
+        kw_trimmed = ' '.join(keyword.strip().split())
+        if len(kw_trimmed) > 255 or not kw_trimmed:
+            continue
+        keyword_list += f'%({kw_trimmed})s, '
+        sql += f'(SELECT %({kw_trimmed})s AS txt) union '
+        sql_dict[f'{kw_trimmed}'] = kw_trimmed
+    sql = sql[0:-7]
+    sql += ") kw ON lower(p.phrase_text) = lower(kw.txt) WHERE p.p_id is null"
+    
+    cursor.execute(sql, sql_dict)
+    
+    cursor.execute(f''' INSERT INTO r_phrases (r_id, p_id) 
+                            SELECT %(r_id)s, p_id 
+                            FROM phrases WHERE phrase_text IN ({keyword_list[:-2]}) '''
+                            , { 'r_id': r_id, **sql_dict})
 ```
