@@ -68,7 +68,7 @@ Processes
 * Should use copytruncate instead of (or with?) create so that the programs writing to the file don't potentially get thrown off with a file descriptor change 
 * https://www.digitalocean.com/community/tutorials/how-to-manage-logfiles-with-logrotate-on-ubuntu-20-04
 * For a sample file look at: [/misc/sample_logrotate](https://github.com/robbiehume/CS-Notes/blob/main/misc/sample_logrotate)
-    * The file goes in /etc/logrotate.d
+    * The file goes in /etc/logrotate.d and need to set permissions to 644
 
 ## Crons
 * https://phoenixnap.com/kb/how-to-list-display-view-all-cron-jobs-linux
