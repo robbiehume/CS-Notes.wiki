@@ -19,7 +19,7 @@
 
 **Find and replace current or multiple lines** ([Link](https://www.baeldung.com/linux/vim-search-replace))
 * **Current line**: `s/<search_term>/<replace_term>/g`
-* **Current line and n lines after**: `s/<search_term>/<replace_term>/g n`
+* **Current line and n-1 lines after**: `s/<search_term>/<replace_term>/g n`
 * **Range of lines**: `start_line_number, end_line_number s/<search_term>/<replace_term>/g`
 
 
