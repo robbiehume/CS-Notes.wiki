@@ -30,6 +30,7 @@ Links:
 **Set git name and email**:
 * `git config --global user.name "Robbie Hume"`
 * `git config --global user.email "<email>"`
+* [Git config file locations](https://www.theserverside.com/blog/Coffee-Talk-Java-News-Stories-and-Opinions/Where-system-global-and-local-Windows-Git-config-files-are-saved)
 
 **Clone a remote repo:** `git clone <url> <where to clone>`
 * If cloning to current directory, just do `git clone <url>`
