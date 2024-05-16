@@ -52,6 +52,7 @@
 * [systemd service unit files](https://www.freedesktop.org/software/systemd/man/latest/systemd.exec.html)
 * The .service file goes in /etc/systemd/system/homepage_banners.service
 * Enable on startup: `sudo systemctl enable <service_name>`
+* Environment variables for service: look at [sample_systemd.service](https://github.com/robbiehume/CS-Notes/blob/main/misc/sample_systemd.service)
 
 ### Processes & Jobs
 * [Linux processes overview (with good diagrams)](https://devconnected.com/understanding-processes-on-linux/)
