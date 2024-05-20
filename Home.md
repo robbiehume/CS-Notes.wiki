@@ -32,6 +32,7 @@ Welcome to the CS-Notes wiki!
 * [Memory Management](https://github.com/robbiehume/CS-Notes/wiki/Memory-Management)
 * [Linux OS Notes](https://github.com/robbiehume/CS-Notes/wiki/Linux-OS-Notes)
 * [Linux / Unix History](https://github.com/robbiehume/CS-Notes/wiki/Linux-%5C-Unix-History)
+* [Linux / Bash CLI shortcuts](https://github.com/robbiehume/CS-Notes/wiki/Linux---Bash-CLI-shortcuts)
 
 **Languages**
 * [Python](https://github.com/robbiehume/CS-Notes/wiki/Python)
@@ -54,7 +55,6 @@ Welcome to the CS-Notes wiki!
 * [git notes](https://github.com/robbiehume/CS-Notes/wiki/Git-Notes)
 * [vim notes](https://github.com/robbiehume/CS-Notes/wiki/vim-notes)
 * [Regular Expressions](https://github.com/robbiehume/CS-Notes/wiki/Regular-Expressions-(regex))
-* [Linux / Bash CLI shortcuts](https://github.com/robbiehume/CS-Notes/wiki/Linux---Bash-CLI-shortcuts)
 * [MS Windows Shortcuts](https://github.com/robbiehume/CS-Notes/wiki/Microsoft-Windows-Shortcuts)
 * [Doxygen / LaTeX](https://github.com/robbiehume/CS-Notes/wiki/Doxygen-%5C-LaTeX)
 * [IDE Notes (VS Code, IntelliJ)](https://github.com/robbiehume/CS-Notes/wiki/IDE-Notes)
