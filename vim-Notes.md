@@ -1,4 +1,5 @@
 **Links**:
+* [Mapping explanation](https://dev.to/iggredible/basic-vim-mapping-5ahj)
 * [vim reference guide (intro)](https://learnbyexample.github.io/vim_reference/Introduction.html)
 * [vim reference guide (normal mode)](https://learnbyexample.github.io/vim_reference/Normal-mode.html)
 * [Mapping explanations](https://dev.to/iggredible/basic-vim-mapping-5ahj)
@@ -65,7 +66,7 @@
 ## CLI commands
 * `:register`: see the current values of all the registers
 
-#### vimdiff
+## vimdiff
 * `Ctrl-W-W`: move between windows
 * `Ctrl-W-=`: set window sizes equal 
 * When `:set mouse=a` is set, you can use the mouse to move the divider 
