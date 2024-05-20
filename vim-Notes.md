@@ -62,6 +62,9 @@
 * `Ctrl-V`: record keystroke to get exact key binding
     * Example: converts "Ctrl-S" to "^S"
 
+## CLI commands
+* `:register`: see the current values of all the registers
+
 #### vimdiff
 * `Ctrl-W-W`: move between windows
 * `Ctrl-W-=`: set window sizes equal 
