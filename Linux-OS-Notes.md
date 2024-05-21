@@ -31,7 +31,7 @@
 * [systemctl vs service command](https://www.makeuseof.com/service-vs-systemctl-in-linux/)
 * [systemd service unit configuration](https://www.freedesktop.org/software/systemd/man/255/systemd.service.html)
 * [systemd service execution environment config](https://www.freedesktop.org/software/systemd/man/latest/systemd.exec.html)
-* [systemd unit configuration](https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html)
+* [systemd unit configuration files (drop-in directory)](https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html)
 
 ### systemctl
 * [using systemctl to manage systems services](https://www.digitalocean.com/community/tutorials/how-to-use-systemctl-to-manage-systemd-services-and-units)
@@ -51,6 +51,7 @@
 * The .service file goes in /etc/systemd/system/homepage_banners.service
 * Enable on startup: `sudo systemctl enable <service_name>`
 * Environment variables for service: look at [sample_systemd.service](https://github.com/robbiehume/CS-Notes/blob/main/misc/sample_systemd.service)
+* Run script before starting: `ExecStartPre`
 
 ### Processes & Jobs
 * [Linux processes overview (with good diagrams)](https://devconnected.com/understanding-processes-on-linux/)
