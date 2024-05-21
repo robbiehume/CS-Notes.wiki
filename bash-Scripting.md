@@ -101,8 +101,11 @@
 * **Evaluating variables in a string**: [link](https://stackoverflow.com/questions/18219262/evaluating-variables-in-a-string-in-bash)
 * **Understanding backtick**: [link](https://unix.stackexchange.com/questions/48392/understanding-backtick)
 * **eval command**: [link](https://phoenixnap.com/kb/bash-evalhttps://phoenixnap.com/kb/bash-eval)
+
+### Commands for specific scenarios
 * **Run command as root with login environment**: `sudo bash -lc "<command>"`
 * **Run command as different user** `sudo -u <user>`
 * **Run a bash script with current environment** ([link](https://stackoverflow.com/questions/14744904/how-to-execute-script-in-the-current-shell-on-linux)): `. <script_name>`
-* **Get absolute path to parent directory of running script**: `dirname "$(realpath $0)"
-`
+* **Get absolute path to parent directory of running script**: `dirname "$(realpath $0)"`
+* **Get last argument passed to function or script** ([link](https://stackoverflow.com/questions/1853946/getting-the-last-argument-passed-to-a-shell-script)): `${@: -1}` or `for last; do true; done` //value will be in $last
+
