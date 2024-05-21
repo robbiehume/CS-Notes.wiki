@@ -104,6 +104,7 @@ Links:
       * `-d` deletes the local branch only if you have already pushed and merged it with your remote branches
       * Can use `-D` (-d --force) to delete the branch regardless of its push and merge status
     * **Delete branch from remote repo**: `git push -d origin <branch_name>`
+    * **Delete local reference to deleted remote branch**: `git remote update origin --prune`
 * Branching strategies
     * [Git Flow](https://nvie.com/posts/a-successful-git-branching-model/)
     * [GitHub Flow](https://docs.github.com/en/get-started/quickstart/github-flow)
