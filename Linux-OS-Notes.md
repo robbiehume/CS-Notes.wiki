@@ -29,17 +29,14 @@
 
 ## systemd, systemctl, and service
 * [systemctl vs service command](https://www.makeuseof.com/service-vs-systemctl-in-linux/)
+* [systemd service unit configuration](https://www.freedesktop.org/software/systemd/man/255/systemd.service.html)
 * [systemd service execution environment config](https://www.freedesktop.org/software/systemd/man/latest/systemd.exec.html)
-* [systemd service unit files](https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html)
+* [systemd unit configuration](https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html)
 
 ### systemctl
 * [using systemctl to manage systems services](https://www.digitalocean.com/community/tutorials/how-to-use-systemctl-to-manage-systemd-services-and-units)
 * Service application actions
-    * Status: `sudo systemctl status <application>`
-    * Starting: `sudo systemctl start <application>`
-    * Stopping: `sudo systemctl stop <application>`
-    * Start on boot: `sudo systemctl enable <application>` // run disable to no longer start at boot 
-    * Restart: `sudo systemctl restart <application>`
+    * Status: `sudo systemctl status <application>`; Starting: `sudo systemctl start <application>`; Stopping: `sudo systemctl stop <application>`; Start on boot: `sudo systemctl enable <application>` // run disable to no longer start at boot; Restart: `sudo systemctl restart <application>`
     * Reload: `sudo systemctl reload <application>`
     * Reload config w/o restarting if possible, if not then restart: `sudo systemctl reload-or-restart <application>`
         * Some services don't support reload, so this is a good command if you're not sure if it does or doesn't 
