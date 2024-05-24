@@ -67,6 +67,9 @@ ___
     * **Copy all files in directory to another: `cp -r /source_dir/. /dest_dir/`
     * **Preserve metadata and other properties of the file**: `cp -a src dest`
 
+* **compgen**: see all available commands, aliases, and functions
+    * `compgen -c`
+
 * **sed** :
 
 * **Search command history**: 
