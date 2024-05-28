@@ -27,12 +27,13 @@
         * Ex: if the `/contact` link is clicked, Vue will intercept the request and render the Contact component 
 
 ## Vue.js tutorial (each section is a link to the tutorial page)
+
 ### [Declarative Rendering](https://vuejs.org/tutorial/#step-2)
 * **`ref()`** can take any value type and create an object that exposes the inner value under a `.value` property
 * **`reactive()`**: unlike a ref which wraps the inner value in a special object, `reactive()` makes an object itself reactive
 * Reactive state declared in the component's `<script setup>` block can be used directly in the template
 * You can render dynamic text based on the value of a ref or reactive object using the mustache `{{ }}` syntax:
-    * ```
+    * ```js
       const message = ref('Hello World!')
       <h1>{{ message }}</h1>
       ```
@@ -43,8 +44,24 @@
 * To bind an attribute to a dynamic value, we use the `v-bind` directive: `<div v-bind:id="dynamicId"></div>`
 * A directive is a special attribute that starts with the `v-` prefix
 * The part after the colon (`:id`) is the "argument" of the directive. Here, the element's `id` attribute will be synced with the `dynamicId` property from the component's state
-Because v-bind is used so frequently, it has a dedicated shorthand syntax: `<div :id="dynamicId"></div>`
+* Because v-bind is used so frequently, it has a dedicated shorthand syntax of just `:`; `<div :id="dynamicId"></div>`
+* `v-bind` can work with other attributes such as class: `<h1 :class="dynamicClass">header</h1>`
 
+### [Event Listeners](https://vuejs.org/tutorial/#step-4) (`v-on`)
+* We can listen to DOM events using the `v-on` directive: `<button v-on:click="increment">{{ count }}</button>`
+* Due to its frequent use, `v-on` also has a shorthand syntax (`@`): `<button @click="increment">{{ count }}</button>`
+    * In this example, `increment` is referencing an increment function declared in `<script setup>`
+        * `function increment(){count.value++}`
+
+### [Form Bindings](https://vuejs.org/tutorial/#step-5)
+* Using `v-bind` and `v-on` together, we can create two-way bindings on form input elements:
+    * ```js
+      <input :value="text" @input="onInput">
+      function onInput(e) {
+        // a v-on handler receives the native DOM event as the argument
+        text.value = e.target.value
+      }
+      ```
 
 ## Vue directives / events
 * A directive is a special attribute that starts with the `v-` prefix
