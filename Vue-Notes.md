@@ -26,67 +26,28 @@
         * It also also takes over the linking and routing of other pages on the site 
         * Ex: if the `/contact` link is clicked, Vue will intercept the request and render the Contact component 
 
-## Creating a Vue app
-* Create the Vue app: `const app = Vue.createApp()`
-* Then need to attach it to an element in the DOM: `app.mount('#<element_id>')`
-* By doing this, Vue will then control anything within that element 
-    * This includes any kind of dynamic data we want to output inside the element or any events or interactions that occur inside it (mouse click or movement events)
-    * Ex: if a user clicked on a button inside a controlled div, then we could have it so that Vue reacts a certain way
-* In order to control a Vue app section, need to pass a root component object to `Vue.createApp()`
-    * This object will be the component controlling the defined app element  
-    * Inside the object, you can include any data, functions, etc. you want to give it access to 
-    * Can also include the component HTML template that will be rendered inside the app element 
-    * It's better to define the template within the HTML file though 
-* The HTML (template) within the controlled element can have dynamic data output to it
-* The purpose of using Vue is to make websites, or widgets within a website, more interactive and dynamic
-    * One part of this is being able to output dynamic variables / data 
-    * Ex: dynamically displaying a certain value based upon which button was clicked 
-    * It doesn't matter what type the dynamic data is 
-* We do this by adding a `data()` function and `methods` property
-    * <table><tr>
-          <th>app.js</th>
-          <th>index.html</th>
-      </tr><tr><td>
-
-      ```javascript 
-      const app = Vue.createApp({
-          data() {
-              return {
-                  title: 'Harry Potter',
-                  author: 'JK Rowling'
-              }
-          },
-          methods: {
-              changeTitle() {
-                  this.title = 'Fantastic Beasts'
-              }
-          }
-      });
-      app.mount('#app');
+## Vue.js tutorial (each section is a link to the tutorial page)
+### [Declarative Rendering](https://vuejs.org/tutorial/#step-2)
+* **`ref()`** can take any value type and create an object that exposes the inner value under a `.value` property
+* **`reactive()`**: unlike a ref which wraps the inner value in a special object, `reactive()` makes an object itself reactive
+* Reactive state declared in the component's `<script setup>` block can be used directly in the template
+* You can render dynamic text based on the value of a ref or reactive object using the mustache `{{ }}` syntax:
+    * ```
+      const message = ref('Hello World!')
+      <h1>{{ message }}</h1>
       ```
-      </td><td>
+* The content inside the mustaches isn't limited to just identifies or paths - you can use and valid JS expression:
+    * `<h1>{{ message.split('').reverse().join('') }}</h1>`
 
-      ```html 
-      ...
-      <div id="app">
-          <p>{{ title }} by {{ author }} (age {{ age }})</p>
-          <button v-on:click="age++">Increase age</button>
-          <button @click="changeTitle">Change book title</button>
-      </div>
-      ...
-      ```
-      </td></tr></table>
-* `methods` property
-    * With `methods: {...}` added to the `Vue.createApp()`, we can add functions that our Vue app can use
-    * This can be helpful to change variable values 
-* Can then call a defined method in the directive 
-    * `@click="changeTitle"`
-    * Can also pass in arguments: `@click="changeTitle('title1')"`
-* Can also change data within the HTML: 
-    * `<button @click="title = 'Fantastic Beasts'">Change book title</button>`
+### [Attribute Bindings](https://vuejs.org/tutorial/#step-3) (`v-bind`)
+* To bind an attribute to a dynamic value, we use the `v-bind` directive: `<div v-bind:id="dynamicId"></div>`
+* A directive is a special attribute that starts with the `v-` prefix
+* The part after the colon (`:id`) is the "argument" of the directive. Here, the element's `id` attribute will be synced with the `dynamicId` property from the component's state
+Because v-bind is used so frequently, it has a dedicated shorthand syntax: `<div :id="dynamicId"></div>`
 
 
 ## Vue directives / events
+* A directive is a special attribute that starts with the `v-` prefix
 * [List of Vue built-in directives](https://vuejs.org/api/built-in-directives.html)
 * [YouTube tutorial explanation (#2 and #3)](https://youtu.be/F7PLPJqVotk?t=813)
 * Vue directives can be added to HTML elements to allow us to react to certain events 
@@ -168,3 +129,61 @@
       ```
     * Then could output just the favorite books: `<p v-for:"book in filteredBooks"> {{ book.title }} </p>`
 
+## Creating a Vue app
+* Create the Vue app: `const app = Vue.createApp()`
+* Then need to attach it to an element in the DOM: `app.mount('#<element_id>')`
+* By doing this, Vue will then control anything within that element 
+    * This includes any kind of dynamic data we want to output inside the element or any events or interactions that occur inside it (mouse click or movement events)
+    * Ex: if a user clicked on a button inside a controlled div, then we could have it so that Vue reacts a certain way
+* In order to control a Vue app section, need to pass a root component object to `Vue.createApp()`
+    * This object will be the component controlling the defined app element  
+    * Inside the object, you can include any data, functions, etc. you want to give it access to 
+    * Can also include the component HTML template that will be rendered inside the app element 
+    * It's better to define the template within the HTML file though 
+* The HTML (template) within the controlled element can have dynamic data output to it
+* The purpose of using Vue is to make websites, or widgets within a website, more interactive and dynamic
+    * One part of this is being able to output dynamic variables / data 
+    * Ex: dynamically displaying a certain value based upon which button was clicked 
+    * It doesn't matter what type the dynamic data is 
+* We do this by adding a `data()` function and `methods` property
+    * <table><tr>
+          <th>app.js</th>
+          <th>index.html</th>
+      </tr><tr><td>
+
+      ```javascript 
+      const app = Vue.createApp({
+          data() {
+              return {
+                  title: 'Harry Potter',
+                  author: 'JK Rowling'
+              }
+          },
+          methods: {
+              changeTitle() {
+                  this.title = 'Fantastic Beasts'
+              }
+          }
+      });
+      app.mount('#app');
+      ```
+      </td><td>
+
+      ```html 
+      ...
+      <div id="app">
+          <p>{{ title }} by {{ author }} (age {{ age }})</p>
+          <button v-on:click="age++">Increase age</button>
+          <button @click="changeTitle">Change book title</button>
+      </div>
+      ...
+      ```
+      </td></tr></table>
+* `methods` property
+    * With `methods: {...}` added to the `Vue.createApp()`, we can add functions that our Vue app can use
+    * This can be helpful to change variable values 
+* Can then call a defined method in the directive 
+    * `@click="changeTitle"`
+    * Can also pass in arguments: `@click="changeTitle('title1')"`
+* Can also change data within the HTML: 
+    * `<button @click="title = 'Fantastic Beasts'">Change book title</button>`
