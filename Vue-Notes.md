@@ -62,6 +62,13 @@
         text.value = e.target.value
       }
       ```
+* To simplify this, you can replace the above code with one line: 
+    * `<input v-model="text">`
+* `v-model` automatically syncs the `<input>`'s value with the bound state, so we no longer need to use an event handler for that
+* `v-model` works not only on text inputs, but also on other input types such as checkboxes, radio buttons, and select dropdowns
+
+### [Conditional Rendering](https://vuejs.org/tutorial/#step-6) (`v-if`)
+* d
 
 ## Vue directives / events
 * A directive is a special attribute that starts with the `v-` prefix
