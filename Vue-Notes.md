@@ -53,7 +53,7 @@
     * In this example, `increment` is referencing an increment function declared in `<script setup>`
         * `function increment(){count.value++}`
 
-### [Form Bindings](https://vuejs.org/tutorial/#step-5)
+### [Form Bindings](https://vuejs.org/tutorial/#step-5) (`v-model`)
 * Using `v-bind` and `v-on` together, we can create two-way bindings on form input elements:
     * ```js
       <input :value="text" @input="onInput">
