@@ -12,6 +12,9 @@
 ## Overview
 * Vue is a JS framework for creating fast, reliable, and interactive web apps and pages 
     * Can also be used to create stand-alone widgets (i.e. search bar, contact form, or other interactive things)
+* Core features of Vue
+    * **Declarative Rendering**: Vue extends standard HTML with a template syntax that allows us to declaratively describe HTML output based on JavaScript state.
+    * **Reactivity**: Vue automatically tracks JavaScript state changes and efficiently updates the DOM when changes happen.
 * Vue uses components that can be injected into pages and re-used
 * Vue websites are usually SPAs (Single Page Application)
     * These are websites where the page routing is done in the browser and not on the server 
