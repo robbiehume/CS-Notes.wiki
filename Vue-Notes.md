@@ -91,7 +91,7 @@
     * Call [mutating methods](https://stackoverflow.com/questions/9009879/which-javascript-array-functions-are-mutating) on the source array: `todos.value.push(newTodo)`
     * Replace the array with a new one: `todos.value = todos.value.filter(/* ... */)`
 
-### [Computed Property](https://vuejs.org/tutorial/#step-8) (`computed`)
+### [Computed Property](https://vuejs.org/tutorial/#step-8) (`computed()`)
 * To build off the previous example, we can add a button to hide the completed items of the list
 * With `computed()` we can create a computed ref that computes its `.value` based on other reactive data sources
 * ```
