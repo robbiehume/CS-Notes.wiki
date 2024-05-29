@@ -68,7 +68,45 @@
 * `v-model` works not only on text inputs, but also on other input types such as checkboxes, radio buttons, and select dropdowns
 
 ### [Conditional Rendering](https://vuejs.org/tutorial/#step-6) (`v-if`)
-* d
+* You can use the v-if directive to conditionally render an element: `<h1 v-if="awesome">Vue is awesome!</h1>`
+    * This `<h1>` will be rendered only if the value of `awesome` is truthy. If `awesome` changes to a falsy value, it will be removed from the DOM
+* Can also use `v-else` and `v-else-if` to denote other branches of the condition:
+    * ```
+      <h1 v-if="awesome">Vue is awesome!</h1>
+      <h1 v-else>Oh no 😢</h1>
+      ```
+* For more details on `v-if` go to [this link](https://vuejs.org/guide/essentials/conditional.html)
+
+### [List Rendering](https://vuejs.org/tutorial/#step-7) (`v-for`)
+* Can use the `v-for` directive to render a list of elements based on a source array:
+    * ```
+      <ul>
+        <li v-for="todo in todos" :key="todo.id">
+          {{ todo.text }}
+        </li>
+      </ul>
+      ```
+* Notice that each todo object has a unique `id` and it's binded as the [special `key` attribute](https://vuejs.org/api/built-in-special-attributes.html#key) for each `<li>`. The `key` allows Vue to accurately move each `<li>` to match the position of its corresponding object in the array
+* There are two ways to update the list
+    * Call [mutating methods](https://stackoverflow.com/questions/9009879/which-javascript-array-functions-are-mutating) on the source array: `todos.value.push(newTodo)`
+    * Replace the array with a new one: `todos.value = todos.value.filter(/* ... */)`
+
+### [Computed Property](https://vuejs.org/tutorial/#step-8) (`computed`)
+* To build off the previous example, we can add a button to hide the completed items of the list
+* With `computed()` we can create a computed ref that computes its `.value` based on other reactive data sources
+* ```
+  import { ref, computed } from 'vue'
+  const hideCompleted = ref(false)
+  const todos = ref([
+    /* ... */
+  ])
+  const filteredTodos = computed(() => {
+    // return filtered todos based on `todos.value` & `hideCompleted.value`
+  })
+  ```
+* A computed property tracks other reactive state used in its computation dependencies. It caches the result and automatically updates it when its dependencies change
+* Computed properties are only for transforming data for the presentation layer, it should never alter/change the existing data
+
 
 ## Vue directives / events
 * A directive is a special attribute that starts with the `v-` prefix
