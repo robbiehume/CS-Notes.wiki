@@ -16,6 +16,7 @@
 * The purpose of using Vue is to make websites, or widgets within a website, more interactive and dynamic
 * Using [Single-File Components(SFCs)](https://vuejs.org/guide/scaling-up/sfc) allows us to avoid having to declare the `setup()` function to expose state and methods
     * Can just put the code inside a `<script setup> ... </script>` tag
+* **Progressive Web App (PWA)**: a web site/app that can be run anywhere and can even run in the background and/or without internet access; all the code is local, not individually fetched from the server
 
 ## Overview
 * Vue is a JS framework for creating fast, reliable, and interactive web apps and pages 
