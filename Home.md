@@ -49,7 +49,7 @@ Welcome to the CS-Notes wiki!
     * [Tomcat](https://github.com/robbiehume/CS-Notes/wiki/Tomcat)
 * [SQL](https://github.com/robbiehume/CS-Notes/wiki/SQL)
 * [bash scripting](https://github.com/robbiehume/CS-Notes/wiki/Bash-Scripting)
-* [PowerShell](https://github.com/robbiehume/CS-Notes/wiki/PowerShell-Notes)
+* [PowerShell](https://github.com/robbiehume/CS-Notes/wiki/PowerShell)
 * [PHP](https://github.com/robbiehume/CS-Notes/wiki/PHP)
 * [C / C++](https://github.com/robbiehume/CS-Notes/wiki/C-&-Cpp-Notes)
     * [Qt](https://github.com/robbiehume/CS-Notes/wiki/Qt-&-Qt-Creator)
