@@ -19,3 +19,8 @@
 * [Comparison link](https://www.codeinwp.com/blog/angular-vs-vue-vs-react/)
 
 
+## Syntax Notes
+* `||` operator in variable definition: [link](https://stackoverflow.com/questions/2802055/what-does-the-construct-x-x-y-mean)
+    * Ex. `z = x || y`: z will be set to x if x is 'truthy', otherwise it will be set to the value of y
+
+
