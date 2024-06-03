@@ -14,6 +14,8 @@
 ### General Notes
 * Vue doesn't require semicolons, but you can still use them if you want 
 * The purpose of using Vue is to make websites, or widgets within a website, more interactive and dynamic
+* Using [Single-File Components(SFCs)](https://vuejs.org/guide/scaling-up/sfc) allows us to avoid having to declare the `setup()` function to expose state and methods
+    * Can just put the code inside a `<script setup> ... </script>` tag
 
 ## Overview
 * Vue is a JS framework for creating fast, reliable, and interactive web apps and pages 
@@ -197,6 +199,15 @@
       }
       ```
     * Then could output just the favorite books: `<p v-for:"book in filteredBooks"> {{ book.title }} </p>`
+
+## Components / SFCs
+* Each SFC (.vue file) contains all the HTML, CSS, and JS needed for that component of the web page
+* To communicate between components you can use a pinia data store or an event bus
+* Ex: when a submit button is clicked in one component, have it display data in another component
+    * Inside the component with the button, have a function that updates the store
+    * Inside the other function, have an element that uses the store value as its data source
+    * When the button is clicked and the data is updated in the store, then the display data will automatically be updated in the other component 
+
 
 ## Creating a Vue app
 * Create the Vue app: `const app = Vue.createApp()`
