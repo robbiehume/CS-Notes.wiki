@@ -4,6 +4,12 @@
 * [Vue quick start docs](https://vuejs.org/guide/quick-start.html)
 * Vue Tutorial files: `/Users/rob/Vue-Tutorial`
 
+#### Topic pages
+* [Reactivity Fundamentals](https://vuejs.org/guide/essentials/reactivity-fundamentals.html)
+
+### API Styles:
+* [API styles guide](https://vuejs.org/guide/introduction.html#api-styles)
+* **Most notes in this wiki are formatted for the composition API**
 
 ### General Notes
 * Vue doesn't require semicolons, but you can still use them if you want 
@@ -30,6 +36,7 @@
 
 ### [Declarative Rendering](https://vuejs.org/tutorial/#step-2)
 * **`ref()`** can take any value type and create an object that exposes the inner value under a `.value` property
+    * In composition API, `ref()` is the recommended way to declare reactive state
 * **`reactive()`**: unlike a ref which wraps the inner value in a special object, `reactive()` makes an object itself reactive
 * Reactive state declared in the component's `<script setup>` block can be used directly in the template
 * You can render dynamic text based on the value of a ref or reactive object using the mustache `{{ }}` syntax:
