@@ -48,6 +48,7 @@ Welcome to the CS-Notes wiki!
 * [HTML](https://github.com/robbiehume/CS-Notes/wiki/HTML)
 * [JavaScript](https://github.com/robbiehume/CS-Notes/wiki/JavaScript)
     * [Vue](https://github.com/robbiehume/CS-Notes/wiki/Vue-Notes)
+    * [npm](https://github.com/robbiehume/CS-Notes/wiki/npm-notes)
 * [C / C++](https://github.com/robbiehume/CS-Notes/wiki/C-&-Cpp-Notes)
     * [Qt](https://github.com/robbiehume/CS-Notes/wiki/Qt-&-Qt-Creator)
 
