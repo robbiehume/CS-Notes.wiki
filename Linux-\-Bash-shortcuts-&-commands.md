@@ -119,5 +119,6 @@ ___
 * **Run a bash script with current environment** ([link](https://stackoverflow.com/questions/14744904/how-to-execute-script-in-the-current-shell-on-linux)): `. <script_name>`
 * **zip directory without including the directory name** ([link](https://unix.stackexchange.com/questions/245856/zip-a-file-without-including-the-parent-directory)): `zip -j <name to give zip file> <path to zip>`
     * or `zip -r`?
+* **Fill in environment variables in a file**: `envsubst "\${env_var1} \${env_var2}" < path/to/in_file > path/to/out_file`
 
 
