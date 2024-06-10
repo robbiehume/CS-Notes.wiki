@@ -32,7 +32,7 @@ Welcome to the CS-Notes wiki!
 * [Memory Management](https://github.com/robbiehume/CS-Notes/wiki/Memory-Management)
 * [Linux OS Notes](https://github.com/robbiehume/CS-Notes/wiki/Linux-OS-Notes)
 * [Linux / Unix History](https://github.com/robbiehume/CS-Notes/wiki/Linux-%5C-Unix-History)
-* [Linux / Bash CLI shortcuts](https://github.com/robbiehume/CS-Notes/wiki/Linux---Bash-CLI-shortcuts)
+* [Linux / Bash shortcuts & commands](https://github.com/robbiehume/CS-Notes/wiki/Linux-%5C-Bash-shortcuts-&-commands)
 
 **Languages**
 * [Python](https://github.com/robbiehume/CS-Notes/wiki/Python)
