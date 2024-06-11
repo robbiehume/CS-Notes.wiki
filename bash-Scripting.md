@@ -98,6 +98,12 @@
 
 ### Misc.
 * **Dynamic variable names**: [link](https://stackoverflow.com/questions/16553089/dynamic-variable-names-in-bash)
+    * ```
+      stg_release=1.0
+      env=stg
+      declare -n env_release="${env}_release"
+      echo $env_release ${!env_release}  // outputs: 1.0 stg_release
+      ```
 * **Evaluating variables in a string**: [link](https://stackoverflow.com/questions/18219262/evaluating-variables-in-a-string-in-bash)
 * **Understanding backtick**: [link](https://unix.stackexchange.com/questions/48392/understanding-backtick)
 * **eval command**: [link](https://phoenixnap.com/kb/bash-evalhttps://phoenixnap.com/kb/bash-eval)
