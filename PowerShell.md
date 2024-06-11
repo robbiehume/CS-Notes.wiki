@@ -1,4 +1,4 @@
-# PowerShell
+## Specific scenarios
 * **Trim / replace a string** ([link](https://stackoverflow.com/questions/14816571/powershell-remove-or-replace-quote-marks-from-variable))
 * **Join array object to string** ([link](https://stackoverflow.com/questions/7723584/powershell-how-do-i-convert-an-array-object-to-a-string-in-powershell))
 * **Split array** ([link](https://stackoverflow.com/questions/37480885/powershell-split-keeping-only-the-2-first-part-of-string)): 
@@ -14,4 +14,3 @@
     npm run build
     aws s3 sync dist s3://$service-s3_bucket/$version/dist/ --delete
     ```
-* d
