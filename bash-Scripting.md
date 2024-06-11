@@ -110,6 +110,7 @@
 * **Understanding backtick**: [link](https://unix.stackexchange.com/questions/48392/understanding-backtick)
 * **eval command**: [link](https://phoenixnap.com/kb/bash-evalhttps://phoenixnap.com/kb/bash-eval)
 * **Replace (first) occurrences of a string**: [link](https://stackoverflow.com/questions/13210880/replace-one-substring-for-another-string-in-shell-script)
+* **Get user input (and confirm?)**: [link](https://stackoverflow.com/questions/18544359/how-do-i-read-user-input-into-a-variable-in-bash)
 
 ### Commands for specific scenarios
 * **Run command as root with login environment**: `sudo bash -lc "<command>"`
