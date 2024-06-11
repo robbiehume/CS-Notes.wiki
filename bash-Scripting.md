@@ -5,6 +5,8 @@
 
 ## Specific notes
 - **Exit if error occurs**: `set -e`
+- **Output**:
+    - Can do `echo -e` or `printf` to interpret newline characters (\n)
 - **Variable**
     - Can do: `my name is $NAME_VAR` or `my name is ${NAME_VAR}`
 - **Increment number variable**
@@ -114,4 +116,5 @@
 * **Run a bash script with current environment** ([link](https://stackoverflow.com/questions/14744904/how-to-execute-script-in-the-current-shell-on-linux)): `. <script_name>`
 * **Get absolute path to parent directory of running script**: `dirname "$(realpath $0)"`
 * **Get last argument passed to function or script** ([link](https://stackoverflow.com/questions/1853946/getting-the-last-argument-passed-to-a-shell-script)): `${@: -1}` or `for last; do true; done` //value will be in $last
+
 
