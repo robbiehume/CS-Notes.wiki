@@ -1,7 +1,8 @@
 ## VS Code
 
 ### Shortcuts
-* Press F2 to do a refactor of all of that word (as if you were to do Ctrl/Cmd + D and select all one by one)
+* Press `F2` to do a refactor of all of that word (as if you were to do Ctrl/Cmd + D and select all one by one)
+* `Alt+Z`: toggle word wrap
 
 ### HTML/CSS & JavaScript
 * If you type `doc` then hit **tab**, it will import boilerplate HTML template
