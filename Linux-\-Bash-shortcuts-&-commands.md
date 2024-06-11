@@ -123,10 +123,3 @@ ___
 * **Show all aliases**: `alias`
 * **Get last dirname/filename of a file path** (basename): `basename /path/to/file` ; outputs **file**
 * **Get the name of the directory one level higher** (dirname): `dirname /path/to/file` ; outputs **/path/to**
-* **Dynamic variable name**:
-    * ```
-      stg_release=1.0
-      env=stg
-      declare -n env_release="${env}_release"
-      echo $env_release ${!env_release}  // outputs: 1.0 stg_release
-      ```
