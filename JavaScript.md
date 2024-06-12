@@ -23,4 +23,7 @@
 * `||` operator in variable definition: [link](https://stackoverflow.com/questions/2802055/what-does-the-construct-x-x-y-mean)
     * Ex. `z = x || y`: z will be set to x if x is 'truthy', otherwise it will be set to the value of y
 
+## Specific scenarios
+* **Get difference between two arrays**: [link](https://dev.to/oaraujocesar/how-to-get-the-difference-between-two-arrays-1hhc)
+
 
