@@ -122,6 +122,29 @@
 * A computed property tracks other reactive state used in its computation dependencies. It caches the result and automatically updates it when its dependencies change
 * Computed properties are only for transforming data for the presentation layer, it should never alter/change the existing data
 
+### [Lifecycle and Template Refs ](https://vuejs.org/tutorial/#step-9)
+* So far, Vue has been handling all the DOM updates for us, thanks to reactivity and declarative rendering. However, inevitably there will be cases where we need to manually work with the DOM
+* We can request a template ref - i.e. a reference to an element in the template - using the [special ref attribute](https://vuejs.org/api/built-in-special-attributes.html#ref):
+   * `<p ref="pElementRef">hello</p>`
+* To access the ref, we need to declare a ref with matching name: `const pElementRef = ref(null)`
+* It's initialized to `null` because the element doesn't exist yet when `<script setup>` is executed. The template ref is only accessible after the component is mounted
+* To run code after mount, can add put it inside `onMounted()`
+    * ```
+      onMounted(() => {
+          pElementRef.value.textContent = 'hi'  // changes the innerHTML from hello to hi
+      })
+      ```
+
+### [Computed Property](https://vuejs.org/tutorial/#step-10) (`watch()`)
+* `watch()` can directly watch a ref and take action when it changes
+* ```
+  const count = ref(0)
+  watch(count, (newCount) => {
+    // yes, console.log() is a side effect
+    console.log(`new count is: ${newCount}`)
+  })
+  ```
+* `watch()` can also watch other types of data sources - more details are covered in [Guide - Watchers](https://vuejs.org/guide/essentials/watchers.html).
 
 ## Vue directives / events
 * A directive is a special attribute that starts with the `v-` prefix
