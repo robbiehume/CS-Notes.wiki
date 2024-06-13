@@ -92,6 +92,9 @@
 ### [List Rendering](https://vuejs.org/tutorial/#step-7) (`v-for`)
 * Can use the `v-for` directive to render a list of elements based on a source array:
     * ```
+      let id = 0
+      const todos = ref([{id: id++, text: 'Learn HTML', done: true },{ id: id++, text: 'Learn JavaScript', done: true },{ id: id++, text: 'Learn Vue', done: false }])
+      ...
       <ul>
         <li v-for="todo in todos" :key="todo.id">
           {{ todo.text }}
