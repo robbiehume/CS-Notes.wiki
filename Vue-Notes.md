@@ -1,7 +1,7 @@
 #### Links
 * [Vue Youtube tutorial](https://www.youtube.com/playlist?list=PL4cUxeGkcC9hYYGbV60Vq3IXYNfDk8At1)
 * [Vue LinkedIn tutorial](https://www.linkedin.com/learning/vue-js-3-essential-training/emitting-updates?autoplay=true&u=2162610)
-* [Vue quick start docs](https://vuejs.org/guide/quick-start.html)
+* [Vue topic docs](https://vuejs.org/guide/quick-start.html)
 * Vue Tutorial files: `/Users/rob/Vue-Tutorial`
 
 #### Topic pages
@@ -20,22 +20,8 @@
 * **Progressive Web App (PWA)**: a web site/app that can be run anywhere and can even run in the background and/or without internet access; all the code is local, not individually fetched from the server
 
 
-## Overview
-* Vue is a JS framework for creating fast, reliable, and interactive web apps and pages 
-    * Can also be used to create stand-alone widgets (i.e. search bar, contact form, or other interactive things)
-* Core features of Vue
-    * **Declarative Rendering**: Vue extends standard HTML with a template syntax that allows us to declaratively describe HTML output based on JavaScript state.
-    * **Reactivity**: Vue automatically tracks JavaScript state changes and efficiently updates the DOM when changes happen.
-* Vue uses components that can be injected into pages and re-used
-* Vue websites are usually SPAs (Single Page Application)
-    * These are websites where the page routing is done in the browser and not on the server 
-    * Actions and page navigation can happen on the client browser handled by Vue instead of sending requests to the server 
-* Vue SPA common process:
-    * First the client sends the initial request to the server and it returns a bare-bones HTML document with limited or no content 
-    * Along with the HTML, the server also sends a Vue JavaScript bundle
-    * Vue then takes control of the website in the browser and renders the Vue components needed for the page 
-        * It also also takes over the linking and routing of other pages on the site 
-        * Ex: if the `/contact` link is clicked, Vue will intercept the request and render the Contact component 
+<details>
+  <summary><h2>Vue.js Tutorial Notes (Click me)</h2></summary>
 
 ## Vue.js tutorial (each section is a link to the tutorial page)
 
@@ -135,7 +121,7 @@
       })
       ```
 
-### [Computed Property](https://vuejs.org/tutorial/#step-10) (`watch()`)
+### [Watchers](https://vuejs.org/tutorial/#step-10) (`watch()`)
 * `watch()` can directly watch a ref and take action when it changes
 * ```
   const count = ref(0)
@@ -145,6 +131,70 @@
   })
   ```
 * `watch()` can also watch other types of data sources - more details are covered in [Guide - Watchers](https://vuejs.org/guide/essentials/watchers.html).
+* If you just want to fire a function when a ref changes, can do a one-liner: `watch(id, fetchData)`
+
+### [Components](https://vuejs.org/tutorial/#step-11)
+* So far, we've only been working with a single component. Real Vue applications are typically created with nested components
+* A parent component can render another component in its template as a child component. To use a child component, we need to first import it:
+    * `import ChildComp from './ChildComp.vue'`
+* Then, we can use the component in the template as: `<ChildComp />`
+
+### [Props](https://vuejs.org/tutorial/#step-12)
+* A child component can accept input from the parent via props. First it needs to declare the props it accepts:
+    ```
+    <!-- ChildComp.vue -->
+    <script setup>
+    const props = defineProps({
+      msg: String
+    })
+    </script>
+    ```
+* `defineProps()` is a compile-time macro and doesn't need to be imported. Once declared, the **msg** prop can be used in the child component's template. It can also be accessed in JavaScript via the returned object of `defineProps()`
+* The parent can pass the prop to the child just like attributes. To pass a dynamic value, we can also use the v-bind syntax:
+    `<ChildComp :msg="greeting" />`
+
+### [Emits](https://vuejs.org/tutorial/#step-13)
+* In addition to receiving props, a child component can also emit events to the parent:
+    ```
+    <script setup>
+    const emit = defineEmits(['response'])    // declare emitted events
+    emit('response', 'hello from child')    // emit with argument
+    </script>
+    ```
+* The parent can listen to child-emitted events using `v-on` - here the handler receives the extra argument from the child emit call and assigns it to local state:
+    * `<ChildComp @response="(msg) => childMsg = msg" />`
+
+### [Slots](https://vuejs.org/tutorial/#step-14)
+* In addition to passing data via props, the parent component can also pass down template fragments to the child via slots:
+    * `<ChildComp> This is some slot content! </ChildComp>`
+* In the child component, it can render the slot content from the parent using the `<slot>` element as outlet
+* Content inside the <slot> outlet will be treated as "fallback" content: it will be displayed if the parent did not pass down any slot content 
+    * ```
+      <!-- in child template -->
+      <slot>Fallback content</slot>
+      ```
+
+---
+</details>
+
+
+## Overview
+* Vue is a JS framework for creating fast, reliable, and interactive web apps and pages 
+    * Can also be used to create stand-alone widgets (i.e. search bar, contact form, or other interactive things)
+* Core features of Vue
+    * **Declarative Rendering**: Vue extends standard HTML with a template syntax that allows us to declaratively describe HTML output based on JavaScript state.
+    * **Reactivity**: Vue automatically tracks JavaScript state changes and efficiently updates the DOM when changes happen.
+* Vue uses components that can be injected into pages and re-used
+* Vue websites are usually SPAs (Single Page Application)
+    * These are websites where the page routing is done in the browser and not on the server 
+    * Actions and page navigation can happen on the client browser handled by Vue instead of sending requests to the server 
+* Vue SPA common process:
+    * First the client sends the initial request to the server and it returns a bare-bones HTML document with limited or no content 
+    * Along with the HTML, the server also sends a Vue JavaScript bundle
+    * Vue then takes control of the website in the browser and renders the Vue components needed for the page 
+        * It also also takes over the linking and routing of other pages on the site 
+        * Ex: if the `/contact` link is clicked, Vue will intercept the request and render the Contact component 
+
 
 ## Vue directives / events
 * A directive is a special attribute that starts with the `v-` prefix
