@@ -1,9 +1,27 @@
-Useful links
+### Useful links
 * [CSS Zen Garden](https://www.csszengarden.com/)
 * [How CSS is structured](https://developer.mozilla.org/en-US/docs/Learn/CSS/First_steps/How_CSS_is_structured)
 
+
+<details>
+    <summary><h1>web.dev tutorial notes (click here)</h1></summary>
+
+## [Box model ](https://web.dev/learn/css/box-model
+* Say you have some HTML that you write some css for, but the content ends up wider than the 100px you specified and the content breaks out of your element. Why is that?
+* The **box model** is a core foundation of CSS. Understanding how the box model works, how it's affected by other aspects of CSS, and importantly, how you can control it, can help you write more predictable CSS
+* It's important to remember that everything displayed by CSS is a box, even if it's just some text, or has a `border-radius` that makes it look like a circle
+
+### Content and sizing
+* Boxes have different behavior based on their `display` value, their display dimensions, and the content they contain
+* You can control this using **extrinsic sizing**, or you can use **intrinsic sizing** to let the browser make decisions for you based on the content size
+
+
+</details>
+
+
 ## General Notes
 * It's better to use a stylesheet than to do in-line styles (which should be avoided when possible)
+
 
 ### Overview: ([Mozilla getting started tutorial](https://developer.mozilla.org/en-US/docs/Learn/CSS/First_steps/Getting_started))
 * You need to add a dot (`.`) before class names, but not for HTML elements:
@@ -124,3 +142,6 @@ Useful links
     overflow: hidden;
     }
     ```
+
+## Specific attributes:
+* 
