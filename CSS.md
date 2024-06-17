@@ -77,6 +77,12 @@
       }
       ```
     * This will style a paragraph when it comes directly after a heading at the same hierarchy level in the HTML
+* **Styling based on id**:
+    * ```
+      #my-id {
+        color: red;
+      }
+      ```
 * **Styling based on state**:
     * Ex: change <a> tag for a link based on the status(unvisitied, visited, hover)
       ```
