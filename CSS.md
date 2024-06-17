@@ -1,5 +1,6 @@
 ### Useful links
 * [CSS Zen Garden](https://www.csszengarden.com/)
+* [Hubspot CSS tutorial](https://blog.hubspot.com/website/css-tutorial)
 * [How CSS is structured](https://developer.mozilla.org/en-US/docs/Learn/CSS/First_steps/How_CSS_is_structured)
 
 
