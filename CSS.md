@@ -1,5 +1,6 @@
 Useful links
 * [CSS Zen Garden](https://www.csszengarden.com/)
+* [How CSS is structured](https://developer.mozilla.org/en-US/docs/Learn/CSS/First_steps/How_CSS_is_structured)
 
 ## General Notes
 * It's better to use a stylesheet than to do in-line styles (which should be avoided when possible)
@@ -69,7 +70,7 @@ Useful links
     * This will style any element with a class of special, which is inside a `<p>`, which comes just after an `<h1>`, which is inside a `<body>`
 
 
-## Selectors: [link1](https://developer.mozilla.org/en-US/docs/Learn/CSS/First_steps/How_CSS_is_structured#selectors), [link2](https://developer.mozilla.org/en-US/docs/Learn/CSS/Building_blocks/Selectors)
+### Selectors: [link1](https://developer.mozilla.org/en-US/docs/Learn/CSS/First_steps/How_CSS_is_structured#selectors), [link2](https://developer.mozilla.org/en-US/docs/Learn/CSS/Building_blocks/Selectors)
 **[Cascade, specifity, and inheritance](https://developer.mozilla.org/en-US/docs/Learn/CSS/Building_blocks/Cascade_and_inheritance)**:  
 * You may encounter scenarios where two selectors select the same HTML element
 * CSS has two rules to control which selector is stronger in the event of a conflict: **cascade** and **specificity**
@@ -86,10 +87,33 @@ Useful links
       p { color: blue; }
       ```
 
-## Functions: [link](https://developer.mozilla.org/en-US/docs/Learn/CSS/First_steps/How_CSS_is_structured#functions)
+### Functions: [link](https://developer.mozilla.org/en-US/docs/Learn/CSS/First_steps/How_CSS_is_structured#functions)
 * While most values are relatively simple keywords or numeric values, there are some values that take the form of a function
-**`calc()` function**
-* 
+**`calc()` function**: do simple math within CSS
+* ```
+  .box {
+    width: calc(90% - 30px);
+    background-color: green;
+  }
+  ```
+**Transform functions**:
+* Some functions are `rotate()`, `scale()`, `translate()`
+
+### @rules:
+* Pronounced "at-rules", they provide instruction for what CSS should perform or how it should behave
+* A couple common ones are `@import` and `@media`
+
+### Shorthands
+* Some properties like `font`, `background`, `padding`, `border`, and `margin` are called **shorthand properties** 
+* Example:
+    ```
+    padding: 10px 15px 15px 5px; 
+        --- is equal to ---
+    padding-top: 10px;
+    padding-right: 15px;
+    padding-bottom: 15px;
+    padding-left: 5px;
+    ```
 
 ## Doing specific things
 * Replacing an image with the Kellum Method (may be outdated): [link](https://zeldman.com/2012/03/01/replacing-the-9999px-hack-new-image-replacement/)
