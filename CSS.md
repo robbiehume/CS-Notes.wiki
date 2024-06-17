@@ -3,7 +3,7 @@ Useful links
 
 
 ## General Notes
-* Replacing an image: (link)[https://zeldman.com/2012/03/01/replacing-the-9999px-hack-new-image-replacement/]
+* Replacing an image: [link](https://zeldman.com/2012/03/01/replacing-the-9999px-hack-new-image-replacement/)
     ```
     .hide-text {
     text-indent: 100%;
