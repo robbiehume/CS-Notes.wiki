@@ -6,14 +6,34 @@
 <details>
     <summary><h1>web.dev tutorial notes (click here)</h1></summary>
 
-## [Box model ](https://web.dev/learn/css/box-model
+## [Box model](https://web.dev/learn/css/box-model
 * Say you have some HTML that you write some css for, but the content ends up wider than the 100px you specified and the content breaks out of your element. Why is that?
 * The **box model** is a core foundation of CSS. Understanding how the box model works, how it's affected by other aspects of CSS, and importantly, how you can control it, can help you write more predictable CSS
 * It's important to remember that everything displayed by CSS is a box, even if it's just some text, or has a `border-radius` that makes it look like a circle
 
 ### Content and sizing
+* Good examples [here](https://web.dev/learn/css/box-model#content-sizing)
 * Boxes have different behavior based on their `display` value, their display dimensions, and the content they contain
 * You can control this using **extrinsic sizing**, or you can use **intrinsic sizing** to let the browser make decisions for you based on the content size
+* **Overflow**: happens when content is too big for the box it's in. You can manage how an element handles overflow content using the `overflow` property
+* Switching to intrinsic sizing lets the browser make decisions for you based on the box's content size. This makes overflow much less likely because the box resizes with its content
+
+### Areas of the box model
+* Good analogy: [link](https://web.dev/learn/css/box-model#analogy)
+**Content Box**: the area that the content lives in
+* The content can control the size of its parent, so this is usually the most variably sized area
+
+**Padding Box**: surrounds the content box and is the space created by the `padding` property
+* Because padding is inside the box, the box's background is visible in the space it creates
+* If the box has overflow rules set, such as `overflow: auto` or `overflow: scroll`, the scrollbars also occupy this space
+
+**Border Box**: surrounds the padding box
+* Its space is defined by the `border` value, which creates a visual frame for the element
+* The element's **border edge** is the limit of what you can see
+
+**Margin Box**: the space around your box, defined by the box's `margin` rule
+* Properties such as [`outline`](https://developer.mozilla.org/docs/Web/CSS/outline) and [`box-shadow`](https://developer.mozilla.org/docs/Web/CSS/box-shadow) occupy this space too because they're painted on top of the element and don't affect the size of the box
+* Changing your box's outline-width of 200px on a box doesn't change anything inside the border edge
 
 
 </details>
@@ -24,6 +44,7 @@
 
 
 ### Overview: ([Mozilla getting started tutorial](https://developer.mozilla.org/en-US/docs/Learn/CSS/First_steps/Getting_started))
+* Can use a star as a wildcard
 * You need to add a dot (`.`) before class names, but not for HTML elements:
     ```
     .green {
@@ -142,6 +163,10 @@
     overflow: hidden;
     }
     ```
+* **Have container element fill text content**: ([example](https://web.dev/learn/css/box-model#content-sizing)
+    * Set `width` and `height` to different combinations of `min-content` / `max-content`
+    * To not have it go over a certain width/height, can also set a `max-width` and/or `max-height`
+
 
 ## Specific attributes:
 * 
