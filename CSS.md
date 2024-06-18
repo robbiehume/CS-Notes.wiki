@@ -45,7 +45,8 @@
 
 
 ### Overview: ([Mozilla getting started tutorial](https://developer.mozilla.org/en-US/docs/Learn/CSS/First_steps/Getting_started))
-* Can use a star as a wildcard
+* Can use a star (`*`) as a wildcard
+* Can set based on role: `div[role=main]`
 * You need to add a dot (`.`) before class names, but not for HTML elements:
     ```css
     .green {
