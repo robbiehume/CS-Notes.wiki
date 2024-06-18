@@ -7,6 +7,7 @@ Links
 
 Misc.
 * Linux netstat to see network connections, ports, and processes using them ([link])(https://www.howtogeek.com/513003/how-to-use-netstat-on-linux/)
+* [Server side I/O model and performance comparison](https://www.toptal.com/back-end/server-side-io-performance-node-php-java-go)
 ***
 
 ## **Web Servers**
