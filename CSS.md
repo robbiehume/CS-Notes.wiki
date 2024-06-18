@@ -58,7 +58,7 @@
 * Can use an element and class combo (`.`) and assign multiple to the style (`,`):
     * ```css
       li.special,
-      span.special {
+      span.special.special2 {
         color: orange;
         font-weight: bold;
       }
