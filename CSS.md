@@ -71,7 +71,7 @@
       }
       ```
     * This selector will select any `<em>` element that is inside (a descendant of) an `<li>`
-* **Next-sibling combinator** (+``): style based on the element that came before it at same hierarchy level 
+* **Next-sibling combinator** (`+`): style based on the element that came before it at same hierarchy level 
     * ```css
       h1 + p {
         font-size: 200%;
@@ -101,9 +101,11 @@
     * It is worth noting that you can combine multiple selectors and combinators together. For example:
       ```css
       /* selects any <span> that is inside a <p>, which is inside an <article>  */
-      article p span { }
-      /* selects any <p> that comes directly after a <ul>, which comes directly after an <h1>  */
-      h1 + ul + p { }
+      article p span { ... }
+      /* selects any <p> inside an <h1> that has a class of "header"  */
+      h1.header p { ... }
+      /* selects any <p> that comes directly after a sibling <ul>, which comes directly after a sibling <h1>  */
+      h1 + ul + p { ... }
       ```
 * **Combining multiple types together**: 
     * ```css
