@@ -47,7 +47,7 @@
 ### Overview: ([Mozilla getting started tutorial](https://developer.mozilla.org/en-US/docs/Learn/CSS/First_steps/Getting_started))
 * Can use a star as a wildcard
 * You need to add a dot (`.`) before class names, but not for HTML elements:
-    ```
+    ```css
     .green {
       color: green;
     }
@@ -56,7 +56,7 @@
     }
     ```
 * Can use an element and class combo (`.`) and assign multiple to the style (`,`):
-    * ```
+    * ```css
       li.special,
       span.special {
         color: orange;
@@ -65,28 +65,28 @@
       ```
     * This means "target any `li` element that has a class of special"
 * **Descendant combinator** (space): style based on location/hierarchy 
-    * ```
+    * ```css
       li em {
         color: purple;
       }
       ```
     * This selector will select any `<em>` element that is inside (a descendant of) an `<li>`
 * **Next-sibling combinator** (+``): style based on the element that came before it at same hierarchy level 
-    * ```
+    * ```css
       h1 + p {
         font-size: 200%;
       }
       ```
     * This will style a paragraph when it comes directly after a heading at the same hierarchy level in the HTML
 * **Styling based on id**:
-    * ```
+    * ```css
       #my-id {
         color: red;
       }
       ```
 * **Styling based on state**:
     * Ex: change <a> tag for a link based on the status(unvisitied, visited, hover)
-      ```
+      ```css
       a:link {
         color: pink;
       }
@@ -99,14 +99,14 @@
       ```
 * **Combining selectors and combinators**:
     * It is worth noting that you can combine multiple selectors and combinators together. For example:
-      ```
+      ```css
       /* selects any <span> that is inside a <p>, which is inside an <article>  */
       article p span { }
       /* selects any <p> that comes directly after a <ul>, which comes directly after an <h1>  */
       h1 + ul + p { }
       ```
 * **Combining multiple types together**: 
-    * ```
+    * ```css
       body h1 + p .special {
         color: yellow;
         background-color: black;
@@ -122,13 +122,13 @@
 * CSS has two rules to control which selector is stronger in the event of a conflict: **cascade** and **specificity**
 * **Cascade**: if two or more selectors are the same, then it will take the one that appears latest in the stylesheet
     * For example, with this stylesheet, the paragraph would be colored blue
-      ```
+      ```css
       p { color: red; }
       p { color: blue; }
       ```
 * **Specificity**: if there's a conflict between two selectors, then the higher specificity one is used
     * For example, a class selector is rated as being more specific than an element selector, so a paragraph with class of "special" will be red, not blue
-      ```
+      ```css
       .special { color: red; }
       p { color: blue; }
       ```
@@ -136,7 +136,7 @@
 ### Functions: [link](https://developer.mozilla.org/en-US/docs/Learn/CSS/First_steps/How_CSS_is_structured#functions)
 * While most values are relatively simple keywords or numeric values, there are some values that take the form of a function
 **`calc()` function**: do simple math within CSS
-* ```
+* ```css
   .box {
     width: calc(90% - 30px);
     background-color: green;
@@ -152,7 +152,7 @@
 ### Shorthands
 * Some properties like `font`, `background`, `padding`, `border`, and `margin` are called **shorthand properties** 
 * Example:
-    ```
+    ```css
     padding: 10px 15px 15px 5px; 
         --- is equal to ---
     padding-top: 10px;
@@ -163,11 +163,11 @@
 
 ## Doing specific things
 * Replacing an image with the Kellum Method (may be outdated): [link](https://zeldman.com/2012/03/01/replacing-the-9999px-hack-new-image-replacement/)
-    ```
+    ```css
     .hide-text {
-    text-indent: 100%;
-    white-space: nowrap;
-    overflow: hidden;
+      text-indent: 100%;
+      white-space: nowrap;
+      overflow: hidden;
     }
     ```
 * **Have container element fill text content**: ([example](https://web.dev/learn/css/box-model#content-sizing)
