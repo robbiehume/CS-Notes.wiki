@@ -3,6 +3,8 @@
 * [Hubspot CSS tutorial](https://blog.hubspot.com/website/css-tutorial)
 * [How CSS is structured](https://developer.mozilla.org/en-US/docs/Learn/CSS/First_steps/How_CSS_is_structured)
 
+#### Look into:
+* Flex
 
 <details>
     <summary><h1>web.dev tutorial notes (click here)</h1></summary>
