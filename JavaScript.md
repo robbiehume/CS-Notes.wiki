@@ -6,7 +6,7 @@
 * [JavaScript Overview (MDN)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Language_overview)
 
 ## Look into:
-* Prototypes
+* Prototypes / classes: [link](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Using_classes)
 * Promises
 * `let` vs `var`
 
