@@ -73,5 +73,9 @@ Compiling / running:
       };
       ```
 
+### TypeScript Type Inference
+* Type inference describes where and how TS infers types when you don't explicitly annotate them
+* If you initialize a variable with a number, it will infer that the type is number:
+  * `let counter = 0;` is equivalent to `let counter: number = 0;`
 
 
