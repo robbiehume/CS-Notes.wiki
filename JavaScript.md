@@ -5,6 +5,11 @@
 * [JS vs jQuery vs Ajax](https://bsscommerce.com/blog/javascript-jquery-ajax-are-they-the-same-or-different/)
 * [JavaScript Overview (MDN)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Language_overview)
 
+## Look into:
+* Prototypes
+* Promises
+* `let` vs `var`
+
 ## jQuery
 * [jQuery Examples](https://www.w3schools.com/jquery/jquery_examples.asp)
 * The standalone $ stands for jQuery. Ex: `$.each()` is equivalent to `jQuery.each()`
