@@ -20,7 +20,7 @@ Compiling / running:
   ```
 
 ### Function parameter type adherence 
-* ```
+* ```ts
   const showProduct = (name: string, price:number)  => {
     console.log(`The product ${name} costs $${price}.`);
   };
