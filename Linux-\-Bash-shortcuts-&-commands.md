@@ -106,6 +106,7 @@ ___
 
 * **See file line changes by word**:
     * Install diff-highlight: `python3 -m pip install diff-highlight`
+    * Or just use `/usr/share/git-core/contrib/diff-highlight`
     * Add it to your `~/.gitconfig`:
         * ```ini
           [pager]
