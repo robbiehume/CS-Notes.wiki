@@ -73,9 +73,40 @@ Compiling / running:
       };
       ```
 
-### TypeScript Type Inference
+## TypeScript Type Inference
+### Basic type inference
 * Type inference describes where and how TS infers types when you don't explicitly annotate them
 * If you initialize a variable with a number, it will infer that the type is number:
   * `let counter = 0;` is equivalent to `let counter: number = 0;`
+* Likewise, when you assign a function parameter a value, TS infers the type of the parameter to the type of the default value
+  * In this example, TS infers the type of the `max` parameter to be `number`
+    ```ts
+    function setCounter(max=100) {
+      ...
+    }
+    ```
+* Similarly, TS infers the following return type of the `increment()` function as `number`:
+  * ```ts
+    function increment(counter: number) {
+      return counter++;
+    }
+    // is the same as: 
+    function increment(counter: number) : number {
+      return counter++;
+    }
+    ```
 
+### The best common type algorithm 
+* Consider the following assignment: `let items = [1, 2, 3, null];`
+* To infer the type of the `items` variable, TS needs to consider the type of each element in the array
+* It uses the **best common type algorithm** to analyze each candidate type and select the type that is compatible with all other candidates 
+* In this case, TS selects the number array type (`number[]`) as the best common type
+* If you add a string to the `items` array, TypeScript will infer the type for the items as an array of numbers and strings: `(number | string)[]`
+
+### Type inference vs Type annotations
+* **Type inference**: TS guess the type; **Type annotations**: you explicitly tell TS the type 
+* In practice, you should always use the type inference as much as possible and use the type annotation in the following cases: 
+  * When you declare a variable and assign it a value later
+  * When you want a variable that can’t be inferred
+  * When a function returns the [any](https://www.typescripttutorial.net/typescript-tutorial/typescript-any-type/) type and you need to clarify the value
 
