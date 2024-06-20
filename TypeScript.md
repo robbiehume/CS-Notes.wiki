@@ -44,22 +44,34 @@ Compiling / running:
   let active: boolean = true;
   ```
 * Type annotation examples:
-  ```ts
-  // To annotate an array type you use a specific type followed by a square bracket `: type[]`
-  let arrayName: type[];
-  let names: string[] = ['John', 'Jane', 'Peter', 'David', 'Mary'];
-  // To specify a type for an object, you use the object type annotation
-  let person: {
-    name: string;
-    age: number };
-      // in this example, the person variable only accepts an object that has two properties
-  person = {
-    name: 'John',
-    age: 25
-  }; // valid
+  * To annotate an array type you use a specific type followed by a square bracket `: type[]`
+    ```ts
+    let arrayName: type[];
+    let names: string[] = ['John', 'Jane', 'Peter', 'David', 'Mary'];
+    ```
 
-  ```
+  * To specify a type for an object, you use the object type annotation
+  * In this example, the person variable only accepts an object that has two properties
+    ```ts
+    let person: {
+      name: string;
+      age: number };
 
+    person = {
+      name: 'John',
+      age: 25
+    }; // valid
+    ```
+
+* Function arguments & return types 
+  * The following shows a function annotation with parameter type annotation and return type annotation:
+    * `let greeting : (name: string) => string;`
+  * In this example, you can assign any function that accepts a string and returns a string to the `greeting` variable:
+    * ```ts
+      greeting = function (name: string) {
+        return `Hi ${name}`;
+      };
+      ```
 
 
 
