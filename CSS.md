@@ -178,6 +178,7 @@
 * **Have container element fill text content**: ([example](https://web.dev/learn/css/box-model#content-sizing)
     * Set `width` and `height` to different combinations of `min-content` / `max-content`
     * To not have it go over a certain width/height, can also set a `max-width` and/or `max-height`
+* [Vertically align text inside a flexbox](https://www.geeksforgeeks.org/how-to-vertically-align-text-inside-a-flexbox-using-css/)
 
 
 ## Specific attributes:
