@@ -30,5 +30,6 @@
 
 ## Specific scenarios
 * **Get difference between two arrays**: [link](https://dev.to/oaraujocesar/how-to-get-the-difference-between-two-arrays-1hhc)
+* **Slice an array**: `arr.slice(start_index, end_index)`; ex: arr.slice(0,3); The last index is **non-inclusive**
 
 
