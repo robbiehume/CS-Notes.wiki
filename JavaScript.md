@@ -33,3 +33,7 @@
 * **Slice an array**: `arr.slice(start_index, end_index)`; ex: arr.slice(0,3); The last index is **non-inclusive**
 * **Find certain values of an array**: [link](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/find)
 
+## Arrays & array methods
+* `.every()`: 
+* `.forEach()`: 
+
