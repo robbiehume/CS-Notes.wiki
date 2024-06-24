@@ -34,6 +34,6 @@
 * **Find certain values of an array**: [link](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/find)
 
 ## Arrays & array methods
-* `.every()`: 
-* `.forEach()`: 
+* `.every()`: [link](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/every)
+* `.forEach()`: [link](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/forEach)
 
