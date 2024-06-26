@@ -1,0 +1,1 @@
+Good at reading an entire codebase and working through how everything works 
