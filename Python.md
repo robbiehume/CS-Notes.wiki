@@ -37,6 +37,7 @@ General resource websites:
 
 # Python Environment Notes
 ### pip
+* Install pip: [link](https://pip.pypa.io/en/stable/installation/)
 * PyPI is the central repository of software that pip uses to download from 
 * pip installs packages, which are usually bunded into 'wheels' (.whl) prior to installation 
 * A wheel is a zip-style archive that contains all the files necessary for a typical package installation 
