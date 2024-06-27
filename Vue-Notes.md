@@ -177,6 +177,31 @@
 ---
 </details>
 
+## Style guide: [link](https://vuejs.org/style-guide/)
+Simple expressions in templates
+* Component templates should only include simple expressions; refactor complex ones into computed properties or methods
+* Bad
+  ```vue 
+  {{
+    fullName.split(' ').map((word) => {
+      return word[0].toUpperCase() + word.slice(1)
+    }).join(' ')
+  }}
+  ```
+* Good
+  ```vue 
+  <!-- In a template -->
+  {{ normalizedFullName }}
+
+  // The complex expression has been moved to a computed property
+  const normalizedFullName = computed(() =>
+    fullName.value
+      .split(' ')
+      .map((word) => word[0].toUpperCase() + word.slice(1))
+      .join(' ')
+  )
+  ```
+
 
 ## Overview
 * Vue is a JS framework for creating fast, reliable, and interactive web apps and pages 
