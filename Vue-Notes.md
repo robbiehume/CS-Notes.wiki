@@ -178,10 +178,10 @@
 </details>
 
 ## Style guide: [link](https://vuejs.org/style-guide/)
-Simple expressions in templates
+[Simple expressions in templates](https://vuejs.org/style-guide/rules-strongly-recommended.html#simple-expressions-in-templates)
 * Component templates should only include simple expressions; refactor complex ones into computed properties or methods
 * Bad
-  ```vue 
+  ```js
   {{
     fullName.split(' ').map((word) => {
       return word[0].toUpperCase() + word.slice(1)
@@ -189,7 +189,7 @@ Simple expressions in templates
   }}
   ```
 * Good
-  ```vue 
+  ```js
   <!-- In a template -->
   {{ normalizedFullName }}
 
@@ -202,6 +202,30 @@ Simple expressions in templates
   )
   ```
 
+[Directive shorthands](https://vuejs.org/style-guide/rules-strongly-recommended.html#directive-shorthands)
+* Directive shorthands (`:` for `v-bind:`, `@` for `v-on:`, and `#` for `v-slot`) should be used always or never
+
+[Simple computed properties](https://vuejs.org/style-guide/rules-strongly-recommended.html#simple-computed-properties)
+* Complex computed properties should be split into as many simpler properties as possible
+* Bad
+  ```js
+  const price = computed(() => {
+    const basePrice = manufactureCost.value / (1 - profitMargin.value)
+    return basePrice - basePrice * (discountPercent.value || 0)
+  })
+  ```
+* Good
+  ```js
+  const basePrice = computed(
+    () => manufactureCost.value / (1 - profitMargin.value)
+  )
+
+  const discount = computed(
+    () => basePrice.value * (discountPercent.value || 0)
+  )
+
+  const finalPrice = computed(() => basePrice.value - discount.value)
+  ```
 
 ## Overview
 * Vue is a JS framework for creating fast, reliable, and interactive web apps and pages 
