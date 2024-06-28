@@ -52,6 +52,7 @@
         * `function increment(){count.value++}`
 
 ### [Form Bindings](https://vuejs.org/tutorial/#step-5) (`v-model`)
+* [`v-model` overview](https://learnvue.co/articles/v-model-guide)
 * Using `v-bind` and `v-on` together, we can create two-way bindings on form input elements:
     * ```js
       <input :value="text" @input="onInput">
