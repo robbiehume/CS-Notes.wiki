@@ -7,6 +7,7 @@
 * [geeksforgeeks.com](https://www.geeksforgeeks.org/)
 * [programiz.com](https://www.programiz.com/)
 * [w3schools.com](https://www.w3schools.com)
+* [Rosetta code](https://rosettacode.org/wiki/Rosetta_Code): shows how to do something in different languages
 
 **Misc.:**
 * [DigitalOcean](https://www.digitalocean.com)
