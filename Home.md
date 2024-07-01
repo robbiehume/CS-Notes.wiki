@@ -42,6 +42,7 @@ Welcome to the CS-Notes wiki!
 * [CSS](https://github.com/robbiehume/CS-Notes/wiki/CSS)
 * [JavaScript](https://github.com/robbiehume/CS-Notes/wiki/JavaScript)
     * [Vue](https://github.com/robbiehume/CS-Notes/wiki/Vue-Notes)
+        * [PrimeVue](https://github.com/robbiehume/CS-Notes/wiki/PrimeVue)
     * [npm](https://github.com/robbiehume/CS-Notes/wiki/npm-notes)
 * [TypeScript](https://github.com/robbiehume/CS-Notes/wiki/TypeScript)
 * [Java](https://github.com/robbiehume/CS-Notes/wiki/Java)
