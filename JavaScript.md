@@ -79,3 +79,6 @@
 * `.every()`: [link](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/every)
 * `.forEach()`: [link](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/forEach)
 
+## localStorage
+* Can use localStorage to persist data in the browser. Useful instead of cookies because they last longer 
+
