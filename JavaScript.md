@@ -10,7 +10,13 @@
 * Promises
 * `let` vs `var`
 
-## Async / await
+## Async / await / promises
+* [Synchronous vs Asynchronous JavaScript – Call Stack, Promises, and More](https://www.freecodecamp.org/news/synchronous-vs-asynchronous-in-javascript/)
+### Promises
+* [Guide to JS promises (free code camp)](https://www.freecodecamp.org/news/guide-to-javascript-promises/)
+* 
+
+### await
 * **`await`** is usually used to unwrap promises by passing a [`Promise`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise) as the expression
 * Using `await` pauses the execution of its surrounding `async` function until the promise is settled (that is, fulfilled or rejected)
 
