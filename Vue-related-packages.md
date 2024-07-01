@@ -4,3 +4,6 @@
 ## Pinia
 * [Introduction](https://pinia.vuejs.org/introduction.html)
 * [Getters](https://pinia.vuejs.org/core-concepts/getters.html)
+
+## Axios
+* [How to send query parameters with Axios](https://rapidapi.com/guides/send-query-parameters-axios)
