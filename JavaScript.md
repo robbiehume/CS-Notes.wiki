@@ -11,13 +11,22 @@
 * Promises
 * `let` vs `var`
 
-## Async / await / promises
+## Asynchronous 
 * [Synchronous vs Asynchronous JavaScript – Call Stack, Promises, and More](https://www.freecodecamp.org/news/synchronous-vs-asynchronous-in-javascript/)
-### Promises
+* JavaScript is synchronous by default, but it is possible to asynchronous tasks 
+* We can classify most asynchronous JavaScript operations with two primary triggers:
+    1. Browser API/Web API events or functions: these include methods like `setTimeout`, or event handlers like click, mouse over, scroll, and many more
+    2. Promises: unique JavaScript object that allows us to perform asynchronous operations
+* Browser APIs like `setTimeout` and event handlers rely on `callback` functions. A callback function executes when an asynchronous operation completes
+* The **event loop** manages the call stack and receives browser APIs / callback function calls 
+* There is also a special callback queue / task queue that holds tasks to run once the call stack is empty
+
+### Async / await / promises
+#### Promises
 * [Guide to JS promises (free code camp)](https://www.freecodecamp.org/news/guide-to-javascript-promises/)
 * 
 
-### await
+#### await
 * **`await`** is usually used to unwrap promises by passing a [`Promise`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise) as the expression
 * Using `await` pauses the execution of its surrounding `async` function until the promise is settled (that is, fulfilled or rejected)
 
@@ -43,6 +52,12 @@
 * **Get difference between two arrays**: [link](https://dev.to/oaraujocesar/how-to-get-the-difference-between-two-arrays-1hhc)
 * **Slice an array**: `arr.slice(start_index, end_index)`; ex: arr.slice(0,3); The last index is **non-inclusive**
 * **Find certain values of an array**: [link](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/find)
+* **Sleep function**:
+    ```javascript
+    function sleep(ms) {
+      return new Promise(resolve => setTimeout(resolve, ms));
+    }
+    ```
 
 ## Arrays & array methods
 * `.every()`: [link](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/every)
