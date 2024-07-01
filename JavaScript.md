@@ -21,10 +21,20 @@
 * The **event loop** manages the call stack and receives browser APIs / callback function calls 
 * There is also a special callback queue / task queue that holds tasks to run once the call stack is empty
 
-### Async / await / promises
+### Promises / async / await
 #### Promises
 * [Guide to JS promises (free code camp)](https://www.freecodecamp.org/news/guide-to-javascript-promises/)
-* 
+* In JavaScript, promises are special objects that help you perform asynchronous operations
+* You can create a promise using the `Promise` constructor, which takes an `executor` function 
+* In the executor function, you define what you want to do when a promise returns successfully or when it throws an error
+    * You can do that by calling the `resolve` and `reject` methods, respectively
+* Example: `const promise = new Promise((resolve, reject) => resolve('I am a resolved promise'))`
+* After the promise is executed, we can handle the result using the `.then()` method and any errors with the `.catch()` method
+    * `promise.then(result => console.log(result))`
+* For promises, the JavaScript engine doesn't use the same `callback queue` we have seen earlier for browser APIs. It uses another special queue called the `Job Queue`
+
+#### Job Queue
+
 
 #### await
 * **`await`** is usually used to unwrap promises by passing a [`Promise`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise) as the expression
@@ -57,6 +67,7 @@
     function sleep(ms) {
       return new Promise(resolve => setTimeout(resolve, ms));
     }
+    sleep(1000).then(() => console.log('sleep'))
     ```
 
 ## Arrays & array methods
