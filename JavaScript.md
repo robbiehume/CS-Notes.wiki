@@ -73,6 +73,7 @@
     }
     sleep(1000).then(() => console.log('sleep'))
     ```
+* **Adding clear button for input field**: [link](https://stackoverflow.com/questions/6258521/clear-icon-inside-input-text)
 
 ## Arrays & array methods
 * `.every()`: [link](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/every)
