@@ -7,6 +7,9 @@
 ### Anonymous (lambda) functions
 
 ### First-class functions vs Higher-order functions ([link](https://stackoverflow.com/questions/10141124/any-difference-between-first-class-function-and-high-order-function))
+* Languages that have first class functions: Javascript, Python, PHP, Ruby, etc.
+* Non-functional programming languages such as C++, C and Java have limited support or no support for first class functions
+* [Comparison](https://medium.com/@rabailzaheer/first-class-and-higher-order-functions-86d14e40c688)
 * **First-class functions** are functions that are treated like an object (or are assignable to a variable)
     * When you say that a language has first-class functions, that means that the language treats functions as values – that you can assign a function to a variable, pass it around, etc.
 * **Higher-order functions** are functions that take at least one first-class function as a parameter, or return at least one first-class function
