@@ -14,6 +14,23 @@
     * When you say that a language has first-class functions, that means that the language treats functions as values – that you can assign a function to a variable, pass it around, etc.
 * **Higher-order functions** are functions that take at least one first-class function as a parameter, or return at least one first-class function
     * Types of higher-order functions: map(), filter(), reduce()
+* Example with first class and higher order functions:
+    ```python
+    def add(x, y): 
+        return x + y 
+    def subtract(x, y): 
+        return x - y 
+        
+    # A higher order function to use the above functions 
+    def compute(operation, x, y): 
+        return operation(x, y) 
+    
+    # Now you can call the 'compute' function with any operation you want 
+    result = compute(add, 2, 3) 
+    print(result) # prints: 5 
+    result = compute(subtract, 7, 3) 
+    print(result) # prints: 4 
+    ```
 
 ### Closures ([link](https://medium.com/swlh/anatomize-pythons-closures-dbf0fa217d38))
 * A **closure** is an inner function that remembers and has access to variables in the local scope in which it was created, even after the outer function has finished executing
