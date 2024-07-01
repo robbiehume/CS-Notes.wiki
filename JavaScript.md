@@ -8,6 +8,7 @@
 
 ## Useful sites
 * [StackBlitz](https://stackblitz.com/)
+* [CodePen](https://codepen.io/pen/)
 
 ## Look into:
 * Prototypes / classes: [link](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Using_classes)
