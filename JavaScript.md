@@ -6,6 +6,9 @@
 * [JavaScript Overview (MDN)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Language_overview)
 * [Complete JavaScript handbook (free codecamp)](https://www.freecodecamp.org/news/the-complete-javascript-handbook-f26b2c71719c/)
 
+## Useful sites
+* [StackBlitz](https://stackblitz.com/)
+
 ## Look into:
 * Prototypes / classes: [link](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Using_classes)
 * Promises
