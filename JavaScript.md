@@ -10,6 +10,10 @@
 * Promises
 * `let` vs `var`
 
+## Async / await
+* **`await`** is usually used to unwrap promises by passing a [`Promise`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise) as the expression
+* Using `await` pauses the execution of its surrounding `async` function until the promise is settled (that is, fulfilled or rejected)
+
 ## jQuery
 * [jQuery Examples](https://www.w3schools.com/jquery/jquery_examples.asp)
 * The standalone $ stands for jQuery. Ex: `$.each()` is equivalent to `jQuery.each()`
