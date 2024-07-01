@@ -1,7 +1,8 @@
 #### Links
 * [Vue Youtube tutorial](https://www.youtube.com/playlist?list=PL4cUxeGkcC9hYYGbV60Vq3IXYNfDk8At1)
 * [Vue LinkedIn tutorial](https://www.linkedin.com/learning/vue-js-3-essential-training/emitting-updates?autoplay=true&u=2162610)
-* [Vue topic docs](https://vuejs.org/guide/quick-start.html)
+* [Vue documentation](https://vuejs.org/guide/introduction.html)
+* [Vue documentation examples](https://vuejs.org/examples/#hello-world)
 * Vue Tutorial files: `/Users/rob/Vue-Tutorial`
 
 #### Topic pages
