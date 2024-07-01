@@ -1,0 +1,6 @@
+## PrimeVue
+* [PassThrough props deep dive](https://dev.to/cagataycivici/deep-dive-into-primevue-passthrough-props-2im8)
+
+## Pinia
+* [Introduction](https://pinia.vuejs.org/introduction.html)
+* [Getters](https://pinia.vuejs.org/core-concepts/getters.html)
