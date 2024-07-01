@@ -34,6 +34,7 @@
 
 ### Closures ([link](https://medium.com/swlh/anatomize-pythons-closures-dbf0fa217d38))
 * A **closure** is an inner function that remembers and has access to variables in the local scope in which it was created, even after the outer function has finished executing
+* The use of closures is associated with languages where functions are first-class objects, in which functions can be returned as results from higher-order functions, or passed as arguments to other function calls
 
 ### Decorators and Wrappers
 * A **decorator** is just a function that takes another function as an argument, adds some kind of functionality, and then returns another function
