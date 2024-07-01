@@ -1,0 +1,1 @@
+* [PassThrough props deep dive](https://dev.to/cagataycivici/deep-dive-into-primevue-passthrough-props-2im8)
