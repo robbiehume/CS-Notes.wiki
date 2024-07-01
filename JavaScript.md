@@ -4,6 +4,7 @@
 * [Different ways to loop through array in JS](https://stackoverflow.com/questions/3010840/loop-through-an-array-in-javascript)
 * [JS vs jQuery vs Ajax](https://bsscommerce.com/blog/javascript-jquery-ajax-are-they-the-same-or-different/)
 * [JavaScript Overview (MDN)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Language_overview)
+* [Complete JavaScript handbook (free codecamp)](https://www.freecodecamp.org/news/the-complete-javascript-handbook-f26b2c71719c/)
 
 ## Look into:
 * Prototypes / classes: [link](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Using_classes)
