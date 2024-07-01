@@ -7,7 +7,7 @@
 
 #### Topic pages
 * [Reactivity Fundamentals](https://vuejs.org/guide/essentials/reactivity-fundamentals.html)
-* [Dynamic styling in Vue](https://dev.to/ecordani/dynamic-styling-in-vue-js-46l)
+* [Dynamic styling in Vue](https://dev.to/ecordani/dynamic-styling-in-vue-js-46l); [other link](https://stackoverflow.com/questions/41390897/changing-css-classes-dynamically-with-vue-js)
 
 ### API Styles:
 * [API styles guide](https://vuejs.org/guide/introduction.html#api-styles)
