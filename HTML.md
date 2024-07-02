@@ -1,3 +1,6 @@
+## Useful links
+* [Advanced HTML / CSS](https://learn.shayhowe.com/advanced-html-css/)
+
 ## General Notes
 * In VS Code, if you type `doc` then hit **tab**, it will import boilerplate HTML template
 
