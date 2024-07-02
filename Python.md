@@ -101,5 +101,14 @@ General resource websites:
 ### Generators:
 * (Generators (Real Python))[https://realpython.com/introduction-to-python-generators/#building-generators-with-generator-expressions]
 
-## Requests module 
-* [Sessions to keep state](https://stackoverflow.com/questions/12737740/python-requests-and-persistent-sessions)
+## http, requests, & urllib(3) modules
+* [urllib3 and requests](https://dev.to/zenulabidin/python-http-at-lightspeed-part-2-urllib3-and-requests-476)
+
+`http`
+* [http module usage](https://dev.to/zenulabidin/python-http-at-lightspeed-part-1-3bd3)
+
+`requests`
+* [requests Session to keep state](https://stackoverflow.com/questions/12737740/python-requests-and-persistent-sessions)
+
+`urllib3`
+* placeholder
