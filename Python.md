@@ -99,7 +99,7 @@ General resource websites:
 * [setdefault()](https://www.programiz.com/python-programming/methods/dictionary/setdefault)
 
 ### Generators:
-* (Generators (Real Python))[https://realpython.com/introduction-to-python-generators/#building-generators-with-generator-expressions]
+* [Generators (Real Python)](https://realpython.com/introduction-to-python-generators/#building-generators-with-generator-expressions)
 
 ## http, requests, & urllib(3) modules
 * [urllib3 and requests](https://dev.to/zenulabidin/python-http-at-lightspeed-part-2-urllib3-and-requests-476)
