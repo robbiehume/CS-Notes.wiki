@@ -140,6 +140,7 @@
       p { color: blue; }
       ```
 * **Attribute selectors (`[]`)**: [link](https://learn.shayhowe.com/advanced-html-css/complex-selectors/#attribute-selectors)
+* **Pseudo-classes**: [link](https://learn.shayhowe.com/advanced-html-css/complex-selectors/#pseudo-classes)
 
 ### Functions: [link](https://developer.mozilla.org/en-US/docs/Learn/CSS/First_steps/How_CSS_is_structured#functions)
 * While most values are relatively simple keywords or numeric values, there are some values that take the form of a function
