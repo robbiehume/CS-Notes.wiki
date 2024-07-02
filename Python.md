@@ -100,3 +100,6 @@ General resource websites:
 
 ### Generators:
 * (Generators (Real Python))[https://realpython.com/introduction-to-python-generators/#building-generators-with-generator-expressions]
+
+## Requests module 
+* [Sessions to keep state](https://stackoverflow.com/questions/12737740/python-requests-and-persistent-sessions)
