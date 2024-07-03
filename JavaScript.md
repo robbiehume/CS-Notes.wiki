@@ -12,6 +12,7 @@
 
 ## Look into:
 * Prototypes / classes: [link](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Using_classes)
+* OOP: [link](https://www.freecodecamp.org/news/how-javascript-implements-oop/)
 * Promises
 * `let` vs `var`
 
