@@ -44,6 +44,8 @@ Links:
     * Hit enter for the default location, and type a password or hit enter for no password 
 * Add key (`cat .ssh/id_rsa.pub`) to GitLab/GitHub account 
 
+## Stashing
+* Some stashing commands: [link](https://stackoverflow.com/questions/10725729/see-whats-in-a-stash-without-applying-it)
 
 ## Staging / Committing
 * **See shortened status**: `git status -s`
