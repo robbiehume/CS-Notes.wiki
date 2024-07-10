@@ -4,6 +4,7 @@
 * [vim reference guide (normal mode)](https://learnbyexample.github.io/vim_reference/Normal-mode.html)
 * Moving around in normal mode: [link1](https://vim.fandom.com/wiki/Moving_around), [link2](https://www.barbarianmeetscoding.com/boost-your-coding-fu-with-vscode-and-vim/moving-blazingly-fast-with-the-core-vim-motions/)
 * VSCode vim: [medium article](https://kevinfeng-cs88.medium.com/visual-studio-code-more-like-vim-studio-code-95b6dafcadc), [GitHub README page](https://github.com/kevinfengcs88/vim-guide)
+* Vue / VSCode with vim: [link](https://pragmaticpineapple.com/ultimate-vim-vue-setup/)
 
 **Cheatsheets**:
 * [devhints.io](https://devhints.io/vim)
