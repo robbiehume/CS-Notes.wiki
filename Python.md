@@ -8,6 +8,7 @@ Links
 * [Python Functions: Lambdas, Closures, Decorators, and Currying](https://betterprogramming.pub/python-functions-lambdas-closures-decorators-and-currying-83165d099abe)
 * [Intro to Advanced Python Topics](https://python-course.eu/advanced-python/)
 * [Good example project](https://realpython.com/site-connectivity-checker-python/)
+* [Advanced topics (Medium)](https://medium.com/gitconnected/7-things-i-shouldve-learnt-much-earlier-for-python-functions-69d1108f0f62)
 
 General resource websites:
 * [Real Python](https://realpython.com)
