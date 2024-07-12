@@ -1,6 +1,7 @@
 ## VS Code
 
 ### Shortcuts
+* [Top VSCode shortcuts](https://itnext.io/vs-code-shortcuts-to-code-like-youre-playing-a-piano-part-2-c27202ea7ea1)
 * Press `F2` to do a refactor of all of that word (as if you were to do Ctrl/Cmd + D and select all one by one)
 * `Alt+Z`: toggle word wrap
 
