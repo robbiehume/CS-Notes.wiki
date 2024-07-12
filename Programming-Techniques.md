@@ -5,7 +5,7 @@
 ---
 
 ### Misc.
-
+* [Refactoring wiki notes](https://github.com/robbiehume/CS-Notes/wiki/Refactoring)
 * [Guard clauses](http://wiki.c2.com/?GuardClause)
 * [Handle errors in context](http://wiki.c2.com/?HandleErrorsInContext)
 
