@@ -68,6 +68,7 @@
 * `x / X` (in normal mode): delete one character forward / back and stay in normal mode
 * `Ctrl-V`: record keystroke to get exact key binding
     * Example: converts "Ctrl-S" to "^S"
+* Move between tabs: [link](https://superuser.com/questions/410982/in-vim-how-can-i-quickly-switch-between-tabs)
 
 ## CLI commands
 * `:register`: see the current values of all the registers
