@@ -1,3 +1,6 @@
+## Links
+* [bash exit traps](http://redsymbol.net/articles/bash-exit-traps/)
+
 ## General notes
 * When calling a function within a script, have the callee function echo the response and the caller function call it as `ret_val=$(callee_func $var1)`
     * https://stackoverflow.com/questions/18219262/evaluating-variables-in-a-string-in-bash
