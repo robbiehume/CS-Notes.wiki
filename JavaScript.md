@@ -17,6 +17,7 @@
 * `let` vs `var`
 
 ## Asynchronous 
+### Overview
 * [Synchronous vs Asynchronous JavaScript – Call Stack, Promises, and More](https://www.freecodecamp.org/news/synchronous-vs-asynchronous-in-javascript/)
 * JavaScript is synchronous by default, but it is possible to asynchronous tasks 
 * We can classify most asynchronous JavaScript operations with two primary triggers:
@@ -24,10 +25,13 @@
     2. Promises: unique JavaScript object that allows us to perform asynchronous operations
 * Browser APIs like `setTimeout` and event handlers rely on `callback` functions. A callback function executes when an asynchronous operation completes
 * The **event loop** manages the call stack and receives browser APIs / callback function calls 
-* There is also a special callback queue / task queue that holds tasks to run once the call stack is empty
+* There is also a special `callback queue` / `task queue` that holds tasks to run once the call stack is empty
+* For promises, the JavaScript engine doesn't use the `callback queue`; it uses another special queue called the `job queue`
+* Items in the `job queue` are given priority over the `callback queue` items
+* Order of precedence (first to last): call stack, promises, browser APIs (async callbacks)
+* <img src="https://www.freecodecamp.org/news/content/images/2021/09/fourth-flow.gif" width="400">
 
-### Promises / async / await
-#### Promises
+### Promises
 * [Guide to JS promises (free code camp)](https://www.freecodecamp.org/news/guide-to-javascript-promises/)
 * In JavaScript, promises are special objects that help you perform asynchronous operations
 * You can create a promise using the `Promise` constructor, which takes an `executor` function 
@@ -36,12 +40,15 @@
 * Example: `const promise = new Promise((resolve, reject) => resolve('I am a resolved promise'))`
 * After the promise is executed, we can handle the result using the `.then()` method and any errors with the `.catch()` method
     * `promise.then(result => console.log(result))`
-* For promises, the JavaScript engine doesn't use the same `callback queue` we have seen earlier for browser APIs. It uses another special queue called the `Job Queue`
+* For promises, the JavaScript engine doesn't use the same `callback queue` we have seen earlier for browser APIs. It uses another special queue called the `job queue`
 
-#### Job Queue
+### Job Queue
+* Every time a promise occurs in the code, the executor function gets into the job queue
+* The event loop works, as usual, to look into the queues but gives priority to the `job queue` items over the `callback queue` items when the stack is free
+* The item in the callback queue is called a `macro task`, whereas the item in the job queue is called a `micro task`
 
 
-#### await
+### await
 * **`await`** is usually used to unwrap promises by passing a [`Promise`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise) as the expression
 * Using `await` pauses the execution of its surrounding `async` function until the promise is settled (that is, fulfilled or rejected)
 
