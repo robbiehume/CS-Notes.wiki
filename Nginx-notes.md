@@ -5,4 +5,5 @@
 
 
 ## How to do specific things
-**upstream_http_headers**: 
+***upstream_http_headers**: 
+* [Proxy pass url from get argument](https://serverfault.com/questions/671991/nginx-proxy-pass-url-from-get-argument)
