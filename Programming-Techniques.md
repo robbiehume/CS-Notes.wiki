@@ -1,6 +1,7 @@
 ## Links
 * [Colab notebook advanced topic notes](https://colab.research.google.com/drive/1vbhfUD-MYFj2iBjREJvmQGAA1Cy_SNQr?usp=sharing#scrollTo=hviUpZK_NvAL)
 * [Python Functions: Lambdas, Closures, Decorators, and Currying](https://betterprogramming.pub/python-functions-lambdas-closures-decorators-and-currying-83165d099abe)
+* [Guard clauses](http://wiki.c2.com/?GuardClause)
 
 ---
 
