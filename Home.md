@@ -57,6 +57,7 @@ Welcome to the CS-Notes wiki!
     * [Qt](https://github.com/robbiehume/CS-Notes/wiki/Qt-&-Qt-Creator)
 
 **Single topic pages**
+* [Misc. Topics](https://github.com/robbiehume/CS-Notes/wiki/Misc.-Topics)
 * [git notes](https://github.com/robbiehume/CS-Notes/wiki/Git-Notes)
 * [vim notes](https://github.com/robbiehume/CS-Notes/wiki/vim-notes)
 * [Regular Expressions](https://github.com/robbiehume/CS-Notes/wiki/Regular-Expressions-(regex))
