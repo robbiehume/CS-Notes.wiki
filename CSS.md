@@ -4,6 +4,7 @@
 * [How CSS is structured](https://developer.mozilla.org/en-US/docs/Learn/CSS/First_steps/How_CSS_is_structured)
 * [Learn CSS (web.dev)](https://web.dev/learn/css/welcome)
 * [Advanced HTML / CSS](https://learn.shayhowe.com/advanced-html-css/)
+* [CSS Tricks](https://css-tricks.com/)
 
 #### Look into:
 * Flex
