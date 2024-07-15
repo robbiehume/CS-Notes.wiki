@@ -1,10 +1,14 @@
-### Useful links
-* [CSS Zen Garden](https://www.csszengarden.com/)
+### Overview / tutorial links 
 * [Hubspot CSS tutorial](https://blog.hubspot.com/website/css-tutorial)
-* [How CSS is structured](https://developer.mozilla.org/en-US/docs/Learn/CSS/First_steps/How_CSS_is_structured)
 * [Learn CSS (web.dev)](https://web.dev/learn/css/welcome)
 * [Advanced HTML / CSS](https://learn.shayhowe.com/advanced-html-css/)
+* [How CSS is structured](https://developer.mozilla.org/en-US/docs/Learn/CSS/First_steps/How_CSS_is_structured)
+* [CSS Zen Garden](https://www.csszengarden.com/)
 * [CSS Tricks](https://css-tricks.com/)
+
+### Specific topic links 
+* [Inline vs Inline-Block Display in CSS (with visuals)](https://www.digitalocean.com/community/tutorials/css-display-inline-vs-inline-block)
+* [Box model](https://web.dev/learn/css/box-model)
 
 #### Look into:
 * Flex
@@ -12,7 +16,7 @@
 <details>
     <summary><h1>web.dev tutorial notes (click here)</h1></summary>
 
-## [Box model](https://web.dev/learn/css/box-model
+## [Box model](https://web.dev/learn/css/box-model)
 * Say you have some HTML that you write some css for, but the content ends up wider than the 100px you specified and the content breaks out of your element. Why is that?
 * The **box model** is a core foundation of CSS. Understanding how the box model works, how it's affected by other aspects of CSS, and importantly, how you can control it, can help you write more predictable CSS
 * It's important to remember that everything displayed by CSS is a box, even if it's just some text, or has a `border-radius` that makes it look like a circle
