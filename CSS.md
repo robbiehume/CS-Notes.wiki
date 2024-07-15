@@ -177,6 +177,7 @@
 
 ## Flexbox / grid
 * **Note:** [Flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/) layout is most appropriate to the components of an application, and small-scale layouts, while the [Grid](https://css-tricks.com/snippets/css/complete-guide-grid/) layout is intended for larger scale layouts
+* flexbox vs grid: [summary](https://css-tricks.com/quick-whats-the-difference-between-flexbox-and-grid/); [in-depth article](https://css-tricks.com/css-grid-replace-flexbox/)
 * [`display:inline` vs `display:inline-block` vs `display:block` in CSS (with visuals)](https://www.digitalocean.com/community/tutorials/css-display-inline-vs-inline-block)
 
 ### Flexbox (flexible box layout):
@@ -192,7 +193,14 @@ Basics and terminology
 * Some of them are meant to be set on the container (parent element, known as “flex container”) whereas the others are meant to be set on the children (said “flex items”)
 
 ### Grid:
+Overview
 * [Complete guide to grid](https://css-tricks.com/snippets/css/complete-guide-grid/): this is a great resource with visuals. Most of the notes in this wiki are copied straight here
+* CSS Grid Layout (aka “Grid” or “CSS Grid”), is a two-dimensional grid-based layout system 
+
+Basics
+* To get started you have to define a container element as a grid with [display: grid](https://css-tricks.com/snippets/css/complete-guide-grid/#prop-display), set the column and row sizes with [grid-template-columns](https://css-tricks.com/snippets/css/complete-guide-grid/#prop-grid-template-columns-rows) and [grid-template-rows](https://css-tricks.com/snippets/css/complete-guide-grid/#prop-grid-template-columns-rows), and then place its child elements into the grid with [grid-column](https://css-tricks.com/snippets/css/complete-guide-grid/#prop-grid-column-row) and [grid-row](https://css-tricks.com/snippets/css/complete-guide-grid/#prop-grid-column-row)
+* Similarly to flexbox, the source order of the grid items doesn’t matter. Your CSS can place them in any order, which makes it super easy to rearrange your grid with media queries
+* Imagine defining the layout of your entire page, and then completely rearranging it to accommodate a different screen width all with only a couple lines of CSS. Grid is one of the most powerful CSS modules ever introduced
 
 ## Doing specific things
 * Replacing an image with the Kellum Method (may be outdated): [link](https://zeldman.com/2012/03/01/replacing-the-9999px-hack-new-image-replacement/)
