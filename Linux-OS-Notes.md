@@ -48,7 +48,7 @@
 * [systemd essentials](https://www.digitalocean.com/community/tutorials/systemd-essentials-working-with-services-units-and-the-journal)
 * [understanding systems units and unit files (more recently updated)](https://www.digitalocean.com/community/tutorials/understanding-systemd-units-and-unit-files)
 * [systemd service unit files](https://www.freedesktop.org/software/systemd/man/latest/systemd.exec.html)
-* The .service file goes in /etc/systemd/system/homepage_banners.service
+* The .service file goes in `/etc/systemd/system/<service_name>.service`
 * Enable on startup: `sudo systemctl enable <service_name>`
 * Environment variables for service: look at [sample_systemd.service](https://github.com/robbiehume/CS-Notes/blob/main/misc/sample_systemd.service)
 * Run script before starting: `ExecStartPre`; [link](https://serverfault.com/questions/1052218/executing-a-command-before-starting-a-systemd-service)
