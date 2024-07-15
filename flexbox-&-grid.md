@@ -1,6 +1,6 @@
 ## Flexbox / grid
 **Note:** [Flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/) layout is most appropriate to the components of an application, and small-scale layouts, while the [Grid](https://css-tricks.com/snippets/css/complete-guide-grid/) layout is intended for larger scale layouts
-* [Inline vs Inline-Block Display in CSS (with visuals)](https://www.digitalocean.com/community/tutorials/css-display-inline-vs-inline-block)
+* [`display:inline` vs `display:inline-block` vs `display:block` in CSS (with visuals)](https://www.digitalocean.com/community/tutorials/css-display-inline-vs-inline-block)
 
 ## Flexbox (flexible box layout):
 ### Overview
