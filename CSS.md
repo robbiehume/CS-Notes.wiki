@@ -207,6 +207,8 @@ Basics and terminology
     * Set `width` and `height` to different combinations of `min-content` / `max-content`
     * To not have it go over a certain width/height, can also set a `max-width` and/or `max-height`
 * [Vertically align text inside a flexbox](https://www.geeksforgeeks.org/how-to-vertically-align-text-inside-a-flexbox-using-css/)
+* **Horizontally align text in element**: `text-align:' right, left, center, etc.
+* **Center a div or text in a div**: [link](https://blog.hubspot.com/website/center-div-css)
 
 
 ## Specific attributes:
