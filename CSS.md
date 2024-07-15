@@ -9,9 +9,11 @@
 ### Specific topic links 
 * [Inline vs Inline-Block Display in CSS (with visuals)](https://www.digitalocean.com/community/tutorials/css-display-inline-vs-inline-block)
 * [Box model](https://web.dev/learn/css/box-model)
+* [CSS complete guide to centering things (vertical & horizontal)](https://css-tricks.com/centering-css-complete-guide/)
 
 #### Look into:
-* Flex
+* Flex / grid
+* CSS nesting: [link](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_nesting/Using_CSS_nesting)
 
 <details>
     <summary><h1>web.dev tutorial notes (click here)</h1></summary>
@@ -179,6 +181,10 @@
 * **Note:** [Flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/) layout is most appropriate to the components of an application, and small-scale layouts, while the [Grid](https://css-tricks.com/snippets/css/complete-guide-grid/) layout is intended for larger scale layouts
 * flexbox vs grid: [summary](https://css-tricks.com/quick-whats-the-difference-between-flexbox-and-grid/); [in-depth article](https://css-tricks.com/css-grid-replace-flexbox/)
 * [`display:inline` vs `display:inline-block` vs `display:block` in CSS (with visuals)](https://www.digitalocean.com/community/tutorials/css-display-inline-vs-inline-block)
+* You can think of flex box as "one dimensional" and grid as "two dimensional"
+    * While flexbox can make rows and columns in the sense that it allows elements to wrap, there’s no way to declaratively control where elements end up since the elements merely push along a single axis and then wrap or not wrap accordingly
+    * You can (if you want to) declare the sizing of rows and columns and then explicitly place things into both rows and columns as we choose
+* Grid is mostly defined **on the parent element**. In flexbox, most of the layout (beyond the very basics) happen **on the children**
 
 ### Flexbox (flexible box layout):
 Overview
