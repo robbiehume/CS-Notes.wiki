@@ -186,6 +186,7 @@
     * While flexbox can make rows and columns in the sense that it allows elements to wrap, there’s no way to declaratively control where elements end up since the elements merely push along a single axis and then wrap or not wrap accordingly
     * You can (if you want to) declare the sizing of rows and columns and then explicitly place things into both rows and columns as we choose
 * Grid is mostly defined **on the parent element**. In flexbox, most of the layout (beyond the very basics) happen **on the children**
+* Grid is better at overlapping
 
 ### Flexbox (flexible box layout):
 Overview
