@@ -1,5 +1,6 @@
 ## PrimeVue
 * [PassThrough props deep dive](https://dev.to/cagataycivici/deep-dive-into-primevue-passthrough-props-2im8)
+* For flex classes, need to install and import `primeflex`
 
 ## Pinia
 * [Introduction](https://pinia.vuejs.org/introduction.html)
