@@ -83,6 +83,7 @@
     ```
 * **Adding clear button for input field**: [link](https://stackoverflow.com/questions/6258521/clear-icon-inside-input-text); [link2](https://stackoverflow.com/questions/917610/put-icon-inside-input-element-in-a-form)
 * **Keep footer where it belongs**: [link](https://www.freecodecamp.org/news/how-to-keep-your-footer-where-it-belongs-59c6aa05c59c/)
+* **Get certain key value from list of JSON objects**: 'cats.map((c) => c.name)` // get a list of all the names of cats 
 
 ## Arrays & array methods
 * `.every()`: [link](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/every)
