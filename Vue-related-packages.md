@@ -8,6 +8,7 @@
         <div class="flex-1 text-center">column name</div>
       </template>
       ```
+* [Adjust size of input box for InputNumber](https://github.com/primefaces/primefaces/issues/5380)
 
 ## Pinia
 * [Introduction](https://pinia.vuejs.org/introduction.html)
