@@ -2,6 +2,12 @@
 * [PassThrough props deep dive](https://dev.to/cagataycivici/deep-dive-into-primevue-passthrough-props-2im8)
 * For flex classes, need to install and import `primeflex`
 * [primeflex margin values](https://primeflex.org/margin)
+* [DataTable column header not aligning with column body](https://github.com/primefaces/primevue/issues/1016)
+    * ```vue
+      <template #header>    // put this inside the column definition (example is for centering)
+        <div class="flex-1 text-center">column name</div>
+      </template>
+      ```
 
 ## Pinia
 * [Introduction](https://pinia.vuejs.org/introduction.html)
