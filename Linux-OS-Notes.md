@@ -3,6 +3,7 @@
 * systemd: 
     * [systemd essentials](https://www.digitalocean.com/community/tutorials/systemd-essentials-working-with-services-units-and-the-journal)
     * [understanding systems units and unit files (more recently updated)](https://www.digitalocean.com/community/tutorials/understanding-systemd-units-and-unit-files)
+* puppet / facter 
 
 ## How programs get run
 * https://unix.stackexchange.com/questions/268766/what-exactly-happens-when-i-execute-a-file-in-my-shell
