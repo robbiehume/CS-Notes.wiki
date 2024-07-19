@@ -69,6 +69,16 @@ Compiling / running:
     }; // valid
     ```
 
+* Function arguments & return types 
+  * The following shows a function annotation with parameter type annotation and return type annotation:
+    * `let greeting : (name: string) => string;`
+  * In this example, you can assign any function that accepts a string and returns a string to the `greeting` variable:
+    * ```ts
+      greeting = function (name: string) {
+        return `Hi ${name}`;
+      };
+      ```
+
 ### Interfaces
 * Interfaces allow you to enforce the 'shape' of an object by defining the properties and types the properties can have
 * Ex: 
@@ -79,16 +89,8 @@ Compiling / running:
     price: number
   };
   ```
+* Can also add ```[key: string]: any``` to the interface list to allow any other attributes 
 
-* Function arguments & return types 
-  * The following shows a function annotation with parameter type annotation and return type annotation:
-    * `let greeting : (name: string) => string;`
-  * In this example, you can assign any function that accepts a string and returns a string to the `greeting` variable:
-    * ```ts
-      greeting = function (name: string) {
-        return `Hi ${name}`;
-      };
-      ```
 
 ## TypeScript Type Inference
 ### Basic type inference
