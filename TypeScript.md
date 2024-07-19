@@ -69,7 +69,7 @@ Compiling / running:
     }; // valid
     ```
 
-* Function arguments & return types 
+### Function arguments & return types 
   * The following shows a function annotation with parameter type annotation and return type annotation:
     * `let greeting : (name: string) => string;`
   * In this example, you can assign any function that accepts a string and returns a string to the `greeting` variable:
@@ -78,6 +78,23 @@ Compiling / running:
         return `Hi ${name}`;
       };
       ```
+  * Function definition example:
+    * ```ts
+      function pow(x: number, y: number): number {
+        return Math.pow(x, y)
+      }
+      pow(5, 2)  // works
+      pow(5, '2')  // doesn't work 
+      ```
+  * Can set the return type to void if it doesn't return anything 
+
+## Arrays
+* ```ts
+  const arr: number[] = []  // only allow numbers to be added 
+  arr.push(1)  // works
+  arr.push('2')  // doesn't work 
+  ```
+* Can also restring the array type to a 
 
 ### Interfaces
 * Interfaces allow you to enforce the 'shape' of an object by defining the properties and types the properties can have
