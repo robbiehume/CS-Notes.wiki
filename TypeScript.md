@@ -6,18 +6,23 @@ Links:
 Compiling / running:
 * `tsc`: used to compile .ts file to a .js file
 * `ts-node`: used to run TypeScript code for backend
+* There is a 'types' repo that is open source and contains useful type documentation for certain classes / packages that aren't documented
+* Can opt-out of the type system by using `any` annotation 
+
+## tsconfig.json
+* The tsc compiler will automatically look for this file 
+* ```json
+  {
+    "compilerOptions": {
+      "target": "esnext", // choose which es version to compile to; defaults to es3
+      "watch": true,  // automatically re-compile when ts file is saved
+      "lib": ["dom"]  // include typings for certain environments; the Dom allows TS to compile your code with all the native DOM classes 
+    }
+  } 
+  ```
 
 
 ## General Notes
-
-### Defining an interface
-* ```ts
-  interface Product{
-    id: number,
-    name: string,
-    price: number
-  };
-  ```
 
 ### Function parameter type adherence 
 * ```ts
@@ -31,6 +36,7 @@ Compiling / running:
 * A value is anything that you can assign to a variable e.g., a number, string, array, object, function, etc.
 * **Primitive types** in JS/TS: string, number, boolean, null, undefined, symbol
 * **Object types**: functions, arrays, classes, etc.
+* You can also create your own types
 
 ### Understanding Type Annotations
 * TS uses type annotations to explicity specify types for identifiers such as variables, functions, objects, etc
@@ -62,6 +68,17 @@ Compiling / running:
       age: 25
     }; // valid
     ```
+
+### Interfaces
+* Interfaces allow you to enforce the 'shape' of an object by defining the properties and types the properties can have
+* Ex: 
+  ```ts
+  interface Product{
+    id: number,
+    name: string,
+    price: number
+  };
+  ```
 
 * Function arguments & return types 
   * The following shows a function annotation with parameter type annotation and return type annotation:
