@@ -91,6 +91,7 @@
 * **Get certain key value from list of JSON objects**: 'cats.map((c) => c.name)` // get a list of all the names of cats 
 
 ## Arrays & array methods
+* **Looping through array**: [link (forEach, for(i in arr), for(x of arr), etc.)](https://www.freecodecamp.org/news/how-to-loop-through-an-array-in-javascript-js-iterate-tutorial/)
 * `.every()`: [link](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/every)
 * `.forEach()`: [link](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/forEach)
 
