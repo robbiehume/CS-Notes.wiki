@@ -141,6 +141,7 @@
       p { color: blue; }
       ```
 * **Specificity**: if there's a conflict between two selectors, then the higher specificity one is used
+    * [Specificity overview](https://developer.mozilla.org/en-US/docs/Web/CSS/Specificity)
     * For example, a class selector is rated as being more specific than an element selector, so a paragraph with class of "special" will be red, not blue
       ```css
       .special { color: red; }
