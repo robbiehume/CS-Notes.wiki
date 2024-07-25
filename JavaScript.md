@@ -1,5 +1,10 @@
 [JavaScript Colab Notes](https://colab.research.google.com/drive/1Cd26j1jZG0ft76WzmP4MrDYXpOvUjPii?usp=sharing)
 
+## Related Wiki links
+* [Vue](https://github.com/robbiehume/CS-Notes/wiki/Vue-Notes)
+    * [Vue related packages (PrimeVue, Pinia, Axios)](https://github.com/robbiehume/CS-Notes/wiki/Vue-related-packages)
+* [npm](https://github.com/robbiehume/CS-Notes/wiki/npm-notes)
+
 ## Useful links
 * [Different ways to loop through array in JS](https://stackoverflow.com/questions/3010840/loop-through-an-array-in-javascript)
 * [JS vs jQuery vs Ajax](https://bsscommerce.com/blog/javascript-jquery-ajax-are-they-the-same-or-different/)
