@@ -10,6 +10,7 @@
 * [Inline vs Inline-Block Display in CSS (with visuals)](https://www.digitalocean.com/community/tutorials/css-display-inline-vs-inline-block)
 * [Box model](https://web.dev/learn/css/box-model)
 * [CSS complete guide to centering things (vertical & horizontal)](https://css-tricks.com/centering-css-complete-guide/)
+* [Cursor options (has good visual demo)](https://css-tricks.com/almanac/properties/c/cursor/)
 
 #### Look into:
 * Flex / grid
