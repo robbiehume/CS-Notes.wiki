@@ -34,6 +34,7 @@ General resource websites:
       ```
 * Convert str to json, only if it exists
     * `data = json.loads(body) if (body := event.get("body")) else body`
+* To make FIPS compliant, from hashlib use `sha256()` instead of `md5()`
 
 
 # Python Environment Notes
