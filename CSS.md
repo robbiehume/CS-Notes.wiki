@@ -227,7 +227,7 @@ Basics
 * [Vertically align text inside a flexbox](https://www.geeksforgeeks.org/how-to-vertically-align-text-inside-a-flexbox-using-css/)
 * **Horizontally align text in element**: `text-align:' right, left, center, etc.
 * **Center a div or text in a div**: [link](https://blog.hubspot.com/website/center-div-css)
-* **Extend clickable area of element**: see example.css; SO post: [link (Crisoforo Gaspar answer)](https://stackoverflow.com/questions/38365534/how-to-increase-clickable-area-of-an-element-without-increasing-its-padding)
+* **Extend clickable area of element**: see [example.css](https://github.com/robbiehume/CS-Notes/blob/main/example.css)
 
 ## Specific attributes:
 * 
