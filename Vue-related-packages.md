@@ -10,6 +10,8 @@
       ```
 * [Adjust size of input box for InputNumber](https://github.com/primefaces/primefaces/issues/5380)
 * [Delay tooltip](https://stackoverflow.com/questions/13811538/how-to-delay-basic-html-tooltip) (look at Timur Baysal's answer)
+    * Selectors are different though: `.p-tooltip .p-tooltip-text, .p-tooltip .p-tooltip-arrow`
+    * Only need that part and the `tooltipkeys` definition parts
 
 ## Pinia
 * [Introduction](https://pinia.vuejs.org/introduction.html)
