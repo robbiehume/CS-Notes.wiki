@@ -9,6 +9,7 @@
       </template>
       ```
 * [Adjust size of input box for InputNumber](https://github.com/primefaces/primefaces/issues/5380)
+* [Delay tooltip](https://stackoverflow.com/questions/13811538/how-to-delay-basic-html-tooltip) (look at Timur Baysal's answer)
 
 ## Pinia
 * [Introduction](https://pinia.vuejs.org/introduction.html)
