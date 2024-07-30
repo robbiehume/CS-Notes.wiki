@@ -96,6 +96,7 @@
 * **Keep footer where it belongs**: [link](https://www.freecodecamp.org/news/how-to-keep-your-footer-where-it-belongs-59c6aa05c59c/)
 * **Get certain key value from list of JSON objects**: 'cats.map((c) => c.name)` // get a list of all the names of cats 
 * **Access key as variable**: `obj[var_name]`
+* **Get browser to navigate to a URL**: [link](https://stackoverflow.com/questions/1226714/how-to-get-the-browser-to-navigate-to-url-in-javascript)
 
 ## Arrays & array methods
 * **Looping through array**: [link (forEach, for(i in arr), for(x of arr), etc.)](https://www.freecodecamp.org/news/how-to-loop-through-an-array-in-javascript-js-iterate-tutorial/)
