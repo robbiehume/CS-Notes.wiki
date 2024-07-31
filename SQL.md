@@ -7,6 +7,9 @@
 ### SQL software
   * Squirrel, toad 
 
+## Look into 
+* offset, limit
+
 ## Tips and tricks
 * Return the number of desired results + 1 so you know if there's more to get on the next page or not 
 
@@ -72,6 +75,11 @@
 * You don't need to SELECT the column you're applying the ORDER BY to
 * Can order by multiple columns (will order by the first, and use the second column to order any rows that have the same first column value)
  
+**`LIMIT`**:
+* Can provide an limit of how many results to select: `LIMIT 5`
+* Can also add an offset: `LIKE offset, limit_num`; 
+  * Ex: `LIMIT 10, 5`; gets 5 results starting at result 10 (or 9?)
+
 **`LIKE`**:
 * On some RDBMS, LIKE is case-sensitive; on others it's not
 * Wildcard:
