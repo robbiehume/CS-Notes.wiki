@@ -4,6 +4,7 @@
 * [Vue documentation](https://vuejs.org/guide/introduction.html)
 * [Vue documentation examples](https://vuejs.org/examples/#hello-world)
 * Vue Tutorial files: `/Users/rob/Vue-Tutorial`
+* **[Vue examples (in this repo markdown)](https://github.com/robbiehume/CS-Notes/tree/main/javascript/vue)**
 
 #### Topic pages
 * [Reactivity Fundamentals](https://vuejs.org/guide/essentials/reactivity-fundamentals.html)
@@ -14,6 +15,7 @@
 * **Most notes in this GitHub wiki are formatted for the composition API**
 
 ### General Notes
+* **[Vue examples (in this repo markdown)](https://github.com/robbiehume/CS-Notes/tree/main/javascript/vue)**
 * To create a Vue app, run `npm create vue@latest`. Choose 'yes' for Vue router, Pinia, and DevTools; no for the rest
 * Vue doesn't require semicolons, but you can still use them if you want 
 * The purpose of using Vue is to make websites, or widgets within a website, more interactive and dynamic
