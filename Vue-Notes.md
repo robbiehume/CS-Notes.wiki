@@ -24,7 +24,7 @@
 * **Progressive Web App (PWA)**: a web site/app that can be run anywhere and can even run in the background and/or without internet access; all the code is local, not individually fetched from the server
 
 
-<details>
+<details open="">
   <summary><h2>Vue.js Tutorial Notes (Click me)</h2></summary>
 
 ## Vue.js tutorial (each section is a link to the tutorial page)
