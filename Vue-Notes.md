@@ -102,7 +102,7 @@
 ### [Computed Property](https://vuejs.org/tutorial/#step-8) (`computed()`)
 * To build off the previous example, we can add a button to hide the completed items of the list
 * With `computed()` we can create a computed ref that computes its `.value` based on other reactive data sources
-* ```vue
+* ```js
   import { ref, computed } from 'vue'
   const hideCompleted = ref(false)
   const todos = ref([
@@ -130,7 +130,7 @@
 
 ### [Watchers](https://vuejs.org/tutorial/#step-10) (`watch()`)
 * `watch()` can directly watch a ref and take action when it changes
-* ```
+* ```js
   const count = ref(0)
   watch(count, (newCount) => {
     console.log(`new count is: ${newCount}`)     // yes, console.log() is a side effect
@@ -148,7 +148,7 @@
 ### [Props](https://vuejs.org/tutorial/#step-12)
 * Other helpful links: [link1](https://vuejs.org/guide/essentials/component-basics#passing-props); [link2](https://vuejs.org/guide/components/props.html)
 * A child component can accept input from the parent via props. First it needs to declare the props it accepts:
-    ```
+    ```js
     <!-- ChildComp.vue -->
     <script setup>
     const props = defineProps({
@@ -162,7 +162,7 @@
 
 ### [Emits](https://vuejs.org/tutorial/#step-13)
 * In addition to receiving props, a child component can also emit events to the parent:
-    ```
+    ``` js
     <script setup>
     const emit = defineEmits(['response'])    // declare emitted events
     emit('response', 'hello from child')    // emit with argument
