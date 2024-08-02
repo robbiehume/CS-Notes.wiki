@@ -129,7 +129,11 @@
       }
       ```
     * This will style any element with a class of special, which is inside a `<p>`, which comes just after an `<h1>`, which is inside a `<body>`
-
+* **Regex**: [link](https://stackoverflow.com/questions/42497352/css-with-regex-for-id)
+    * `[id^='td-']`: selects anything that has an id that starts with td-
+    * `[id*='-input']`: selects anything with -input- within it's id
+    * `[id$='0']`: selects anything that has an id that ends in 0
+    * Can combine them: `div [id^='x'][id$='0']` selects any div that starts with x and ends with 0
 
 ### Selectors: [link1](https://developer.mozilla.org/en-US/docs/Learn/CSS/First_steps/How_CSS_is_structured#selectors), [link2](https://developer.mozilla.org/en-US/docs/Learn/CSS/Building_blocks/Selectors)
 **[Cascade, specifity, and inheritance](https://developer.mozilla.org/en-US/docs/Learn/CSS/Building_blocks/Cascade_and_inheritance)**:  
