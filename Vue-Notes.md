@@ -54,6 +54,8 @@
 * Due to its frequent use, `v-on` also has a shorthand syntax (`@`): `<button @click="increment">{{ count }}</button>`
     * In this example, `increment` is referencing an increment function declared in `<script setup>`
         * `function increment(){count.value++}`
+#### [Key modifiers](https://vuejs.org/guide/essentials/event-handling.html#key-modifiers)
+* `@keydown.enter="handleEnter"`
 
 ### [Form Bindings](https://vuejs.org/tutorial/#step-5) (`v-model`)
 * [`v-model` overview](https://learnvue.co/articles/v-model-guide)
