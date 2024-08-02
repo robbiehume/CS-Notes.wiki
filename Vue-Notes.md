@@ -35,7 +35,7 @@
 * **`reactive()`**: unlike a ref which wraps the inner value in a special object, `reactive()` makes an object itself reactive
 * Reactive state declared in the component's `<script setup>` block can be used directly in the template
 * You can render dynamic text based on the value of a ref or reactive object using the mustache `{{ }}` syntax:
-    * ```js
+    * ```vue
       const message = ref('Hello World!')
       <h1>{{ message }}</h1>
       ```
@@ -60,7 +60,7 @@
 ### [Form Bindings](https://vuejs.org/tutorial/#step-5) (`v-model`)
 * [`v-model` overview](https://learnvue.co/articles/v-model-guide)
 * Using `v-bind` and `v-on` together, we can create two-way bindings on form input elements:
-    * ```js
+    * ```vue
       <input :value="text" @input="onInput">
       function onInput(e) {
         // a v-on handler receives the native DOM event as the argument
@@ -76,7 +76,7 @@
 * You can use the v-if directive to conditionally render an element: `<h1 v-if="awesome">Vue is awesome!</h1>`
     * This `<h1>` will be rendered only if the value of `awesome` is truthy. If `awesome` changes to a falsy value, it will be removed from the DOM
 * Can also use `v-else` and `v-else-if` to denote other branches of the condition:
-    * ```
+    * ```vue
       <h1 v-if="awesome">Vue is awesome!</h1>
       <h1 v-else>Oh no 😢</h1>
       ```
@@ -84,7 +84,7 @@
 
 ### [List Rendering](https://vuejs.org/tutorial/#step-7) (`v-for`)
 * Can use the `v-for` directive to render a list of elements based on a source array:
-    * ```
+    * ```vue
       let id = 0
       const todos = ref([{id: id++, text: 'Learn HTML', done: true },{ id: id++, text: 'Learn JavaScript', done: true },{ id: id++, text: 'Learn Vue', done: false }])
       ...
@@ -102,7 +102,7 @@
 ### [Computed Property](https://vuejs.org/tutorial/#step-8) (`computed()`)
 * To build off the previous example, we can add a button to hide the completed items of the list
 * With `computed()` we can create a computed ref that computes its `.value` based on other reactive data sources
-* ```
+* ```vue
   import { ref, computed } from 'vue'
   const hideCompleted = ref(false)
   const todos = ref([
@@ -133,8 +133,7 @@
 * ```
   const count = ref(0)
   watch(count, (newCount) => {
-    // yes, console.log() is a side effect
-    console.log(`new count is: ${newCount}`)
+    console.log(`new count is: ${newCount}`)     // yes, console.log() is a side effect
   })
   ```
 * `watch()` can also watch other types of data sources - more details are covered in [Guide - Watchers](https://vuejs.org/guide/essentials/watchers.html).
