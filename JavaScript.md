@@ -95,10 +95,11 @@
 * **Adding clear button for input field**: [link](https://stackoverflow.com/questions/6258521/clear-icon-inside-input-text); [link2](https://stackoverflow.com/questions/917610/put-icon-inside-input-element-in-a-form)
     * Example in this repo: (link)[https://github.com/robbiehume/CS-Notes/blob/main/javascript/clearable_input.vue)
 * **Keep footer where it belongs**: [link](https://www.freecodecamp.org/news/how-to-keep-your-footer-where-it-belongs-59c6aa05c59c/)
-* **Get certain key value from list of JSON objects**: 'cats.map((c) => c.name)` // get a list of all the names of cats 
+* **Get certain key value from list of JSON objects**: `cats.map((c) => c.name)` // get a list of all the names of cats 
 * **Access key as variable**: `obj[var_name]`
 * **Get browser to navigate to a URL**: [link](https://stackoverflow.com/questions/1226714/how-to-get-the-browser-to-navigate-to-url-in-javascript)
 * **Set element to same with as another element**: [link](https://stackoverflow.com/questions/35070308/how-to-set-width-of-div-to-another-divs-width)
+* **Check if a variable is equal to one of 2 or more possible values**: `['val1', 'val2', 'val3'].inlcudes(var_name)`
 
 ## Arrays & array methods
 * **Looping through array**: [link (forEach, for(i in arr), for(x of arr), etc.)](https://www.freecodecamp.org/news/how-to-loop-through-an-array-in-javascript-js-iterate-tutorial/)
