@@ -147,6 +147,7 @@
 * Then, we can use the component in the template as: `<ChildComp />`
 
 ### [Props](https://vuejs.org/tutorial/#step-12)
+* Other helpful links: [link1](https://vuejs.org/guide/essentials/component-basics#passing-props); [link2](https://vuejs.org/guide/components/props.html)
 * A child component can accept input from the parent via props. First it needs to declare the props it accepts:
     ```
     <!-- ChildComp.vue -->
