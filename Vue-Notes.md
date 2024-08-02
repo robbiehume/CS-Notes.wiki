@@ -14,6 +14,9 @@
 * [API styles guide](https://vuejs.org/guide/introduction.html#api-styles)
 * **Most notes in this GitHub wiki are formatted for the composition API**
 
+### Look into:
+* `nextTick()`: [link](https://vuejs.org/api/general.html#nexttick)
+
 ### General Notes
 * **[Vue examples (in this repo markdown)](https://github.com/robbiehume/CS-Notes/tree/main/javascript/vue)**
 * To create a Vue app, run `npm create vue@latest`. Choose 'yes' for Vue router, Pinia, and DevTools; no for the rest
