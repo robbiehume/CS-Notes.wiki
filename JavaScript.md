@@ -98,6 +98,7 @@
 * **Get certain key value from list of JSON objects**: 'cats.map((c) => c.name)` // get a list of all the names of cats 
 * **Access key as variable**: `obj[var_name]`
 * **Get browser to navigate to a URL**: [link](https://stackoverflow.com/questions/1226714/how-to-get-the-browser-to-navigate-to-url-in-javascript)
+* **Set element to same with as another element**: [link](https://stackoverflow.com/questions/35070308/how-to-set-width-of-div-to-another-divs-width)
 
 ## Arrays & array methods
 * **Looping through array**: [link (forEach, for(i in arr), for(x of arr), etc.)](https://www.freecodecamp.org/news/how-to-loop-through-an-array-in-javascript-js-iterate-tutorial/)
