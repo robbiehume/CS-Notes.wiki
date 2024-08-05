@@ -114,3 +114,12 @@ General resource websites:
 
 `urllib3`
 * placeholder
+
+## Do specific things:
+* **Debug print**:
+  * ```python
+    DEBUG == True
+    def print_debug(*args, **kwargs):
+        if DEBUG == True:
+            print(' '.join(map(str,args)), **kwargs, flush=True)
+    ```
