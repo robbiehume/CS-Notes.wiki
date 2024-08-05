@@ -24,3 +24,6 @@
 * `value` vs `name` attribute
     * `value` is the property that defines the input data while the `name` property defines the input field name that can be used for form handling in backend languages like PHP
     * `name` should be unique, while the same `value` can be used for multiple tags 
+
+## Do specific things:
+* **Render `\n` as newline**: [link](https://stackoverflow.com/questions/36729634/rendering-newline-character-in-vuejs)
