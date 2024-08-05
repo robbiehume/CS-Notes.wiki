@@ -232,6 +232,7 @@ Basics
 * **Horizontally align text in element**: `text-align:' right, left, center, etc.
 * **Center a div or text in a div**: [link](https://blog.hubspot.com/website/center-div-css)
 * **Extend clickable area of element**: see [example.css](https://github.com/robbiehume/CS-Notes/blob/main/example.css) in repo
+* **Render `\n` as newline**: [link](https://stackoverflow.com/questions/36729634/rendering-newline-character-in-vuejs)
 
 ## Specific attributes:
 * 
