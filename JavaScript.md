@@ -78,8 +78,11 @@
 
 
 ## Syntax Notes
-* `||` operator in variable definition: [link](https://stackoverflow.com/questions/2802055/what-does-the-construct-x-x-y-mean)
-    * Ex. `z = x || y`: z will be set to x if x is 'truthy', otherwise it will be set to the value of y
+* `||` and `??` operator in variable definition: [link](https://stackoverflow.com/questions/61480993/when-should-i-use-nullish-coalescing-vs-logical-or); [link2](https://stackoverflow.com/questions/2802055/what-does-the-construct-x-x-y-mean)
+    * `||`: 
+        * Ex. `z = x || y`: z will be set to x if x is 'truthy', if it's 'falsey' z will be set to the value of y
+    * `&&`:
+        * Ex. `z = x ?? y`: z will be set to x if x is not null or undefined; if it is, z will be set to the value of y
 
 ## Specific scenarios
 * **Get difference between two arrays**: [link](https://dev.to/oaraujocesar/how-to-get-the-difference-between-two-arrays-1hhc)
