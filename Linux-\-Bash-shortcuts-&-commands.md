@@ -57,6 +57,8 @@ ___
 
 * **find:** `find <path> -name <file_name>`
     * **Find file starting from current directory**: `find . -name file.*`
+    * **Piping `find` into `grep`** is often more convenient; it gives you the full power of regular expressions for arbitrary wildcard matching: [link](https://stackoverflow.com/a/11965213)
+        * Ex: `find . -print | grep foo` // search for foo (not sure if the -print is needed or not)
 	
 * **awk** : print certain words from output or file 
     * `ls -ltr | awk '{print $6,$7,$9}'`       -->     month day filename
