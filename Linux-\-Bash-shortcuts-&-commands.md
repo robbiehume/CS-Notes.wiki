@@ -64,6 +64,10 @@ ___
 * **`xargs`:** 
     * Used to build and execute command lines from standard input. It reads items from the input (usually provided by a pipe or a file) and executes the specified command on those items
     * Ex: `find /path/to/find -name file_name* | xargs ls -l`  // find all files that start with file_name and then ls -l each one
+    * Options:
+        * `-I {}`: replace `{}` in the command with the current item from input. This is useful when the command requires arguments in specific positions
+            * `echo "file1 file2 file3" | xargs -I {} mv {} /new/path/`  // this moves each file (file1, file2, file3) to /new/path/
+
 
 * **`awk`** : print certain words from output or file 
     * `ls -ltr | awk '{print $6,$7,$9}'`       -->     month day filename
