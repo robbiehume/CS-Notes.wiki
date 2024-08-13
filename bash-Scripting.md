@@ -1,6 +1,7 @@
 ## Links
 * [bash exit traps](http://redsymbol.net/articles/bash-exit-traps/)
 * [bash options that may be useful](https://zwischenzugs.com/2019/04/03/eight-obscure-bash-options-you-might-want-to-know-about/)
+* [30 Bash Commands Cheat Sheet](https://phoenixnap.com/kb/bash-commands)
 
 ## General notes
 * When calling a function within a script, have the callee function echo the response and the caller function call it as `ret_val=$(callee_func $var1)`
