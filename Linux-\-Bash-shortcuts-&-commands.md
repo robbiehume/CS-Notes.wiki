@@ -3,6 +3,7 @@
 * [Explain a shell command](https://explainshell.com/)
 * [Bash reference manual](https://www.gnu.org/software/bash/manual/bash.html#Process-Substitution)
 * [6 useful CLI tools to look into](https://levelup.gitconnected.com/6-nonobvious-tools-that-should-be-in-your-command-line-toolbox-d821efa3b577)
+* [30 Bash Commands Cheat Sheet](https://phoenixnap.com/kb/bash-commands)
 ___
 
 ### Terminal vs shell (bash) vs CLI vs Command Prompt
