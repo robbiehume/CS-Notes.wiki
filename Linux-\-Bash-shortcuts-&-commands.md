@@ -46,7 +46,7 @@ ___
     * `Ctrl-XX` move between start of command line and current cursor position (and back again)
 
 ## Commands	
-* **grep**:
+* **`grep`**:
     * **Find word in files of local directory:** `grep <word> ./*`
         * Can add flags:
             * `-i`: ignore case
@@ -55,26 +55,30 @@ ___
             * `-n`: include line number
             * `-l`: only show filename 
 
-* **find:** `find <path> -name <file_name>`
+* **`find`:** `find <path> -name <file_name>`
     * **Find file starting from current directory**: `find . -name file.*`
     * **Piping `find` into `grep`** is often more convenient; it gives you the full power of regular expressions for arbitrary wildcard matching: [link](https://stackoverflow.com/a/11965213)
         * Ex: `find . -print | grep foo` // search for foo (not sure if the -print is needed or not)
     * **OR just do** (this excludes searching in full path with directory; only filename): `find . -name '*foo*'` if you don
 	
-* **awk** : print certain words from output or file 
+* **`xargs`:** 
+    * Used to build and execute command lines from standard input. It reads items from the input (usually provided by a pipe or a file) and executes the specified command on those items
+    * Ex: `find /path/to/find -name file_name* | xargs ls -l`  // find all files that start with file_name and then ls -l each one
+
+* **`awk`** : print certain words from output or file 
     * `ls -ltr | awk '{print $6,$7,$9}'`       -->     month day filename
 
-* **man** : 
+* **`man`** : 
     * Search man for keyword: `man -k <keyword>`
 
-* **cp** : 
+* **`cp`** : 
     * **Copy all files in directory to another: `cp -r /source_dir/. /dest_dir/`
     * **Preserve metadata and other properties of the file**: `cp -a src dest`
 
-* **compgen**: see all available commands, aliases, and functions
+* **`compgen`**: see all available commands, aliases, and functions
     * `compgen -c`
 
-* **sed** :
+* **`sed`** :
 
 * **Search command history**: 
     * Type what you're searching for then do Fn-UP or Fn-DOWN
