@@ -123,7 +123,11 @@
 * **Run a bash script with current environment** ([link](https://stackoverflow.com/questions/14744904/how-to-execute-script-in-the-current-shell-on-linux)): `. <script_name>`
 * **Get absolute path to parent directory of running script**: `dirname "$(realpath $0)"`
 * **Get last argument passed to function or script** ([link](https://stackoverflow.com/questions/1853946/getting-the-last-argument-passed-to-a-shell-script)): `${@: -1}` or `for last; do true; done` //value will be in $last
-
-
+* **Check if variable is one of multiple values**: 
+    * ```bash
+      acceptable_values=("value1" "value2" "value3")
+      if [[ " ${acceptable_values[@]} " =~ " ${my_var} " ]]; then 
+      ...
+      ```
 
 
