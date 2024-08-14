@@ -123,3 +123,4 @@ General resource websites:
         if DEBUG == True:
             print(' '.join(map(str,args)), **kwargs, flush=True)
     ```
+* **Print traceback of error after catching an Exception**: `traceback.format_exc()`
