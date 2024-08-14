@@ -137,3 +137,5 @@ ___
 * **Show all aliases**: `alias`
 * **Get last dirname/filename of a file path** (basename): `basename /path/to/file` ; outputs **file**
 * **Get the name of the directory one level higher** (dirname): `dirname /path/to/file` ; outputs **/path/to**
+* **Get first part of hostname**: `hostname -f | cut -d '.' -f 1`
+
