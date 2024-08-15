@@ -134,6 +134,7 @@ ___
 * **zip directory without including the directory name** ([link](https://unix.stackexchange.com/questions/245856/zip-a-file-without-including-the-parent-directory)): `zip -j <name to give zip file> <path to zip>`
     * or `zip -r`?
 * **Fill in environment variables in a file**: `envsubst "\${env_var1} \${env_var2}" < /path/to/in_file > /path/to/out_file`
+    * Need to export the environment variable if it's not already set 
 * **Show all aliases**: `alias`
 * **Get last dirname/filename of a file path** (basename): `basename /path/to/file` ; outputs **file**
 * **Get the name of the directory one level higher** (dirname): `dirname /path/to/file` ; outputs **/path/to**
