@@ -112,6 +112,17 @@
     * `some()` / `every()` is equivalent to `any()` / `all()` in Python
     * `find()` is the same syntax as `some()` / `every()`, except instead of a boolean it returns the object 
 
-## localStorage
+## Misc.
+#### localStorage
 * Can use localStorage to persist data in the browser. Useful instead of cookies because they last longer 
+
+#### Optional chaining (`?.`) 
+* Allows you to safely access deeply nested properties of an object without having to check each level for null or undefined
+* Works on multiple types: `obj?.property`; `obj?.[expression]`; `obj?.method()`
+* Example: 
+  * ```
+    let user = {};
+    console.log(user.profile.name);   // throws an error: Cannot read property 'name' of undefined
+    console.log(user.profile?.name);   // returns undefined, no error
+    ```
 
