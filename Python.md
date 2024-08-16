@@ -89,6 +89,20 @@ General resource websites:
 ### ** (un)packing
 * [Use of double asterisk (**) in python](https://gaurav-patil21.medium.com/use-of-double-asterisk-in-python-962e83b63768)
 
+### Exceptions; try / except
+* **Raising / handling custom exception**:
+  * ```python
+    class ExampleException(Exception):
+      pass
+    ...
+    try: 
+      if !var:
+        raise ExampleException
+    except Exception as err: 
+      if type(err) == ExampleException:
+        // handle exception
+    ```
+
 ## Add to google colab:
 * **String methods**: `.startswith()` and `.endswith()` instead of string slicing
     * [List of string methods](https://www.programiz.com/python-programming/methods/string)
@@ -124,3 +138,4 @@ General resource websites:
             print(' '.join(map(str,args)), **kwargs, flush=True)
     ```
 * **Print traceback of error after catching an Exception**: `traceback.format_exc()`
+
