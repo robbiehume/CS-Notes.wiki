@@ -5,6 +5,7 @@
 * [How CSS is structured](https://developer.mozilla.org/en-US/docs/Learn/CSS/First_steps/How_CSS_is_structured)
 * [CSS Zen Garden](https://www.csszengarden.com/)
 * [CSS Tricks](https://css-tricks.com/)
+* [CSS Tips & Tricks #3 : CSS-only Tooltip](https://www.youtube.com/watch?v=M4lQwiUvGlY&t=157s)
 
 ### Specific topic links 
 * [Inline vs Inline-Block Display in CSS (with visuals)](https://www.digitalocean.com/community/tutorials/css-display-inline-vs-inline-block)
