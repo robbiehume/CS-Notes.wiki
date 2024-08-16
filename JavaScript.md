@@ -3,7 +3,7 @@
 ## Related Wiki links
 * [Vue](https://github.com/robbiehume/CS-Notes/wiki/Vue-Notes)
     * [Vue related packages (PrimeVue, Pinia, Axios)](https://github.com/robbiehume/CS-Notes/wiki/Vue-related-packages)
-* [npm](https://github.com/robbiehume/CS-Notes/wiki/npm-&-vite-notes)
+* [npm & Vite](https://github.com/robbiehume/CS-Notes/wiki/npm-&-vite-notes)
 
 
 ## Useful links
