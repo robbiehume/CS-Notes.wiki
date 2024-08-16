@@ -25,7 +25,7 @@ These files work together to manage your project’s dependencies effectively
 - **`package-lock.json`** is for locking down the exact versions of those dependencies to ensure consistency.
 
 
-##`jsconfig.json` vs `vite.config.js`:
+## `jsconfig.json` vs `vite.config.js`:
 Both files help streamline development but serve different purposes—one for the editor and the other for the build process
 
 **`jsconfig.json`**
