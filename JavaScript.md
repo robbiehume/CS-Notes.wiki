@@ -3,7 +3,8 @@
 ## Related Wiki links
 * [Vue](https://github.com/robbiehume/CS-Notes/wiki/Vue-Notes)
     * [Vue related packages (PrimeVue, Pinia, Axios)](https://github.com/robbiehume/CS-Notes/wiki/Vue-related-packages)
-* [npm](https://github.com/robbiehume/CS-Notes/wiki/npm-notes)
+* [npm](https://github.com/robbiehume/CS-Notes/wiki/npm-&-vite-notes)
+
 
 ## Useful links
 * [Different ways to loop through array in JS](https://stackoverflow.com/questions/3010840/loop-through-an-array-in-javascript)
