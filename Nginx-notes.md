@@ -4,7 +4,7 @@
 * [load location block in different confs](https://stackoverflow.com/questions/55691000/how-to-include-location-blocks-in-nginx)
 
 ## General notice 
-# Setting debug level can be helpful when troubleshooting: `error_log  /var/log/nginx/error.log debug;` (usually in `nginx.conf`)
+* Setting debug level can be helpful when troubleshooting: `error_log  /var/log/nginx/error.log debug;` (usually in `nginx.conf`)
 
 
 ## How to do specific things
