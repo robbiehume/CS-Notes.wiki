@@ -32,7 +32,7 @@
 ### Naming conventions
 * `camelCase` for variables and **methods**
 * `PascalCase` for classes and **interfaces**
-* `SNAKE_CASE` (uppercase) for **constants**
+* `UPPER_CASE` (AKA Screaming Snake Case) for **constants**
 
 ## Advanced
 * **Local variable type inference** (introduced in Java 10)
