@@ -40,7 +40,7 @@
 
 ### Low-level vs High-level:
 
-### Naming convention styles
+### Naming convention styles:
 * `snake_case`
 * `camelCase`
 * `PascalCase` 
