@@ -3,9 +3,9 @@
 ## npm
 ### Common npm commands
 * Install all dependencies: `npm install`
-* Install a specific package: **npm install <package-name>**
-* Uninstall a package: **npm uninstall <package-name>**
-* Update all packages: **npm update**
+* Install a specific package: `npm install <package-name>`
+* Uninstall a package: `npm uninstall <package-name>`
+* Update all packages: `npm update`
 * Run a script: `npm run <script-name>`
 * Build for production: `npm run build`
 * Start development server: `npm run dev`
