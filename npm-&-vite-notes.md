@@ -1,11 +1,28 @@
 ## General Notes
 
+## npm
+### Common npm commands
+* Install all dependencies: `npm install`
+* Install a specific package: **npm install <package-name>**
+* Uninstall a package: **npm uninstall <package-name>**
+* Update all packages: **npm update**
+* Run a script: `npm run <script-name>`
+* Build for production: `npm run build`
+* Start development server: `npm run dev`
+* List installed packages: `npm list`
 
-## Versions
+### Installing dependencies 
+* `npm install <package-name>`: Installs the package and saves it to dependencies (default behavior)
+    * `npm install <package-name> --save`: Legacy command that did the same as the default in modern npm (no longer needed)
+* `npm install <package-name> --save-dev`: Installs the package and saves it to devDependencies for development-only tools
+* `npm install <package-name> --global` or `-g`: Installs the package globally on your system, not tied to a specific project
+
+### Versions
 * Change version: `npm version 1.0.0` (replace 1.0.0 with your version)
 * Get version: `npm pkg get version`   &ensp; // "1.0.0"
     * Remove "" from version output: `version=npm pkg get version | tr -d '"'`   &ensp; // 1.0.0
     * Convert to short version: `${version%.*}`   &ensp; // 1.0
+
 
 ## `package.json` vs `package-lock.json`
 These files work together to manage your project’s dependencies effectively
