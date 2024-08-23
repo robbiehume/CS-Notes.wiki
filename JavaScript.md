@@ -101,18 +101,97 @@
     * `find()` is the same syntax as `some()` / `every()`, except instead of a boolean it returns the object 
 
 ## Misc.
+### `this` Keyword
+* The value of `this` is determined by how a function is called, not where it is defined
+  * ```js
+    const user = {
+      name: 'Alice',
+      greet() {
+        console.log(`Hello, ${this.name}`);
+      }
+    };
+
+    user.greet();   // "Hello, Alice"
+    const greet = user.greet;
+    greet();   // "Hello, undefined" (or "Hello, window.name" in non-strict mode)
+    ```
+* You can explicitly bind `this` using `bind`, `call`, or `apply`
+  * ```js
+    const greet = user.greet.bind(user);
+    greet();   // "Hello, Alice"
+    ```
+* `this` in different contexts:
+    * In the **global execution context** (outside of any function), this refers to the global object
+    * When a method is called as a **property of an object**, this refers to the object itself
+    * In **event handlers**, this typically refers to the element that fired the event, but in modern JavaScript frameworks, this behavior can be customized
+* Understanding `this` is crucial for working with object methods, event handlers, and callbacks in JavaScript. The `bind` method can be used to ensure `this` has the correct context
+
 ### Destructuring and Spread / Rest Operators
-**Destructuring**: allows you to unpack values from arrays or properties from objects into distinct variables 
+* **Destructuring**: allows you to unpack values from arrays or properties from objects into distinct variables 
     * ```js
       const person = { name: 'John', age: 30 };
       const { name, age } = person;   // name = 'John'; age = 30
       ```
-**Spread operator**(`...`): expands elements in an array or object; **Rest operator**: collects all remaining elements into an array
+* **Spread operator**(`...`): expands elements in an array or object; **Rest operator**: collects all remaining elements into an array
     * ```js
       const arr = [1, 2, 3];
       const [first, ...rest_var] = arr;   // first = 1; rest = [2, 3]
       // 
       ```
+
+### Function Declarations vs. Function Expressions 
+**Function declaration**: the most common way to define a function; uses the `function` keyword
+* **Hoisting**: function declarations are hoisted to the top of their scope. This means you can call the function before it is defined in the code
+* When to use function declarations:
+    * **Top-level functions**: when you need functions that should be available throughout a scope (e.g., utility functions)
+    * **Consistency**: function declarations are straightforward and consistent, making your code easier to read and understand
+
+**Function expression**: involves creating a function and assigning it to a variable. It can be anonymous or named
+* Example
+  * ```js
+    // Anonymous function expression; for named, there would be a space and a function name after the function keyword
+    const greet = function(name) {
+      return `Hello, ${name}!`;
+    };
+    ```
+* **Hoisting**: func. expressions are not hoisted like func. declarations. The variable that holds the function is hoisted, but its value (the function itself) is not. This means you cannot call the function before it is defined
+* When to use functional expression:
+    * **Callbacks**: function expressions are often used as arguments in higher-order functions like `setTimeout`, `map`, `filter`, etc.
+    * **Closures**: when you need a function that retains access to its lexical scope
+    * **Conditional definitions**: if you need to define a function based on certain conditions
+    * **IIFE**: Function expressions are commonly used in Immediately Invoked Function Expressions (IIFE), which execute immediately after they are defined:
+        * ```js
+          (function() {
+            console.log('This function runs immediately!');
+          })();
+          ```
+
+### JavaScript Modules: `import` and `export`
+* Modules allow you to split your code into reusable pieces
+  * ```js
+    // utils.js
+    export function add(a, b) {
+      return a + b;
+    }
+
+    // main.js
+    import { add } from './utils';
+    console.log(add(2, 3)); // 5
+    ```
+#### Default and Named Exports
+* **Named Exports**: You can export multiple values from a module
+  * ```js
+    export const name = 'Alice';
+    export function greet() {
+      console.log('Hello!');
+    }
+    ```
+* **Default Exports**: Each module can have one default export, which can be imported without curly braces
+  * ```js
+    export default function() {
+      console.log('Default Export');
+    }
+    ```
 
 ### localStorage
 * Can use localStorage to persist data in the browser. Useful instead of cookies because they last longer 
@@ -121,7 +200,7 @@
 * Allows you to safely access deeply nested properties of an object without having to check each level for null or undefined
 * Works on multiple types: `obj?.property`; `obj?.[expression]`; `obj?.method()`
 * Example: 
-  * ```
+  * ```js
     let user = {};
     console.log(user.profile.name);   // throws an error: Cannot read property 'name' of undefined
     console.log(user.profile?.name);   // returns undefined, no error
@@ -132,7 +211,7 @@
 * **Slice an array**: `arr.slice(start_index, end_index)`; ex: arr.slice(0,3); The last index is **non-inclusive**
 * **Find certain values of an array**: [link](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/find)
 * **Sleep function**:
-    ```javascript
+    ```js
     function sleep(ms) {
       return new Promise(resolve => setTimeout(resolve, ms));
     }
