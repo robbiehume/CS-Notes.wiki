@@ -85,6 +85,48 @@
     * `&&`:
         * Ex. `z = x ?? y`: z will be set to x if x is not null or undefined; if it is, z will be set to the value of y
 
+
+## Arrays & array methods
+* **Looping through array**: [link (forEach, for(i in arr), for(x of arr), etc.)](https://www.freecodecamp.org/news/how-to-loop-through-an-array-in-javascript-js-iterate-tutorial/)
+* [`.filter()` / `.map()` / `.reduce()`](https://medium.com/poka-techblog/simplify-your-javascript-use-map-reduce-and-filter-bd02c593cc2d)
+  * ```js
+    const numbers = [1, 2, 3, 4];
+    const evenNumbers = numbers.filter(num => num % 2 === 0);  // [2,4]
+    const doubled = numbers.map(num => num * 2);  // [2, 4, 6, 8]
+    const sum = numbers.reduce((acc, num) => acc + num, 0);  // 10
+    '''
+* `.forEach()`: [link](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/forEach)
+* `.some()` / `.every()` / `.find()`: [link](https://medium.com/poka-techblog/simplify-your-javascript-use-some-and-find-f9fb9826ddfd)
+    * `some()` / `every()` is equivalent to `any()` / `all()` in Python
+    * `find()` is the same syntax as `some()` / `every()`, except instead of a boolean it returns the object 
+
+## Misc.
+### Destructuring and Spread / Rest Operators
+**Destructuring**: allows you to unpack values from arrays or properties from objects into distinct variables 
+    * ```js
+      const person = { name: 'John', age: 30 };
+      const { name, age } = person;   // name = 'John'; age = 30
+      ```
+**Spread operator**(`...`): expands elements in an array or object; **Rest operator**: collects all remaining elements into an array
+    * ```js
+      const arr = [1, 2, 3];
+      const [first, ...rest_var] = arr;   // first = 1; rest = [2, 3]
+      // 
+      ```
+
+### localStorage
+* Can use localStorage to persist data in the browser. Useful instead of cookies because they last longer 
+
+### Optional chaining (`?.`) 
+* Allows you to safely access deeply nested properties of an object without having to check each level for null or undefined
+* Works on multiple types: `obj?.property`; `obj?.[expression]`; `obj?.method()`
+* Example: 
+  * ```
+    let user = {};
+    console.log(user.profile.name);   // throws an error: Cannot read property 'name' of undefined
+    console.log(user.profile?.name);   // returns undefined, no error
+    ```
+
 ## Specific scenarios
 * **Get difference between two arrays**: [link](https://dev.to/oaraujocesar/how-to-get-the-difference-between-two-arrays-1hhc)
 * **Slice an array**: `arr.slice(start_index, end_index)`; ex: arr.slice(0,3); The last index is **non-inclusive**
@@ -104,26 +146,3 @@
 * **Get browser to navigate to a URL**: [link](https://stackoverflow.com/questions/1226714/how-to-get-the-browser-to-navigate-to-url-in-javascript)
 * **Set element to same with as another element**: [link](https://stackoverflow.com/questions/35070308/how-to-set-width-of-div-to-another-divs-width)
 * **Check if a variable is equal to one of 2 or more possible values**: `['val1', 'val2', 'val3'].inlcudes(var_name)`
-
-## Arrays & array methods
-* **Looping through array**: [link (forEach, for(i in arr), for(x of arr), etc.)](https://www.freecodecamp.org/news/how-to-loop-through-an-array-in-javascript-js-iterate-tutorial/)
-* [`.filter()` / `.map()` / `.reduce()`](https://medium.com/poka-techblog/simplify-your-javascript-use-map-reduce-and-filter-bd02c593cc2d)
-* `.forEach()`: [link](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/forEach)
-* `.some()` / `.every()` / `.find()`: [link](https://medium.com/poka-techblog/simplify-your-javascript-use-some-and-find-f9fb9826ddfd)
-    * `some()` / `every()` is equivalent to `any()` / `all()` in Python
-    * `find()` is the same syntax as `some()` / `every()`, except instead of a boolean it returns the object 
-
-## Misc.
-#### localStorage
-* Can use localStorage to persist data in the browser. Useful instead of cookies because they last longer 
-
-#### Optional chaining (`?.`) 
-* Allows you to safely access deeply nested properties of an object without having to check each level for null or undefined
-* Works on multiple types: `obj?.property`; `obj?.[expression]`; `obj?.method()`
-* Example: 
-  * ```
-    let user = {};
-    console.log(user.profile.name);   // throws an error: Cannot read property 'name' of undefined
-    console.log(user.profile?.name);   // returns undefined, no error
-    ```
-
