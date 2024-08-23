@@ -1,6 +1,7 @@
 #### Links
 * [Vue Youtube tutorial](https://www.youtube.com/playlist?list=PL4cUxeGkcC9hYYGbV60Vq3IXYNfDk8At1)
 * [Vue LinkedIn tutorial](https://www.linkedin.com/learning/vue-js-3-essential-training/emitting-updates?autoplay=true&u=2162610)
+* [Vuejs.org tutorial](https://vuejs.org/tutorial/#step-1)
 * [Vue documentation](https://vuejs.org/guide/introduction.html)
 * [Vue documentation examples](https://vuejs.org/examples/#hello-world)
 * Vue Tutorial files: `/Users/rob/Vue-Tutorial`
@@ -30,7 +31,7 @@
 <details open="">
   <summary><h2>Vue.js Tutorial Notes (Click me)</h2></summary>
 
-## Vue.js tutorial (each section is a link to the tutorial page)
+## Vuejs.org tutorial (each section is a link to the tutorial page)
 
 ### [Declarative Rendering](https://vuejs.org/tutorial/#step-2)
 * **`ref()`** can take any value type and create an object that exposes the inner value under a `.value` property
