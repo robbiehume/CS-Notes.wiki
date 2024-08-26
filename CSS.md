@@ -172,6 +172,32 @@
 * Pronounced "at-rules", they provide instruction for what CSS should perform or how it should behave
 * A couple common ones are `@import` and `@media`
 
+#### `@media`
+* The `@media` rule is used to apply styles conditionally based on the characteristics of the device or viewport displaying the content
+* This rule allows you to create responsive designs that adjust to different screen sizes, orientations, and other media features
+* Basic syntax: `@media media-type and (media-feature) { ...`
+* Example: 
+    * ```css
+      /* Styles for screens wider than 768px */
+      @media screen and (min-width: 768px) { ...
+
+      /* Styles for screens narrower than 600px */
+      @media screen and (max-width: 600px) { ...
+      ```
+* Can combine multiple criteria: 
+      `@media screen and (max-width: 600px) and (orientation: portrait)` // only if screen is narrower than 768 pixels and device is in portrait mode
+* Can also use a comma (`,`) as an `or`: `@media screen and (max-width: 600px), screen and (orientation: landscape)` 
+* As well as `not`: `@media not screen and (max-width: 600px)`
+* Complex example:
+    * ```css
+      /* Styles for screens between 600 and 900 pixels, or the device is in portrait orientation */
+      @media (min-width: 600px) and (max-width: 900px), (orientation: portrait) {
+        .sidebar {
+          display: none;
+        }
+      }
+      ```
+
 ### Shorthands
 * Some properties like `font`, `background`, `padding`, `border`, and `margin` are called **shorthand properties** 
 * Example:
