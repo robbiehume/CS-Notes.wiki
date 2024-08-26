@@ -87,6 +87,7 @@
 * For more details on `v-if` go to [this link](https://vuejs.org/guide/essentials/conditional.html)
 
 ### [List Rendering](https://vuejs.org/tutorial/#step-7) (`v-for`)
+* Can use `v-for` to cycle through an array of data and output each item in a template 
 * Can use the `v-for` directive to render a list of elements based on a source array:
     * ```vue
       let id = 0
@@ -292,17 +293,6 @@
       <li v-for="book in books" @click="toggleFav(book)"> book_name </li>
       ```
     * In Vue / JS, you can then just manipulate the object directly: `book.isFav = !book.isFav`
-
-#### Outputting lists (`v-for`)
-* Can use `v-for` to cycle through an array of data and output each item in a template 
-* Ex: if there is a books array defined in `data()`, containing objects with a title and author
-    * ```html
-      <ul>
-          <li v-for="book in books">
-              <h>{{ book.title }} by {{ book.author }}</h>
-          </li>
-      </ul>
-      ```
 
 
 #### Attribute binding (`v-bind`)
