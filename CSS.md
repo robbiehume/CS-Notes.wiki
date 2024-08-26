@@ -255,7 +255,8 @@ Flex container
     * This only takes effect on multi-line flexible containers, where `flex-wrap` is set to `wrap` or `wrap-reverse`
 Flex items
 * `order`: sets the order of the flex items. It doesn't affect the source order of the elements in the DOM, only the visual order on the screen
-* `flex-basis`: overrides the width property, unless `flex-basis` is set to `auto`
+* `flex-basis`: defines initial size of a flex item before any available space is distributed according to `grow` and `shrink`
+    * Overrides the `width` or `height` properties (depending on `flex-direction`, unless `flex-basis` is set to `auto` (or not set)
 
 ### Grid:
 Overview
