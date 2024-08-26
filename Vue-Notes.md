@@ -29,7 +29,7 @@
 
 
 <details open="">
-  <summary><h2>Vue.js Tutorial Notes (Click me)</h2></summary>
+  <summary><h1>Vuejs.org Tutorial Notes (Click me)</h1></summary>
 
 ## Vuejs.org tutorial (each section is a link to the tutorial page)
 
@@ -39,7 +39,7 @@
 * **`reactive()`**: unlike a ref which wraps the inner value in a special object, `reactive()` makes an object itself reactive
 * Reactive state declared in the component's `<script setup>` block can be used directly in the template
 * You can render dynamic text based on the value of a ref or reactive object using the mustache `{{ }}` syntax:
-    * ```vue
+    * ```js
       const message = ref('Hello World!')
       <h1>{{ message }}</h1>
       ```
@@ -64,7 +64,7 @@
 ### [Form Bindings](https://vuejs.org/tutorial/#step-5) (`v-model`)
 * [`v-model` overview](https://learnvue.co/articles/v-model-guide)
 * Using `v-bind` and `v-on` together, we can create two-way bindings on form input elements:
-    * ```vue
+    * ```js
       <input :value="text" @input="onInput">
       function onInput(e) {
         // a v-on handler receives the native DOM event as the argument
@@ -128,7 +128,7 @@
 * To access the ref, we need to declare a ref with matching name: `const pElementRef = ref(null)`
 * It's initialized to `null` because the element doesn't exist yet when `<script setup>` is executed. The template ref is only accessible after the component is mounted
 * To run code after mount, can add put it inside `onMounted()`
-    * ```
+    * ```js
       onMounted(() => {
           pElementRef.value.textContent = 'hi'  // changes the innerHTML from hello to hi
       })
@@ -182,7 +182,7 @@
     * `<ChildComp> This is some slot content! </ChildComp>`
 * In the child component, it can render the slot content from the parent using the `<slot>` element as outlet
 * Content inside the <slot> outlet will be treated as "fallback" content: it will be displayed if the parent did not pass down any slot content 
-    * ```
+    * ```js
       <!-- in child template -->
       <slot>Fallback content</slot>
       ```
