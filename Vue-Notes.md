@@ -318,10 +318,54 @@
     * Inside the other function, have an element that uses the store value as its data source
     * When the button is clicked and the data is updated in the store, then the display data will automatically be updated in the other component 
 
-## Misc.
-### `nextTick`
-* [link](https://vuejs.org/api/general.html#nexttick)
 
+## `nextTick()` vs `onMounted`
+### Overview
+* `nextTick` is a method used to defer the execution of a function until after the DOM has been updated in response to reactive data changes
+* `onMounted` is a lifecycle hook used for performing actions after a component is fully mounted in the DOM for the first time
+* When to Use nextTick:
+    * Use it when you need to wait for a reactive data change to fully update the DOM before executing code. This is useful when you need to access or manipulate DOM elements after a state change
+    * It’s ideal for scenarios where you are dynamically updating the component and need to ensure that the DOM reflects those updates before performing further actions
+
+* When to use `onMounted`:
+    * Use it for code that should run once when the component is first mounted, such as initial DOM manipulations, setting up event listeners, or initializing data-fetching operations
+    * It’s ideal for tasks that depend on the entire component being rendered and available in the DOM
+
+### `nextTick()`
+* [link](https://vuejs.org/api/general.html#nexttick)
+* `nextTick()` allows you to wait for the next DOM update cycle before executing a piece of code
+* It can be used immediately after a state change to wait for the DOM updates to complete
+* Vue updates the DOM asynchronously, meaning that when you change data, the DOM isn't updated immediately. If you need to perform an action that depends on the DOM being fully updated (like manipulating the DOM directly or calculating layout properties), you should use nextTick to ensure the DOM is ready
+* Example:
+  * ```js
+    function showElement() {
+      isVisible.value = true;
+      // Wait for the DOM to update before accessing the element
+      nextTick(() => {
+        const element = document.querySelector('div[ref="myElement"]');
+        console.log('Element is now in the DOM:', element);
+      });
+    }
+    ```
+      * When `showElement` is called, `isVisible` is set to **true**, which triggers Vue to render the `<div>` with the `ref="myElement"`
+      * The `nextTick()` method is used to ensure the DOM is updated before trying to access the newly rendered element
+* Can be used two ways: with a callback or promise:
+  * ```
+    // Can pass a callback directly to nextTick, which will be executed after the DOM update
+    nextTick(() => {
+      // Code to run after DOM update
+    });
+
+    // Or can handle the promise it returns and use async/await syntax
+    await nextTick();
+    // Code to run after DOM update
+    ```
+
+### `onMounted`
+
+
+
+## Misc.
 
 
 ## Creating a Vue app
