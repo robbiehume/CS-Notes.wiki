@@ -16,7 +16,7 @@
 * **Most notes in this GitHub wiki are formatted for the composition API**
 
 ### Look into:
-* `nextTick()`: [link](https://vuejs.org/api/general.html#nexttick)
+* 
 
 ### General Notes
 * **[Vue examples (in this repo markdown)](https://github.com/robbiehume/CS-Notes/tree/main/javascript/vue)**
@@ -104,6 +104,7 @@
     * Replace the array with a new one: `todos.value = todos.value.filter(/* ... */)`
 
 ### [Computed Property](https://vuejs.org/tutorial/#step-8) (`computed()`)
+* A computed property is a way to define a data property inside our components that depends on other data we have inside that component 
 * To build off the previous example, we can add a button to hide the completed items of the list
 * With `computed()` we can create a computed ref that computes its `.value` based on other reactive data sources
 * ```js
@@ -227,14 +228,8 @@
   ```
 * Good
   ```js
-  const basePrice = computed(
-    () => manufactureCost.value / (1 - profitMargin.value)
-  )
-
-  const discount = computed(
-    () => basePrice.value * (discountPercent.value || 0)
-  )
-
+  const basePrice = computed(() => manufactureCost.value / (1 - profitMargin.value))
+  const discount = computed(() => basePrice.value * (discountPercent.value || 0))
   const finalPrice = computed(() => basePrice.value - discount.value)
   ```
 
@@ -274,7 +269,7 @@
 * Sometimes we may want to show content only based on specific conditions 
     * Ex: if a user is logged in, show a logout icon. If not, show a sign in icon
 * Can do this with `v-if` / `v-show` directive to only include / show a component if the criteria is met 
-* Ex: `<p v-if:"title == 'Harry Potter'>"The book is Harry Potter</p>
+* Ex: `<p v-if:"title == 'Harry Potter'>"The book is Harry Potter</p>`
 * `v-if=""`: conditionally render an element based on the truthy-ness of the expression value
     * If the expression is false, it removes the element from the DOM
     * `v-else`: denotes the "else block" for `v-if` or a `v-if` / `v-else-if` chain
@@ -325,20 +320,6 @@
 * Ex: `<li v-for="book in books" :class="{ fav: book.isFav }"></li>`
     * This will give it a class of "fav" if the value of isFav on the object in the books array in data() is true
 
-
-#### Computed properties
-* A computed property is a way to define a data property inside our components that depends on other data we have inside that component 
-* Ex: create a filtered array based on another defined array in the data() and update it if the original array changes 
-* These computed properties are located in the `computed: {...}` attribute in `data()`
-    * ```javascript
-      computed: {
-          filteredBooks() {
-              return this.books.filter((book) => book.isFav)
-          }
-      }
-      ```
-    * Then could output just the favorite books: `<p v-for:"book in filteredBooks"> {{ book.title }} </p>`
-
 ## Components / SFCs
 * Each SFC (.vue file) contains all the HTML, CSS, and JS needed for that component of the web page
 * To communicate between components you can use a pinia data store or an event bus
@@ -347,8 +328,14 @@
     * Inside the other function, have an element that uses the store value as its data source
     * When the button is clicked and the data is updated in the store, then the display data will automatically be updated in the other component 
 
+## Misc.
+### `nextTick`
+* [link](https://vuejs.org/api/general.html#nexttick)
+
+
 
 ## Creating a Vue app
+* To create a Vue app, run `npm create vue@latest`. Choose 'yes' for Vue router, Pinia, and DevTools; no for the rest
 * Create the Vue app: `const app = Vue.createApp()`
 * Then need to attach it to an element in the DOM: `app.mount('#<element_id>')`
 * By doing this, Vue will then control anything within that element 
