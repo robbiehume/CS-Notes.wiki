@@ -178,11 +178,53 @@
     ```css
     padding: 10px 15px 15px 5px; 
         --- is equal to ---
-    padding-top: 10px;
-    padding-right: 15px;
-    padding-bottom: 15px;
-    padding-left: 5px;
+    padding-top: 10px; padding-right: 15px; padding-bottom: 15px; padding-left: 5px;
     ```
+
+### Floating elements (`float`)
+* Floating elements in CSS are elements that are removed from the normal document flow and positioned to the left or right within their containing element
+* This allows text and other inline elements to wrap around the floated element, creating a flexible and often visually appealing layout
+* It's done with the `float` property, though the use of floating has been somewhat diminished with the advent of more modern layout techniques like Flex and Grid
+
+
+## Pseudo elements and classes
+### Overview
+* **Pseudo-Elements**: used to style specific parts of an element's content or to insert new content (e.g., `::before`, `::after`, `::first-letter`)
+    * They typically use double colons (`::`), but are backwards compatible with single colons (`:`) as well
+* **Pseudo-Classes**: used to style elements based on their state or position (e.g., `:hover`, `:focus`, `:nth-child`). They use single colons (`:`)
+
+**Key differences**:
+* **Targeting**: pseudo-elements target specific parts of an element's content (or create new content), while pseudo-classes target entire elements based on their state or position
+* **Syntax**: Pseudo-elements use double colons (`::`) in modern CSS, while pseudo-classes use single colons (`:`)
+* **Functionality**: Pseudo-elements are used to style or insert content that doesn’t exist in the HTML, while pseudo-classes apply styles based on conditions like user interactions or structural relationships
+
+### Pseudo elements (specifically `::before` and `::after`)
+* Pseudo-elements are used to style specific parts of an element's content. They don't actually exist in the HTML; they are created purely through CSS
+#### `::before` and `::after`
+* [`::before` and `::after` overview (CSS-Tricks)](https://css-tricks.com/almanac/selectors/a/after-and-before/)
+* [7 practical uses for `::before` and `::after`](https://css-tricks.com/7-practical-uses-for-the-before-and-after-pseudo-elements-in-css/)
+* The `::before` and `::after` pseudo-elements in CSS are used to insert content before or after the content of an element
+* These pseudo-elements are powerful tools for adding stylistic elements to your web pages without needing additional HTML markup, keeping your HTML cleaner and more semantic
+* **Content property**:
+    * To use `::before` and `::after`, you must define the `content` property. This property specifies what should be inserted before or after the content of the selected element
+        * The content can be text, an empty string (for styling purposes), or even an image (using `url()`)
+    * Example:
+      ```css
+      .example::before {
+        content: 'Prefix ';
+        color: red;
+      }
+      ```
+* **Positioning**:
+* The pseudo-elements are treated as inline elements by default, meaning they flow with the surrounding text. However, you can style them just like any other element, including setting their `display` property to `block`, `inline-block`, or other display types
+* You can also apply `position` properties (like `absolute`, `relative`, etc.) to control their placement relative to the parent element.
+
+### Pseudo classes ([link](https://learn.shayhowe.com/advanced-html-css/complex-selectors/#pseudo-classes))
+* Pseudo-classes are used to define a special state of an element. They target elements based on their state, position, or user interaction, rather than targeting a specific part of the element’s content
+* Examples:
+    * `:hover`: Styles an element when the user hovers over it with a pointer
+    * `:focus`: Styles an element when it has focus (e.g., a focused input field)
+    * `:nth-child(n)`: Selects elements based on their position in a parent’s list of children
 
 ## Flexbox / grid
 * **Note:** [Flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/) layout is most appropriate to the components of an application, and small-scale layouts, while the [Grid](https://css-tricks.com/snippets/css/complete-guide-grid/) layout is intended for larger scale layouts
@@ -196,16 +238,24 @@
 * Grid is better at overlapping
 
 ### Flexbox (flexible box layout):
-Overview
-* [Complete guide to flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/): this is a great resource with visuals. Most of the notes in this wiki are copied straight here
+**Overview**
+* [Complete guide to flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/): this is a great resource with visuals. Most of the notes in this wiki section are copied straight here
 * Flexbox aims at providing a more efficient way to lay out, align and distribute space among items in a container, even when their size is unknown and/or dynamic (thus the word “flex”)
 * The main idea behind the flex layout is to give the container the ability to alter its items’ width/height (and order) to best fill the available space (mostly to accommodate to all kind of display devices and screen sizes)
 * A flex container expands items to fill available free space or shrinks them to prevent overflow 
 * Most importantly, the flexbox layout is direction-agnostic as opposed to the regular layouts: **block** which is vertically-based and **inline** which is horizontally-based
 
-Basics and terminology 
+**Basics and terminology**
 * Since flexbox is a whole module and not a single property, it involves a lot of things including its whole set of properties
 * Some of them are meant to be set on the container (parent element, known as “flex container”) whereas the others are meant to be set on the children (said “flex items”)
+
+**Properties**:
+Flex container
+* `align-content`: aligns a flex container's lines within when there is extra space in the cross-axis
+    * This only takes effect on multi-line flexible containers, where `flex-wrap` is set to `wrap` or `wrap-reverse`
+Flex items
+* `order`: sets the order of the flex items. It doesn't affect the source order of the elements in the DOM, only the visual order on the screen
+* `flex-basis`: overrides the width property, unless `flex-basis` is set to `auto`
 
 ### Grid:
 Overview
