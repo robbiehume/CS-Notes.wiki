@@ -1,23 +1,25 @@
-| Language | Paradigm | Weak vs Strong | Dynamic vs Static | Comp. vs Interp. |
-| --- | --- | --- |  --- | --- |
-| Python | OOP | Strong | Dynamic | Interpreted |
-| Java | OOP | Strong | Static | Hybrid |
-| JavaScript | OOP | Weak | Dynamic | Interpreted |
-| C | Imperative/Procedural | Weak | Static | Compiled |
-| C++ | OOP | Weak | Static | Compiled |
-| PHP | Multi-paradigm | Weak | Dynamic | Interpreted |
+| Language | Programming Paradigm(s) | Weak vs Strong | Dynamic or Static | Compiled or Interpreted |
+|----------|-------------------------|----------------|-------------------|-------------------------|
+| Python     | OOP, Imperative, Functional  | Strong | Dynamic  | Interpreted                   |
+| Java       | OOP, Imperative              | Strong | Static   | Compiled (JIT for JVM)        |
+| JavaScript | Func., Imper., Event-Driven  | Weak   | Dynamic  | Interpreted (JIT in browsers) |
+| C          | Procedural, Imperative       | Weak   | Static   | Compiled                      |
+| C++        | OOP, Procedural, Imperative  | Weak   | Static   | Compiled                      |
+| PHP        | Imperative, OOP              | Weak   | Dynamic  | Interpreted                   |
+
+
 
 [Statically v. dynamically v. strongly v. weakly typed languages](https://www.educative.io/edpresso/statically-v-dynamically-v-strongly-v-weakly-typed-languages)
 
 ### Programming Paradigms:
-* Imperative: programming with an explicit sequence of commands that update state
-    * Procedural: specifies series of well-structured procedures and steps to compose a program
+* **Imperative**: programming with an explicit sequence of commands that update state
+    * **Procedural**: specifies series of well-structured procedures and steps to compose a program
         * C, Java, BASIC
-    * Object-Oriented: based on objects and data encapsulation 
+    * **Object-Oriented**: based on objects and data encapsulation 
          * Java, Python, JavaScript, C++
     * Parallel Processing Approach:
-* Declarative: programming by specifying the result you want, not how to get it
-    * Functional: programs constructed by applying and composing functions. Loops and conditional statements are NOT supported
+* **Declarative**: programming by specifying the result you want, not how to get it
+    * **Functional**: programs constructed by applying and composing functions. Loops and conditional statements are NOT supported
         * Scala, Haskell, JavaScript?
     * Logical:
     * Database Processing Approach:
@@ -37,6 +39,17 @@
     * Slows it down and can potentially make it harder to test/debug
     * Allows for dynamic typing
 * **Hybrid**:
+
+### JIT (Just-in-Time) vs AOT (Ahead-of-Time)
+| Aspect                 | JIT Compilation                                                     | AOT Compilation                                                    |
+|------------------------|---------------------------------------------------------------------|--------------------------------------------------------------------|
+| Startup Time           | Slower due to runtime compilation                                   | Faster as code is pre-compiled                                      |
+| Runtime Performance    | Potentially faster in long-running apps via dynamic optimizations   | Consistent but may lack some runtime-specific optimizations         |
+| Memory Usage           | Higher and variable due to runtime compilation and optimizations    | Lower and more predictable                                         |
+| Optimization           | Adapts to actual usage patterns; can re-optimize as needed          | Limited to compile-time analysis; cannot adapt at runtime          |
+| Portability            | High, as intermediate code can run on multiple platforms            | Lower, binaries are platform-specific                              |
+| Use Cases              | Long-running, performance-critical applications where adaptability is key | Applications requiring quick startup and consistent performance |
+
 
 ### Low-level vs High-level:
 
