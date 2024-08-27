@@ -311,6 +311,7 @@ Basics
 * **Center a div or text in a div**: [link](https://blog.hubspot.com/website/center-div-css)
 * **Extend clickable area of element**: see [example.css](https://github.com/robbiehume/CS-Notes/blob/main/example.css) in repo
 * **Render `\n` as newline**: [link](https://stackoverflow.com/questions/36729634/rendering-newline-character-in-vuejs)
+* **Bring element to front**: set `z-index: 2`; or set it to higher than the other element that's on top of it
 
 ## Specific attributes:
 * 
