@@ -59,7 +59,7 @@ Welcome to the CS-Notes wiki!
 
 **Single topic pages**
 * [AI Notes](https://github.com/robbiehume/CS-Notes/wiki/AI)
-* [Misc. Topics](https://github.com/robbiehume/CS-Notes/wiki/Misc.-Topics)
+* [Misc. Topics (Solr, etc.)](https://github.com/robbiehume/CS-Notes/wiki/Misc.-Topics)
 * [git notes](https://github.com/robbiehume/CS-Notes/wiki/Git-Notes)
 * [vim notes](https://github.com/robbiehume/CS-Notes/wiki/vim-notes)
 * [Regular Expressions](https://github.com/robbiehume/CS-Notes/wiki/Regular-Expressions-(regex))
