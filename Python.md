@@ -32,9 +32,10 @@ General resource websites:
       if hasattr(obj, 'attr_name'):
           # obj.attr_name exists
       ```
-* Convert str to json, only if it exists
+* Convert string to json, only if it exists (isn't empty)
     * `data = json.loads(body) if (body := event.get("body")) else body`
 * To make FIPS compliant, from hashlib use `sha256()` instead of `md5()`
+* Clean use of ternary for dictionary value: `email = os.environ.get('stg_email') if 'stg' in env else 'prod_email')`
 
 
 # Python Environment Notes
