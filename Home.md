@@ -40,7 +40,7 @@ Welcome to the CS-Notes wiki!
     * [pandas](https://github.com/robbiehume/CS-Notes/wiki/pandas-Notes)
 * [HTML](https://github.com/robbiehume/CS-Notes/wiki/HTML)
 * [CSS](https://github.com/robbiehume/CS-Notes/wiki/CSS) 
-    * [Tailwind CSS](https://github.com/robbiehume/CS-Notes/wiki/Tailwind-CSS)
+    * [CSS tools (PostCSS, Sass, Tailwind)](https://github.com/robbiehume/CS-Notes/wiki/CSS-tools)
 * [JavaScript](https://github.com/robbiehume/CS-Notes/wiki/JavaScript)
     * [Vue](https://github.com/robbiehume/CS-Notes/wiki/Vue-Notes)
         * [Vue related packages (PrimeVue, Pinia, Axios)](https://github.com/robbiehume/CS-Notes/wiki/Vue-related-packages)
