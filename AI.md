@@ -1,4 +1,8 @@
 
+## Look into
+* RAG
+* LoRA
+
 
 ## Prompt tips
 * [OpenAI prompt engineering tips](https://platform.openai.com/docs/guides/prompt-engineering)
