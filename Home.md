@@ -26,6 +26,9 @@ Welcome to the CS-Notes wiki!
 * [OOP notes](https://github.com/robbiehume/CS-Notes/wiki/OOP-notes)
 * [Software Design Patterns & Architectures](https://github.com/robbiehume/CS-Notes/wiki/Software-Design-Patterns-&-Architectures)
 * [Clean Code (Uncle Bob Video Notes)](https://github.com/robbiehume/CS-Notes/wiki/Clean-Code-(Uncle-Bob))
+* DSA
+    * [Data structures](https://github.com/robbiehume/CS-Notes/wiki/Data-Structures)
+    * [Algorithms](https://github.com/robbiehume/CS-Notes/wiki/Algorithms)
 
 **OS, Processes, and Memory**
 * [Processes and Threading](https://github.com/robbiehume/CS-Notes/wiki/Processes-and-Threading)
