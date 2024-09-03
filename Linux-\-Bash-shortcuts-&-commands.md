@@ -83,7 +83,11 @@ ___
 
 * **`cp`** : 
     * **Copy all files in directory to another: `cp -r /source_dir/. /dest_dir/`
+    * **Preserve metadata of the file(s)**:
+        * `cp -p`: preserve permissions, ownership, and timestamps (modification and access)
+        * `cp --preserve=mode,timestamps`: preserve permissions and timestamps, but keeps changes ownership to the new user
     * **Preserve metadata and other properties of the file**: `cp -a src dest`
+        * This is similar to `cp -p`, but it additionally preserves symlinks and recursively copies directories
 
 * **`compgen`**: see all available commands, aliases, and functions
     * `compgen -c`
