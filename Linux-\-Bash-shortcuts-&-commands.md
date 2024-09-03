@@ -88,6 +88,8 @@ ___
 * **`compgen`**: see all available commands, aliases, and functions
     * `compgen -c`
 
+* **`alias`**: see all aliases
+
 * **`sed`** :
 
 * **Search command history**: 
