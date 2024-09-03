@@ -62,6 +62,11 @@ ___
         * Ex: `find . -print | grep foo` // search for foo (not sure if the -print is needed or not)
     * **OR just do** (this excludes searching in full path with directory; only filename): `find . -name '*foo*'` if you don
 	
+* **`locate`:** `locate <file_name>`
+    * Usually preferred over `find` due to it being much faster and efficient, as well as easier to use
+    * However, `locate` isn't always up-to-date and requires a periodical update (via cron job)
+    * You can manually update it with the `sudo updatedb` command 
+
 * **`xargs`:** 
     * Used to build and execute command lines from standard input. It reads items from the input (usually provided by a pipe or a file) and executes the specified command on those items
     * Ex: `find /path/to/find -name file_name* | xargs ls -l`  // find all files that start with file_name and then ls -l each one
