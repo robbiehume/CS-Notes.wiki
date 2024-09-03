@@ -26,6 +26,7 @@
     * Holds things that are read-only in normal operation 
 * `/usr/local`: where locally compiled apps install to by default 
 * `/var`: contains variable files, i.e. files whose content is expected to continually change during normal operation of the system, such as logs and temporary e-mail files 
+    * `/var/log/messages`: a log file used to store a variety of system messages and information
 
 
 ## systemd, systemctl, and service
@@ -41,7 +42,10 @@
 * [using systemctl to manage systems services](https://www.digitalocean.com/community/tutorials/how-to-use-systemctl-to-manage-systemd-services-and-units)
 * **Syntax: `sudo systemctl <command> <application>`**
 * Service application actions
-    * Status: `sudo systemctl status <application>`; Starting: `sudo systemctl start <application>`; Stopping: `sudo systemctl stop <application>`; Start on boot: `sudo systemctl enable <application>` // run disable to no longer start at boot; Restart: `sudo systemctl restart <application>`
+    * **Status**: `sudo systemctl status <application>`; **Starting**: `sudo systemctl start <application>`; **Stopping**: `sudo systemctl stop <application>`;  **Restart**: `sudo systemctl restart <application>`
+    * **Start on boot**: `sudo systemctl enable <application>` 
+        * **Remove from start on boot**: `sudo systemctl disable <application>`
+        * Can add `--now` with `enable` / `disable` to also start / stop the service
     * Reload: `sudo systemctl reload <application>`
     * Reload config w/o restarting if possible, if not then restart: `sudo systemctl reload-or-restart <application>`
         * Some services don't support reload, so this is a good command if you're not sure if it does or doesn't 
