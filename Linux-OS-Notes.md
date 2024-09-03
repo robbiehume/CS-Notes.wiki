@@ -36,6 +36,7 @@
 
 ### systemctl
 * [using systemctl to manage systems services](https://www.digitalocean.com/community/tutorials/how-to-use-systemctl-to-manage-systemd-services-and-units)
+* Syntax: `sudo systemctl <command> <application>`
 * Service application actions
     * Status: `sudo systemctl status <application>`; Starting: `sudo systemctl start <application>`; Stopping: `sudo systemctl stop <application>`; Start on boot: `sudo systemctl enable <application>` // run disable to no longer start at boot; Restart: `sudo systemctl restart <application>`
     * Reload: `sudo systemctl reload <application>`
