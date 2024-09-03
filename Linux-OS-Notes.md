@@ -34,9 +34,12 @@
 * [systemd service execution environment config](https://www.freedesktop.org/software/systemd/man/latest/systemd.exec.html)
 * [systemd unit configuration files (drop-in directory)](https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html)
 
-### systemctl
+### Commands
+* **See all services**: `sudo systemctl -t service`
+
+### systemctl 
 * [using systemctl to manage systems services](https://www.digitalocean.com/community/tutorials/how-to-use-systemctl-to-manage-systemd-services-and-units)
-* Syntax: `sudo systemctl <command> <application>`
+* **Syntax: `sudo systemctl <command> <application>`**
 * Service application actions
     * Status: `sudo systemctl status <application>`; Starting: `sudo systemctl start <application>`; Stopping: `sudo systemctl stop <application>`; Start on boot: `sudo systemctl enable <application>` // run disable to no longer start at boot; Restart: `sudo systemctl restart <application>`
     * Reload: `sudo systemctl reload <application>`
@@ -44,7 +47,7 @@
         * Some services don't support reload, so this is a good command if you're not sure if it does or doesn't 
 ### service
 * Can do similar commands as systemctl^ (start, stop, restart, try-restart, reload, force-reload, status)
-* Syntax is `sudo service <application> <command>`
+* **Syntax: `sudo service <application> <command>`**
 
 ### systemd 
 * [systemd essentials](https://www.digitalocean.com/community/tutorials/systemd-essentials-working-with-services-units-and-the-journal)
