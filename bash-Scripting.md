@@ -92,7 +92,7 @@
 	
 - **Function**
     - ```
-      function sayHello() {
+      function sayHello() {   # can also do it without the function keyword
           echo "Hello World, my name is $1"
       }
 		
