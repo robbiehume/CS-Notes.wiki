@@ -47,6 +47,10 @@ ___
     * `Ctrl-XX` move between start of command line and current cursor position (and back again)
 
 ## Commands	
+* <details>
+          <summary><h4>All built-in bash commands (Click me)</h4></summary>
+           bash,  :,  .,  [,  alias, bg, bind, break, builtin, caller, cd, command, compgen, complete, compopt, continue, declare, dirs, disown, echo, enable, eval, exec, exit, export, false, fc, fg, getopts, hash, help, history, jobs, kill, let, local, logout, mapfile,  popd,  printf,  pushd,  pwd,  read,  readonly, return,  set,  shift,  shopt,  source, suspend, test, times, trap, true, type, typeset, ulimit, umask, unalias, unset, wait
+      </details>
 * **`grep`**:
     * **Find word in files of local directory:** `grep <word> ./*`
         * Can add flags:
@@ -78,8 +82,10 @@ ___
 * **`awk`** : print certain words from output or file 
     * `ls -ltr | awk '{print $6,$7,$9}'`       -->     month day filename
 
-* **`man`** : 
+* **`man`** : for info about utilities and programs
     * Search man for keyword: `man -k <keyword>`
+
+* **`help`** : for quick info about built-in shell commands (fg, dirs, pushd, kill, etc.)
 
 * **`cp`** : 
     * **Copy all files in directory to another: `cp -r /source_dir/. /dest_dir/`
