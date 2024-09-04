@@ -1,6 +1,15 @@
 ## Useful links
 * [Advanced HTML / CSS](https://learn.shayhowe.com/advanced-html-css/)
 
+## Component libraries
+**React**
+* Material UI: [link](https://mui.com/material-ui/); [UI examples](https://flutter.github.io/samples/web/material_3_demo/)
+
+**Vue**
+* Vuetify
+* PrimeVue
+* Vue Material
+
 ## General Notes
 * In VS Code, if you type `doc` then hit **tab**, it will import boilerplate HTML template
 
