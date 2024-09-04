@@ -6,6 +6,7 @@
 * [Vue documentation examples](https://vuejs.org/examples/#hello-world)
 * Vue Tutorial files: `/Users/rob/Vue-Tutorial`
 * **[Vue examples (in this repo markdown)](https://github.com/robbiehume/CS-Notes/tree/main/javascript/vue)**
+* [Companies that use Vue](https://medium.com/notonlycss/google-apple-and-other-users-of-vue-js-e4505359e5d5)
 
 #### Topic pages
 * [Reactivity Fundamentals](https://vuejs.org/guide/essentials/reactivity-fundamentals.html)
