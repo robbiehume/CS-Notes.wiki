@@ -1,5 +1,6 @@
 ## Services to look into
 * [Recombee](https://www.recombee.com/)
+* [Write Seed](https://writeseed.com/)
 
 
 ## Look into
