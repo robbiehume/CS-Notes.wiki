@@ -1,3 +1,6 @@
+## Services to look into
+* [Recombee](https://www.recombee.com/)
+
 
 ## Look into
 * RAG
