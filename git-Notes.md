@@ -37,6 +37,7 @@ Links:
 
 **Initialize local repository** (not cloning a remote repo): `git init`
 * Then `git remote add origin <repo_url>`
+    * Optional: `git branch -M main`  // renames the current branch to `main`
 * Then `git push -u origin main`
 
 **Setting up SSH keys**:
