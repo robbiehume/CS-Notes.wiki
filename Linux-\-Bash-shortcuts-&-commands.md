@@ -89,14 +89,14 @@ ___
   - Preserve metadata and other properties of the file: `cp -a src dest`
     - This is similar to `cp -p`, but it additionally preserves symlinks and recursively copies directories
 
-- **`find`**: `find <path> -name <file_name>`
+- **`find`**: &nbsp; `find <path> -name <file_name>`
   - **Find files starting from the current directory**: `find . -name file.*`
   - **Piping `find` into `grep`** is often more convenient; it gives you the full power of regular expressions for arbitrary wildcard matching: [link](https://stackoverflow.com/a/11965213)
     - Ex: `find . | grep foo` // search for files containing "foo"
   - **OR just do**: `find . -name '*foo*'`
     - This excludes searching in full path with directory names; only filename
 
-- **`locate`**: `locate <file_name>`
+- **`locate`**: &nbsp; `locate <file_name>`
   - Usually preferred over `find` due to it being much faster and efficient, as well as easier to use
   - However, locate isn't always up-to-date and requires a periodical update (via cron job)
   - You can manually update it with the `sudo updatedb` command
