@@ -19,35 +19,35 @@ ___
     * It's built / defined in the shell
 
 ## Keyboard Shortcuts
-### Navigation Shortcuts
+### Navigation Shortcuts (moving cursor)
 - **Line Navigation:**
-  - `Ctrl-A`: Go to the beginning of the line (Home)
-  - `Ctrl-E`: Go to the end of the line (End)
+  - `Ctrl-A`: go to the beginning of the line (Home)
+  - `Ctrl-E`: go to the end of the line (End)
 - **Word Navigation:**
-  - `Alt-B`: Move back (left) one word
-  - `Alt-F`: Move forward (right) one word
+  - `Alt-B`: move back (left) one word
+  - `Alt-F`: move forward (right) one word
 - **Character Navigation:**
-  - `Ctrl-B`: Move back one character
-  - `Ctrl-F`: Move forward one character
+  - `Ctrl-B`: move back one character
+  - `Ctrl-F`: move forward one character
 - **Cursor Movement:**
-  - `Ctrl-XX`: Move between the start of the command line and the current cursor position (and back again)
+  - `Ctrl-XX`: move between the start of the command line and the current cursor position (and back again)
 
 #### Deletion Shortcuts
 - **Delete Character:**
-  - `Ctrl-D`: Delete the character under the cursor
+  - `Ctrl-D`: delete the character under the cursor
 - **Delete by Word:**
-  - `Alt-D`: Delete from the cursor to the end of the word
-  - `Ctrl-W`: Delete from the cursor to the beginning of the word
+  - `Alt-D`: delete from the cursor to the end of the word
+  - `Ctrl-W`: delete from the cursor to the beginning of the word
     - **Note:** `Alt-BACKSPACE` will delete up to special characters
-      - Example: For `/home/robbie/docs`:
+      - Example: for `/home/robbie/docs`:
         - `Ctrl-W` will delete it all
         - `Alt-BACKSPACE` will delete up to `/home/robbie/`
 - **Delete by Line:**
-  - `Ctrl-U`: Delete all characters before the cursor
-  - `Ctrl-K`: Delete all characters after the cursor
+  - `Ctrl-U`: delete all characters before the cursor
+  - `Ctrl-K`: delete all characters after the cursor
 
 - **Paste output from above commands ^:**
-  - `Ctrl-Y`: Output the characters / line deleted by the above commands
+  - `Ctrl-Y`: paste the characters / line deleted by the above commands
 
 #### Editing Shortcuts
 - **Paste:**
@@ -65,6 +65,7 @@ ___
   - `Ctrl-N`: Select the next command from history
 - **Run Previous Command:**
   - `!<character(s)>`: Run the last command that starts with the given character(s)
+  - Type what you're searching for, then use `Fn-UP` or `Fn-DOWN` to scroll through matches (doesn't work on all machines)
 
 #### Miscellaneous Shortcuts
 - **Clear Screen:**
@@ -81,20 +82,24 @@ ___
 
 ### File and Directory Operations
 - **`cp`**: 
-  - Copy all files in a directory to another: `cp -r /source_dir/. /dest_dir/`
-  - Preserve metadata of the file(s): 
-    - `cp -p`: Preserve permissions, ownership, and timestamps
-    - `cp --preserve=mode,timestamps`: Preserve permissions and timestamps, but keeps ownership to the new user
-  - Preserve all properties, including symlinks: `cp -a src dest`
+  - **Copy all files in a directory to another**: `cp -r /source_dir/. /dest_dir/`
+  - **Preserve metadata of the file(s)**: 
+    - `cp -p`: preserve permissions, ownership, and timestamps
+    - `cp --preserve=mode,timestamps`: preserve permissions and timestamps, but changes ownership to the new user
+  - Preserve metadata and other properties of the file: `cp -a src dest`
+    - This is similar to `cp -p`, but it additionally preserves symlinks and recursively copies directories
 
-- **`find`**: 
-  - Find files starting from the current directory: `find . -name file.*`
-  - Use with `grep` for powerful searching: `find . -print | grep foo`
-    - Example: `find . -name '*foo*'` (search for files containing "foo")
+- **`find`**: `find <path> -name <file_name>`
+  - **Find files starting from the current directory**: `find . -name file.*`
+  - **Piping `find` into `grep`** is often more convenient; it gives you the full power of regular expressions for arbitrary wildcard matching: [link](https://stackoverflow.com/a/11965213)
+    - Ex: `find . | grep foo` // search for files containing "foo"
+  - **OR just do**: `find . -name '*foo*'`
+    - This excludes searching in full path with directory names; only filename
 
-- **`locate`**: 
-  - Quickly find files: `locate <file_name>`
-  - Update the database: `sudo updatedb`
+- **`locate`**: `locate <file_name>`
+  - Usually preferred over `find` due to it being much faster and efficient, as well as easier to use
+  - However, locate isn't always up-to-date and requires a periodical update (via cron job)
+  - You can manually update it with the `sudo updatedb` command
 
 - **`ln -s <source_file_path> <sym_link_name>`**: 
   - Create a symbolic link
@@ -115,14 +120,15 @@ ___
 - **`grep`**: 
   - Find a word in files within a local directory: `grep <word> ./*`
     - Common flags:
-      - `-i`: Ignore case
-      - `-v`: Inverse
-      - `-r`: Recursive 
-      - `-n`: Include line number
-      - `-l`: Show filename only
+      - `-i`: ignore case
+      - `-v`: inverse
+      - `-r`: recursive 
+      - `-n`: include line number
+      - `-l`: show filename only
 
 - **`awk`**: 
-  - Print specific columns from output: `ls -ltr | awk '{print $6,$7,$9}'`
+  - Prints specific columns from output
+  - Ex: `ls -ltr | awk '{print $6,$7,$9}'` --> month day filename
 
 - **`sed`**: 
   - Stream editor for filtering and transforming text
@@ -130,14 +136,20 @@ ___
 - **`strings <path_to_binary_file>`**: 
   - Convert a binary file to a text file
 
-- **`man`**: 
-  - Search manual pages: `man -k <keyword>`
+- **`man`**: &nbsp; `man <command_name>`
+  - Gets info about utilities, programs, and commands
+  - Search man for keyword: `man -k <keyword>`
 
-- **`help`**: 
-  - Quick info about built-in shell commands: `help <command>`
+- **`help`**: &nbsp; `help <command>`
+  - Quick info about built-in shell commands(fg, dirs, pushd, kill, etc.)
 
-- **Search command history**: 
-  - Type what you're searching for, then use `Fn-UP` or `Fn-DOWN` to scroll through matches
+- **`xargs`**:
+  - Used to build and execute command lines from standard input. It reads items from the input (usually provided by a pipe or a file) and executes the specified command on those items
+  - Ex: `find /path/to/find -name file_name* | xargs ls -l` // find all files that start with file_name and then `ls -l` each one
+  - Options:
+    - `-I {}`: replace `{}` in the command with the current item from input. This is useful when the command requires arguments in specific positions
+      - `echo "file1 file2 file3" | xargs -I {} mv {} /new/path/` // this moves each file (file1, file2, file3) to /new/path/
+
 
 ### System and Process Management
 - **`ps aux | grep <string_to_search_for>`**: 
@@ -154,23 +166,18 @@ ___
 - **`shopt -s extdebug; declare -F <func_name>`**: 
   - Find where a bash function is located/defined
 
-- **Run a command/process in the background**: 
+- **Run a command / process in the background** (return control to the bash terminal): 
   - Example: `sh script.sh &`
 
 - **Find where an alias is set**: 
-  - `PS4='${BASH_ALIASES["ll"]+"The ll alias has been defined before"} ${BASH_SOURCE}:$LINENO ' bash -lixc : |& grep 'll alias' -m1 -B1` ([Stack Exchange answer](https://unix.stackexchange.com/questions/322459/is-it-possible-to-check-where-an-alias-was-defined))
+  - `PS4='${BASH_ALIASES["ll"]+"The ll alias has been defined before"} ${BASH_SOURCE}:$LINENO ' bash -lixc : |& grep 'll alias' -m1 -B1` 
+  - ([Stack Exchange answer](https://unix.stackexchange.com/questions/322459/is-it-possible-to-check-where-an-alias-was-defined))
 
 ### Networking and Remote Access
 - **`scp`**: 
   - Copy files between machines:
-    - From local to remote: `scp <local_file_path> user@remote_host:/<remote_dir_path>`
-    - From remote to local: `scp user@remotehost:/<remote_file_path> .`
-
-- **`sudo bash -lc "<command>"`**: 
-  - Run a command as root with the login environment
-
-- **`sudo -u <user>` or `su -c '<command>' <user>`**: 
-  - Run a command as a different user
+    - **From local to remote**: `scp <local_file_path> user@remote_host:/<remote_dir_path>`
+    - **From remote to local**: `scp user@remotehost:/<remote_file_path> .`
 
 - **`hostname -f | cut -d '.' -f 1`**: 
   - Get the first part of the hostname
@@ -184,12 +191,16 @@ ___
 
 - **`envsubst "\${env_var1} \${env_var2}" < /path/to/in_file > /path/to/out_file`**: 
   - Fill in environment variables in a file
+  - Need to export the environment variable if it's not already set
 
 - **`. <script_name>`**: 
   - Run a bash script with the current environment ([link](https://stackoverflow.com/questions/14744904/how-to-execute-script-in-the-current-shell-on-linux))
 
-- **Run command as a different user**:
-  - `sudo -u <user> <command>` or `su -c '<command>' <user>`
+- **`sudo bash -lc "<command>"`**: 
+  - Run a command as root with the login environment
+
+- **`sudo -u <user> <command>` or `su -c '<command>' <user>`**: 
+  - Run a command as a different user
 
 ### Miscellaneous Utilities
 - **`tail -F <file_name>`**: 
@@ -198,13 +209,13 @@ ___
 - **`vim <(<command>)`**: 
   - Pipe output to vim (example: `vim <(man grep)`)
 
-- **`python3 -m pip install diff-highlight`**: 
-  - Install diff-highlight 
-    - Or use `/usr/share/git-core/contrib/diff-highlight`
-    - Add it to your `~/.gitconfig`:
-      - ```ini
-        [pager]
-            log = diff-highlight | less
-            show = diff-highlight | less
-            diff = diff-highlight | less
-        ```
+- **See file line changes by word**: 
+  - Install diff-highlight: `python3 -m pip install diff-highlight`
+  - Or use `/usr/share/git-core/contrib/diff-highlight`
+  - Add it to your `~/.gitconfig`:
+    - ```ini
+      [pager]
+          log = diff-highlight | less
+          show = diff-highlight | less
+          diff = diff-highlight | less
+      ```
