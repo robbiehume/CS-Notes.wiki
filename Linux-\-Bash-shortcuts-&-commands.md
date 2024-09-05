@@ -46,9 +46,12 @@ ___
   - `Ctrl-U`: Delete all characters before the cursor
   - `Ctrl-K`: Delete all characters after the cursor
 
+- **Paste output from above commands ^:**
+  - `Ctrl-Y`: Output the characters / line deleted by the above commands
+
 #### Editing Shortcuts
-- **Paste / Yank:**
-  - `Ctrl-Y`: Output the characters/line deleted by the above commands
+- **Paste:**
+  - `Ctrl-Y`: Output the characters / line deleted by the above commands
 - **Swap Text:**
   - `Ctrl-T`: Swap the current character with the previous character
   - `Alt-T`: Swap the current word with the previous word
