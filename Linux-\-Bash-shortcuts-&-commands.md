@@ -19,32 +19,55 @@ ___
     * It's built / defined in the shell
 
 ## Keyboard Shortcuts
-* `Ctrl-D` : delete character under cursor
-* `Ctrl-U` : delete all characters before cursor 
-* `Ctrl-K` : delete all characters after cursor 
-* `Ctrl-W` : delete from cursor to beginning of word 
-    * **ALT-BACKSPACE** will count special characters as end of words
-        * Ex: /home/robbie/docs
-          * **Ctrl-W** will remove it all
-          * **ALT-BACKSPACE** will remove up to /home/robbie/
-* `Alt-D` : delete from cursor to end of word 
-* `Ctrl-Y`: output the characters / line deleted with the commands above^
-* `Ctrl-L` : clear the screen 
-* `Alt-T` : swap current word with the previous word
-* `Ctrl-T` : swap current character with the previous character
-* `Ctrl-_` : undo last key press 
-* `Ctrl-P` : select previous command from history
-    * This is quicker than !!
-    * `Ctrl-N` to do next command
-* `!<character(s)>`: run last command that starts with character(s)
-* Moving cursor
-    * `Ctrl-A`: go to beginning of line (Home)
-    * `Ctrl-E`: go to end of line (End)
-    * `Alt-B`: go back (left) one word
-    * `Alt-F`: go forward (right) one word	
-    * `Ctrl-B`: go back one character 
-    * `Ctrl-F`: go forward one character
-    * `Ctrl-XX` move between start of command line and current cursor position (and back again)
+### Navigation Shortcuts
+- **Line Navigation:**
+  - `Ctrl-A`: Go to the beginning of the line (Home)
+  - `Ctrl-E`: Go to the end of the line (End)
+- **Word Navigation:**
+  - `Alt-B`: Move back (left) one word
+  - `Alt-F`: Move forward (right) one word
+- **Character Navigation:**
+  - `Ctrl-B`: Move back one character
+  - `Ctrl-F`: Move forward one character
+- **Cursor Movement:**
+  - `Ctrl-XX`: Move between the start of the command line and the current cursor position (and back again)
+
+#### Deletion Shortcuts
+- **Delete Character:**
+  - `Ctrl-D`: Delete the character under the cursor
+- **Delete by Word:**
+  - `Alt-D`: Delete from the cursor to the end of the word
+  - `Ctrl-W`: Delete from the cursor to the beginning of the word
+    - **Note:** `Alt-BACKSPACE` will delete up to special characters
+      - Example: For `/home/robbie/docs`:
+        - `Ctrl-W` will delete it all
+        - `Alt-BACKSPACE` will delete up to `/home/robbie/`
+- **Delete by Line:**
+  - `Ctrl-U`: Delete all characters before the cursor
+  - `Ctrl-K`: Delete all characters after the cursor
+
+#### Editing Shortcuts
+- **Paste / Yank:**
+  - `Ctrl-Y`: Output the characters/line deleted by the above commands
+- **Swap Text:**
+  - `Ctrl-T`: Swap the current character with the previous character
+  - `Alt-T`: Swap the current word with the previous word
+- **Undo:**
+  - `Ctrl-_`: Undo the last key press
+
+#### Command History Shortcuts
+- **Navigate History:**
+  - `Ctrl-P`: Select the previous command from history
+    - Faster than using `!!`
+  - `Ctrl-N`: Select the next command from history
+- **Run Previous Command:**
+  - `!<character(s)>`: Run the last command that starts with the given character(s)
+
+#### Miscellaneous Shortcuts
+- **Clear Screen:**
+  - `Ctrl-L`: Clear the terminal screen
+
+
 
 ## Commands	
 * <details>
