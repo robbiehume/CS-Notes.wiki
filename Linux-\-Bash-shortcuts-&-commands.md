@@ -173,6 +173,10 @@ ___
   - `PS4='${BASH_ALIASES["ll"]+"The ll alias has been defined before"} ${BASH_SOURCE}:$LINENO ' bash -lixc : |& grep 'll alias' -m1 -B1` 
   - ([Stack Exchange answer](https://unix.stackexchange.com/questions/322459/is-it-possible-to-check-where-an-alias-was-defined))
 
+- **Run multiple commands at once**:
+  - `&&`: command runs only if previous command didn't fail
+  - `||`: command runs only if previous command fails
+
 ### Networking and Remote Access
 - **`scp`**: 
   - Copy files between machines:
@@ -182,9 +186,14 @@ ___
 - **`hostname -f | cut -d '.' -f 1`**: 
   - Get the first part of the hostname
 
+- **Get public IP**: &nbsp; `curl ifconfig.me`
+
 ### Scripting and Environment Management
 - **`alias`**: 
   - View all aliases: `alias`
+
+- **`unalias`:
+  - Remove an alias: `unalias <alias-name>`
 
 - **`compgen`**: 
   - See all available commands, aliases, and functions: `compgen -c`
@@ -202,9 +211,23 @@ ___
 - **`sudo -u <user> <command>` or `su -c '<command>' <user>`**: 
   - Run a command as a different user
 
-### Miscellaneous Utilities
+- **View exit code of previous command**: &nbsp; `echo $?`
+
+### See file contents
+- **`less`**: 
+  - Viewing a file with large data using `cat` spams the whole window, using `less` shows a chunk of content and then you can scroll up or down
+  - Can search and navigate same as in `vim`
+- **Other options**: various options to customize behavior, such as `-N` (display line numbers), `-i` (ignore case in search), `-S` (disable text wrapping), etc.
+
 - **`tail -F <file_name>`**: 
   - See file contents as it changes
+
+- **`column`**
+  - Allows you to view the output of text files or command outputs in a more readable format
+  - Use **`-t`** to show in tabular format and **`-s`** to specify the delimiter 
+  - Uses:
+    - Call it with a file: `column -s ',' -t data.csv` //shows tabluar data from the file, separated values
+    - Pipe other output to it: `cat /etc/passwd | column -s ':' -t`
 
 - **`vim <(<command>)`**: 
   - Pipe output to vim (example: `vim <(man grep)`)
@@ -219,3 +242,5 @@ ___
           show = diff-highlight | less
           diff = diff-highlight | less
       ```
+
+### Miscellaneous Utilities
