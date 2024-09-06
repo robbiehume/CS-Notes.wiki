@@ -23,9 +23,20 @@
     * Remove "" from version output: `version=npm pkg get version | tr -d '"'`   &ensp; // 1.0.0
     * Convert to short version: `${version%.*}`   &ensp; // 1.0
 
+### `npm` vs `npx`
+* `npx` (Node Package eXecute): is used for executing packages directly from the npm registry or your local node_modules folder without needing to install them globally
+* **Key differences:**
+  * | Feature                      | `npm`                                | `npx`                                     |
+    |------------------------------|--------------------------------------|-------------------------------------------|
+    | **Primary Purpose**          | Manage packages and dependencies     | Execute packages directly                 |
+    | **Installation Requirement** | Typically requires installing packages | Can execute without installing packages |
+    | **Use Case**                 | Managing and installing packages     | Running one-off commands or CLI tools     |
+    | **Command Execution**        | Cannot execute packages directly     | Can execute packages or commands directly |
+    | **Temporary Installation**   | No                                   | Yes (installs temporarily, then removes)  |
+
 
 ## `package.json` vs `package-lock.json`
-These files work together to manage your project’s dependencies effectively
+These files work together to manage your project’s dependencies effectively 
 
 **`package.json`**
 - **Purpose:** The main file for your project. It contains metadata like the project name, version, and a list of dependencies.
