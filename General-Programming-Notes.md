@@ -10,15 +10,13 @@
 
 | **Feature**              | **UTF-8**                                        | **ASCII**                                |
 |--------------------------|--------------------------------------------------|------------------------------------------|
-| **Character Set**        | Variable length: 1-4 bytes per character (Unicode) | 128 characters: Standard English letters, digits, symbols, and control characters |
-| **Encoding Ratio**       | Variable (depends on character); ASCII chars = 1 byte, other Unicode chars = 2-4 bytes | 1 byte per character (7-bit)             |
-| **Space Efficiency**     | Efficient for English text, less efficient for scripts with many non-ASCII characters | Efficient for English and limited character sets |
+| **Character Set**        | Variable length: 1-4 bytes per character (Unicode); it's a superset of ASCII | 128 characters: Standard English letters, digits, symbols, and control characters |
+| **Encoding Efficiency**  | Efficient for most languages; 1-4 bytes per character | Efficient for English; 1 byte per character (7-bit) |
 | **Readability**          | High readability (supports all Unicode characters) | High readability for English; limited by 128-character set |
-| **Use Cases**            | Web content, text files, modern software; universal standard for text encoding | Legacy text files, older protocols, some control characters in data transfer |
+| **Use Cases**            | Web content, text files, modern software; universal standard for text encoding | Legacy systems, older protocols, some control characters in data transfer |
 | **Decoding Complexity**  | Decoded natively by most systems and applications | Simple decoding; supported universally  |
-| **Padding**              | No padding required                              | No padding required                      |
-| **Supports Binary Data** | No, designed for text (Unicode)                  | No, designed for text (7-bit ASCII only) |
-| **Example**              | `Hello world` in UTF-8 remains "Hello world"; emojis like 😊 are encoded with multiple bytes | `Hello world` in ASCII is "Hello world"  |
+| **Example**              | "Hello world" remains "Hello world"; emojis like 😊 use multiple bytes | "Hello world" in ASCII is "Hello world"  |
+
 
 
 ### Binary-to-Text Encodings
@@ -38,13 +36,8 @@
 ### Security Encodings
 | **Feature**              | **URL Encoding**                                      | **HTML Encoding**                                 |
 |--------------------------|--------------------------------------------------------|---------------------------------------------------|
-| **Character Set**        | Percent encoding: 0-9, A-F for encoded characters; reserved characters remain | HTML entities: `&lt;`, `&gt;`, `&amp;`, etc.     |
-| **Encoding Ratio**       | Increases size depending on the number of special characters (3x for each encoded character) | Varies, generally adds a few extra characters per encoded entity  |
-| **Space Efficiency**     | Increases size based on special characters encoded (e.g., `space` → `%20`)               | Slight increase in size due to encoded characters (e.g., `<` → `&lt;`) |
-| **Readability**          | Low readability for URLs with many encoded characters like `%20` for spaces          | Medium readability; encoded characters are human-readable but can clutter text  |
-| **Use Cases**            | Encoding special characters in URLs, query strings, and form data for safe transmission | Preventing XSS attacks, ensuring correct display of special characters in web content |
-| **Decoding Complexity**  | Simple decoding; can be done manually or by browsers   | Simple decoding; automatically handled by web browsers |
-| **Padding**              | No padding, but multiple characters for each special character encoded                 | No padding required; each encoded character uses an entity format (`&`...`;`)  |
-| **Supports Binary Data** | Indirectly, for encoding binary data in a URL-friendly format                          | No, designed for encoding text to display correctly in HTML or to prevent XSS |
-| **Example**              | "Hello world" becomes `Hello%20world` in URL encoding                                 | `<div>Hello & welcome!</div>` becomes `&lt;div&gt;Hello &amp; welcome!&lt;/div&gt;`   |
-
+| **Use Cases**            | Ensures safe transmission of special characters in URLs and web forms | Prevents XSS attacks and ensures correct display of special characters in web content |
+| **Character Set**        | Percent encoding: 0-9, A-F for encoded characters      | HTML entities: `&lt;`, `&gt;`, `&amp;`, etc.     |
+| **Encoding Impact**      | Increases size based on encoded characters (e.g., `space` → `%20`) | Slightly increases size due to encoded characters (e.g., `<` → `&lt;`) |
+| **Readability**          | Low readability for URLs with many encoded characters like `%20` | Medium readability; encoded entities are human-readable but can clutter text |
+| **Example**              | "Hello world" becomes `Hello%20world` in URL encoding   | `<div>Hello & welcome!</div>` becomes `&lt;div&gt;Hello &amp; welcome!&lt;/div&gt;` |
