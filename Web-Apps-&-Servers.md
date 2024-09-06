@@ -28,7 +28,20 @@ Misc.
 * **Static website**: the resources it retrieves don't change
     * A static website is like ordering takeout, but modern web apps are like dining in person at a sit-down restaurant which comes with a lot more complexity 
 * **Dynamic website**: resources and webpage can adapt depending on different factors (date, user, location, etc.)
-    * This is done with back-end logic  
+    * This is done with backend logic and/or front end API calls to the backend 
+
+### Approaches (SSG, SSR, SPA)
+|       Feature          | SSG (Static Site Generation)                | SSR (Server-Side Rendering)              | SPA (Single Page Application)     |
+|------------------------|---------------------------------------------|------------------------------------------|-----------------------------------|
+| **Rendering Time**     | Build time (static)                         | Server-side at request time (dynamic)    | Client-side at runtime (dynamic)  |
+| **Initial Load Speed** | Fast (served as static files)               | Moderate (server-rendered HTML)          | Can be slow due to heavy JS       |
+| **SEO**                | Excellent                                   | Excellent                                | Limited, requires additional work |
+| **Interactivity**      | Low to moderate (depends on client-side JS) | High                                     | High                              |
+| **Content Freshness**  | Stale until the next build                  | Real-time                                | Real-time                         |
+| **Use Cases**  | Blogs, documentation sites, static pages | E-commerce, content-heavy sites needing freq. updates | Apps requiring dynamic UIs      |
+| **Benefits**     | Fast, SEO, cost-effective | Dynamic content, SEO, faster initial load (on front end)   | High interactivity, reduced server load |
+| **Trade-offs**   | Limited interactivity, content not real-time | Higher server load, slower navigation    | SEO challenges, slow initial load      |
+
 
 ## Web app / web server flow
 * Client (browser) will send an HTTP request to the web server, requesting a web page or some other resource 
