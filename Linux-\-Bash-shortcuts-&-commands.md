@@ -208,8 +208,15 @@ ___
 - **`sudo bash -lc "<command>"`**: 
   - Run a command as root with the login environment
 
-- **`sudo -u <user> <command>` or `su -c '<command>' <user>`**: 
+- **`sudo -u <user> <command>`** or **`su -c '<command>' <user>`**: 
   - Run a command as a different user
+  - **As root**: `sudo bash -c '<command>'`
+
+- **`sudo bash -c 'cd /your/directory && command'`**:
+  - Run command as root in specific directory
+
+- `sudo -i` vs `bash -l`:
+  - `sudo -i` is for running commands with root privileges in the root environment, while `bash -l` is for starting a new login shell for any user, including your own
 
 - **View exit code of previous command**: &nbsp; `echo $?`
 
