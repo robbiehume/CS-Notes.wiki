@@ -81,3 +81,18 @@ Processes
 
 ## Crons
 * https://phoenixnap.com/kb/how-to-list-display-view-all-cron-jobs-linux
+
+## Hard Links vs. Symbolic (Soft) Links
+* **Hard Links**: Still useful for specific tasks such as backup, file deduplication, atomic updates, and version control
+* **Symbolic Links**: More versatile, can cross filesystems, link to directories, and are generally used for convenience and flexibility
+
+| Feature                     | Hard Links                                           | Symbolic Links                                       |
+|-----------------------------|-----------------------------------------------------|------------------------------------------------------|
+| **Points To**               | The actual data on disk (the inode)                  | The file path (a reference to another file or directory)|
+| **Effect on Deletion**      | Original file and hard link are indistinguishable; deleting one does not remove the data until all hard links are deleted | Deleting the original file breaks the link; the symbolic link becomes a "dangling" or "broken" link |
+| **Cross-Filesystem Support**| Cannot span across different filesystems (must be on the same partition) | Can span across different filesystems (since it points to a path) |
+| **Directory Linking**       | Cannot link to directories (except with special permissions) | Can link to directories, files, or even other symbolic links |
+| **Performance**             | Slightly faster access because no path resolution is needed | Slightly slower due to the need for path resolution |
+| **Use Cases**               | Backup, version control, deduplication, saving space | Shortcuts, references across filesystems, convenience |
+
+
