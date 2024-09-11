@@ -6,6 +6,12 @@
 * [30 Bash Commands Cheat Sheet](https://phoenixnap.com/kb/bash-commands)
 ___
 
+### Commands to look into
+* `tee`
+* `uniq`
+* `sort`
+
+
 ### Terminal vs shell (bash) vs CLI vs Command Prompt
 * [Difference between Terminal, Console, Shell, and Command Line - Article](https://www.geeksforgeeks.org/difference-between-terminal-console-shell-and-command-line/)
 * [Terminal vs. Bash vs. Command line vs. Prompt - YT Video](https://www.youtube.com/watch?v=hMSByvFHOro)
@@ -80,6 +86,22 @@ ___
   `bash`, `:`, `.`, `[`, `alias`, `bg`, `bind`, `break`, `builtin`, `caller`, `cd`, `command`, `compgen`, `complete`, `compopt`, `continue`, `declare`, `dirs`, `disown`, `echo`, `enable`, `eval`, `exec`, `exit`, `export`, `false`, `fc`, `fg`, `getopts`, `hash`, `help`, `history`, `jobs`, `kill`, `let`, `local`, `logout`, `mapfile`, `popd`, `printf`, `pushd`, `pwd`, `read`, `readonly`, `return`, `set`, `shift`, `shopt`, `source`, `suspend`, `test`, `times`, `trap`, `true`, `type`, `typeset`, `ulimit`, `umask`, `unalias`, `unset`, `wait`
   </details>
 
+### Command info
+
+- **`whatis`**: displays one-line manual page descriptions
+  - `whatis <command>`
+
+- **Search manual page names and descriptions**
+  - **`apropos`**: `apropos <search_term>`
+  - **`man -k`**: `man -k <keyword>`
+
+- **`man`**: &nbsp; `man <command_name>`
+  - Gets info about utilities, programs, and commands
+  - **Alternative to `man` pages**: `info`
+
+- **`help`**: &nbsp; `help <command>`
+  - Quick info about built-in shell commands(fg, dirs, pushd, kill, etc.)
+
 ### File and Directory Operations
 - **`cp`**: 
   - **Copy all files in a directory to another**: `cp -r /source_dir/. /dest_dir/`
@@ -135,13 +157,6 @@ ___
 
 - **`strings <path_to_binary_file>`**: 
   - Convert a binary file to a text file
-
-- **`man`**: &nbsp; `man <command_name>`
-  - Gets info about utilities, programs, and commands
-  - Search man for keyword: `man -k <keyword>`
-
-- **`help`**: &nbsp; `help <command>`
-  - Quick info about built-in shell commands(fg, dirs, pushd, kill, etc.)
 
 - **`xargs`**:
   - Used to build and execute command lines from standard input. It reads items from the input (usually provided by a pipe or a file) and executes the specified command on those items
