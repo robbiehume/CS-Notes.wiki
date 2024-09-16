@@ -5,6 +5,10 @@
     * [understanding systems units and unit files (more recently updated)](https://www.digitalocean.com/community/tutorials/understanding-systemd-units-and-unit-files)
 * puppet / facter 
 
+## `sudo` / root
+* To allow `sudo` access to aliases:
+  * Run `sudo visudo` and add `Defaults env_keep += "alias"` to the file
+
 ## How programs get run
 * https://unix.stackexchange.com/questions/268766/what-exactly-happens-when-i-execute-a-file-in-my-shell
 * [How a Unix / Linux shell script is executed](http://teaching.idallen.com/cst8177/13w/notes/000_shell_script_execution.html)
