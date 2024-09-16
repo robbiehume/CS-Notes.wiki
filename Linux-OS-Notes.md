@@ -9,6 +9,9 @@
 * To allow `sudo` access to aliases:
   * Run `sudo visudo` and add `Defaults env_keep += "alias"` to the file
 
+## `.bashrc` / `.bash_profile`
+* Aliases can have commands in them: `alias greet="echo Hello, $(whoami)!"`
+
 ## How programs get run
 * https://unix.stackexchange.com/questions/268766/what-exactly-happens-when-i-execute-a-file-in-my-shell
 * [How a Unix / Linux shell script is executed](http://teaching.idallen.com/cst8177/13w/notes/000_shell_script_execution.html)
