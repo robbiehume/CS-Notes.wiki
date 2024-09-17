@@ -4,7 +4,7 @@
 
 
 ## Look into
-* RAG
+* RAG: [link](https://blogs.nvidia.com/blog/what-is-retrieval-augmented-generation/)
 * LoRA
 
 
