@@ -14,7 +14,7 @@
 * [Cursor options (has good visual demo)](https://css-tricks.com/almanac/properties/c/cursor/)
 
 #### Look into:
-* Grid: [link]([Grid](https://css-tricks.com/snippets/css/complete-guide-grid/))
+* Grid: [link](https://css-tricks.com/snippets/css/complete-guide-grid/)
 * CSS nesting: [link](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_nesting/Using_CSS_nesting)
 * Complex selectors: [link](https://learn.shayhowe.com/advanced-html-css/complex-selectors/#pseudo-classes)
 * Tailwind: [link](https://blog.hubspot.com/website/what-is-tailwind-css)
