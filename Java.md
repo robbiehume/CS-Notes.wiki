@@ -15,7 +15,7 @@
 
 ## Things to look into
 * How multiple files are compiled together 
-* Streams
+* Streams (`stream.filter()`)
 * Lambdas
 * Functional interfaces (Function interface)
 * Method references 
