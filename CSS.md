@@ -16,6 +16,7 @@
 #### Look into:
 * Flex / grid
 * CSS nesting: [link](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_nesting/Using_CSS_nesting)
+* [Complex selectors](https://learn.shayhowe.com/advanced-html-css/complex-selectors/#pseudo-classes)
 
 <details open="">
     <summary><h1>web.dev tutorial notes (click here)</h1></summary>
