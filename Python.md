@@ -23,19 +23,8 @@ General resource websites:
 * **pprint**: https://docs.python.org/3/library/pprint.html
 
 ## General Notes
-* Check if variable or attribute exists, without causing an error if it doesn't:
-    * ```python
-      if 'myVar' in locals():
-          # myVar exists in local scope
-      if 'myVar' in globals():
-          # myVar exists in global scope
-      if hasattr(obj, 'attr_name'):
-          # obj.attr_name exists
-      ```
-* Convert string to json, only if it exists (isn't empty)
-    * `data = json.loads(body) if (body := event.get("body")) else body`
 * To make FIPS compliant, from hashlib use `sha256()` instead of `md5()`
-* Clean use of ternary for dictionary value: `email = os.environ.get('stg_email') if 'stg' in env else 'prod_email')`
+
 
 
 # Python Environment Notes
@@ -139,4 +128,22 @@ General resource websites:
             print(' '.join(map(str,args)), **kwargs, flush=True)
     ```
 * **Print traceback of error after catching an Exception**: `traceback.format_exc()`
+* **Check if variable or attribute exists, without causing an error if it doesn't**:
+    * ```python
+      if 'myVar' in locals():
+          # myVar exists in local scope
+      if 'myVar' in globals():
+          # myVar exists in global scope
+      if hasattr(obj, 'attr_name'):
+          # obj.attr_name exists
+      ```
+* **Convert string to json, only if it exists (isn't empty)**
+  * `data = json.loads(body) if (body := event.get("body")) else body`
+* **Clean use of ternary for dictionary value**: 
+  * `email = os.environ.get('stg_email' if 'stg' in env else 'prod_email')`
+* **Concise and efficient way to get a value based on a specific input** (similar to **`case`** statement):
+  * ```python
+    type_ = query.get('type')
+    type_num = {'a': 1, 'b': 2, 'c': 3}.get(type_, 0)   # Provide a default value (e.g., 0)
+    ```
 
