@@ -21,6 +21,7 @@
 * OOP: [link](https://www.freecodecamp.org/news/how-javascript-implements-oop/)
 * Promises
 * `let` vs `var`
+* Default / named imports and exports: [link](https://stackoverflow.com/questions/36795819/when-should-i-use-curly-braces-for-es6-import)
 
 ## General notes
 ### `let` vs `var`: [link](https://stackoverflow.com/questions/762011/what-is-the-difference-between-let-and-var)
