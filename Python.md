@@ -146,4 +146,14 @@ General resource websites:
     type_ = query.get('type')
     type_num = {'a': 1, 'b': 2, 'c': 3}.get(type_, 0)   # Provide a default value (e.g., 0)
     ```
+* **Build dictionary from list of keys**:
+  * ```python
+    def get_data_values(data):   # Dict[str, Any] -> Dict[str, Any]
+        keys = ['a', 'b', 'c', 'd']
+        return {
+            'type': 'data',
+            'id': data.get('data_id', ''),
+            **{key: data.get(key, '') for key in keys}
+        }
+    ```
 
