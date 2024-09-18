@@ -1,3 +1,10 @@
+<details>
+  <summary><h3>Read Later (Click me)</h3></summary>
+  * [ChatGPT for brainstorming](https://zapier.com/blog/chatgpt-for-brainstorming/)
+  * [Custom GPTs](https://zapier.com/blog/how-to-use-chatgpt/#custom-chatgpt)
+  * 
+</details>
+
 ## Services to look into
 * [Recombee](https://www.recombee.com/)
 * [Write Seed](https://writeseed.com/)
