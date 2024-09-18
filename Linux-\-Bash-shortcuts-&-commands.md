@@ -102,6 +102,9 @@ ___
 - **`help`**: &nbsp; `help <command>`
   - Quick info about built-in shell commands(fg, dirs, pushd, kill, etc.)
 
+- **type**:  &nbsp; `type <func_or_alias_name>`
+  - See function or alias definition
+
 ### File and Directory Operations
 - **`cp`**: 
   - **Copy all files in a directory to another**: `cp -r /source_dir/. /dest_dir/`
@@ -206,6 +209,10 @@ ___
 ### Scripting and Environment Management
 - **`alias`**: 
   - View all aliases: `alias`
+  - View specific alias: `alias <alias_name>`
+
+- **type**: 
+  - See function or alias definition: `type <func_or_alias_name>`
 
 - **`unalias`:
   - Remove an alias: `unalias <alias-name>`
