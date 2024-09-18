@@ -6,6 +6,17 @@
   * 
 </details>
 
+<details>
+  <summary><h3>Useful prompts (Click me)</h3></summary>
+
+### ChatGPT
+  * I'm going to use this chat for learning more about health topics. I might ask you for answers, tips, or queries to learn more about specific topics. I may also send you links to save. For each link I send, read the article and give a headline title, a short summary (1-2 sentences), and a link to the URL. If you can't access the full article, then use the information from the URL itself or whatever you can get from the page. You don't need to save this information to memory, I just wanted to add it to the context. Do you have any questions or would any additional information be helpful?
+  
+### Perplexity
+  * For this query, accuracy and comprehensiveness are more important than speed. Please conduct an in-depth search and analysis. \<query\>
+  * 
+</details>
+
 ## Services to look into
 * [Recombee](https://www.recombee.com/)
 * [Write Seed](https://writeseed.com/)
@@ -14,10 +25,19 @@
 ## Look into
 * RAG: [link](https://blogs.nvidia.com/blog/what-is-retrieval-augmented-generation/)
 * LoRA
+* CoT
+* CUDA
+* DSPy: [link](https://medium.com/aiguys/prompt-engineering-is-dead-dspy-is-new-paradigm-for-prompting-c80ba3fc4896)
 
 
 ## Prompt tips
 * [OpenAI prompt engineering tips](https://platform.openai.com/docs/guides/prompt-engineering)
 * [OpenAI API prompt tips](https://help.openai.com/en/articles/6654000-best-practices-for-prompt-engineering-with-the-openai-api)
+* [Zapier prompt engineering tips](https://zapier.com/blog/prompt-engineering/)
+* [15+ Rules For Crafting Effective GPT Chat Prompts](https://expandi.io/blog/chat-gpt-rules/)
+* [How to write an effective prompt (Zapier)](https://zapier.com/blog/gpt-prompt/)
 * [Past chat about preventing missed context; using checklists](https://chatgpt.com/share/7ca37269-5b70-4dda-8d1a-e92a6c1b198d)
     * Use checklists to make sure it doesn't miss anything (can have it generate one or you can provide it one)
+
+## Parameters
+* [Playground with parameters (Zapier)](https://zapier.com/blog/openai-playground/)
