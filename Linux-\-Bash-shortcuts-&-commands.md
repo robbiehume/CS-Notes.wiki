@@ -102,8 +102,9 @@ ___
 - **`help`**: &nbsp; `help <command>`
   - Quick info about built-in shell commands(fg, dirs, pushd, kill, etc.)
 
-- **type**:  &nbsp; `type <func_or_alias_name>`
-  - See function or alias definition
+- **`type`**:  &nbsp; `type <name>`
+  - See definition or path of a function, alias, command, etc.
+  - Can be more useful than `which`
 
 ### File and Directory Operations
 - **`cp`**: 
