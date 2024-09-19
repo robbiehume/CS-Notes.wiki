@@ -107,17 +107,51 @@ General resource websites:
 ### Generators:
 * [Generators (Real Python)](https://realpython.com/introduction-to-python-generators/#building-generators-with-generator-expressions)
 
-## http, requests, & urllib(3) modules
-* [urllib3 and requests](https://dev.to/zenulabidin/python-http-at-lightspeed-part-2-urllib3-and-requests-476)
+## requests, urllib(3), & http modules
 
-`http`
+### Newer / higher-level: `urllib3` vs `requests`
+* [urllib3 and requests](https://dev.to/zenulabidin/python-http-at-lightspeed-part-2-urllib3-and-requests-476)
+* | Feature                      | `urllib3`                                | `requests`                              |
+  |------------------------------|------------------------------------------|-----------------------------------------|
+  | **Level of Control**          | High (Low-level, customizable)           | Medium (High-level, abstracted API)     |
+  | **Ease of Use**               | Easier than `urllib`, more setup than `requests` | Very easy, user-friendly                |
+  | **Connection Pooling**        | Automatic, efficient pooling             | Automatic, abstracted                   |
+  | **Performance**               | Lightweight, efficient for many requests | Slightly heavier due to extra features  |
+  | **Retries and Timeouts**      | Customizable, easy to configure          | Built-in, simplified                    |
+  | **Code Readability**          | More readable than `urllib`, but still verbose | Highly readable, concise                |
+  | **Community/Documentation**   | Moderate community, adequate docs        | Large community, extensive documentation|
+  | **Dependencies**              | Few dependencies                        | More dependencies (heavier library)     |
+  | **Handling JSON and Sessions**| Basic handling                          | Built-in, user-friendly                 |
+
+
+#### `requests`
+* [requests Session to keep state](https://stackoverflow.com/questions/12737740/python-requests-and-persistent-sessions)
+* For most use cases, `requests` is the best choice. It is:
+  * **User-friendly**: Easy to use with a simple API
+  * **Readable**: Produces clean, concise, and maintainable code
+  * **Feature-rich**: Includes built-in support for sessions, cookies, retries, and JSON handling
+  * **Community**: Has extensive documentation and a large user base
+
+#### `urllib3`
+* placeholder
+
+### Older / lower-level: `urllib` vs `http(.client)`
+* Useful when you need to avoid third-party dependencies or require very low-level control
+* | Feature                      | `urllib`                                 | `http.client`                            |
+  |------------------------------|------------------------------------------|------------------------------------------|
+  | **Level of Control**          | High (Low-level API, manual setup)       | Very High (Raw HTTP control)             |
+  | **Ease of Use**               | Complex, verbose                        | More complex, highly verbose             |
+  | **Connection Pooling**        | No built-in pooling                      | Manual connection handling               |
+  | **Performance**               | Lightweight but verbose                 | Lightweight, but requires manual setup   |
+  | **Retries and Timeouts**      | Manual setup                            | Manual setup                            |
+  | **Code Readability**          | Verbose, not user-friendly              | Highly verbose, least readable           |
+  | **Community/Documentation**   | Limited (older, standard lib)           | Limited (low-level library)              |
+  | **Dependencies**              | No external dependencies (built-in)     | No external dependencies (built-in)      |
+  | **Handling JSON and Sessions**| Manual handling                         | Manual handling                         |
+ 
+#### `http`
 * [http module usage](https://dev.to/zenulabidin/python-http-at-lightspeed-part-1-3bd3)
 
-`requests`
-* [requests Session to keep state](https://stackoverflow.com/questions/12737740/python-requests-and-persistent-sessions)
-
-`urllib3`
-* placeholder
 
 ## Do specific things:
 * **Debug print**:
