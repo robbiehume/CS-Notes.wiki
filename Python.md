@@ -152,6 +152,8 @@ General resource websites:
 #### `http`
 * [http module usage](https://dev.to/zenulabidin/python-http-at-lightspeed-part-1-3bd3)
 
+## Concurrent, asynchronous, multiprocessing
+* `concurrent.futures` allows for easy integration of async functionality for certain parts of a mostly synchronous program 
 
 ## Do specific things:
 * **Debug print**:
