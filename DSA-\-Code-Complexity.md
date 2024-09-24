@@ -3,3 +3,7 @@
 * [Algorithms specific notes](https://github.com/robbiehume/CS-Notes/wiki/Algorithms)
 
 
+
+## Optimizations 
+* 
+
