@@ -23,4 +23,7 @@
 | **Order of Processing** | **LIFO** (Last element added is the first to be removed). | **FIFO** (First element added is the first to be removed). |
 | **Real-World Analogy**| A stack of plates: The last plate added is the first one taken off. | A line at a checkout: The first person in line is served first. |
 
-
+## Trie
+* A **trie** (pronounced "try") is a type of tree data structure that is used to efficiently store and retrieve keys in a dataset of strings
+* It is particularly well-suited for applications that involve prefix matching, such as autocomplete, spell-checking, or searching for common prefixes
+    * It is also known as a prefix tree because it stores keys by their prefixes
