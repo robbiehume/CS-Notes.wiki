@@ -4,6 +4,11 @@
 
 
 
-## Optimizations 
-* 
+## Optimization Techniques
+### Pre-computing
+
+### Extract variable refactoring
+
+### Early termination 
+
 
