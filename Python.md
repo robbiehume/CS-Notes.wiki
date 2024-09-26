@@ -22,10 +22,10 @@ General resource websites:
 * **funcy**: https://funcy.readthedocs.io/en/stable/overview.html
 * **pprint**: https://docs.python.org/3/library/pprint.html
 * [async python and databases article](https://techspot.zzzeek.org/2015/02/15/asynchronous-python-and-databases/)
+* `(var,)`
 
 ## General Notes
 * To make FIPS compliant, from hashlib use `sha256()` instead of `md5()`
-
 
 
 # Python Environment Notes
