@@ -22,14 +22,20 @@
   * Each core inside a multi-core CPU can run one process/thread at a time
   * With **hyperthreading**, you can achieve 2 per core by making it appear to the OS that a single core is actually 2
 
-## Process vs Thread
+## Process vs Program vs Thread vs Job
 **Process**: a program executing on your computer
   * A process is just a construct / abstraction an OS uses
-  * A program is a passive entity, a process is an active entity
+
+**Program**: stored instructions
+  * A program is a static entity, a process is an active entity
 
 **Thread**: a task associated with a process
   * A process usually has multiple threads
 
+**Job**: collection of tasks (processes)
+  * A job typically refers to a unit of work submitted to a job scheduler, often in batch processing or distributed systems 
+  * Jobs can consist of multiple tasks or processes that run together to accomplish a task 
+  * Jobs are typically used in scheduling systems (like cron jobs, batch jobs) to describe work that needs to be completed, and they may involve one or more processes
 
 ## Multiprocessing vs Multithreading
 ### Multiprocessing
