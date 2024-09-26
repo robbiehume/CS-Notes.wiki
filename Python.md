@@ -21,6 +21,7 @@ General resource websites:
 ## Look into
 * **funcy**: https://funcy.readthedocs.io/en/stable/overview.html
 * **pprint**: https://docs.python.org/3/library/pprint.html
+* [asynch python and databases article](https://techspot.zzzeek.org/2015/02/15/asynchronous-python-and-databases/)
 
 ## General Notes
 * To make FIPS compliant, from hashlib use `sha256()` instead of `md5()`
