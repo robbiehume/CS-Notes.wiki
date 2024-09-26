@@ -56,7 +56,7 @@
     * **Multithreading / Multiprocessing**: concurrent execution of threads / processes 
     * **Asynchronous**: non-blocking tasks, typically for I/O
 		
-## Parallelism (multi-core): 
+### Parallelism (multi-core): 
   * Multiple tasks are executed at the **same time** on different CPU cores or machines
   * For true parallel execution, multiple CPUs or multiple cores on a single CPU are required
   * Best for CPU-heavy operations that can be divided into independent tasks 
@@ -72,7 +72,7 @@
 * Can also use subroutines 
 * **Example**: Reading a file line by line; each line is processed in sequence
 
-**Asynchronous**
+### Asynchronous
   * Non-blocking operations; uses event loops or promises / callbacks (e.g. `async` / `await`)
   * Single-threaded, but allows tasks to pause while waiting for I/O, freeing up the CPU to handle other tasks 
   * Can also use coroutines 
