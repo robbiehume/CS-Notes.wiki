@@ -16,6 +16,17 @@
 * https://unix.stackexchange.com/questions/268766/what-exactly-happens-when-i-execute-a-file-in-my-shell
 * [How a Unix / Linux shell script is executed](http://teaching.idallen.com/cst8177/13w/notes/000_shell_script_execution.html)
 
+## Processes & Jobs
+* [Linux processes overview (with good diagrams)](https://devconnected.com/understanding-processes-on-linux/)
+* Commands:
+  * `ps aux`: see list of all running processes
+  * `jobs`: see list of current jobs
+
+### Processes
+
+### Jobs
+* Jobs have three possible states in Linux: **foreground**, **background**, and **stopped**
+
 ## Directory Structure
 * [Common Directories Explained](https://www.howtogeek.com/117435/htg-explains-the-linux-directory-structure-explained/)
 * [FHS (Filesystem Hierarchy Standard)](https://www.howtogeek.com/117435/htg-explains-the-linux-directory-structure-explained/)
@@ -68,17 +79,6 @@
 * Enable on startup: `sudo systemctl enable <service_name>`
 * Environment variables for service: look at [sample_systemd.service](https://github.com/robbiehume/CS-Notes/blob/main/misc/sample_systemd.service)
 * Run script before starting: `ExecStartPre`; [link](https://serverfault.com/questions/1052218/executing-a-command-before-starting-a-systemd-service)
-
-### Processes & Jobs
-* [Linux processes overview (with good diagrams)](https://devconnected.com/understanding-processes-on-linux/)
-
-Processes
-* `ps aux`: see list of all running processes
-
-Jobs
-* `jobs`: see list of current jobs
-* Jobs have three possible states in Linux: foreground, background, and stopped
-Processes
 
 ## logrotate
 * Should use copytruncate instead of (or with?) create so that the programs writing to the file don't potentially get thrown off with a file descriptor change 
