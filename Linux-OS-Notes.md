@@ -82,25 +82,25 @@
 
 ## File Descriptors, Redirects (`>`, `<`) and pipes (`|`)
 ### File descriptors 
-1. **fd `0`: standard input (`stdin`); (`<`)**
+* **fd `0`: standard input (`stdin`); (`<`)**
   * **Purpose**: represents input to a program, typically from the keyboard
   * **Default stream**: reads from the keyboard or any input source
   * **Redirection**: you can redirect input from a file or another command to the standard input of a program
     * **Example**: `command < inputfile`
       * This runs `command` and provides the contents of `inputfile` as input instead of typing from the keyboard 
-2. **fd `1`: standard output (`stdout`); (`>`)**
+* **fd `1`: standard output (`stdout`); (`>`)**
   * **Purpose**: represents normal output from a program, typically from displayed on the terminal
   * **Default stream**: reads from the keyboard or any input source
   * **Redirection**: you can redirect the standard output to a file or another output stream
     * **Example**: `command > outputfile`
       * This writes the standard output of`command` to `outputfile`, overwriting the file's contents if it exists 
-3. **fd `2`: standard error (`stderr`); (`2>`)**
+* **fd `2`: standard error (`stderr`); (`2>`)**
   * **Purpose**: represents error messages from a program
   * **Default stream**: writes errors to the terminal
   * **Redirection**: you can redirect error messages to a file, another command, or `/dev/null` to suppress them
     * **Example**: `command 2> errorfile`
       * This writes error messages to `errorfile`
-4. **fd `3` and beyond: custom file descriptors**
+* **fd `3` and beyond**: custom file descriptors
 
 ### Redirects:
 * Redirect both `stout` and `stderr` to a file: `ls /nonexistent > all_output.txt 2>&1`
