@@ -30,18 +30,22 @@
 **Thread**: a task associated with a process
   * A process usually has multiple threads
 
-## Process management vs threading
+
 ## Multiprocessing vs Multithreading
 ### Multiprocessing
-* Multiple processes run, each with its own memory space
+* Multiple **separate** processes, each with its own memory space
+* Processes can run in parallel if there are multiple cores/CPUs
+* Heavier than threads due to memory isolation and the need for inter-process communication (IPC)
 * Better for CPU-bound tasks because there’s no need to share resources and deal with thread locking issues
 * **Example**: Performing complex mathematical operations on large datasets using multiple CPU cores
 
 ### Multithreading
-* Multiple threads run in the same process, sharing memory and other resources
-* Great for tasks like I/O-bound operations (e.g., network communication, file I/O)
-* However, synchronization is required to avoid data corruption (e.g., race conditions)
+* Multiple threads can run within the **same process**, sharing memory and other resources
+* Threads can run concurrently (on one core) or in parallel (on multiple cores)
+* Lightweight, but the complexity arises in managing shared resources
+* However, since they share memory, synchronization (e.g., locks) is required to avoid data corruption (e.g., race conditions)
 * **Example**: Downloading multiple files simultaneously in a web browser
+* **Best for**: tasks like I/O-bound operations (e.g., network communication, file I/O) that benefit from shared memory and concurrent execution
 
 
 ## Concepts: Concurrency vs Parallelism
