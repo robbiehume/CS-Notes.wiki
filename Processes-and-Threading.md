@@ -116,8 +116,6 @@
 * **Asynchronous** and **coroutines** optimize single-threaded I/O
 * **Concurrency** and **multithreading** involve managing multiple tasks, either by sharing time or running in parallel
 
-### Threading vs Process management
-
 ### Concurrency vs Asynchronous 
 * Asynchronous is a method to achieve concurrent execution, focusing on non-blocking I/O operations
 * While concurrency is a broader concept that includes multiple ways of progressing tasks 
