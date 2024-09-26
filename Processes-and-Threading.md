@@ -4,6 +4,21 @@
 
 <br/>
 
+| **Concept**          | **Definition**                                                         | **Typical Use Case**                             | **Efficiency**            |
+|----------------------|------------------------------------------------------------------------|-------------------------------------------------|---------------------------|
+| **Process**           | Independent execution unit with its own memory                        | Running separate applications                   | High overhead, isolated   |
+| **Thread**            | Lightweight unit of execution, shares memory within a process         | Tasks within an app (e.g., handling multiple tabs in a browser) | Lightweight, requires synchronization |
+| **Synchronous**       | Tasks run one after the other, blocking                               | Linear operations, easy to reason about         | Less efficient for I/O tasks |
+| **Asynchronous**      | Tasks can start without waiting for others to complete                | Network calls, file I/O, event loops            | More efficient, non-blocking |
+| **Concurrency**       | Multiple tasks in progress (may not run simultaneously)               | I/O-bound tasks (web servers, user interface)   | Time-slicing on single core |
+| **Parallelism**       | Multiple tasks executed at the same time on different cores/machines  | CPU-bound tasks (matrix computations, simulations) | Requires multiple cores or machines |
+| **Multithreading**    | Multiple threads within the same process, sharing memory              | I/O-heavy tasks (e.g., network services)        | Requires locks for data safety |
+| **Multiprocessing**   | Multiple processes with separate memory spaces                        | CPU-heavy tasks (e.g., video rendering)         | Avoids shared resource issues |
+| **Coroutines**        | Functions that can pause and resume (non-blocking)                    | Async operations (network calls, I/O)           | Efficient for async tasks  |
+| **Subroutines**       | Functions that pass control to another function until complete        | Simple sequential execution                     | Simpler control flow      |
+
+
+
 ## Definitions 
 * **Process**: a program executing on your computer
     * A process is just a construct/abstraction an OS uses
@@ -18,6 +33,8 @@
 * **Synchronous**
 
 * **Asynchronous**
+    * **Pro**: you never jump to a task that can’t progress
+    * **Con**: a greedy task that never lets go can block everyone forever
 
 * **Concurrency** (single core): running and managing two or more tasks (process, program, thread) in overlapping time periods
     * Achieved through context switching on a single CPU
@@ -30,6 +47,8 @@
 * **Multiprocessing / multithreading**
 
 * **Coroutines / Subroutines**
+
+## Threading vs Process management
 
 ## Concurrency vs Asynchronous 
 * **Concurrent**: Focuses on dividing tasks across multiple threads or processes
