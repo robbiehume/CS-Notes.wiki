@@ -19,8 +19,10 @@
 
 ## General 
 * A single-core CPU can run one process at a time
-    * Each core inside a multi-core CPU can run one process/thread at a time
-    * With **hyperthreading**, you can achieve 2 per core by making it appear to the OS that a single core is actually 2
+  * Each core inside a multi-core CPU can run one process/thread at a time
+  * With **hyperthreading**, you can achieve 2 per core by making it appear to the OS that a single core is actually 2
+
+## Process vs Thread
 **Process**: a program executing on your computer
   * A process is just a construct / abstraction an OS uses
   * A program is a passive entity, a process is an active entity
