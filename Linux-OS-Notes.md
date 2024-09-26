@@ -68,7 +68,7 @@
     * Reload config w/o restarting if possible, if not then restart: `sudo systemctl reload-or-restart <application>`
         * Some services don't support reload, so this is a good command if you're not sure if it does or doesn't 
 ### service
-* Can do similar commands as systemctl^ (start, stop, restart, try-restart, reload, force-reload, status)
+* Can do similar commands as `systemctl`^ (start, stop, restart, try-restart, reload, force-reload, status)
 * **Syntax: `sudo service <application> <command>`**
 
 ### systemd 
@@ -79,6 +79,31 @@
 * Enable on startup: `sudo systemctl enable <service_name>`
 * Environment variables for service: look at [sample_systemd.service](https://github.com/robbiehume/CS-Notes/blob/main/misc/sample_systemd.service)
 * Run script before starting: `ExecStartPre`; [link](https://serverfault.com/questions/1052218/executing-a-command-before-starting-a-systemd-service)
+
+## File Descriptors, Redirects (`>`, `<`) and pipes (`|`)
+### File descriptors 
+1. **fd `0`: standard input (`stdin`); (`<`)**
+  * **Purpose**: represents input to a program, typically from the keyboard
+  * **Default stream**: reads from the keyboard or any input source
+  * **Redirection**: you can redirect input from a file or another command to the standard input of a program
+    * **Example**: `command < inputfile`
+      * This runs `command` and provides the contents of `inputfile` as input instead of typing from the keyboard 
+2. **fd `1`: standard output (`stdout`); (`>`)**
+  * **Purpose**: represents normal output from a program, typically from displayed on the terminal
+  * **Default stream**: reads from the keyboard or any input source
+  * **Redirection**: you can redirect the standard output to a file or another output stream
+    * **Example**: `command > outputfile`
+      * This writes the standard output of`command` to `outputfile`, overwriting the file's contents if it exists 
+3. **fd `2`: standard error (`stderr`); (`2>`)**
+  * **Purpose**: represents error messages from a program
+  * **Default stream**: writes errors to the terminal
+  * **Redirection**: you can redirect error messages to a file, another command, or `/dev/null` to suppress them
+    * **Example**: `command 2> errorfile`
+      * This writes error messages to `errorfile`
+4. **fd `3` and beyond: custom file descriptors**
+
+### Redirects:
+* Redirect both `stout` and `stderr` to a file: `ls /nonexistent > all_output.txt 2>&1`
 
 ## logrotate
 * Should use copytruncate instead of (or with?) create so that the programs writing to the file don't potentially get thrown off with a file descriptor change 
