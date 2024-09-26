@@ -4,6 +4,7 @@
 
 <br/>
 
+## Definitions 
 * **Process**: a program executing on your computer
     * A process is just a construct/abstraction an OS uses
     * A program is a passive entity, a process is an active entity
@@ -13,7 +14,6 @@
 * A single-core CPU can run one process at a time
     * Each core inside a multi-core CPU can run one process/thread at a time
     * With **hyperthreading**, you can achieve 2 per core by making it appear to the OS that a single core is actually 2
-
 
 * **Synchronous**
 
@@ -30,3 +30,8 @@
 * **Multiprocessing / multithreading**
 
 * **Coroutines / Subroutines**
+
+## Concurrency vs Asynchronous 
+* **Concurrent**: Focuses on dividing tasks across multiple threads or processes
+* **Asynchronous**: Focuses on non-blocking operations and cooperative multitasking within a single thread
+* Use **Concurrent** Programming for **CPU-bound** tasks and **Asynchronous** Programming for **I/O-bound** tasks
