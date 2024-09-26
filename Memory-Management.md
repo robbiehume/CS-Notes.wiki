@@ -18,6 +18,8 @@
 * **Dangling pointer:** points to memory that has already been freed
     * Trying to access it may cause a **segmentation fault**
 * **Segmentation Fault:** error caused by trying to access memory that doesn't exist or that the program is not allowed to access. It will crash the program
+* **Stack overflow:** occurs when a program tries to use more memory space in the call stack than has been allocated to that stack
+    * **Common causes**: infinite or excessively deep recursion, very large local variables, excessive function call nesting
 
 ## Stack vs Heap
 **Stack:**
