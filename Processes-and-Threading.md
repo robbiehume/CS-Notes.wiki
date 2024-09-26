@@ -36,8 +36,8 @@
 * Multiple **separate** processes, each with its own memory space
 * Processes can run in parallel if there are multiple cores/CPUs
 * Heavier than threads due to memory isolation and the need for inter-process communication (IPC)
-* Better for CPU-bound tasks because there’s no need to share resources and deal with thread locking issues
 * **Example**: Performing complex mathematical operations on large datasets using multiple CPU cores
+* **Best for**: CPU-bound tasks where processes can run independently and true parallelism is required
 
 ### Multithreading
 * Multiple threads can run within the **same process**, sharing memory and other resources
