@@ -86,7 +86,7 @@
     * `&&`:
         * Ex. `z = x ?? y`: z will be set to x if x is not null or undefined; if it is, z will be set to the value of y
 
-### `this` Keyword
+## `this` Keyword
 * **Understanding `this` is crucial for working with object methods, event handlers, and callbacks in JavaScript**
   * The `bind` method can be used to ensure `this` has the correct context
 * The value of `this` is determined by how a function is called, not where it is defined (except for arrow functions)
@@ -156,6 +156,8 @@
   | **`this` Binding**          | Has its own `this`                     | Has its own `this`                    | Inherits `this` from the surrounding scope |
   | **Anonymous**               | No (must have a name)                  | Can be anonymous or named             | Always anonymous                 |
   | **`arguments` object**      | Yes                                    | Yes                                  | No (use rest parameters `...args` instead) |
+  | **Pros**                    |       Clear, named functions, hoisted   |       More flexible (anonymous/named), context-aware | Concise syntax, easy handling of `this`, good for callbacks |
+  | **Cons**                    |       Verbose for simple functions, `this` can be confusing | Not hoisted, `this` binding can be tricky | Lack of own `this` and `arguments`, less readable for complex logic |
   | **Use Cases**               | Named functions, reusable logic        | Callback functions, passing functions around | Short callbacks, avoiding `this` issues |
 
 ### Function declaration:
@@ -187,7 +189,7 @@
           ```
 
 ### Arrow function 
-
+* Gets access to `...args` object, which is a syntax that allows you to represent an indefinite number of arguments as an array, similar to `*args` unpacking in python 
 
 ## Arrays & array methods
 * **Looping through array**: [link (forEach, for(i in arr), for(x of arr), etc.)](https://www.freecodecamp.org/news/how-to-loop-through-an-array-in-javascript-js-iterate-tutorial/)
