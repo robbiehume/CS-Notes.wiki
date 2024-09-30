@@ -476,10 +476,13 @@ Abstraction can be achieved with either abstract classes or interfaces
 
 ## Streams
 * [Streams tutorial article](https://stackify.com/streams-guide-java-8/)
-* Java Streams gives us a set of functions that we can perform on certain data structures
+* Key features:
+  * **Functional Operations**: streams support various operations that can be combined to process data in a declarative way, such as `filter`, `map`, `reduce`, `collect`, etc
+  * **Lazy Evaluation**: stream operations are **lazy**; they don't execute until the terminal operation (e.g., `collect`, `forEach`, `findFirst`, etc.) is called. This allows for optimized performance
+  * **Non-Modifying**: streams do not modify the underlying data source; they produce a new result
+  * **Pipelining**: stream operations can be chained together, forming a pipeline where intermediate operations (like `filter`, `map`) are lazily processed
 * They allow us to quickly and conveniently perform bulk operations on them 
 * Also allow us to not have to write extensive for-loops 
-* Streams themselves aren't a data structure, nor do they modify the underlying data structure they're operating on 
 * **Stream flow**: `source stream` --> `intermediate function 1` --> `int func 2` --> `...` --> `Terminal operation`
   * Ex: **stream** --> **filter()** --> **sorted()** --> **collect()**
 * **Stream intermediate functions**: 
