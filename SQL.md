@@ -9,6 +9,8 @@
 
 ## Look into 
 * offset, limit
+* Indexes
+* Stored procedures
 
 ## Tips and tricks
 * Return the number of desired results + 1 so you know if there's more to get on the next page or not 
@@ -111,6 +113,21 @@
  
 **`ALL`**
 * True if the comparison is true for ALL of the values of the subquery
+
+## How to speed up (optimize) a query:
+* Indexing
+* Optimizing `JOIN`s
+* Avoiding `SELECT *` (retrieve only necessary data)
+* Query caching for repeated queries
+* Use `LIMIT` to restrict the number of rows returned 
+* Try to avoid subqueries and use `JOIN`s where possible 
+* Stored procedures?
+
+## Stored procedures
+* Stored procedures are recompiled collections of SQL statements that are saved and stored in a database for repeated use
+* Best situations for stored procedures:
+  * Complex business logic that can be handled entirely within the database
+  * Reducing application-database interaction when multiple queries would otherwise be required
 
 ## Database indexes:
 * https://www.codecademy.com/paths/analyze-data-with-sql/tracks/analyze-data-sql-get-started-with-sql/modules/analyze-data-sql-learn-manipulation-c4b/articles/sql-indexes
