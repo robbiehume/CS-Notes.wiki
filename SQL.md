@@ -26,7 +26,7 @@
       * **Right (outer) join**: `RIGHT JOIN`; keeps the unrelated data from the right (the second) table
           * Keeps any rows from the second table that don't have a match with the first table
       * **Full (outer) join**: `FULL JOIN`; keeps all rows from both tables
-  * The ON clause is similar to WHERE for SELECT
+  * The `ON` clause is similar to `WHERE` for `SELECT`
   * Syntax:
     * ```sql
          SELECT pets.name AS pet_name, owners.name AS owner
@@ -68,13 +68,13 @@
 ## Operators 
 
 **`GROUP BY`**:
-* It's used with aggregate functions and used in collaboration with the SELECT statement to arrange identical data into groups
+* It's used with aggregate functions and used in collaboration with the `SELECT` statement to arrange identical data into groups
 * Can use column numbers (1, 2, etc.) instead of names. The numbers correspond to the order of the columns in the select statement
   * This is especially beneficial when a column in the select is an expression
 * When doing a `COUNT()` on a query with a `GROUP BY`, it will give a count for each of the groups
  
 **`ORDER BY`**:
-* You don't need to SELECT the column you're applying the ORDER BY to
+* You don't need to `SELECT` the column you're applying the ORDER BY to
 * Can order by multiple columns (will order by the first, and use the second column to order any rows that have the same first column value)
  
 **`LIMIT`**:
@@ -147,9 +147,9 @@
 * https://learnsql.com/blog/sql-subquery-examples/
 * https://learnsql.com/blog/sql-subqueries/
 * A subquery is a query placed within another SQL query
-  * They can be included in the WHERE, FROM, or SELECT clauses of the main query
-* Can use them with the ANY or ALL keywords if the subquery can return multiple rows
-* Can also use them with the IN operator
+  * They can be included in the `WHERE`, `FROM`, or `SELECT` clauses of the main query
+* Can use them with the `ANY` or `ALL` keywords if the subquery can return multiple rows
+* Can also use them with the `IN` operator
 * Scalar subqueries: return a single value, or exactly one row and exactly one column
   * Ex: 
     ```sql
@@ -165,14 +165,17 @@
   * They refer to the table from the outer query
   * Each subquery is processed one-by-one for each value in the outer query
   * You can even use them in the SELECT statement of the outer query
-    * SELECT name,
-                                (SELECT AVG(age) FROM cats c2 WHERE [c2.name](http://c2.name/) = [c1.name](http://c1.name/))
+    * ```
+      SELECT name, (SELECT AVG(age) FROM cats c2 WHERE c2.name = c1.name)
       FROM cats c1
+      ```
 * Ex of subquery in FROM (find most number of cats in one breed)
-  * SELECT MAX(number_of_cats)
-                FROM (SELECT breed, COUNT(*) AS number_of_cats
-                                  FROM cat
-                                  GROUP BY breed) breed_count  // need this subquery table alias
+  * ```sql
+    SELECT MAX(number_of_cats)
+    FROM (SELECT breed, COUNT(*) AS number_of_cats
+          FROM cat
+          GROUP BY breed) breed_count  // need this subquery table alias
+    ```
 
 ## **CTEs (common table expressions)**
 * A CTE, also referred to as a WITH clause, is a temporary named result set that you can reference anywhere in your query
