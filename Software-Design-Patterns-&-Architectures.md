@@ -5,9 +5,28 @@ Links
 
 ## MVC (Model-View-Controller)
 * [MVC Codecademy notes](https://www.codecademy.com/article/mvc)
-* **Model**: data representation of the components of the app, usually stored in a database
-* **View**:
-* **Controller**:
+### Model (Data): 
+* Represents the **data and business logic** of the application
+* Handles data manipulation, interactions with the database, and any calculations or rules that define how data is processed
+* Acts as the **central source of truth** for the application's data
+* **Example**: In a blog application, the `Post` model would handle the structure and behavior of a blog post (e.g., title, content, author) and how it’s stored or retrieved from the database
+
+### View (UI):
+* Handles the **presentation layer** and defines how data is displayed to the user
+* Displays information from the model but does not directly modify it
+* Can be represented by templates, HTML, or any visual elements that the user interacts with 
+* **Example**: The view would render a list of blog posts on a page, showing the title and content in a user-friendly format
+
+### Controller (Logic):
+* Handles input from the user and updates the Model and/or View accordingly 
+* Acts as an **intermediary between the Model and View**
+* Receives user input, processes it (often by interacting with the Model), and then updates the View accordingly
+* Defines the application's flow, routing requests to the appropriate model and view
+* **Example**: The controller takes a request to view a specific blog post, retrieves the relevant data from the Post model, and then passes it to the view to display
+
+### Key benefits
+* **Separation of concerns**: Each component has a specific role, which makes the application easier to manage and maintain.
+* **Scalability and flexibility**: MVC is widely used because it allows for modular design, making it easier to scale and modify individual components without affecting the entire application
 
 ## Monolith vs Microservices
 * [YouTube video](https://www.youtube.com/watch?v=CdBtNQZH8a4)
