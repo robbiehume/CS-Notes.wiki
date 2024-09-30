@@ -11,6 +11,21 @@
 * [Handle errors in context](http://wiki.c2.com/?HandleErrorsInContext)
 
 ### Anonymous (lambda) functions
+* **Anonymous Functions (General)**:
+  * **Key Feature**: Functions without a name, used in many languages for short-term use (e.g., JavaScript, Python, Java, etc.).
+* **Arrow functions (JavaScript)**:
+  * **Syntax**: `(params) => { expression }`
+  * **Key feature**: inherits `this` from the surrounding scope in which it was defined 
+    * This differs from traditional functions, where the value of `this` depends on how the function is called instead of how it's defined
+  * **Example**: `const add = (a, b) => a + b;`
+* **Lambda functions (JavaScript)**:
+  * **Syntax**: `lambda <arg(s)> => expression`
+  * **Key feature**: single-expression anonymous functions
+  * **Example**: `add = lambda a, b: a + b`
+* **Lambda expressions (Java)**:
+  * **Syntax**: `(params) -> expression`
+  * **Key feature**: introduced in Java 8, often used in functional interfaces
+  * **Example**: `(a, b) -> a + b`
 
 ### First-class functions vs Higher-order functions ([link](https://stackoverflow.com/questions/10141124/any-difference-between-first-class-function-and-high-order-function))
 * [Comparison](https://medium.com/@rabailzaheer/first-class-and-higher-order-functions-86d14e40c688)
