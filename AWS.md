@@ -208,3 +208,17 @@ Pros and Cons of Severless:
 * A VPC uses an [internet gateway](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_Internet_Gateway.html) to be able to communicate with the outside internet 
 
 ## RDS (Relational Database Service)
+
+## ElastiCache
+* It is a fully managed, in-memory caching service provided by AWS
+  * In-memory means it's stored in RAM for faster retrieval compared to slower storage like disk drives
+* It helps improve the performance and scalability of web apps by enabling fast retrieval of frequently accessed data
+* What it is:
+  * A caching layer that sits between your application and database
+  * It supports two open-source caching engines: Redis and Memcached
+* Key features
+  * Fast performance with in-memory data storage
+* Use cases:
+  * Website and application caching: storing frequently access data to reduce database load and improve response time
+  * Session caching: storing user session data for quick retrieval
+  * Database query caching: caching results of common or compute-intensive queries to reduce database load
