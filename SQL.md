@@ -43,7 +43,7 @@
      FROM table_name t    // or FROM table_name AS t
   ```
 
-## Key types:
+## Types of keys:
 * **NOTE**: only 3 types of keys are actually used in a database (primary, unique, and foreign). The rest are only concepts of RDBMS
 * **Super key**: a set of one or more than one key that can be used to identify a record uniquely in a table
   * Primary key, unique key, and alternate key are a subset of super keys
