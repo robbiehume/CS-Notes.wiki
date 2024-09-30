@@ -12,7 +12,8 @@
 
 ### Anonymous (lambda) functions
 * **Anonymous Functions (General)**:
-  * **Key Feature**: Functions without a name, used in many languages for short-term use (e.g., JavaScript, Python, Java, etc.).
+  * **Key Feature**: Functions without a name, used in many languages for short-term use (e.g., JavaScript, Python, Java, etc.)
+    * Often used as arguments to higher-order functions
 * **Arrow functions (JavaScript)**:
   * **Syntax**: `(params) => { expression }`
   * **Key feature**: inherits `this` from the surrounding scope in which it was defined 
