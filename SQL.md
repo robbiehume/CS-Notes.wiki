@@ -16,7 +16,7 @@
 * Return the number of desired results + 1 so you know if there's more to get on the next page or not 
 
 
-## Joins (https://www.freecodecamp.org/news/sql-join-types-inner-join-vs-outer-join-example/)
+## Joins ([link](https://www.freecodecamp.org/news/sql-join-types-inner-join-vs-outer-join-example/))
 * The JOIN operator lets you combine related information from multiple tables into a new table
 * Inner join vs outer join
     * **Inner join**: `JOIN`; keeps only the rows from both tables that's related to each other (in the resulting table)
