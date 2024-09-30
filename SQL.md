@@ -174,12 +174,12 @@
                                   FROM cat
                                   GROUP BY breed) breed_count  // need this subquery table alias
 
-**CTEs (common table expressions)**
+## **CTEs (common table expressions)**
 * A CTE, also referred to as a WITH clause, is a temporary named result set that you can reference anywhere in your query
 * If possible, CTEs are better to use than subqueries 
 * Recursive CTE 
 
-**Subqueries vs CTEs**
+## **Subqueries vs CTEs**
 * https://learnsql.com/blog/sql-subquery-cte-difference/
 * https://learnsql.com/blog/reasons-to-use-ctes/
 * https://towardsdatascience.com/sql-for-data-analysis-subquery-vs-cte-699ef629d9eb
@@ -193,20 +193,35 @@
 * Benefits of subqueries:
   * Can be used in the WHERE clause
   * Can do correlated subqueries
+* **Comparison**
+  | **Feature**              | **Subqueries**                          | **CTEs**                                  |
+  |:------------------------:|:---------------------------------------:|:-----------------------------------------:|
+  | **Readability**           | Good for simple queries                 | Better for complex or multi-step queries  |
+  | **Reusability**           | Limited to the specific clause          | Can be reused multiple times in the query |
+  | **Recursion**             | No                                      | Yes (recursive CTEs)                      |
+  | **Optimization**          | May be executed multiple times (per row)| Typically optimized better, but may materialize |
+  | **Performance**           | Can be slower for nested queries        | Can perform better, but large CTEs may use more memory |
+  | **Use Cases**             | Simple filters, one-time calculations   | Complex logic, recursive queries, reusability |
+
+
+
+
+
+
  
-**Subqueries vs JOINs**
+## **Subqueries vs JOINs**
 * https://learnsql.com/blog/subquery-vs-join/
 * https://learnsql.com/blog/converting-subqueries-joins/
 * JOINs usually perform faster than subqueries, but subqueries can sometimes be more intuitive
 
 
-**Syntax differences between MySQL (MariaDB), PostgreSQL, and SQLite**
+## **Syntax differences between MySQL (MariaDB), PostgreSQL, and SQLite**
 * MySQL: not case-sensitive, can use either "" or ''
 * PostgreSQL: case-sensitive, can only use ''
 * SQLite: case-sensitive, ca use either "" or ''
 
 
-### Complex Queries
+## Complex Queries
 * Start with the data model: 
 		Which tables store which data and the nature of relations b/w these tables
 * First step is to determine which tables will be used, determined by:
@@ -244,7 +259,7 @@
 
 
 
-### pymysql
+## pymysql
 * Can setup a connection and then get the cursor and do:
     * `cursor.execute('sql with %(substitution)s', {'substitution': 'sub'})
 * In order to build a string with substitutions
