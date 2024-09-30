@@ -86,6 +86,108 @@
     * `&&`:
         * Ex. `z = x ?? y`: z will be set to x if x is not null or undefined; if it is, z will be set to the value of y
 
+### `this` Keyword
+* **Understanding `this` is crucial for working with object methods, event handlers, and callbacks in JavaScript**
+  * The `bind` method can be used to ensure `this` has the correct context
+* The value of `this` is determined by how a function is called, not where it is defined (except for arrow functions)
+  * For arrow functions, the value of `this` is determined by where it's defined
+  * Example:
+    * ```js
+      const user = {
+        name: 'Alice',
+        greet() { console.log(`Hello, ${this.name}`); }
+      };
+
+      user.greet();   // "Hello, Alice"
+      const greet = user.greet;
+      greet();   // "Hello, undefined" (or "Hello, window.name" in non-strict mode)
+      ```
+* You can explicitly bind `this` using `bind`, `call`, or `apply`
+  * ```js
+    const greet = user.greet.bind(user);
+    greet();   // "Hello, Alice"
+    ```
+* `this` in different contexts:
+  * In the **global execution context** (outside of any function), this refers to the global object
+  * When a method is called as a **property of an object**, this refers to the object itself
+  * In **event handlers**, this typically refers to the element that fired the event, but in modern JavaScript frameworks, this behavior can be customized
+* Deciding how you want use `this` depends on which type you use
+  * **Traditional function**: the value of `this` depends on how the function is called
+    * ```js
+      function Person() {
+        this.age = 0;
+        setInterval(function() {
+            this.age++; // `this` refers to the global object, not the `Person` instance
+            console.log(this.age);
+        }, 1000);
+      }
+
+      const p = new Person(); // `this` inside setInterval does not refer to `p`
+      ```
+  * **Arrow function**: the value of this is inherited from the outer scope (lexical binding)
+    * ```js
+      function Person() {
+        this.age = 0;
+        setInterval(() => {
+            this.age++; // `this` refers to the instance of `Person`
+            console.log(this.age);
+        }, 1000);
+      }
+
+      const p = new Person(); // `this` inside the arrow function refers to `p`
+      ```
+
+## Function Definitions 
+### Anonymous functions
+* An anonymous function is simply a function without a name
+* They're often used in places where a function is passed as an argument to another function, such as callbacks, event handler, or function expressions
+* Example:
+  * ```js
+    setTimeout(function() {
+      console.log('This is an anonymous function');
+    }, 1000);
+    ```
+### Comparison table
+*
+  | Feature                    |        **Function Declaration**        |        **Function Expression**        |        **Arrow Function**        |
+  |----------------------------|:--------------------------------------:|:-------------------------------------:|:--------------------------------:|
+  | **Syntax**                  | `function name() {}`                   | `const name = function() {}`          | `const name = () => {}`          |
+  | **Hoisting**                | Yes (can be called before defined)      | No (must be defined before use)       | No (must be defined before use)  |
+  | **`this` Binding**          | Has its own `this`                     | Has its own `this`                    | Inherits `this` from the surrounding scope |
+  | **Anonymous**               | No (must have a name)                  | Can be anonymous or named             | Always anonymous                 |
+  | **`arguments` object**      | Yes                                    | Yes                                  | No (use rest parameters `...args` instead) |
+  | **Use Cases**               | Named functions, reusable logic        | Callback functions, passing functions around | Short callbacks, avoiding `this` issues |
+
+### Function declaration:
+* The most common way to define a function; uses the `function` keyword
+* **Hoisting**: function declarations are hoisted to the top of their scope. This means you can call the function before it is defined in the code
+* When to use function declarations:
+    * **Top-level functions**: when you need functions that should be available throughout a scope (e.g., utility functions)
+    * **Consistency**: function declarations are straightforward and consistent, making your code easier to read and understand
+
+### Function expression:
+* Involves creating a function and assigning it to a variable. It can be anonymous or named
+* Example
+  * ```js
+    // Anonymous function expression; for named, there would be a space and a function name after the function keyword
+    const greet = function(name) {
+      return `Hello, ${name}!`;
+    };
+    ```
+* **Hoisting**: func. expressions are not hoisted like func. declarations. The variable that holds the function is hoisted, but its value (the function itself) is not. This means you cannot call the function before it is defined
+* When to use functional expression:
+    * **Callbacks**: function expressions are often used as arguments in higher-order functions like `setTimeout`, `map`, `filter`, etc.
+    * **Closures**: when you need a function that retains access to its surrounding (lexical) scope
+    * **Conditional definitions**: if you need to define a function based on certain conditions
+    * **IIFE**: Function expressions are commonly used in Immediately Invoked Function Expressions (IIFE), which execute immediately after they are defined:
+        * ```js
+          (function() {
+            console.log('This function runs immediately!');
+          })();
+          ```
+
+### Arrow function 
+
 
 ## Arrays & array methods
 * **Looping through array**: [link (forEach, for(i in arr), for(x of arr), etc.)](https://www.freecodecamp.org/news/how-to-loop-through-an-array-in-javascript-js-iterate-tutorial/)
@@ -102,30 +204,7 @@
     * `find()` is the same syntax as `some()` / `every()`, except instead of a boolean it returns the object 
 
 ## Misc.
-### `this` Keyword
-* The value of `this` is determined by how a function is called, not where it is defined
-  * ```js
-    const user = {
-      name: 'Alice',
-      greet() {
-        console.log(`Hello, ${this.name}`);
-      }
-    };
 
-    user.greet();   // "Hello, Alice"
-    const greet = user.greet;
-    greet();   // "Hello, undefined" (or "Hello, window.name" in non-strict mode)
-    ```
-* You can explicitly bind `this` using `bind`, `call`, or `apply`
-  * ```js
-    const greet = user.greet.bind(user);
-    greet();   // "Hello, Alice"
-    ```
-* `this` in different contexts:
-    * In the **global execution context** (outside of any function), this refers to the global object
-    * When a method is called as a **property of an object**, this refers to the object itself
-    * In **event handlers**, this typically refers to the element that fired the event, but in modern JavaScript frameworks, this behavior can be customized
-* Understanding `this` is crucial for working with object methods, event handlers, and callbacks in JavaScript. The `bind` method can be used to ensure `this` has the correct context
 
 ### Destructuring and Spread / Rest Operators
 * **Destructuring**: allows you to unpack values from arrays or properties from objects into distinct variables 
@@ -140,32 +219,6 @@
       // 
       ```
 
-### Function Declarations vs. Function Expressions 
-**Function declaration**: the most common way to define a function; uses the `function` keyword
-* **Hoisting**: function declarations are hoisted to the top of their scope. This means you can call the function before it is defined in the code
-* When to use function declarations:
-    * **Top-level functions**: when you need functions that should be available throughout a scope (e.g., utility functions)
-    * **Consistency**: function declarations are straightforward and consistent, making your code easier to read and understand
-
-**Function expression**: involves creating a function and assigning it to a variable. It can be anonymous or named
-* Example
-  * ```js
-    // Anonymous function expression; for named, there would be a space and a function name after the function keyword
-    const greet = function(name) {
-      return `Hello, ${name}!`;
-    };
-    ```
-* **Hoisting**: func. expressions are not hoisted like func. declarations. The variable that holds the function is hoisted, but its value (the function itself) is not. This means you cannot call the function before it is defined
-* When to use functional expression:
-    * **Callbacks**: function expressions are often used as arguments in higher-order functions like `setTimeout`, `map`, `filter`, etc.
-    * **Closures**: when you need a function that retains access to its lexical scope
-    * **Conditional definitions**: if you need to define a function based on certain conditions
-    * **IIFE**: Function expressions are commonly used in Immediately Invoked Function Expressions (IIFE), which execute immediately after they are defined:
-        * ```js
-          (function() {
-            console.log('This function runs immediately!');
-          })();
-          ```
 
 ### JavaScript Modules: `import` and `export`
 * Modules allow you to split your code into reusable pieces
