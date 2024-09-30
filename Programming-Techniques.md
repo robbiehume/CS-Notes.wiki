@@ -11,20 +11,20 @@
 * [Handle errors in context](http://wiki.c2.com/?HandleErrorsInContext)
 
 ### Anonymous (lambda) functions
-* **Anonymous Functions (General)**:
+* **Anonymous Functions** (General):
   * **Key Feature**: Functions without a name, used in many languages for short-term use (e.g., JavaScript, Python, Java, etc.)
     * Often used as arguments to higher-order functions
-* **Arrow functions (JavaScript)**:
+* **Arrow functions** (JavaScript):
   * **Syntax**: `(params) => { expression }`
   * **Key feature**: inherits `this` from the surrounding scope in which it was defined 
     * This differs from traditional functions, where the value of `this` depends on how the function is called instead of how it's defined
   * **Example**: `const add = (a, b) => a + b;`
-* **Lambda functions (JavaScript)**:
-  * **Syntax**: `lambda <arg(s)> => expression`
+* **Lambda functions** (Python):
+  * **Syntax**: `lambda <arg(s)>: expression`
   * **Key feature**: single-expression anonymous functions
   * **Example**: `add = lambda a, b: a + b`
-* **Lambda expressions (Java)**:
-  * **Syntax**: `(params) -> expression`
+* **Lambda expressions** (Java, etc.):
+  * **Syntax**: `(params) -> expression` or `(params) -> { statements }`
   * **Key feature**: introduced in Java 8, often used in functional interfaces
   * **Example**: `(a, b) -> a + b`
 
