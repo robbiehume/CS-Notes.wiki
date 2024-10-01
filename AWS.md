@@ -178,6 +178,22 @@ Pros and Cons of Severless:
 * Event-driven approach; code functions only run when a trigger occurs
     * Ex: if a file is uploaded to an S3 storage bucket, take a certain action
 * [AWS CLI download lambda](https://stackoverflow.com/questions/41205890/download-an-already-uploaded-lambda-function)
+* **Steps to create Python Lambda Layer**: (`requests`)
+  1. **Set up the directory for the layer**
+    * Create the `python/` folder where you'll install the package(s)
+    * ```
+      mkdir -p lambda-layer/python
+      cd lambda-layer/python
+      ```
+  2. **Install the package locally**
+    * ```
+      pip install requests -t .
+      ```
+  3. **Zip the layer content**
+    * ```
+      cd ..
+      zip -r9 requests-layer.zip python
+      ```
 
 
 ## S3 (simple storage service) buckets 
