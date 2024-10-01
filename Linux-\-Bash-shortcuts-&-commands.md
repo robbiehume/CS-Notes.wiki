@@ -151,6 +151,7 @@ ___
       - `-r`: recursive 
       - `-n`: include line number
       - `-l`: show filename only
+  - If wanting to search all subdirectories, include the `-r` flag
 
 - **`awk`**: 
   - Prints specific columns from output
