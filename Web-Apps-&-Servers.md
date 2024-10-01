@@ -42,6 +42,8 @@ Misc.
 | **Benefits**     | Fast, SEO, cost-effective | Dynamic content, SEO, faster initial load (on front end)   | High interactivity, reduced server load |
 | **Trade-offs**   | Limited interactivity, content not real-time | Higher server load, slower navigation    | SEO challenges, slow initial load      |
 
+* For SPA, you can improve initial load time using techniques such as code splitting, lazy loading, and implementing SSR for the first page load 
+  * Perplexity thread: [link](https://www.perplexity.ai/search/spa-vs-ssr-vs-csr-vs-ssg-JXE3_A.NTSagfzDwV.y_0A)
 
 ## Web app / web server flow
 * Client (browser) will send an HTTP request to the web server, requesting a web page or some other resource 
