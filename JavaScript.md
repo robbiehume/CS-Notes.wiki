@@ -213,7 +213,7 @@
       const person = { name: 'John', age: 30 };
       const { name, age } = person;   // name = 'John'; age = 30
       ```
-* **Spread operator** (`...`): 
+* **Spread operator** (`...`): equivalent to Python unpacking
   * **Purpose**: expands (spreads) the elements of an array, object, or iterable into individual elements
   * **Used in**: array/object creation, function arguments, or combining structures
   * ```js
@@ -222,7 +222,7 @@
     const newArr = [...arr, 4, 5]   // spreads elements of 'arr' into a new array; outputs [1,2,3,4,5]
     sum(...nums)  // can also be passed as function arguments 
     ```
-* **Rest parameters** (`...`): 
+* **Rest parameters** (`...`): equivalent to Python packing
   * **Purpose**: gathers (collects) multiple arguments into a single array
   * **Used in**: function parameter lists to handle an indefinite number of arguments
   * ```js
@@ -234,6 +234,7 @@
 * **Key differences**:
   * **Spread**: expands elements or values out of an iterable (e.g., array → individual items)
   * **Rest**: collects multiple elements or values into a single array (e.g., multiple arguments → array)
+  * They are similar to how `*args` is handled in Python for (un)packing depending on if it's in the function definition or call
 
 ### JavaScript Modules: `import` and `export`
 * Modules allow you to split your code into reusable pieces
