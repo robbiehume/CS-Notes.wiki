@@ -207,20 +207,33 @@
 
 ## Misc.
 
-
-### Destructuring and Spread / Rest Operators
+### Destructuring, Spread Operator, and Rest Parameters
 * **Destructuring**: allows you to unpack values from arrays or properties from objects into distinct variables 
     * ```js
       const person = { name: 'John', age: 30 };
       const { name, age } = person;   // name = 'John'; age = 30
       ```
-* **Spread operator**(`...`): expands elements in an array or object; **Rest operator**: collects all remaining elements into an array
-    * ```js
-      const arr = [1, 2, 3];
-      const [first, ...rest_var] = arr;   // first = 1; rest = [2, 3]
-      // 
-      ```
-
+* **Spread operator** (`...`): 
+  * **Purpose**: expands (spreads) the elements of an array, object, or iterable into individual elements
+  * **Used in**: array/object creation, function arguments, or combining structures
+  * ```js
+    const arr = [1, 2, 3];
+    const [first, ...last] = arr;   // first = 1; last = [2, 3]
+    const newArr = [...arr, 4, 5]   // spreads elements of 'arr' into a new array; outputs [1,2,3,4,5]
+    sum(...nums)  // can also be passed as function arguments 
+    ```
+* **Rest parameters** (`...`): 
+  * **Purpose**: gathers (collects) multiple arguments into a single array
+  * **Used in**: function parameter lists to handle an indefinite number of arguments
+  * ```js
+    function sumAll(...numbers) {
+      return numbers.reduce((acc, num) => acc + num, 0);
+    }
+    console.log(sumAll(1, 2, 3, 4)); // Outputs: 10
+    ```
+* **Key differences**:
+  * **Spread**: expands elements or values out of an iterable (e.g., array → individual items)
+  * **Rest**: collects multiple elements or values into a single array (e.g., multiple arguments → array)
 
 ### JavaScript Modules: `import` and `export`
 * Modules allow you to split your code into reusable pieces
