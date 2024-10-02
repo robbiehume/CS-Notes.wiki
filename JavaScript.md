@@ -207,22 +207,23 @@
 
 ## Misc.
 
-### Destructuring, Spread Operator, and Rest Parameters
+### Data Manipulation: Destructuring, Spread, and Rest
 * **Destructuring**: allows you to unpack values from arrays or properties from objects into distinct variables 
     * ```js
       const person = { name: 'John', age: 30 };
       const { name, age } = person;   // name = 'John'; age = 30
       ```
-* **Spread operator** (`...`): equivalent to Python unpacking
+* **Spread Operator** (`...`): equivalent to Python unpacking
   * **Purpose**: expands (spreads) the elements of an array, object, or iterable into individual elements
   * **Used in**: array/object creation, function arguments, or combining structures
+    * Also useful for creating a shallow copy of an array: `[...arr]`
   * ```js
     const arr = [1, 2, 3];
     const [first, ...last] = arr;   // first = 1; last = [2, 3]
     const newArr = [...arr, 4, 5]   // spreads elements of 'arr' into a new array; outputs [1,2,3,4,5]
     sum(...nums)  // can also be passed as function arguments 
     ```
-* **Rest parameters** (`...`): equivalent to Python packing
+* **Rest Parameters** (`...`): equivalent to Python packing
   * **Purpose**: gathers (collects) multiple arguments into a single array
   * **Used in**: function parameter lists to handle an indefinite number of arguments
   * ```js
