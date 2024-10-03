@@ -68,20 +68,32 @@
 ### JavaScript  
   * ```js
     const numbers = [1, 2, 3, 4];
-    const evenNumbers = numbers.filter(num => num % 2 === 0);  // [2,4]
+    const evenNumbers = numbers.filter(num => num % 2 === 0);  // [2, 4]
     const doubled = numbers.map(num => num * 2);  // [2, 4, 6, 8]
     const sum = numbers.reduce((acc, num) => acc + num, 0);  // 10
-    '''
+    ```
+### Java
+* ```java
+  List<Integer> numbers = Arrays.asList(1, 2, 3, 4);
+  List<Integer> evenNumbers = numbers.stream()
+                                     .filter(num -> num % 2 == 0)    // keep only even numbers
+                                     .collect(Collectors.toList());  // [2, 4]
+  List<Integer> evenNumbers = numbers.stream()
+                                     .map(num -> num * 2)            // double each number
+                                     .collect(Collectors.toList());  // [2, 4, 6, 8]
+  int sum = numbers.stream()
+                   .reduce(0, (accumulator, current) -> accumulator + current);  // 10
+  ```
+* Like JavaScript, Java also supports chaining:
+  * ```
+    int result = numbers.stream()
+                        .filter(num -> num % 2 == 0)  // filter even numbers: [2, 4]
+                        .map(num -> num * 2)          // double the values:   [4, 8]
+                        .reduce(0, Integer::sum);     // sum them up:     4 + 8 = 12
+    ```
 ### Python
-  * Note that **list comprehensions** / **generator expressions** are often faster than `filter()` / `map()` / `reduce()` combinations
-    * **Example**: `[x * 2 for x in numbers if x % 2 == 0]` is faster than `list(map(lambda x: x * 2, filter(lambda x: x % 2 == 0, numbers)))`
-  * ```py
-    from functools import reduce
-    numbers = [1, 2, 3, 4];
-    even_numbers = list(filter(lambda x: x % 2 == 0, numbers))  // [2,4]
-    doubled = list(map(lambda x: x * 2, numbers))  // [2, 4, 6, 8]
-    sum = reduce(lambda x, y: x + y, numbers)  // 10
-    '''
+* **List comprehensions** / **generator expressions** are often faster than `filter()` / `map()` / `reduce()` combinations
+  * **Example**: `[x * 2 for x in numbers if x % 2 == 0]` is faster than `list(map(lambda x: x * 2, filter(lambda x: x % 2 == 0, numbers)))`
 
 ## Closures ([link](https://medium.com/swlh/anatomize-pythons-closures-dbf0fa217d38))
 * A **closure** is an inner function that remembers and has access to variables in the local scope in which it was created, even after the outer function has finished executing
