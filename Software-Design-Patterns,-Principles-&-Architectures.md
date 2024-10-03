@@ -12,6 +12,10 @@ Links
 * **Definition**: design patterns are reusable solutions to common problems that software developers face. They are best practices that help structure code in a way that addresses specific issues, such as object creation or object interaction
 * **Focus**: patterns offer solutions at the **class** and **object** level and are more concrete than design principles
 * **Use Case**: design patterns are often implemented within a system’s design to solve particular coding problems, such as how objects should interact, be created, or behave
+* **Benefits**:
+  * **Flexibility**: they provide reusable solutions to common design problems, making code more adaptable to future changes.
+  * **Separation of Concerns**: many of these patterns promote separating responsibilities, which improves maintainability and readability.
+  * **Scalability**: proper use of patterns can help systems scale effectively by ensuring modularity and reducing tight coupling between components
 * Design patterns in programming paradigms: 
   * **OOP**: most design patterns are more common in **OOP** because they are based on concepts like **inheritance**, **encapsulation**, and **polymorphism**
   * **Functional programming** (FP): some patterns (like **Strategy** or **Builder**) can be adapted for use in FP, where functions are treated as first-class citizens
@@ -20,18 +24,172 @@ Links
 
 ## Singleton Pattern
 * [Singleton Design Pattern Overview (Digital Ocean)](https://www.digitalocean.com/community/tutorials/java-singleton-design-pattern-best-practices-examples)
+* **Purpose**: ensures a class has only **one instance** and provides a **global** point of access to it
+* **Common Use Cases**: managing shared resources (e.g., configuration settings), database connections, logging
+* **Example**: you might use a Singleton in a logger class where you want to ensure only one instance of the logger is used throughout the application
+* ```py
+  class Logger:
+    _instance = None
 
-## Factory Method
+    def __new__(cls):
+        if cls._instance is None:
+            cls._instance = super(Logger, cls).__new__(cls)
+        return cls._instance
 
-## Strategy
+    def log(self, message):
+        print(f"Log: {message}")
+  ```
 
-## Observer
+## Factory Pattern
+* **Purpose**: provides an interface for creating objects but allows subclasses to alter the type of objects that will be created
+* **Common Use Cases**:
+  * When object creation logic is complex or changes dynamically at runtime
+  * Ensuring flexibility in object creation
+* **Example**: a `DocumentFactory` class can be used to create different types of documents (e.g., `PDFDocument`, `WordDocument`) without the client needing to know the specific class that gets instantiated
+* ```py
+  class DocumentFactory:
+    def create_document(self, type):
+        if type == 'pdf':
+            return PDFDocument()
+        elif type == 'word':
+            return WordDocument()
+  ```
 
-## Builder
+### Factory Method / Factory Pattern
+* The **Factory Method** and **Factory Pattern** are related, but they differ in scope and structure
+* Both are design patterns, but **Factory Method** is a more specific, method-level pattern compared to the broader **Factory Pattern**
+* **Key difference**: 
+  * **Factory Method** refers specifically to the method inside a class that handles object creation, allowing subclasses to override object creation
+  * **Factory Pattern** can refer to any broader factory approach that abstracts object creation, including the use of a factory class
 
-## Adapter
+### Factory Method: 
+* A **single method** in a class responsible for creating objects
+* It defines an interface for creating objects, but allows subclasses to alter the type of object that will be created
+* It allows subclasses to decide which class to instantiate, providing flexibility in object creation
+* It promotes **loose coupling** by allowing a class to defer instantiation to the subclasses 
+* **Example**: A superclass defines a method `createObject()`, but the subclass decides the specific type to instantiate
+### Factory Pattern: 
+* A broader **design pattern** that abstracts object creation into a dedicated factory class or interface
+* The factory class handles the entire process of creating objects, often without the client needing to know the exact type of object being created
 
-## State
+## Strategy Pattern 
+* **Purpose**: defines a family of algorithms, encapsulates each one, and makes them interchangeable, allowing the algorithm to vary independently from clients that use it
+* **Common Use Cases**:
+  * Implementing different payment methods (credit card, PayPal, etc.)
+  * Swapping algorithms (e.g., different sorting strategies) at runtime
+* **Example**: you could use the Strategy pattern to switch between different sorting algorithms based on user input
+* ```py
+  class SortingStrategy:
+    def sort(self, data):
+        raise NotImplementedError
+
+  class QuickSort(SortingStrategy):
+    def sort(self, data):
+        return sorted(data)
+
+  class BubbleSort(SortingStrategy):
+    def sort(self, data):
+        # Implement Bubble Sort
+  ```
+
+## Observer Pattern
+* **Purpose**: defines a one-to-many relationship where one object (the subject) changes state and all its dependents (observers) are notified and updated automatically
+* **Common Use Cases**:
+  * Event-driven systems like GUIs
+  * Real-time systems that notify multiple subscribers of changes
+* **Example**: you might use the Observer pattern to implement a stock market ticker where several clients subscribe to get updates on stock prices
+* ```py
+  class Stock:
+    def __init__(self):
+        self._observers = []
+
+    def subscribe(self, observer):
+        self._observers.append(observer)
+
+    def notify(self, price):
+        for observer in self._observers:
+            observer.update(price)
+  ```
+
+## Builder Pattern
+* **Purpose**: separates the construction of a complex object from its representation, allowing the same construction process to create different representations
+* **Common Use Cases**:
+  * Constructing objects with many optional parameters
+  * Avoiding complex constructor overloads
+* **Example**: the Builder pattern is useful when creating complex objects like a `Pizza` where different combinations of toppings or sizes are possible
+* ```py
+  class PizzaBuilder:
+    def __init__(self):
+        self.pizza = Pizza()
+    def add_cheese(self):
+        self.pizza.add("cheese")
+    def add_pepperoni(self):
+        self.pizza.add("pepperoni")
+    def get_pizza(self):
+        return self.pizza
+  ```
+
+## Decorator Pattern
+* Purpose: allows behavior to be added to individual objects dynamically without modifying their structure
+* Common Use Cases:
+  * Adding features like logging, authentication, or caching to objects
+  * Extending functionality of objects without altering their classes
+* **Example**: use the Decorator pattern to add features like authentication to a service object without modifying the base service class
+* ```py
+  class AuthDecorator:
+    def __init__(self, service):
+        self.service = service
+
+    def request(self, user):
+        if user.is_authenticated():
+            return self.service.request(user)
+        else:
+            return "Authentication required"
+  ```
+
+## Adapter Pattern
+* **Purpose**: allows incompatible interfaces to work together by wrapping one interface with another
+* **Common Use Cases**:
+  * Integrating legacy systems with new systems
+  * Allowing classes with different interfaces to communicate
+* **Example**: suppose you have a legacy media player that uses an old interface. You can create an adapter to make it compatible with a modern media library
+* ```py
+  class MediaAdapter:
+    def __init__(self, legacy_player):
+        self.legacy_player = legacy_player
+
+    def play(self, file):
+        self.legacy_player.play_media(file)
+  ```
+
+## State Pattern
+* **Purpose**: allows an object to alter its behavior when its internal state changes. The object will appear to change its class by delegating its behavior to different state objects
+* **Common Use Cases**:
+  * When an object’s behavior depends on its state, and it must change behavior at runtime based on internal changes
+  * Implementing finite state machines (e.g., a media player that behaves differently when in play, pause, or stop states)
+* **Example**: the State Pattern can be used for an online order system where an order can be in different states like `NewOrder`, `Processing`, `Shipped`, and `Delivered`. Each state might have different behavior for actions like canceling or modifying the order
+* ```py
+  class OrderState:
+    def handle(self, order):
+        raise NotImplementedError
+
+  class NewOrder(OrderState):
+    def handle(self, order):
+        print("Processing new order...")
+
+  class Shipped(OrderState):
+    def handle(self, order):
+        print("Order already shipped. Cannot cancel.")
+
+  class Order:
+    def __init__(self):
+        self.state = NewOrder()
+    def change_state(self, state):
+        self.state = state
+    def process(self):
+        self.state.handle(self)
+  ```
+  * In this example, the behavior of the `Order` object changes dynamically based on its internal state. This makes the code cleaner and easier to manage compared to having complex `if-else` or `switch` statements inside the `Order` class
 
 # <h1 align="center">Design Principles</h1>
 * **Definition**: design principles are fundamental guidelines that lead to better code structure and system maintainability. These are high-level rules that help prevent common problems in software development, such as tightly coupled code or hard-to-modify systems
