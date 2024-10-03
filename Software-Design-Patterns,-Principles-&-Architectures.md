@@ -7,7 +7,7 @@ Links
 * **Design Principles**: higher-level guidelines to help developers write clean, maintainable code (focused on code quality and maintainability)
 * **Software Architecture**: the highest-level, structural design of an entire system, focusing on its components, their relationships, and how they meet system-wide requirements (focused on system organization)
 
-# Design patterns
+# <h1 align="center">Design Patterns</h1>
 * [The 7 Most Important Software Design Patterns](https://learningdaily.dev/the-7-most-important-software-design-patterns-d60e546afb0e)
 * **Definition**: design patterns are reusable solutions to common problems that software developers face. They are best practices that help structure code in a way that addresses specific issues, such as object creation or object interaction
 * **Focus**: patterns offer solutions at the **class** and **object** level and are more concrete than design principles
@@ -33,7 +33,7 @@ Links
 
 ## State
 
-# Design principles
+# <h1 align="center">Design Principles</h1>
 * **Definition**: design principles are fundamental guidelines that lead to better code structure and system maintainability. These are high-level rules that help prevent common problems in software development, such as tightly coupled code or hard-to-modify systems
 * **Focus**: they address the **quality** of software and help developers write more maintainable, scalable, and flexible code
 * **Use Case**: design principles guide developers in making informed choices when writing or refactoring code, ensuring it is clean, maintainable, and follows best practices
@@ -56,7 +56,7 @@ Links
     * Entities must depend on abstractions, not on concretions. It states that the high-level module must not depend on the low-level module, they should depend on abstractions
 
 
-# Software architecture 
+# <h1 align="center">Software Architecture</h1>
 * **Definition**: architecture is the high-level structure of an entire system. It defines how software components (subsystems, services, etc.) interact, how they are organized, and how they meet both functional and non-functional requirements
 * **Focus**: architecture handles the overall system design and its interaction with external systems, ensuring scalability, performance, security, and fault tolerance
 * **Use Case**: software architecture defines how the components of a system are organized and interact, ensuring the system meets its goals, such as being scalable, resilient, or performant. It's critical when designing large, distributed systems like web applications or enterprise-level software
