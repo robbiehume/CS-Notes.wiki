@@ -16,7 +16,7 @@ Links
   * **Flexibility**: they provide reusable solutions to common design problems, making code more adaptable to future changes.
   * **Separation of Concerns**: many of these patterns promote separating responsibilities, which improves maintainability and readability.
   * **Scalability**: proper use of patterns can help systems scale effectively by ensuring modularity and reducing tight coupling between components
-* Design patterns in programming paradigms: 
+* **Design patterns in programming paradigms**: 
   * **OOP**: most design patterns are more common in **OOP** because they are based on concepts like **inheritance**, **encapsulation**, and **polymorphism**
   * **Functional programming** (FP): some patterns (like **Strategy** or **Builder**) can be adapted for use in FP, where functions are treated as first-class citizens
     * However, patterns like **Singleton** and **Factory** are less relevant because FP tends to avoid mutable state and emphasizes function composition over object management
