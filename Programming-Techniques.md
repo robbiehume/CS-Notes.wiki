@@ -73,6 +73,8 @@
     const sum = numbers.reduce((acc, num) => acc + num, 0);  // 10
     '''
 ### Python
+  * Note that **list comprehensions** / **generator expressions** are often faster than `filter()` / `map()` / `reduce()` combinations
+    * **Example**: `[x * 2 for x in numbers if x % 2 == 0]` is faster than `list(map(lambda x: x * 2, filter(lambda x: x % 2 == 0, numbers)))`
   * ```py
     from functools import reduce
     numbers = [1, 2, 3, 4];
