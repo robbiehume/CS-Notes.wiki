@@ -35,7 +35,7 @@
 * **First-class functions** are functions that are treated like an object (or are assignable to a variable)
     * When you say that a language has first-class functions, that means that the language treats functions as values – that you can assign a function to a variable, pass it around, etc.
 * **Higher-order functions** are functions that take at least one first-class function as a parameter, or return at least one first-class function
-    * Types of higher-order functions: map(), filter(), reduce()
+    * Types of higher-order functions: `map()`, `filter()`, `reduce()`
 * Example with first class and higher order functions:
     ```python
     def add(x, y): 
