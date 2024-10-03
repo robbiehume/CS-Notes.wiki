@@ -92,8 +92,9 @@ Links
         # Implement Bubble Sort
   ```
 
-## Observer Pattern
-* **Purpose**: defines a one-to-many relationship where one object (the subject) changes state and all its dependents (observers) are notified and updated automatically
+## Observer Pattern / Pub-Sub
+### Observer Pattern
+* **Purpose**: defines a one-to-many relationship where one object (the **subject**) changes state and all its dependents (**observers**) are notified and updated automatically
 * **Common Use Cases**:
   * Event-driven systems like GUIs
   * Real-time systems that notify multiple subscribers of changes
@@ -110,6 +111,26 @@ Links
         for observer in self._observers:
             observer.update(price)
   ```
+### Pub-Sub
+* **Pub-Sub (Publisher-Subscriber)** is closely related to the **Observer Pattern**, but there are key differences between the two, making Pub-Sub a distinct pattern in its own right
+* **Similarities to Observer Pattern**:
+  * Both patterns deal with communication between components, where one component (the publisher or subject) sends notifications to others (subscribers or observers)
+  * In both patterns, when something happens (like a state change), multiple components get notified and respond to it
+* **Key differences**:
+  * **Coupling**:
+    * **Observer Pattern**: the observer is **tightly coupled** to the subject. Observers know the subject they are subscribed to, and the subject directly notifies the observers
+    * **Pub-Sub Pattern**: publishers and subscribers are **decoupled**. They don't know about each other directly. Instead, a **message broker** or **event bus** acts as a mediator. Publishers send messages to a channel or topic, and subscribers receive those messages from the channel
+  * **Communication Model**:
+    * **Observer Pattern**: the subject directly notifies all observers when an event occurs
+    * **Pub-Sub Pattern**: the publisher sends messages to a message broker, which then distributes them to all subscribers interested in that topic. This allows for more flexibility, as publishers and subscribers don’t need to know about each other
+* **Pub-Sub use cases**: 
+  * **Distributed systems** or microservices where components need to communicate but should remain decoupled
+  * Messaging systems (e.g., Apache Kafka, RabbitMQ) where components publish events and other components subscribe to and process these events
+* **Observer Use Cases**:
+  * More commonly used in object-oriented applications for event-driven programming within a single application (e.g., UI updates in response to user actions)
+* **Conclusion**:
+  * **Pub-Sub** is a more general communication pattern used in distributed systems, while **Observer** is often used in more tightly coupled, object-oriented scenarios
+  * Though related, **Pub-Sub** is distinct from the **Observer Pattern** and offers greater decoupling, making it more suitable for large, distributed applications
 
 ## Builder Pattern
 * **Purpose**: separates the construction of a complex object from its representation, allowing the same construction process to create different representations
