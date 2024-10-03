@@ -54,6 +54,33 @@
     print(result) # prints: 4 
     ```
 
+## `filter()`, `map()`, and `reduce()`
+* [.filter() / .map() / .reduce() article](https://medium.com/poka-techblog/simplify-your-javascript-use-map-reduce-and-filter-bd02c593cc2d)
+* **`filter()`**: 
+  * **Purpose**: to create a new collection by including only the elements that satisfy a specific condition.
+  * **How it works**: you provide a function (predicate) that returns true or false for each element in the collection. Only the elements that return true will be included in the new collection
+* **`map()`**: 
+  * **Purpose**: to create a new collection by transforming each element in the original collection.
+  * **How it works**: you provide a function that applies some operation to each element, and the result of this function is used in the new collection
+* **`reduce()`**: 
+  * **Purpose**: to reduce a collection of elements into a single value by applying a function.
+  * **How it works**: you provide a function that accumulates a result by processing each element in the collection. The function takes two arguments: an accumulator and the current element, and returns the updated accumulator
+### JavaScript  
+  * ```js
+    const numbers = [1, 2, 3, 4];
+    const evenNumbers = numbers.filter(num => num % 2 === 0);  // [2,4]
+    const doubled = numbers.map(num => num * 2);  // [2, 4, 6, 8]
+    const sum = numbers.reduce((acc, num) => acc + num, 0);  // 10
+    '''
+### Python
+  * ```py
+    from functools import reduce
+    numbers = [1, 2, 3, 4];
+    even_numbers = list(filter(lambda x: x % 2 == 0, numbers))  // [2,4]
+    doubled = list(map(lambda x: x * 2, numbers))  // [2, 4, 6, 8]
+    sum = reduce(lambda x, y: x + y, numbers)  // 10
+    '''
+
 ## Closures ([link](https://medium.com/swlh/anatomize-pythons-closures-dbf0fa217d38))
 * A **closure** is an inner function that remembers and has access to variables in the local scope in which it was created, even after the outer function has finished executing
 * The use of closures is associated with languages where functions are first-class objects, in which functions can be returned as results from higher-order functions, or passed as arguments to other function calls
