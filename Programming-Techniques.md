@@ -5,12 +5,12 @@
 
 ---
 
-### Misc.
+## Misc.
 * [Refactoring wiki notes](https://github.com/robbiehume/CS-Notes/wiki/Refactoring)
 * [Guard clauses](http://wiki.c2.com/?GuardClause)
 * [Handle errors in context](http://wiki.c2.com/?HandleErrorsInContext)
 
-### Anonymous (lambda) functions
+## Anonymous (lambda) functions
 * **Anonymous Functions** (General):
   * **Key Feature**: Functions without a name, used in many languages for short-term use (e.g., JavaScript, Python, Java, etc.)
     * Often used as arguments to higher-order functions
@@ -28,7 +28,7 @@
   * **Key feature**: introduced in Java 8, often used in functional interfaces
   * **Example**: `(a, b) -> a + b`
 
-### First-class functions vs Higher-order functions ([link](https://stackoverflow.com/questions/10141124/any-difference-between-first-class-function-and-high-order-function))
+## First-class functions vs Higher-order functions ([link](https://stackoverflow.com/questions/10141124/any-difference-between-first-class-function-and-high-order-function))
 * [Comparison](https://medium.com/@rabailzaheer/first-class-and-higher-order-functions-86d14e40c688)
 * Languages that have first class functions: Javascript, Python, PHP, Ruby, etc.
 * Non-functional programming languages such as C++, C and Java have limited support or no support for first class functions
@@ -54,26 +54,26 @@
     print(result) # prints: 4 
     ```
 
-### Closures ([link](https://medium.com/swlh/anatomize-pythons-closures-dbf0fa217d38))
+## Closures ([link](https://medium.com/swlh/anatomize-pythons-closures-dbf0fa217d38))
 * A **closure** is an inner function that remembers and has access to variables in the local scope in which it was created, even after the outer function has finished executing
 * The use of closures is associated with languages where functions are first-class objects, in which functions can be returned as results from higher-order functions, or passed as arguments to other function calls
 
-### Decorators and Wrappers
+## Decorators and Wrappers
 * A **decorator** is just a function that takes another function as an argument, adds some kind of functionality, and then returns another function
     * All of this without altering the source code of the original function that was passed in
     * In essence, decorators are a kind of higher-order function
 * A **wrapper** is something that wraps a function, usually adding some extra behavior to it 
 * A decorator is a type of wrapper; an adaptor is another type of wrapper
 
-### Currying (partial functions)
+## Currying (partial functions)
 * **Currying** refers to creating new functions from existing functions by applying partial arguments
     * Thus, this concept is sometimes also termed partial functions
 * In simple terms, Currying is used to transform a multiple-argument function into a single-argument function by evaluating incremental nesting of function arguments
 * The purpose of function currying is to easily get specialized functions from more general functions
 
-### Generators
+## Generators
 * **Generators** allow us to look at one value at a time and to not store the entire sequence of numbers when it's not necessary to
 
 
-### Coroutines / Subroutines
+## Coroutines / Subroutines
 
