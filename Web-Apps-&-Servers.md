@@ -10,6 +10,9 @@ Misc.
 * [Server side I/O model and performance comparison](https://www.toptal.com/back-end/server-side-io-performance-node-php-java-go)
 ***
 
+## Common flow:
+* Client --> ELB/ALB --> EC2 --> nginx --> application server --> backend framework 
+
 ## **Web Servers**
 * A web server is essentially just a piece of software on a dedicated computer server that serves web content
     * While it helps to have dedicated hardware for it, it can run on any computer 
@@ -23,6 +26,11 @@ Misc.
 * **Dynamic Routing**: serve the content dynamically from a database depending on the user or other different data 
     * Does this by sending all requests to a single file that serves as an entry point for the web app which will dynamically return a response based on certain parameters
 
+## Application Servers
+* **Purpose**: hosts and runs applications, executing business logic and generating dynamic content
+* **Functionality**: processes requests, interacts with databases, and manages application-specific tasks
+* **Role**: acts as middleware between the webserver and backend programs
+* **Examples**: Apache Tomcat, JBoss, Gunicorn, Waitress
 
 ## Websites / Web Apps
 * **Static website**: the resources it retrieves don't change
