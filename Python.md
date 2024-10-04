@@ -77,7 +77,7 @@ General resource websites:
 ### Dunder Methods (aka Magic Methods)
 * Dunder methods are methods that allow instances of a class to interact with the built-in functions and operators of the language
 
-### ** (un)packing
+### `**` (un)packing
 * [Use of double asterisk (**) in python](https://gaurav-patil21.medium.com/use-of-double-asterisk-in-python-962e83b63768)
 
 ### Exceptions; try / except
@@ -193,4 +193,14 @@ General resource websites:
             **{key: data.get(key, '') for key in keys}
         }
     ```
+
+## Performance / memory considerations
+* **Sets** (O(1)) have faster lookup times than **lists** (O(n))
+* **List comprehensions** / **generator expressions** are typically faster than `filter()` / `map()` / `reduce()` combinations
+* **Generator expressions** are preferred over **list comprehensions** when possible
+  * Generator expressions produce values on-the-fly and are more memory-efficient and typically faster than list comprehensions, as it avoids creating an intermediate list
+  * However, generator expressions can be **slower** than list comprehensions for **small datasets** due to the overhead of creating the iterator
+
+
+
 
