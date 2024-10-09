@@ -4,7 +4,6 @@
 1. [Colab Notebooks](#colab-notebooks)
 2. [Links](#links)
 3. [General resource websites](#general-resource-websites)
-4. [Look into](#look-into)
 5. [General Notes](#general-notes)
 6. [Python Environment Notes](#python-environment-notes)
    - [pip](#pip)
@@ -24,19 +23,18 @@
 13. [Performance / memory considerations](#performance--memory-considerations)
 </details>
 
-Colab Notebooks
-
+#### Colab Notebooks
 * [Python General Notes and Tips/Tricks](https://colab.research.google.com/drive/1-o89-XytBzpIEQLEFa41k7CXh0TKYQMS?usp=sharing)
 * [Python Advanced Topics](https://colab.research.google.com/drive/1vbhfUD-MYFj2iBjREJvmQGAA1Cy_SNQr?usp=sharing)
 * [Python OOP/Classes](https://colab.research.google.com/drive/1-V8h4utFCHCHVvtDoasluk-k1Pmr9rcj?usp=sharing)
 
-Links
+#### Links
 * [Python Functions: Lambdas, Closures, Decorators, and Currying](https://betterprogramming.pub/python-functions-lambdas-closures-decorators-and-currying-83165d099abe)
 * [Intro to Advanced Python Topics](https://python-course.eu/advanced-python/)
 * [Good example project](https://realpython.com/site-connectivity-checker-python/)
 * [Advanced topics (Medium)](https://medium.com/gitconnected/7-things-i-shouldve-learnt-much-earlier-for-python-functions-69d1108f0f62)
 
-General resource websites:
+#### General resource websites:
 * [Real Python](https://realpython.com)
 * [Python Like You Mean It](https://www.pythonlikeyoumeanit.com/intro.html)
 * [Python testing notes](https://github.com/robbiehume/CS-Notes/wiki/Testing#python-pytest)
