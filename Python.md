@@ -50,7 +50,7 @@
 * To make FIPS compliant, from hashlib use `sha256()` instead of `md5()`
 
 
-# Python Environment Notes
+## Python Environment Notes
 ### pip
 * Install pip: [link](https://pip.pypa.io/en/stable/installation/)
 * PyPI is the central repository of software that pip uses to download from 
@@ -75,7 +75,7 @@
 * You should never install stuff into your global Python interpreter when you develop locally
 * To create an environment: `python -m venv`
 
-# Version features 
+## Version features 
 ### 3.8
 * Assignment Expressions ([link](https://www.digitalocean.com/community/tutorials/how-to-use-assignment-expressions-in-python)): can use `:=` in an expression in a while loop or if statement to assign and evaluate it
     * Ex: `if (y := 2) > 1:` # sets y = 2 and evaluates the expression as 2 > 1
