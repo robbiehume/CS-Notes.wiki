@@ -73,7 +73,7 @@
 * [Complete guide to python virtual environments](https://www.dataquest.io/blog/a-complete-guide-to-python-virtual-environments/)
 * Virtual environments are used when you want to be more explicit and limit packages to a specific project
 * You should never install stuff into your global Python interpreter when you develop locally
-* To create an environment: `python -m venv`
+* To create an environment: `python -m venv <venv name>`
 
 ## Version features 
 ### 3.8
