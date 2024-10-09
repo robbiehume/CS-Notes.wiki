@@ -1,3 +1,38 @@
+<details>
+<summary><h2>Table of Contents (Click me)</h2></summary>
+
+1. [Colab Notebooks](#colab-notebooks)
+2. [Links](#links)
+3. [General resource websites](#general-resource-websites)
+4. [Look into](#look-into)
+5. [General Notes](#general-notes)
+6. [Python Environment Notes](#python-environment-notes)
+   - [pip](#pip)
+   - [Tips](#tips)
+   - [Wheel files (.whl)](#wheel-files-whl)
+   - [Virtual environments (venv)](#virtual-environments-venv)
+7. [Version features](#version-features)
+   - [3.8](#38)
+   - [3.9](#39)
+8. [Python Language Notes](#python-language-notes)
+   - [Variables and parameter passing](#variables-and-parameter-passing)
+   - [Dunder Methods (aka Magic Methods)](#dunder-methods-aka-magic-methods)
+   - [`**` (un)packing](#-unpacking)
+   - [Exceptions; try / except](#exceptions-try--except)
+9. [Add to google colab](#add-to-google-colab)
+   - [Dictionaries](#dictionaries)
+   - [Generators](#generators)
+10. [requests, urllib(3), & http modules](#requests-urllib3--http-modules)
+    - [Newer / higher-level: `urllib3` vs `requests`](#newer--higher-level-urllib3-vs-requests)
+    - [`requests`](#requests)
+    - [`urllib3`](#urllib3)
+    - [Older / lower-level: `urllib` vs `http(.client)`](#older--lower-level-urllib-vs-httpclient)
+    - [`http`](#http)
+11. [Concurrent, asynchronous, multiprocessing](#concurrent-asynchronous-multiprocessing)
+12. [Do specific things](#do-specific-things)
+13. [Performance / memory considerations](#performance--memory-considerations)
+</details>
+
 Colab Notebooks
 
 * [Python General Notes and Tips/Tricks](https://colab.research.google.com/drive/1-o89-XytBzpIEQLEFa41k7CXh0TKYQMS?usp=sharing)
