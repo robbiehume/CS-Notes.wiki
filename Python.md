@@ -1,26 +1,25 @@
 <details>
 <summary><h2>Table of Contents (Click me)</h2></summary>
 
-1. [Colab Notebooks](#colab-notebooks)
-2. [Links](#links)
-3. [General resource websites](#general-resource-websites)
-5. [General Notes](#general-notes)
-6. [Python Environment Notes](#python-environment-notes)
+1. [General Notes](#general-notes)
+2. [Python Environment Notes](#python-environment-notes)
    - [pip](#pip)
    - [Tips](#tips)
    - [Wheel files (.whl)](#wheel-files-whl)
    - [Virtual environments (venv)](#virtual-environments-venv)
-7. [Specific version features](#version-features)
-8. [Python Language Notes](#python-language-notes)
+3. [Specific version features](#version-features)
+4. [Python Language Notes](#python-language-notes)
    - [Variables and parameter passing](#variables-and-parameter-passing)
    - [Dunder Methods (aka Magic Methods)](#dunder-methods-aka-magic-methods)
    - [`**` (un)packing](#-unpacking)
    - [Exceptions; try / except](#exceptions-try--except)
-9. [Add to google colab](#add-to-google-colab)
-10. [requests, urllib(3), & http modules](#requests-urllib3--http-modules)
-11. [Concurrent, asynchronous, multiprocessing](#concurrent-asynchronous-multiprocessing)
-12. [Do specific things](#do-specific-things)
-13. [Performance / memory considerations](#performance--memory-considerations)
+5. [Add to google colab](#add-to-google-colab)
+6. [requests, urllib(3), & http modules](#requests-urllib3--http-modules)
+7. [Concurrent, asynchronous, multiprocessing](#concurrent-asynchronous-multiprocessing)
+8. [Do specific things](#do-specific-things)
+9. [Performance / memory considerations](#performance--memory-considerations)
+
+
 </details>
 
 #### Colab Notebooks
