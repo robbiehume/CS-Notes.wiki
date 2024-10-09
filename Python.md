@@ -11,7 +11,7 @@
    - [Tips](#tips)
    - [Wheel files (.whl)](#wheel-files-whl)
    - [Virtual environments (venv)](#virtual-environments-venv)
-7. [Version features](#version-features)
+7. [Specific version features](#version-features)
 8. [Python Language Notes](#python-language-notes)
    - [Variables and parameter passing](#variables-and-parameter-passing)
    - [Dunder Methods (aka Magic Methods)](#dunder-methods-aka-magic-methods)
