@@ -77,16 +77,57 @@
 
 ## Version features 
 ### 3.8
-* Assignment Expressions ([link](https://www.digitalocean.com/community/tutorials/how-to-use-assignment-expressions-in-python)): can use `:=` in an expression in a while loop or if statement to assign and evaluate it
-    * Ex: `if (y := 2) > 1:` # sets y = 2 and evaluates the expression as 2 > 1
-    * Ex: `while (user_input := input("Enter text: ")) != "stop":` # keeps getting user input until "stop" is entered 
-    * Can also use it in list comprehensions: `[result for i in range(5) if (result := func(i)) == True]`
-        * It is more efficient because it potentially only makes half the func() calls compared to `[func(i) for i in range(5) if func(i) == True]`
+* **Assignment Expressions (walrus operator)** ([link](https://www.digitalocean.com/community/tutorials/how-to-use-assignment-expressions-in-python)): can use `:=` in an expression in a while loop or if statement to assign and evaluate it
+  * Ex: `if (y := 2) > 1:` # sets y = 2 and evaluates the expression as 2 > 1
+  * Ex: `while (user_input := input("Enter text: ")) != "stop":` # keeps getting user input until "stop" is entered 
+  * Can also use it in list comprehensions: `[result for i in range(5) if (result := func(i)) == True]`
+    * It is more efficient because it potentially only makes half the func() calls compared to `[func(i) for i in range(5) if func(i) == True]`
+* **f-string improvements**: Now supports the = specifier for debugging (`f"{var=}"`)
 ### 3.9
-* Dictionary unions: `d1 | d2` results in new dictionary resulting from the union of d1 and d2
-    * Can use `|=` to do an in-place union: `d1 |= d2` // will make d1 equal to the resulting union 
-* String methods to remove prefix and suffixes: `.removeprefix()` and `.removesuffix()`
-
+* **Dictionary union operators (`|` and `|=`)**: 
+  * `d1 | d2` results in new dictionary resulting from the union of d1 and d2
+  * Can use `|=` to do an in-place (update) union: `d1 |= d2` // will make d1 equal to the resulting union 
+* `.removeprefix()` and `.removesuffix()`: methods to simplify removing prefixes and suffixes from strings
+### 3.10
+* **Pattern matching (`match` and `case`) statements**: 
+  * Introduces a `match` statement similar to switch-case, allowing pattern matching
+  * Example
+    ```py
+    match command:
+    case 'start':
+        start_process()
+    case 'stop':
+        stop_process()
+    ```
+* Parenthesized Context Managers:
+ * Allows using multiple context managers more neatly.
+ * Example: `with (open('file1') as f1, open('file2') as f2):`
+### 3.11
+* **Significant Performance Improvements**:
+  * Python 3.11 includes performance improvements, claiming to be around **10-60% faster** than Python 3.10
+* **Exception Groups (`ExceptionGroup`) and `except*`**:
+  * Allows raising and handling multiple exceptions simultaneously.
+  * `except*` is used to handle `ExceptionGroup` objects
+    * This allows you to handle multiple exceptions raised together, enabling you to catch subsets of exceptions more precisely
+  * **Example**:
+    ```py
+    try:
+      raise ExceptionGroup("Multiple Errors", [ValueError("Invalid value"), TypeError("Type mismatch")])
+    except* ValueError as e:
+      print(f"Caught ValueError: {e}")
+    except* TypeError as e:
+      print(f"Caught TypeError: {e}")
+    ```
+* **`taskgroups` in `asyncio`**:
+  * Easier way to manage groups of asynchronous tasks.
+  * **Example**:
+    ```py
+    async with asyncio.TaskGroup() as tg:
+      tg.create_task(some_coroutine())
+    ```
+### 3.12
+* Enhanced `async` and `await`:
+  * Improvements in `asyncio` and asynchronous task handling for better performance and simpler code patterns
 
 # Python Language Notes
 ### Variables and parameter passing
