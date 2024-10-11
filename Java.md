@@ -1,3 +1,4 @@
+
 ### Links
 * [OOP Notes Wiki Page](https://github.com/robbiehume/CS-Notes/wiki/OOP-Notes)
 * [Java Refresher](https://web.stanford.edu/class/archive/cs/cs108/cs108.1092/JavaBasicRefresher.pdf)
@@ -9,7 +10,7 @@
 * [How to make System.out.println() shorter](https://stackoverflow.com/questions/3320764/how-to-make-system-out-println-shorter)
 * Print collection elements one by one: `numList.forEach(num -> System.out.println(num))`
 * Can use lombok Getter / Setter annotations to automatically create getters and or setters without having to write them out and take up code space; [link](https://projectlombok.org/features/GetterSetter)
-    * Can also specify @Getter(lazy = true) to do a lazy getter for static data that you only want to retrieve once and cache 
+    * Can also specify `@Getter(lazy = true)` to do a lazy getter for static data that you only want to retrieve once and cache 
 
 ---
 
