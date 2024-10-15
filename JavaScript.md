@@ -24,6 +24,9 @@
 * Default / named imports and exports: [link](https://stackoverflow.com/questions/36795819/when-should-i-use-curly-braces-for-es6-import)
 
 ## General notes
+#### Semicolons (`;`)
+* Semicolons are technically only needed before a line that starts with `[`, `(`, `/`, `+`, `-` or **IIFEs**
+
 ### `let` vs `var`: [link](https://stackoverflow.com/questions/762011/what-is-the-difference-between-let-and-var)
 * [Other link showing loop use case](https://dev.to/richardbray/why-the-var-and-let-keywords-shouldnt-be-used-interchangeably-3n07)
 * The main difference is scoping rules. Variables declared by `var` keyword are scoped to the immediate function body (hence the function scope) while `let` variables are scoped to the immediate enclosing block denoted by `{ }` (hence the block scope) 
