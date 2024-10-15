@@ -12,6 +12,7 @@
 * [Box model](https://web.dev/learn/css/box-model)
 * [CSS complete guide to centering things (vertical & horizontal)](https://css-tricks.com/centering-css-complete-guide/)
 * [Cursor options (has good visual demo)](https://css-tricks.com/almanac/properties/c/cursor/)
+* [Sticky Headers And Full-Height Elements](https://www.smashingmagazine.com/2024/09/sticky-headers-full-height-elements-tricky-combination)
 
 #### Look into:
 * Grid: [link](https://css-tricks.com/snippets/css/complete-guide-grid/)
