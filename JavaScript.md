@@ -205,7 +205,10 @@
 * `.forEach()`: [link](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/forEach)
 * `.some()` / `.every()` / `.find()`: [link](https://medium.com/poka-techblog/simplify-your-javascript-use-some-and-find-f9fb9826ddfd)
     * `some()` / `every()` is equivalent to `any()` / `all()` in Python
+      * `some()`: `const containsPositive = numbers.some(num => num > 0)`  // true for numbers = [-1,2,3], false for [-1,-2]
+      * `every()`: `const containsAllPositive = numbers.every(num => num > 0)`  // true for numbers = [1,2,3], false for [-1,2,3]
     * `find()` is the same syntax as `some()` / `every()`, except instead of a boolean it returns the object 
+      * Ex: `firstPositiveNumber = numbers.find(num => num > 0)`  // 1 for [1,2,3]
 
 ## Misc.
 
