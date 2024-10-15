@@ -200,6 +200,8 @@
     const doubled = numbers.map(num => num * 2);  // [2, 4, 6, 8]
     const sum = numbers.reduce((acc, num) => acc + num, 0);  // 10
     '''
+  * Can also use `reduce()` to find an object in the array with a certain value criteria 
+    * Ex. find the oldest person object: `people.reduce((max, person) => person.age > max.age ? person : max)`
 * `.forEach()`: [link](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/forEach)
 * `.some()` / `.every()` / `.find()`: [link](https://medium.com/poka-techblog/simplify-your-javascript-use-some-and-find-f9fb9826ddfd)
     * `some()` / `every()` is equivalent to `any()` / `all()` in Python
