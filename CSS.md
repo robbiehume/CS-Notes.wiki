@@ -297,6 +297,92 @@ Basics
 * Similarly to flexbox, the source order of the grid items doesn’t matter. Your CSS can place them in any order, which makes it super easy to rearrange your grid with media queries
 * Imagine defining the layout of your entire page, and then completely rearranging it to accommodate a different screen width all with only a couple lines of CSS. Grid is one of the most powerful CSS modules ever introduced
 
+## Relative units
+
+  Relative Unit  | Relative To                      | Common Use
+-----------------|----------------------------------|----------------------------------
+  `%`            | Parent element                  | Widths, heights, margins, padding
+  `rem`          | Root element font size          | Typography, global scaling
+  `em`           | Parent element font size        | Nested elements, local scaling
+  `vh`           | Viewport height                 | Full-height sections
+  `vw`           | Viewport width                  | Responsive layouts
+  `vmin`         | Smaller of `vw` or `vh`         | Scaling across devices
+  `vmax`         | Larger of `vw` or `vh`          | Flexible UI for orientation changes
+  `ch`           | Width of "0" character          | Inputs, text elements
+  `ex`           | x-height of font                | Font alignment tweaks
+  `cap`          | Capital letter height           | Font-based spacing
+  `lh`           | Line height                     | Spacing in typography-heavy layouts
+
+When to Use These Units:
+* Use `rem` and `em` for font sizes and padding to maintain consistent scaling
+* Use `vw` and `vh` for full-screen sections or hero banners
+* Use `vmin` or `vmax` for layouts that need to adapt to both portrait and landscape modes
+* Use `ch` for inputs or containers where character width matters
+
+### `rem` vs `em`
+* **Key Difference**:
+  * `rem` is consistent because it refers to the root element
+  * `em` can vary since it depends on the **parent’s** font size, which can lead to cascading size changes if not managed carefully
+* **When to Use**:
+  * Use `rem` for global, predictable sizing (e.g., typography, padding)
+  * Use `em` when scaling based on a specific **parent’s** size makes sense (e.g., buttons inside a larger container)
+
+### `rem` (Root EM)
+* **Relative to**: the root element (`<html>`)'s font size
+* **Consistent scaling**: all `rem` units are based on the same root size, ensuring uniform scaling across the page
+* **Use case**: when you want consistent sizes across the entire site
+* **Example**:
+  * ```css
+    html { font-size: 16px; }
+    p { font-size: 2rem; } /* 2 * 16px = 32px */
+    ```
+
+### `em` (Element EM)
+* **Relative to**: the parent element's font size
+* **Contextual scaling**: the size changes based on the parent’s size, which can lead to unintended compounding effects
+* **Use case**: when you want elements to scale relative to their parent (e.g., nested components or elements)
+* **Example**:
+  * ```css
+    .parent { font-size: 20px; }
+    .child { font-size: 1.5em; } /* 1.5 * 20px = 30px */
+    ```
+
+### `%` (Percentage)
+* **Relative to**: the size of the parent element
+* **Use case**: often used for widths, heights, and positioning elements relative to their parent container
+* **Example**:
+  * ```css
+    div { width: 50%; } /* Takes 50% of the parent's width */
+    ```
+
+### `vh` / `vw`
+* **Relative to**: The size of the viewport (browser window)
+  * **`1vh`** / **`1vw`** = 1% of the viewport height / width
+* **Use case**: useful for responsive designs that need to adapt to screen size, like full-screen sections or hero banners
+* **Example**: 
+  * ```css
+    section { height: 100vh; } /* Takes full height of the viewport */
+    ```
+
+### `vmin` / `vmax`
+* **Relative to**: the smaller or larger of `vw` and `vh` (viewport width and height)
+  * **`10vmin`** = 10% of the smaller dimension (width or height)
+  * **`10vmax`** = 10% of the larger dimension
+* **Use case**: helpful for scaling elements proportionally regardless of screen orientation (portrait and landscape)
+* **Example**: 
+  * ```css
+    div { font-size: 5vmin; } /* Scales with the smaller of vw or vh */
+    ```
+
+### `ch` (Character Units)
+* **Relative to**: the width of the `0` (zero) character in the element's font
+* **Use case**: used to size text areas or elements with content length in mind
+  * Also useful for inputs or containers where character width matters
+* **Example**: 
+  * ```css
+    input { width: 20ch; } /* Enough space for approximately 20 characters */
+    ```
+
 ## Doing specific things
 * Replacing an image with the Kellum Method (may be outdated): [link](https://zeldman.com/2012/03/01/replacing-the-9999px-hack-new-image-replacement/)
     ```css
