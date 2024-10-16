@@ -327,7 +327,7 @@ When to Use These Units:
   * Use `rem` for global, predictable sizing (e.g., typography, padding)
   * Use `em` when scaling based on a specific **parent’s** size makes sense (e.g., buttons inside a larger container)
 
-### `rem` (Root EM)
+#### `rem` (Root EM)
 * **Relative to**: the root element (`<html>`)'s font size
 * **Consistent scaling**: all `rem` units are based on the same root size, ensuring uniform scaling across the page
 * **Use case**: when you want consistent sizes across the entire site
@@ -337,7 +337,7 @@ When to Use These Units:
     p { font-size: 2rem; } /* 2 * 16px = 32px */
     ```
 
-### `em` (Element EM)
+#### `em` (Element EM)
 * **Relative to**: the parent element's font size
 * **Contextual scaling**: the size changes based on the parent’s size, which can lead to unintended compounding effects
 * **Use case**: when you want elements to scale relative to their parent (e.g., nested components or elements)
