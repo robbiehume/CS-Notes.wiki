@@ -10,7 +10,17 @@
 
 ## Specific notes
 - **`shift`**: discards the first positional parameter (``) and moves all the remaining parameters one position to the left
+- **`command`**: bypass aliases and functions and run built-in commands explicitly
 - **Exit if error occurs**: `set -e`
+    - Handle the exit and output message:
+        - ```bash
+          set -e
+          error_handler() {   # Function to handle errors
+            echo "An error occurred on line $1. Exiting..."
+            exit 1
+          }
+          trap 'error_handler $LINENO' ERR   # Trap errors and call error_handler with the line number
+          ```
 - **Output**:
     - Can do `echo -e` or `printf` to interpret newline characters (\n)
 - **Variable**
