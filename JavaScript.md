@@ -84,10 +84,15 @@
 
 ## Syntax Notes
 * `||` and `??` operator in variable definition: [link](https://stackoverflow.com/questions/61480993/when-should-i-use-nullish-coalescing-vs-logical-or); [link2](https://stackoverflow.com/questions/2802055/what-does-the-construct-x-x-y-mean)
-    * `||`: 
-        * Ex. `z = x || y`: z will be set to x if x is 'truthy', if it's 'falsey' z will be set to the value of y
-    * `&&`:
-        * Ex. `z = x ?? y`: z will be set to x if x is not null or undefined; if it is, z will be set to the value of y
+    * `||` (logical OR): 
+        * Returns the **first truthy value**
+        * If the left-hand side is falsy (like `0`, `''`, `false`, `null`, or `undefined`), it returns the right-hand side
+        * Ex: `const value = '' || 'default'` // Since '' is falsy, it outputs 'default'
+    * `&&` (nullish coalescing):
+        * Returns the **first non-null / undefined** value
+        * Only `null` and `undefined` trigger the fallback to the right-hand side
+        * Ex: `const value = '' ?? 'default'`  // Since '' is neither null or undefined, it outputs '', even though it's falsy
+    * The main difference is that `||` will treat all falsy values as if they need the fallback, whereas `??` only applies the fallback if the value is `null` or `undefined`; it is more restrictive 
 
 ## `this` Keyword
 * **Understanding `this` is crucial for working with object methods, event handlers, and callbacks in JavaScript**
