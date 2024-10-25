@@ -10,6 +10,7 @@ ___
 * `tee`
 * `uniq`
 * `sort`
+* Bracket wildcards (`{1..4}`, `{a,b,c}`)
 
 
 ### Terminal vs shell (bash) vs CLI vs Command Prompt
