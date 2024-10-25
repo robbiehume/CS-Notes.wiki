@@ -36,3 +36,4 @@
 
 ## Do specific things:
 * **Render `\n` as newline**: [link](https://stackoverflow.com/questions/36729634/rendering-newline-character-in-vuejs)
+* **Open link in new tab**: `<a href="example.com" target="_blank">example.com</a>`
