@@ -252,12 +252,13 @@ ___
 
 - **`tail -F <file_name>`**: 
   - See file contents as it changes
+  - **Filter contents**: `tail -F <file_name> | grep "filter_term"`
 
 - **`column`**
   - Allows you to view the output of text files or command outputs in a more readable format
   - Use **`-t`** to show in tabular format and **`-s`** to specify the delimiter 
   - Uses:
-    - Call it with a file: `column -s ',' -t data.csv` //shows tabluar data from the file, separated values
+    - Call it with a file: `column -s ',' -t data.csv` //shows tabular data from the file, separated values
     - Pipe other output to it: `cat /etc/passwd | column -s ':' -t`
 
 - **`vim <(<command>)`**: 
