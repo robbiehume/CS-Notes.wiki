@@ -196,11 +196,18 @@ ___
     - `-I {}`: replace `{}` in the command with the current item from input. This is useful when the command requires arguments in specific positions
       - `echo "file1 file2 file3" | xargs -I {} mv {} /new/path/` // this moves each file (file1, file2, file3) to /new/path/
 - **Brace expansion (`{}`)**
-  - Useful for creating or referencing multiple files and directories efficiently
+  - Brace expansion is powerful for generating multiple arguments or files/paths quickly and efficiently
   - Types:
-    - 
-    - 
-    - 
+    - **Comma-separated values**: `ls {a,b,c}.txt` --> `ls a.txt b.txt c.txt`
+    - **Range expression (`..`)**: `touch {1..3}.txt` --> `touch 1.txt 2.txt 3.txt`
+        - Can also do letters: `echo {a..c}` --> `a b c`
+    - **Combining multiple expansions**: `echo {A,B}{1,2}` --> `A1 A2 B1 B2`
+    - **Specifying steps in ranges**: `echo {1..10..2}` --> `1 3 5 7 9`
+    - **Nested brace expansion**: `mkdir -p project/{src,bin,docs}/{main,test}` creates `project/src/main`, `project/src/test`, `project/bin/main`, etc.
+  - How it compares to wildcards (`*` and `?`):
+    - **Wildcards** are used for pattern matching (e.g., `*.txt` matches all `.txt` files), while **brace expansion** generates specific strings before executing the command
+    - Wildcards are expanded by the shell **after the command runs**, whereas brace expansions occur **before the command executes**
+    - Use **wildcards** when you need to match patterns, and **brace expansion** when you want to generate exact sets of strings or file names
 
 ### System and Process Management
 - **`ps aux | grep <string_to_search_for>`**: 
