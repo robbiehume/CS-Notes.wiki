@@ -1,3 +1,28 @@
+<details>
+<summary><h2>Table of Contents (Click me)</h2></summary>
+
+1. [Terminal vs shell (bash) vs CLI vs Command Prompt](#terminal-vs-shell-bash-vs-cli-vs-command-prompt)
+   - [Terminal](#terminal-emulator-the-actual-window-that-comes-up-where-you-run-stuff)
+   - [Shell (bash)](#shell-bash-the-language-that-runs-in-most-terminal-emulators)
+   - [Command line (CLI)](#command-line-cli-the-line-youre-actually-typing-on)
+   - [Command prompt (PS1)](#command-prompt-ps1-the-part-to-the-left-of-the-command-line)
+2. [Keyboard Shortcuts](#keyboard-shortcuts)
+   - [Navigation Shortcuts (moving cursor)](#navigation-shortcuts-moving-cursor)
+   - [Deletion Shortcuts](#deletion-shortcuts)
+   - [Editing Shortcuts](#editing-shortcuts)
+   - [Command History Shortcuts](#command-history-shortcuts)
+   - [Miscellaneous Shortcuts](#miscellaneous-shortcuts)
+3. [Commands](#commands)
+   - [Command info](#command-info)
+   - [File and Directory Operations](#file-and-directory-operations)
+   - [Search and Text Processing](#search-and-text-processing)
+   - [System and Process Management](#system-and-process-management)
+   - [Networking and Remote Access](#networking-and-remote-access)
+   - [Scripting and Environment Management](#scripting-and-environment-management)
+   - [See file contents](#see-file-contents)
+   - [Miscellaneous Utilities](#miscellaneous-utilities)
+</details>
+
 ### Misc. Helpful Links
 * [Sourcing a .bashrc](https://stackoverflow.com/questions/2518127/how-to-reload-bashrc-settings-without-logging-out-and-back-in-again)
 * [Explain a shell command](https://explainshell.com/)
@@ -170,7 +195,12 @@ ___
   - Options:
     - `-I {}`: replace `{}` in the command with the current item from input. This is useful when the command requires arguments in specific positions
       - `echo "file1 file2 file3" | xargs -I {} mv {} /new/path/` // this moves each file (file1, file2, file3) to /new/path/
-
+- **Brace expansion (`{}`)**
+  - Useful for creating or referencing multiple files and directories efficiently
+  - Types:
+    - 
+    - 
+    - 
 
 ### System and Process Management
 - **`ps aux | grep <string_to_search_for>`**: 
