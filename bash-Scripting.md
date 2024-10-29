@@ -21,6 +21,7 @@
           }
           trap 'error_handler $LINENO' ERR   # Trap errors and call error_handler with the line number
           ```
+    - **See previous command return code**: `$?`
 - **Output**:
     - Can do `echo -e` or `printf` to interpret newline characters (\n)
 - **Variable**
