@@ -1,18 +1,18 @@
 ## Links
-### Books:
+#### Books:
 * Mastering Regular Expressions by Jeffrey Friedl: [link to PDF](https://www.google.com/books/edition/_/CT-MHZyNK2wC?hl=en&gbpv=1&pg=PA4)
 
-### Tutorials / courses
+#### Tutorials / courses
 * [RegexOne.com](https://regexone.com/) - interactive lessons and exercises to learn regex basics
 * [regular-expressions.com tutorial](https://www.regular-expressions.info/tutorial.html)
 * Codecademy's "Learn the Basics of Regular Expressions" course - Offers hands-on practice with explanations.
 * freeCodeCamp's regex curriculum - Integrated into their JavaScript certification
 
-### Interactive tools 
+#### Interactive tools 
 * [Regex101.com](https://Regex101.com) - allows you to test and debug regex patterns with explanations
 * [RegExr.com](https://RegExr.com) - another popular tool for testing and learning regex interactively
 
-### Websites
+#### Websites
 * [regular-expressions.info](https://www.regular-expressions.info) - comprehensive resource with tutorials and references
 * [rexegg.com](https://rexegg.com/) - in-depth articles and tutorials on regex concepts and techniques
 
