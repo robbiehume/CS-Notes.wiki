@@ -1,9 +1,26 @@
-Links
-* https://regexone.com/
-* https://regex101.com/
-* https://www.regular-expressions.info/tutorial.html
+## Links
+### Books:
+* Mastering Regular Expressions by Jeffrey Friedl: [link to PDF](https://www.google.com/books/edition/_/CT-MHZyNK2wC?hl=en&gbpv=1&pg=PA4)
 
-Notes
+### Tutorials / courses
+* [RegexOne.com](https://regexone.com/) - interactive lessons and exercises to learn regex basics
+* [regular-expressions.com tutorial](https://www.regular-expressions.info/tutorial.html)
+* Codecademy's "Learn the Basics of Regular Expressions" course - Offers hands-on practice with explanations.
+* freeCodeCamp's regex curriculum - Integrated into their JavaScript certification
+
+### Interactive tools 
+* [Regex101.com](https://Regex101.com) - allows you to test and debug regex patterns with explanations
+* [RegExr.com](https://RegExr.com) - another popular tool for testing and learning regex interactively
+
+### Websites
+* [regular-expressions.info](https://www.regular-expressions.info) - comprehensive resource with tutorials and references
+* [rexegg.com](https://rexegg.com/) - in-depth articles and tutorials on regex concepts and techniques
+
+### Practice
+* RegexCrossword.com - Offers regex puzzles to improve your skills.
+* Regex challenges on platforms like HackerRank or LeetCode
+
+## Notes
 * `.`: any character
 * `\.`: period character
 * `[abc]`: only a, b, and c
