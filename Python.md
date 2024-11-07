@@ -256,6 +256,7 @@
             **{key: data.get(key, '') for key in keys}
         }
     ```
+* **See list of installed and built-in modules**: `print(help('modules'))`
 
 ## Performance / memory considerations
 * **Sets** (O(1)) have faster lookup times than **lists** (O(n))
@@ -263,7 +264,4 @@
 * **Generator expressions** are preferred over **list comprehensions** when possible
   * Generator expressions produce values on-the-fly and are more memory-efficient and typically faster than list comprehensions, as it avoids creating an intermediate list
   * However, generator expressions can be **slower** than list comprehensions for **small datasets** due to the overhead of creating the iterator
-
-
-
 
