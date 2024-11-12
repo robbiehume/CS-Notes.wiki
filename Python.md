@@ -156,6 +156,9 @@
       if type(err) == ExampleException:
         // handle exception
     ```
+### Emptiness / None check
+* `if not nums` is preferred and quicker than `if len(nums) == 0`
+* If need to explicitly check for `None`, need to do `if nums is None` 
 
 ## Add to google colab:
 * **String methods**: `.startswith()` and `.endswith()` instead of string slicing
@@ -229,6 +232,7 @@
 ## Misc.
 * `dis.dis()`: see what assembly calls are made for a python code snippet
 * `timeit.timeit()` see how long a specific code snippet takes to run
+* [`mypy` package](https://mypy.readthedocs.io/en/stable/?utm_source=substack&utm_medium=email): does static type checking
 
 ## Do specific things:
 * **Debug print**:
