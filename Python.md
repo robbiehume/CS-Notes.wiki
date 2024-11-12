@@ -219,6 +219,17 @@
 ## Concurrent, asynchronous, multiprocessing
 * `concurrent.futures` allows for easy integration of async functionality for certain parts of a mostly synchronous program 
 
+## Performance / memory considerations
+* **Sets** (O(1)) have faster lookup times than **lists** (O(n))
+* **List comprehensions** / **generator expressions** are typically faster than `filter()` / `map()` / `reduce()` combinations
+* **Generator expressions** are preferred over **list comprehensions** when possible
+  * Generator expressions produce values on-the-fly and are more memory-efficient and typically faster than list comprehensions, as it avoids creating an intermediate list
+  * However, generator expressions can be **slower** than list comprehensions for **small datasets** due to the overhead of creating the iterator
+
+## Misc.
+* `dis.dis()`: see what assembly calls are made for a python code snippet
+* `timeit.timeit()` see how long a specific code snippet takes to run
+
 ## Do specific things:
 * **Debug print**:
   * ```python
@@ -257,11 +268,4 @@
         }
     ```
 * **See list of installed and built-in modules**: `print(help('modules'))`
-
-## Performance / memory considerations
-* **Sets** (O(1)) have faster lookup times than **lists** (O(n))
-* **List comprehensions** / **generator expressions** are typically faster than `filter()` / `map()` / `reduce()` combinations
-* **Generator expressions** are preferred over **list comprehensions** when possible
-  * Generator expressions produce values on-the-fly and are more memory-efficient and typically faster than list comprehensions, as it avoids creating an intermediate list
-  * However, generator expressions can be **slower** than list comprehensions for **small datasets** due to the overhead of creating the iterator
 
