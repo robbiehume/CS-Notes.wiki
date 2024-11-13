@@ -428,3 +428,23 @@
     * Can also pass in arguments: `@click="changeTitle('title1')"`
 * Can also change data within the HTML: 
     * `<button @click="title = 'Fantastic Beasts'">Change book title</button>`
+
+
+## How to do specific things
+* Get a value based on an objects value
+  * ```js
+    <div v-for="server of servers" 
+          :style="{'background-color': getStateColors(server.state).bg, 'color': getStateColors(server.state).text}">
+      {{server.name}}
+    </div>
+    ...
+    function getStateColors(state){
+      const colorMap = {
+        stopped: { text: 'black', bg: '#f24e4e' }, // red
+        running: { text: 'white', bg: '#198754' }, // green
+        pending: { text: 'white', bg: '#ffc107' } // yellow
+      };
+      return colorMap[state] || { bg: 'gray', text: 'white' };
+    }
+    ```
+
