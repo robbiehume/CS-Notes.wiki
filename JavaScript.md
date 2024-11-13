@@ -301,6 +301,7 @@
     }
     sleep(1000).then(() => console.log('sleep'))
     ```
+* **Set value after specific time interval**: `setTimeout(() => {button.textContent = 'temp value'}, 1000);
 * **Adding clear button for input field**: [link](https://stackoverflow.com/questions/6258521/clear-icon-inside-input-text); [link2](https://stackoverflow.com/questions/917610/put-icon-inside-input-element-in-a-form)
     * Example in this repo: (link)[https://github.com/robbiehume/CS-Notes/blob/main/javascript/clearable_input.vue)
 * **Keep footer where it belongs**: [link](https://www.freecodecamp.org/news/how-to-keep-your-footer-where-it-belongs-59c6aa05c59c/)
