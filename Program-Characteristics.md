@@ -11,6 +11,14 @@
 
 [Statically v. dynamically v. strongly v. weakly typed languages](https://www.educative.io/edpresso/statically-v-dynamically-v-strongly-v-weakly-typed-languages)
 
+Languages are either strongly typed or weakly typed but are also either statically typed or dynamically typed. This gives four different categories:
+
+* Strongly, Statically typed languages (eg. COBOL, Fortran, Pascal, Modual-2, Ada, Oberon, Java)
+* Strongly, Dynamically typed languages (eg. Python, Lisp, Scheme, Clojure, Lua)
+* Weakly, Statically typed languages (eg. Objective-C, C++, C, VBScript)
+* Weakly, Dynamically typed languages (eg. Forth, Perl, PHP, JavaScript, Assembly)
+
+
 ### Programming Paradigms:
 * **Imperative**: programming with an explicit sequence of commands that update state
     * **Procedural**: specifies series of well-structured procedures and steps to compose a program
