@@ -24,6 +24,9 @@
 * Default / named imports and exports: [link](https://stackoverflow.com/questions/36795819/when-should-i-use-curly-braces-for-es6-import)
 
 ## General notes
+* All numbers are stored as the `Number` type, which are represented as floating point numbers 
+  * For example `1 === 1.0` is `true`
+
 #### Semicolons (`;`)
 * Semicolons are technically only needed before a line that starts with `[`, `(`, `/`, `+`, `-` or **IIFEs**
 
@@ -31,6 +34,18 @@
 * [Other link showing loop use case](https://dev.to/richardbray/why-the-var-and-let-keywords-shouldnt-be-used-interchangeably-3n07)
 * The main difference is scoping rules. Variables declared by `var` keyword are scoped to the immediate function body (hence the function scope) while `let` variables are scoped to the immediate enclosing block denoted by `{ }` (hence the block scope) 
 
+
+## Syntax Notes
+* `||` and `??` operator in variable definition: [link](https://stackoverflow.com/questions/61480993/when-should-i-use-nullish-coalescing-vs-logical-or); [link2](https://stackoverflow.com/questions/2802055/what-does-the-construct-x-x-y-mean)
+    * `||` (logical OR): 
+        * Returns the **first truthy value**
+        * If the left-hand side is falsy (like `0`, `''`, `false`, `null`, or `undefined`), it returns the right-hand side
+        * Ex: `const value = '' || 'default'` // Since '' is falsy, it outputs 'default'
+    * `&&` (nullish coalescing):
+        * Returns the **first non-null / undefined** value
+        * Only `null` and `undefined` trigger the fallback to the right-hand side
+        * Ex: `const value = '' ?? 'default'`  // Since '' is neither null or undefined, it outputs '', even though it's falsy
+    * The main difference is that `||` will treat all falsy values as if they need the fallback, whereas `??` only applies the fallback if the value is `null` or `undefined`; it is more restrictive 
 
 ## Asynchronous 
 ### Overview
@@ -82,17 +97,7 @@
 * [Comparison link](https://www.codeinwp.com/blog/angular-vs-vue-vs-react/)
 
 
-## Syntax Notes
-* `||` and `??` operator in variable definition: [link](https://stackoverflow.com/questions/61480993/when-should-i-use-nullish-coalescing-vs-logical-or); [link2](https://stackoverflow.com/questions/2802055/what-does-the-construct-x-x-y-mean)
-    * `||` (logical OR): 
-        * Returns the **first truthy value**
-        * If the left-hand side is falsy (like `0`, `''`, `false`, `null`, or `undefined`), it returns the right-hand side
-        * Ex: `const value = '' || 'default'` // Since '' is falsy, it outputs 'default'
-    * `&&` (nullish coalescing):
-        * Returns the **first non-null / undefined** value
-        * Only `null` and `undefined` trigger the fallback to the right-hand side
-        * Ex: `const value = '' ?? 'default'`  // Since '' is neither null or undefined, it outputs '', even though it's falsy
-    * The main difference is that `||` will treat all falsy values as if they need the fallback, whereas `??` only applies the fallback if the value is `null` or `undefined`; it is more restrictive 
+
 
 ## `this` Keyword
 * **Understanding `this` is crucial for working with object methods, event handlers, and callbacks in JavaScript**
