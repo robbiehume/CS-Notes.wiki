@@ -204,6 +204,29 @@
 ### Arrow function 
 * Gets access to `...args` object, which is a syntax that allows you to represent an indefinite number of arguments as an array, similar to `*args` unpacking in python 
 
+### `arguments` vs `...args`
+* When to use which:
+  * Use `...args`: always prefer `...args` in modern JavaScript because it’s more flexible and works seamlessly with arrays and arrow functions.
+  * Use `arguments`: only in legacy codebases where ES6 features aren’t available, or for specific reasons like accessing arguments in a non-rest-parameter function.
+#### `arguments` object
+* 
+  ```js
+  function showArguments() {
+    console.log(arguments);
+  }
+  showArguments(1, 2, 3); // Outputs: { 0: 1, 1: 2, 2: 3 }
+  ```
+
+#### Rest parameters (`...args` ): **preferred / modern way**
+* Similar to `*args` unpacking in python, but in JS it's an array instead of tuple 
+*
+  ```js
+  function showArguments(...args) {
+    console.log(args);
+  }
+  showArguments(1, 2, 3); // Outputs: [1, 2, 3]
+  ```
+
 ## Arrays & array methods
 * **Looping through array**: [link (forEach, for(i in arr), for(x of arr), etc.)](https://www.freecodecamp.org/news/how-to-loop-through-an-array-in-javascript-js-iterate-tutorial/)
 * [`.filter()` / `.map()` / `.reduce()`](https://medium.com/poka-techblog/simplify-your-javascript-use-map-reduce-and-filter-bd02c593cc2d)
