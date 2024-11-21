@@ -11,6 +11,7 @@
 * [JS vs jQuery vs Ajax](https://bsscommerce.com/blog/javascript-jquery-ajax-are-they-the-same-or-different/)
 * [JavaScript Overview (MDN)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Language_overview)
 * [Complete JavaScript handbook (free codecamp)](https://www.freecodecamp.org/news/the-complete-javascript-handbook-f26b2c71719c/)
+* [Demystifying JS Promises and `async`/`await`](https://blog.greenroots.info/series/javascript-promises)
 
 ## Useful sites
 * [StackBlitz](https://stackblitz.com/)
@@ -19,7 +20,7 @@
 ## Look into:
 * Prototypes / classes: [link](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Using_classes)
 * OOP: [link](https://www.freecodecamp.org/news/how-javascript-implements-oop/)
-* Promises
+* Promises: [Demystifying JS Promises and `async`/`await`](https://blog.greenroots.info/series/javascript-promises)
 * `let` vs `var`
 * Default / named imports and exports: [link](https://stackoverflow.com/questions/36795819/when-should-i-use-curly-braces-for-es6-import)
 
@@ -49,6 +50,7 @@
 
 ## Asynchronous 
 ### Overview
+* [Demystifying JS Promises and `async`/`await`](https://blog.greenroots.info/series/javascript-promises)
 * [Synchronous vs Asynchronous JavaScript – Call Stack, Promises, and More](https://www.freecodecamp.org/news/synchronous-vs-asynchronous-in-javascript/)
 * JavaScript is synchronous by default, but it is possible to asynchronous tasks 
 * We can classify most asynchronous JavaScript operations with two primary triggers:
