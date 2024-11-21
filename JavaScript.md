@@ -52,8 +52,8 @@
 * [Synchronous vs Asynchronous JavaScript – Call Stack, Promises, and More](https://www.freecodecamp.org/news/synchronous-vs-asynchronous-in-javascript/)
 * JavaScript is synchronous by default, but it is possible to asynchronous tasks 
 * We can classify most asynchronous JavaScript operations with two primary triggers:
-    1. Browser API/Web API events or functions: these include methods like `setTimeout`, or event handlers like click, mouse over, scroll, and many more
-    2. Promises: unique JavaScript object that allows us to perform asynchronous operations
+    1. **Browser API/Web API** events or functions: these include methods like `setTimeout`, or event handlers like click, mouse over, scroll, and many more
+    2. **Promises**: unique JavaScript object that allows us to perform asynchronous operations
 * Browser APIs like `setTimeout` and event handlers rely on `callback` functions. A callback function executes when an asynchronous operation completes
 * The **event loop** manages the call stack and receives browser APIs / callback function calls 
 * There is also a special `callback queue` / `task queue` that holds tasks to run once the call stack is empty
