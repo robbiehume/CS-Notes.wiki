@@ -27,3 +27,35 @@
 * A **trie** (pronounced "try") is a type of tree data structure that is used to efficiently store and retrieve keys in a dataset of strings
 * It is particularly well-suited for applications that involve prefix matching, such as autocomplete, spell-checking, or searching for common prefixes
     * It is also known as a prefix tree because it stores keys by their prefixes
+
+## Tree
+### Tree data structure
+* **Nodes** are the individual elements
+  * Also called vertices in graphs
+* **Edges** connect these nodes
+* Root node: the top most node with no parent
+* Leaf nodes: nodes with no children
+  * In DSA, it's common to refer to leaf nodes as external nodes and all others as internal nodes
+* Tree relationships: **parent**, **child**, **sibling**
+* **Depth** of a node: the number of edges required to each a particular node from the root node
+* **Height** of a node: the length of the longest path from that node to a descendant leaf node
+* **Degree** of a node: the number of children that node has 
+  * Degree of a tree is the maximum degree of any node in the tree
+* **Level** of a tree: 
+  * **Level 0**: root node
+  * **Level 1**: nodes directly connected to the root 
+  * **Level 2**: direct child nodes of nodes in level 1
+  * Etc. 
+* **Subtree**: a portion of a tree that is derived from a specific node
+  * This node is known as the subtree root 
+* **Forest**: a set of non-interacting trees
+  * You can create a forest by removing certain nodes from a tree 
+
+### Tree implementation 
+* A node object stores three attributes: 
+  * The data element
+  * A reference to the parent node
+  * A single container of references to its children, since one node can have multiple children 
+
+
+### Tree traversal 
