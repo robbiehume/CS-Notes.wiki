@@ -66,6 +66,13 @@
 
 
 ## Operators 
+**`BETWEEN`**:
+* Check if a date column is between two dates
+* ```sql
+  SELECT *
+  FROM events
+  WHERE event_date BETWEEN '2024-11-01' AND '2024-11-30';
+  ```
 
 **`GROUP BY`**:
 * It's used with aggregate functions and used in collaboration with the `SELECT` statement to arrange identical data into groups
@@ -97,7 +104,6 @@
 * When doing a `COUNT()` on a query with a `GROUP BY`, it will give a count for each of the groups
  
 **`UNION`**:
-
 
 **`IN`**:
 * If you want to get rows that have certain values you can use IN instead of multiple = statements
@@ -303,4 +309,15 @@ def insert_keywords(cursor, r_id, keywords):
     SELECT *
     FROM table_name
     WHERE col_name = (SELECT MAX(col_name) FROM table_name;
+    ```
+* Date clause 
+  * `BETWEEN` or comparison brackets:
+    ```sql
+    SELECT *
+    FROM orders
+    WHERE order_date BETWEEN '2024-01-01' AND '2024-12-31';
+
+    -- Other options
+    WHERE order_date >= '2024-01-01' AND order_date <= '2024-12-31';
+    WHERE order_date > '2024-01-01';
     ```
