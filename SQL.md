@@ -264,7 +264,7 @@
 
 ## pymysql
 * Can setup a connection and then get the cursor and do:
-    * `cursor.execute('sql with %(substitution)s', {'substitution': 'sub'})
+    * `cursor.execute('sql with %(substitution)s', {'substitution': 'sub'})`
 * In order to build a string with substitutions
 
 ```python
