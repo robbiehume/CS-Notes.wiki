@@ -177,10 +177,27 @@
           GROUP BY breed) breed_count  // need this subquery table alias
     ```
 
-## **CTEs (common table expressions)**
+## **CTEs (common table expressions)** aka WITH
+* https://learnsql.com/blog/what-is-sql-cte/
 * A CTE, also referred to as a WITH clause, is a temporary named result set that you can reference anywhere in your query
+* CTEs can help organize and simplify long, complex hierarchical queries and improve readability by breaking them down into smaller blocks
 * If possible, CTEs are better to use than subqueries 
+* Can be used in SELECT, INSERT, UPDATE, DELETE, and MERGE statements
+* Ex: 
+  * ```sql
+        
+    --CTE
+	WITH cte_sales AS
+		(SELECT EmployeeID, COUNT(*) AS OrderID 
+		 FROM Orders
+		 GROUP BY EmployeeID)
+	--Query using CTE
+	SELECT AVG(OrderID) AS average_orders_per_employee
+	FROM cte_sales; 
+    ```
+  * This is a simple example, but can create multiple CTEs which is when you really start to see the advantages
 * Recursive CTE 
+  * https://builtin.com/data-science/recursive-sql
 
 ## **Subqueries vs CTEs**
 * https://learnsql.com/blog/sql-subquery-cte-difference/
