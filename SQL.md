@@ -268,17 +268,6 @@
 * Add the order by
 * Tidy up the code
 
-
-## Scenarios:
-* Find all rows that have the max value of a column
-  * ```sql
-       SELECT *
-       FROM table_name
-       WHERE col_name = (SELECT MAX(col_name) FROM table_name;
-    ```
-
-
-
 ## pymysql
 * Can setup a connection and then get the cursor and do:
     * `cursor.execute('sql with %(substitution)s', {'substitution': 'sub'})`
@@ -306,3 +295,12 @@ def insert_keywords(cursor, r_id, keywords):
                             FROM phrases WHERE phrase_text IN ({keyword_list[:-2]}) '''
                             , { 'r_id': r_id, **sql_dict})
 ```
+
+
+## Specific scenarios:
+* Find all rows that have the max value of a column
+  * ```sql
+    SELECT *
+    FROM table_name
+    WHERE col_name = (SELECT MAX(col_name) FROM table_name;
+    ```
