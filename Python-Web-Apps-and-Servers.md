@@ -16,6 +16,8 @@
 # Django
 * Uses a design similar to MVC, called MVT (model, view, template)
 * Benefits of Django: rapid development, provides extensive library (security, sessions, authentication, etc.), it's very scalable 
+* A Django website consists of a single **project** that's split into separate **apps**
+  * The idea is that each app handles a self-contained task that the site needs to preform
 
 Components:
 * **Apps:** At the heart of every Django website is apps, which are small pieces of the project that make up the entire website
