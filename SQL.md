@@ -107,7 +107,7 @@
 
 **`IN`**:
 * If you want to get rows that have certain values you can use IN instead of multiple = statements
-* Ex: WHERE color = 'red' AND color = 'blue'  -->  WHERE color IN ('red', 'blue')
+* Ex: `WHERE color = 'red' AND color = 'blue'`  -->  `WHERE color IN ('red', 'blue')`
 
 **`EXISTS`**:
 * If the subquery returns rows, then the result from the outer query is added to the result set
