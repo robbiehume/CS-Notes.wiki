@@ -14,13 +14,17 @@
 
 
 # Django
+## General
+* [Good tutorial](https://realpython.com/get-started-with-django-1/)
+
+## Overview
 * Uses a design similar to MVC, called MVT (model, view, template)
 * Benefits of Django: rapid development, provides extensive library (security, sessions, authentication, etc.), it's very scalable 
 * A Django website consists of a single **project** that's split into separate **apps**
   * The idea is that each app handles a self-contained task that the site needs to preform
-* A Django site starts off as a project, and you build it up with a number of applications that each handle separate functionality. Each app follows the model-view-template pattern.
+* A Django site starts off as a project, and you build it up with a number of applications that each handle separate functionality. Each app follows the model-view-template pattern
 
-Components:
+## Components:
 * **Apps:** At the heart of every Django website is apps, which are small pieces of the project that make up the entire website
     * Apps typically contain some kind of database models, URLs, views, and other info about about a particular part of the website
 * **Views:** functions that are in charge of processing a users request when they visit a certain URL or endpoint on the website.
