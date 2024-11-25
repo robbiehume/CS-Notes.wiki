@@ -11,6 +11,12 @@
 * offset, limit
 * Indexes
 * Stored procedures
+* CASE statement
+
+## General
+* Always use single quotes (`'`) for strings to ensure compatibility across different SQL dialects
+  * To include a single quote inside a string, escape it by doubling the quote (`''`): `SELECT 'It''s a great day!' AS message;`
+* Use double quotes (`"`) for identifiers if needed (e.g., column names with spaces or special characters)
 
 ## Tips and tricks
 * Return the number of desired results + 1 so you know if there's more to get on the next page or not 
@@ -66,7 +72,7 @@
 
 
 ## Operators 
-**`BETWEEN`**:
+### **`BETWEEN`**:
 * Check if a date column is between two dates
 * ```sql
   SELECT *
@@ -74,50 +80,79 @@
   WHERE event_date BETWEEN '2024-11-01' AND '2024-11-30';
   ```
 
-**`GROUP BY`**:
+### **`GROUP BY`**:
 * It's used with aggregate functions and used in collaboration with the `SELECT` statement to arrange identical data into groups
 * Can use column numbers (1, 2, etc.) instead of names. The numbers correspond to the order of the columns in the select statement
   * This is especially beneficial when a column in the select is an expression
 * When doing a `COUNT()` on a query with a `GROUP BY`, it will give a count for each of the groups
  
-**`ORDER BY`**:
+### **`ORDER BY`**:
 * You don't need to `SELECT` the column you're applying the ORDER BY to
 * Can order by multiple columns (will order by the first, and use the second column to order any rows that have the same first column value)
  
-**`LIMIT`**:
+### **`LIMIT`**:
 * Can provide an limit of how many results to select: `LIMIT 5`
 * Can also add an offset: `LIKE offset, limit_num`; 
   * Ex: `LIMIT 10, 5`; gets 5 results starting at result 10 (or 9?)
 
-**`LIKE`**:
+### **`LIKE`**:
 * On some RDBMS, LIKE is case-sensitive; on others it's not
 * Wildcard:
   * _: exactly one character
   * %: any number of characters
  
-**`CASE`**:
-*
+### **`CASE`**:
+* It's a conditional expression that allows you to perform logical checks and return different values based on the conditions 
+* It's similar to an if/else statement
+* It's typically used in the `SELECT`, `WHERE`, `ORDER BY`, or `HAVING` clauses to introduce conditional logic into your queries
+* Structure
+  ```
+  -- Simple CASE Expression
+  CASE expression
+    WHEN value1 THEN result1
+    WHEN value2 THEN result2
+    ...
+    ELSE default_result
+  END
+
+  -- Searched CASE Expression
+  CASE 
+    WHEN condition1 THEN result1
+    WHEN condition2 THEN result2
+    ...
+    ELSE default_result
+  END
+  ```
+* Ex: check if there are any items
+  ```
+  SELECT 
+    CASE 
+      WHEN item_count > 0 THEN 'True'
+      ELSE 'False END) AS laptop_views,
+    END AS contains_items
+  FROM inventory;
+  ```
  
-**`COUNT()`**:
+### **`COUNT()`**:
 * By default, COUNT will include duplicate values in the count. It essentially counts all rows for which there is a non-null value in the column
 * If only wanting to count the unique values in a column you can do `COUNT(DISTINCT <col_name>)`
 * When doing a `COUNT()` on a query with a `GROUP BY`, it will give a count for each of the groups
  
-**`UNION`**:
+### **`UNION`**:
 
-**`IN`**:
+### **`IN`**:
 * If you want to get rows that have certain values you can use IN instead of multiple = statements
 * Ex: `WHERE color = 'red' AND color = 'blue'`  -->  `WHERE color IN ('red', 'blue')`
 
-**`EXISTS`**:
+### **`EXISTS`**:
 * If the subquery returns rows, then the result from the outer query is added to the result set
   * If it returns NULL, then it's not added (skipped)
 * Can use the NOT operator to inverse the EXISTS clause
  
-**`ANY`**
+### **`ANY`**
 * True if the comparison is true for ANY of the values of the subquery
  
-**`ALL`**
+### **`ALL`**
 * True if the comparison is true for ALL of the values of the subquery
 
 ## How to speed up (optimize) a query:
