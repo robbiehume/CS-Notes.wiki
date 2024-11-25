@@ -272,4 +272,6 @@
         }
     ```
 * **See list of installed and built-in modules**: `print(help('modules'))`
-
+* **Check if object is an instance of a specific class(es)** 
+  * `isinstance(var, str)`: returns `true` if var is a string object
+  * `isinstance(var, (str, int))`: returns `true` if var is a string or an int object 
