@@ -103,9 +103,9 @@
  
 ### **`CASE`**:
 * It's a conditional expression that allows you to perform logical checks and return different values based on the conditions 
-* It's similar to an if/else statement
+  * It's similar to an if/else statement
 * It's typically used in the `SELECT`, `WHERE`, `ORDER BY`, or `HAVING` clauses to introduce conditional logic into your queries
-* Structure
+* Structure (`ELSE` is optional)
   ```
   -- Simple CASE Expression
   CASE expression
