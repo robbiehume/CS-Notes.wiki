@@ -85,6 +85,17 @@
 * Can use column numbers (1, 2, etc.) instead of names. The numbers correspond to the order of the columns in the select statement
   * This is especially beneficial when a column in the select is an expression
 * When doing a `COUNT()` on a query with a `GROUP BY`, it will give a count for each of the groups
+* For filtering a `GROUP BY` with an aggregate function, need to use `HAVING` instead of `WHERE`:
+  * ```sql
+    SELECT MAX(number) AS largest_single_number
+    FROM (
+      SELECT number
+      FROM Numbers
+      GROUP BY number
+      HAVING COUNT(*) = 1
+    );
+    ```
+
  
 ### **`ORDER BY`**:
 * You don't need to `SELECT` the column you're applying the ORDER BY to
@@ -385,4 +396,11 @@ def insert_keywords(cursor, r_id, keywords):
     -- Other options
     WHERE order_date >= '2024-01-01' AND order_date <= '2024-12-31';
     WHERE order_date > '2024-01-01';
+    ```
+* Count number of rows corresponds to each unique value in a column:
+  * Use `COUNT()` and `GROUP BY` clause
+    ```sql
+    SELECT publisher, COUNT(*) AS book_count
+    FROM Books
+    GROUP BY publisher;
     ```
