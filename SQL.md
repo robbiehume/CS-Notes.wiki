@@ -175,6 +175,9 @@
 ### **`COUNT()`**:
 * By default, COUNT will include duplicate values in the count. It essentially counts all rows for which there is a non-null value in the column
 * If only wanting to count the unique values in a column you can do `COUNT(DISTINCT <col_name>)`
+* Two ways to handle **NULL** values:
+  * `SELECT count(col_name)`: ignores the count of all the NULL values in the `col_name` column
+  * `SELECT COUNT(*)`: counts rows regardless of the NULL values
 * When doing a `COUNT()` on a query with a `GROUP BY`, it will give a count for each of the groups
  
 ### `SUM`:
