@@ -166,6 +166,8 @@
 * If only wanting to count the unique values in a column you can do `COUNT(DISTINCT <col_name>)`
 * When doing a `COUNT()` on a query with a `GROUP BY`, it will give a count for each of the groups
  
+### `SUM`:
+
 ### **`UNION`**:
 
 ### **`IN`**:
