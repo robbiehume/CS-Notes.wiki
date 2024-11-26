@@ -98,15 +98,21 @@
 ### **`LIKE`**:
 * On some RDBMS, LIKE is case-sensitive; on others it's not
 * Wildcard:
-  * _: exactly one character
-  * %: any number of characters
+  * `_`: exactly one character
+  * `%`: any number of characters
+* Examples
+  * ```sql
+    WHERE title LIKE '% %'  -- Ensure the title has more than one word
+    WHERE LOWER(title) NOT LIKE '%z%'  -- Exclude titles containing 'z' (case-insensitive)
+    ```
+
  
 ### **`CASE`**:
 * It's a conditional expression that allows you to perform logical checks and return different values based on the conditions 
   * It's similar to an if/else statement
 * It's typically used in the `SELECT`, `WHERE`, `ORDER BY`, or `HAVING` clauses to introduce conditional logic into your queries
 * Structure (`ELSE` is optional)
-  ```
+  ```sql
   -- Simple CASE Expression
   CASE expression
     WHEN value1 THEN result1
@@ -124,7 +130,7 @@
   END
   ```
 * Ex: check if there are any items
-  ```
+  ```sql
   SELECT 
     CASE 
       WHEN item_count > 0 THEN 'True'
@@ -206,7 +212,7 @@
   * They refer to the table from the outer query
   * Each subquery is processed one-by-one for each value in the outer query
   * You can even use them in the SELECT statement of the outer query
-    * ```
+    * ```sql
       SELECT name, (SELECT AVG(age) FROM cats c2 WHERE c2.name = c1.name)
       FROM cats c1
       ```
