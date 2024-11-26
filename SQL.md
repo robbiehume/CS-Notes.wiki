@@ -96,16 +96,38 @@
   * Ex: `LIMIT 10, 5`; gets 5 results starting at result 10 (or 9?)
 
 ### **`LIKE`**:
-* On some RDBMS, LIKE is case-sensitive; on others it's not
-* Wildcard:
-  * `_`: exactly one character
-  * `%`: any number of characters
-* Examples
+* On some RDBMS, `LIKE` is case-sensitive; on others it's not
+* **Wildcards**:
+  * `_`: matches exactly one character; `WHERE title LIKE '_arm'` ()
+    * ```sql
+      WHERE title LIKE '_arm'  -- Matches titles where a four-character word ends with "arm" (e.g., "Farm", "Harm")
+      ```
+  * `%`: matches zero or more characters
+    * ```sql
+      WHERE title LIKE '% %'  -- Ensure the title has more than one word (contains a space between one or more characters on both sides)
+      WHERE LOWER(title) NOT LIKE '%z%'  -- Exclude titles containing 'z' (case-insensitive)
+      ```
+  * `[]`: matches any single character within the brackets; 
+    * ```sql
+      WHERE title LIKE '[AB]%'  -- Matches titles starting with either "A" or "B"
+      ``` 
+* **Common use cases**:
   * ```sql
-    WHERE title LIKE '% %'  -- Ensure the title has more than one word
-    WHERE LOWER(title) NOT LIKE '%z%'  -- Exclude titles containing 'z' (case-insensitive)
-    ```
+    -- Search for substrings
+    SELECT * FROM users WHERE username LIKE '%john%';  -- Finds usernames containing "john" anywhere in the string
 
+    -- Starts with
+    SELECT * FROM employees WHERE name LIKE 'A%';  -- Finds names starting with "A
+
+    -- Ends with
+    SELECT * FROM products WHERE category LIKE '%tools';  -- Finds categories ending with "tools"
+
+    -- Search for a specific pattern
+    SELECT * FROM files WHERE filename LIKE 'report_2023_%.pdf';  -- Matches filenames starting with "report_2023_" and ending with ".pdf"
+    ```
+* **Performance Tips**:
+  * Avoid using `LIKE '%pattern%'` on large datasets as it prevents the use of indexes and can slow down queries.
+  * Consider using **full-text search** or indexed columns for better performance.
  
 ### **`CASE`**:
 * It's a conditional expression that allows you to perform logical checks and return different values based on the conditions 
