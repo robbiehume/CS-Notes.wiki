@@ -82,8 +82,24 @@
 
 ### **`GROUP BY`**:
 * It's used with aggregate functions and used in collaboration with the `SELECT` statement to arrange identical data into groups
-* Can use column numbers (1, 2, etc.) instead of names. The numbers correspond to the order of the columns in the select statement
+* Can use column numbers (1, 2, etc.) instead of names. The numbers correspond to the order of the columns in the `SELECT` statement
   * This is especially beneficial when a column in the select is an expression
+  * Only available in MySQL, PostgreSQL, and some other databases
+  * Ex: `1` refers to `CONCAT(publisher, ' Books')`:
+    ```sql
+    SELECT CONCAT(publisher, ' Books'), COUNT(*)
+    FROM Books
+    GROUP BY 1;
+    ```
+  * Since this isn't accepted across all databases, **column name aliases** may be better for consistency:
+    ```sql
+    SELECT CONCAT(publisher, ' Books') AS publisher_books, COUNT(*)
+    FROM Books
+    GROUP BY publisher_books;
+    ```
+* When you use a `GROUP BY`, all columns in the SELECT statement must either:
+  * Be part of the `GROUP BY` clause, or
+  * Be aggregated using an aggregate function (e.g., `COUNT`, `MAX`, `MIN`).
 * When doing a `COUNT()` on a query with a `GROUP BY`, it will give a count for each of the groups
 * For filtering a `GROUP BY` with an aggregate function, need to use `HAVING` instead of `WHERE`:
   * ```sql
