@@ -15,3 +15,5 @@
 * [Atlassian](https://www.atlassian.com/git)
     * Good git tutorials 
 * [Software Engineering Body of Knowledge](https://www.computer.org/education/bodies-of-knowledge/software-engineering)
+* [DZone](https://dzone.com/refcardz?sort=popular)
+  * Useful RefCards and posts 
