@@ -4,6 +4,7 @@ Welcome to the CS-Notes wiki!
 * [Code Visualizer](https://pythontutor.com/render.html#mode=display)
 * [Refactoring Resource](https://refactoring.com/catalog/)
 * [Code Smells Catalog](https://luzkan.github.io/smells/)
+* [DZone RefCards](https://dzone.com/refcardz?sort=popular)
 
 **Look into:**
 * Processes and threads 
