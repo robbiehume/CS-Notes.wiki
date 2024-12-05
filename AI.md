@@ -37,7 +37,12 @@
 * [15+ Rules For Crafting Effective GPT Chat Prompts](https://expandi.io/blog/chat-gpt-rules/)
 * [How to write an effective prompt (Zapier)](https://zapier.com/blog/gpt-prompt/)
 * [Past chat about preventing missed context; using checklists](https://chatgpt.com/share/7ca37269-5b70-4dda-8d1a-e92a6c1b198d)
-    * Use checklists to make sure it doesn't miss anything (can have it generate one or you can provide it one)
+  * Use checklists to make sure it doesn't miss anything (can have it generate one or you can provide it one)
+* Help avoid mistakes:
+  * Use clear explanation of the problem scope 
+  * Highlight key requirements
+  * Prompt for more clarification
+  * Give feedback as you notice issues 
 
 ## Parameters
 * [Playground with parameters (Zapier)](https://zapier.com/blog/openai-playground/)
