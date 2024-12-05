@@ -23,6 +23,7 @@
 
 
 ## Joins ([link](https://www.freecodecamp.org/news/sql-join-types-inner-join-vs-outer-join-example/))
+* <img src="https://github.com/user-attachments/assets/1f3f812d-b921-4a18-9b13-807967facffc" width="500">
 * The JOIN operator lets you combine related information from multiple tables into a new table
 * Inner join vs outer join
     * **Inner join**: `JOIN`; keeps only the rows from both tables that's related to each other (in the resulting table)
@@ -42,6 +43,7 @@
       ```
   * Should use table aliases if joining a table with itself
   * Can also do joins by having multiple tables in the FROM statement
+
 
 **Table alisases**:
 * ```sql
