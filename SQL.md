@@ -43,7 +43,10 @@
       ```
   * Should use table aliases if joining a table with itself
   * Can also do joins by having multiple tables in the FROM statement
-
+* **Cross Join**: produces a Cartesian product, combining each row from the first table with every row from the second table
+  * **Use**: you need every combination of rows from two tables
+* **Self Join**: joins a table to itself; same as an inner join with itself
+  * **Use**: you need to compare rows within the same table
 
 **Table alisases**:
 * ```sql
