@@ -203,7 +203,18 @@
  
 ### `SUM`:
 
-### **`UNION`**:
+### **`UNION`**: combines the results of two or more SELECT queries into a single result set
+* All duplicate rows are removed by default, unless you do `UNION ALL`
+* It requires all `SELECT` queries to have:
+  * The same number of columns
+  * Matching column data types in corresponding positions 
+* Ex:
+  * ```sql
+    SELECT name FROM Customers
+    UNION
+    SELECT name FROM Suppliers;
+    ```
+
 
 ### **`IN`**:
 * If you want to get rows that have certain values you can use IN instead of multiple `=` statements
