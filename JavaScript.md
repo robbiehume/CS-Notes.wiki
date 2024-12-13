@@ -21,7 +21,6 @@
 * Prototypes / classes: [link](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Using_classes)
 * OOP: [link](https://www.freecodecamp.org/news/how-javascript-implements-oop/)
 * Promises: [Demystifying JS Promises and `async`/`await`](https://blog.greenroots.info/series/javascript-promises)
-* `let` vs `var`
 * Default / named imports and exports: [link](https://stackoverflow.com/questions/36795819/when-should-i-use-curly-braces-for-es6-import)
 
 ## General notes
@@ -32,6 +31,7 @@
 * Semicolons are technically only needed before a line that starts with `[`, `(`, `/`, `+`, `-` or **IIFEs**
 
 ### `let` vs `var`: [link](https://stackoverflow.com/questions/762011/what-is-the-difference-between-let-and-var)
+* In modern JS, **always use `let` over `var`**
 * [Other link showing loop use case](https://dev.to/richardbray/why-the-var-and-let-keywords-shouldnt-be-used-interchangeably-3n07)
 * The main difference is scoping rules. Variables declared by `var` keyword are scoped to the immediate function body (hence the function scope) while `let` variables are scoped to the immediate enclosing block denoted by `{ }` (hence the block scope) 
 
