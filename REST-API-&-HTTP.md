@@ -9,12 +9,17 @@ Links
 ***
 
 ## **HTTP**
-* HTTP is stateless, every request is completely independent 
+* HTTP is stateless, each request is completely independent 
+  * Doesn't mean there's no state at all, just that it's usually stored on the client side 
+  * The server never relies on information from previous requests
 * Can think of HTTP as the "language" that the web server and web client use to communicate
 * HTTP is just based on human-readable text 
 * HTTP is an application layer protocol
 * HTTP responses aren't just web pages, in can also include:
     * JavaScript, JSON, images, video chunks, etc. 
+
+**Stateless meaning:**
+* Leonard Richardson and Sam Ruby described stateless systems best [when they wrote](https://books.google.com.pe/books?id=XUaErakHsoAC&pg=PA86&lpg=PA86&dq=Statelessness+means+#v=onepage&q=Statelessness%20means), “Statelessness means that every HTTP request happens in complete isolation. When the client makes an HTTP request, it includes all information necessary for the server to fulfill that request. The server never relies on information from previous requests. If that information was important, the client would have sent it again in this request.”
 
 **HTTP Methods:**
 * **GET**: retrieve data from a specified resource
