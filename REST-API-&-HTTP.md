@@ -18,8 +18,10 @@ Links
 * HTTP responses aren't just web pages, in can also include:
     * JavaScript, JSON, images, video chunks, etc. 
 
-**Stateless meaning:**
+**Stateless web apps:**
+* [Stateful vs Stateless Web App Design](https://blog.dreamfactory.com/stateful-vs-stateless-web-app-design)
 * Leonard Richardson and Sam Ruby described stateless systems best [when they wrote](https://books.google.com.pe/books?id=XUaErakHsoAC&pg=PA86&lpg=PA86&dq=Statelessness+means+#v=onepage&q=Statelessness%20means), “Statelessness means that every HTTP request happens in complete isolation. When the client makes an HTTP request, it includes all information necessary for the server to fulfill that request. The server never relies on information from previous requests. If that information was important, the client would have sent it again in this request.”
+* As for the REST APIs used in scalable web applications, Fielding describes a [“stateless constraint”](https://www.ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm#sec_5_1_3) that says: “Each request from client to server must contain all of the information necessary to understand the request, and cannot take advantage of any stored context on the server. Session state is therefore kept entirely on the client.”
 
 **HTTP Methods:**
 * **GET**: retrieve data from a specified resource
