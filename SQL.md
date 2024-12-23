@@ -12,6 +12,7 @@
 * Indexes
 * Stored procedures
 * CASE statement
+* VIEWs: virtual tables
 
 ## General
 * Always use single quotes (`'`) for strings to ensure compatibility across different SQL dialects
