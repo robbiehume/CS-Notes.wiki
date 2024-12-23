@@ -17,7 +17,8 @@
 6. [requests, urllib(3), & http modules](#requests-urllib3--http-modules)
 7. [Concurrent, asynchronous, multiprocessing](#concurrent-asynchronous-multiprocessing)
 9. [Performance / memory considerations](#performance--memory-considerations)
-8. [Misc.](#misc.)
+8. [`itertools`](#itertools)
+8. [Misc.](#misc)
 8. [Do specific things](#do-specific-things)
 
 
