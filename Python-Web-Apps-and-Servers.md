@@ -16,7 +16,7 @@
 # Django
 ## General
 * [Good tutorial](https://realpython.com/get-started-with-django-1/)
-* [Django docs tutorial](
+* [Django docs tutorial](https://docs.djangoproject.com/en/5.1/intro/overview/)
 
 ## Overview
 * Uses a design similar to MVC, called MVT (model, view, template)
