@@ -37,6 +37,7 @@
 * [Real Python](https://realpython.com)
 * [Python Like You Mean It](https://www.pythonlikeyoumeanit.com/intro.html)
 * [Python testing notes](https://github.com/robbiehume/CS-Notes/wiki/Testing#python-pytest)
+* [Python Cheatsheets](https://www.pythoncheatsheet.org/)
 ---
 
 
