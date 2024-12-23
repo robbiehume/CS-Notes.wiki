@@ -16,8 +16,9 @@
 5. [Add to google colab](#add-to-google-colab)
 6. [requests, urllib(3), & http modules](#requests-urllib3--http-modules)
 7. [Concurrent, asynchronous, multiprocessing](#concurrent-asynchronous-multiprocessing)
-8. [Do specific things](#do-specific-things)
 9. [Performance / memory considerations](#performance--memory-considerations)
+8. [Misc.](#misc.)
+8. [Do specific things](#do-specific-things)
 
 
 </details>
@@ -230,6 +231,12 @@
 * **Generator expressions** are preferred over **list comprehensions** when possible
   * Generator expressions produce values on-the-fly and are more memory-efficient and typically faster than list comprehensions, as it avoids creating an intermediate list
   * However, generator expressions can be **slower** than list comprehensions for **small datasets** due to the overhead of creating the iterator
+
+
+## `itertools`
+* `accumulate`
+  * d
+
 
 ## Misc.
 * `dis.dis()`: see what assembly calls are made for a python code snippet
