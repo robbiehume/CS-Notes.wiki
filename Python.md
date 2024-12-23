@@ -49,6 +49,8 @@
 * **pprint**: https://docs.python.org/3/library/pprint.html
 * [async python and databases article](https://techspot.zzzeek.org/2015/02/15/asynchronous-python-and-databases/)
 * `(var,)`
+* **pydantic**
+* **dataclass**
 
 ## General Notes
 * To make FIPS compliant, from hashlib use `sha256()` instead of `md5()`
@@ -235,8 +237,77 @@
 
 
 ## `itertools`
-* `accumulate`
-  * d
+**Note**: the `operator` module is used in some examples, but it is not necessary when using `itertools`
+* **`accumulate()`**: makes an iterator that returns the results of a function
+  * **itertools.accumulate(iterable[, func])**
+  * Passing a function
+    ```py
+    data = [1, 2, 3, 4, 5]
+    result = itertools.accumulate(data, operator.mul)
+    print(list(result))   # [1, 2, 6, 24, 120]
+    ```
+  * Without passing a function (defaults to summation)
+    ```py
+    result = itertools.accumulate(data)
+    print(list(result))   # [1, 3, 6, 10, 15]
+    ```
+* **`combinations()`**: takes an iterable and a integer. This will create all the unique combination that have `r` members
+  * **itertools.combinations(iterable, r)**
+    ```py
+    shapes = ['circle', 'triangle', 'square',]
+    result = itertools.combinations(shapes, 2)
+    print(list(result))   # [1, 2, 6, 24, 120]
+    ```
+* **`count()`**: makes an iterator that returns evenly spaced values starting with number start
+  * Similar to `range()`, but works for an infinite sequence (and is more memory efficient?)
+  * **itertools.count(start=0, step=1)**
+    ```py
+    for i in itertools.count(10,3):
+        print(i)
+        if i > 20:
+            break
+    # 10, 13, 16, 19, 22  (as individual lines)
+    ```
+* **`cycle()`**: cycles through an iterator endlessly
+  * **itertools.cycle(iterable)**
+    ```py
+    colors = ['red', 'orange', 'yellow', 'green']
+    for color in itertools.cycle(colors):
+        print(color)
+    # red, orange, yellow, green, red, orange, ...  (as individual lines)
+    ```
+* **`chain()`**: cycles through an iterator endlessly
+  * **itertools.cycle(iterable)**
+    ```py
+    colors = ['red', 'orange', 'yellow', 'green']
+    for color in itertools.cycle(colors):
+        print(color)
+    # red, orange, yellow, green, red, orange, ...  (as individual lines)
+    ```
+* **`islice()`**:
+  * Similar to index slicing (`[:x]`), but is more memory-efficient and can handle infinite and non-indexable iterables
+  * **itertools.islice(iterable, start, stop[, step])**
+    ```py
+    colors = ['red', 'orange', 'yellow', 'green']
+    for color in itertools.islice(colors, 2):
+        print(color)
+    # red, orange (as individual lines)
+    ```
+* **`permutations()`**:
+  * **itertools.permutations(iterable, r=None)**
+    ```py
+    alpha_data = ['a', 'b', 'c']
+    result = itertools.permutations(alpha_data)
+    list(result)  # [('a', 'b', 'c'), ('a', 'c', 'b'), ('b', 'a', 'c'), ('b', 'c', 'a'), ('c', 'a', 'b'), ('c', 'b', 'a')]
+    ```
+* **`product()`**: creates the Cartesian products from a series of iterables.
+  * **itertools.permutations(iterable, r=None)**
+    ```py
+    num_data = [1, 2, 3]
+    alpha_data = ['a', 'b', 'c']
+    result = itertools.product(num_data, alpha_data)
+    list(result)  # [(1, 'a'), (1, 'b'), (1, 'c'), (2, 'a'), (2, 'b'), (2, 'c'), (3, 'a'), (3, 'b'), (3, 'c')]
+    ```
 
 
 ## Misc.
