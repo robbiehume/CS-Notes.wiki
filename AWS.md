@@ -244,19 +244,19 @@ Pros and Cons of Severless:
 * Application Load Balancer (ALB) is primarily used for **HTTP(S) load balancing** across EC2 instances, containers, or Lambda functions, distributing traffic at Layer 7 (application layer)
 
 **Detailed Comparison:**
-| Feature                         | **API Gateway**                                   | **Application Load Balancer (ALB)**                  |
+| Feature                         | **API Gateway**                                   | **Application Load Balancer (ALB)**                 |
 |---------------------------------|---------------------------------------------------|-----------------------------------------------------|
-| **Primary Use Case**             | API management and microservices                  | Load balancing for web services and apps            |
-| **Protocol Support**             | REST, HTTP, WebSocket                             | HTTP, HTTPS                                         |
+| **Primary Use Case**            | API management and microservices                  | Load balancing for web services and apps            |
+| **Protocol Support**            | HTTPS (default), HTTP (internal communication)    | HTTP, HTTPS                                         |
 | **Routing**                     | Path, query, method, header-based                 | Path and host-based                                 |
-| **Lambda Integration**          | Direct, native                                    | Supports, but less direct                          |
+| **Lambda Integration**          | Direct, native                                    | Supports, but less direct                           |
 | **Rate Limiting**               | Built-in                                          | Not supported                                       |
 | **Authentication**              | Cognito, IAM, OAuth, custom                       | Basic (via WAF)                                     |
 | **WebSocket Support**           | Yes                                               | No                                                  |
 | **Cost**                        | Pay-per-request                                   | Pay-per-hour + usage                                |
-| **Latency**                     | Higher (due to transformations)                  | Lower                                               |
+| **Latency**                     | Higher (due to transformations)                   | Lower                                               |
 | **Caching**                     | Supported                                         | Not supported                                       |
-| **Best For**                    | Serverless, API management                        | Web traffic, container-based apps                  |
+| **Best For**                    | Serverless, API management                        | Web traffic, container-based apps                   |
 
 **When to Use API Gateway:**
 * **Serverless applications** (direct Lambda integration)
