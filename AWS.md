@@ -238,3 +238,38 @@ Pros and Cons of Severless:
   * Website and application caching: storing frequently access data to reduce database load and improve response time
   * Session caching: storing user session data for quick retrieval
   * Database query caching: caching results of common or compute-intensive queries to reduce database load
+
+## API Gateway vs ALB
+* API Gateway is designed for **API management**, handling complex API workflows, request validation, throttling, and security for microservices or serverless architectures.
+* Application Load Balancer (ALB) is primarily used for **HTTP(S) load balancing** across EC2 instances, containers, or Lambda functions, distributing traffic at Layer 7 (application layer)
+
+**Detailed Comparison:**
+| Feature                         | **API Gateway**                                   | **Application Load Balancer (ALB)**                  |
+|---------------------------------|---------------------------------------------------|-----------------------------------------------------|
+| **Primary Use Case**             | API management and microservices                  | Load balancing for web services and apps            |
+| **Protocol Support**             | REST, HTTP, WebSocket                             | HTTP, HTTPS                                         |
+| **Routing**                     | Path, query, method, header-based                 | Path and host-based                                 |
+| **Lambda Integration**          | Direct, native                                    | Supports, but less direct                          |
+| **Rate Limiting**               | Built-in                                          | Not supported                                       |
+| **Authentication**              | Cognito, IAM, OAuth, custom                       | Basic (via WAF)                                     |
+| **WebSocket Support**           | Yes                                               | No                                                  |
+| **Cost**                        | Pay-per-request                                   | Pay-per-hour + usage                                |
+| **Latency**                     | Higher (due to transformations)                  | Lower                                               |
+| **Caching**                     | Supported                                         | Not supported                                       |
+| **Best For**                    | Serverless, API management                        | Web traffic, container-based apps                  |
+
+**When to Use API Gateway:**
+* **Serverless applications** (direct Lambda integration)
+* **Complex API management** (rate limiting, authentication, request/response transformation)
+* **Microservices** needing unified API endpoints
+* **WebSockets** for real-time communication
+
+**When to Use ALB:**
+* **Load balancing** traffic to EC2, ECS, EKS, or Lambda
+* **Path/host-based routing** for microservices
+* **High-traffic, lower-cost** web services
+* **Simpler HTTP(S) applications** without advanced API features
+
+**Decision Points:**
+* Use **API Gateway** when you need **advanced API management, rate limiting, authentication, and request/response transformation**
+* Use **ALB** when you need **load balancing, path-based routing, and simple HTTP traffic distribution**
