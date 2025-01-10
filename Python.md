@@ -51,6 +51,10 @@
 * `(var,)`
 * **pydantic**
 * **dataclass**
+* `@property`: [Programiz link](https://www.programiz.com/python-programming/property)
+* Python classes / OOP: [Programiz link](https://www.programiz.com/python-programming/object-oriented-programming)
+  * [getters and setters](https://realpython.com/python-getter-setter/)
+* Duck typing
 
 ## General Notes
 * To make FIPS compliant, from hashlib use `sha256()` instead of `md5()`
@@ -142,6 +146,14 @@
     * Any changes to the actual object held in the parameter will change the original variable 
     * Any reassignment will not be reflected in the original variable 
 * When passing a variable of a mutable object (list, dict, set, classes, etc.), make sure that you pass a copy if you don't want the original variable object to be modified by any changes in the function 
+
+### Duck typing
+* Duck typing is a programming concept where the suitability of an object is determined by the presence of certain methods and properties, rather than the object's actual type
+* Instead of checking an object's type explicitly, code assumes that if it "quacks like a duck" (i.e., has the necessary behavior), it can be used in the desired context
+* Key points:
+  * Behavior over type: The focus is on what an object can do, not what class it belongs to.
+  * Flexibility: Allows functions to operate on any object that implements the expected interface, promoting reusable and adaptable code.
+  * Python's dynamic nature: Python commonly uses duck typing, enabling developers to write generic functions that work with various objects as long as they provide the required attributes or methods
 
 ### Dunder Methods (aka Magic Methods)
 * Dunder methods are methods that allow instances of a class to interact with the built-in functions and operators of the language
@@ -237,7 +249,10 @@
 
 
 ## `itertools`
+[itertools tutorial / documentation](https://www.pythoncheatsheet.org/modules/itertools-module)
+
 **Note**: the `operator` module is used in some examples, but it is not necessary when using `itertools`
+
 * **`accumulate()`**: makes an iterator that returns the results of a function
   * **itertools.accumulate(iterable[, func])**
   * Passing a function
