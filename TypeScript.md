@@ -15,7 +15,6 @@ Compiling / running:
   {
     "compilerOptions": {
       "target": "esnext", // choose which es version to compile to; defaults to es3
-      "watch": true,  // automatically re-compile when ts file is saved
       "lib": ["dom"]  // include typings for certain environments; the Dom allows TS to compile your code with all the native DOM classes 
     }
   } 
