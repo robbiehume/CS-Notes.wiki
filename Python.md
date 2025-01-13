@@ -25,8 +25,8 @@
 </details>
 
 #### Colab Notebooks
-* [Python General Notes and Tips/Tricks](https://colab.research.google.com/drive/1-o89-XytBzpIEQLEFa41k7CXh0TKYQMS?usp=sharing)
-* [Python Advanced Topics](https://colab.research.google.com/drive/1vbhfUD-MYFj2iBjREJvmQGAA1Cy_SNQr?usp=sharing)
+* [Python General Notes and Tips/Tricks](https://colab.research.google.com/drive/103NTYsXvZGw5h7X51AJNJ7VE97iWyXkd?usp=sharing)
+* [Python Advanced Topics](https://colab.research.google.com/drive/1IpPbFTDgGAjvtuUwTp1Mmd6LKdaVAPDY?usp=sharing)
 * [Python OOP/Classes](https://colab.research.google.com/drive/18XJfbamGfeGpd35Pjna8hsxyTKYO4A9_?usp=sharing)
 
 #### Links
