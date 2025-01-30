@@ -55,6 +55,7 @@
 * Python classes / OOP: [Programiz link](https://www.programiz.com/python-programming/object-oriented-programming)
   * [getters and setters](https://realpython.com/python-getter-setter/)
 * Duck typing
+* `contextlib.suppress()`
 
 ## General Notes
 * To make FIPS compliant, from hashlib use `sha256()` instead of `md5()`
