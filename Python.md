@@ -56,6 +56,7 @@
   * [getters and setters](https://realpython.com/python-getter-setter/)
 * Duck typing
 * `contextlib.suppress()`
+* `collections.defaultdict`
 
 ## General Notes
 * To make FIPS compliant, from hashlib use `sha256()` instead of `md5()`
