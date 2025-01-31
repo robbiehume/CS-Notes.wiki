@@ -12,7 +12,9 @@
   * Between the user and the web server
   * Between web servers and an internal platform layer, like application servers or cache servers
   * Between internal platform layer and database
-* Common use cases:
-  * Improving website performance
-  * 
-  * 
+* **Common use cases**:
+  * **Improving website performance**: it can distribute incoming web traffic among multiple servers, reducing the load on individual servers and ensuring faster response times for end users
+  * **Ensuring high availability and reliability**: by distributing the workload among multiple servers, load balancing helps prevent single points of failure
+  * **Scalability**: load balancing allows organizations to easily scale their infrastructure as traffic and demand increase
+    * Additional servers can be added to the load balancing pool to accommodate increased demand, without the need for significant infrastructure changes
+  
