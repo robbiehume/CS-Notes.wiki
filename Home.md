@@ -25,6 +25,7 @@ Welcome to the CS-Notes wiki!
 * [Program Characteristics](https://github.com/robbiehume/CS-Notes/wiki/Program-Characteristics)
 * [Programming Techniques](https://github.com/robbiehume/CS-Notes/wiki/Programming-Techniques)
 * [OOP notes](https://github.com/robbiehume/CS-Notes/wiki/OOP-notes)
+* [System Desgin](https://github.com/robbiehume/CS-Notes/wiki/System-Design)
 * [Software Design Patterns, Principles & Architectures](https://github.com/robbiehume/CS-Notes/wiki/Software-Design-Patterns,-Principles-&-Architectures)
 * [Clean Code (Uncle Bob Video Notes)](https://github.com/robbiehume/CS-Notes/wiki/Clean-Code-(Uncle-Bob))
 * [DSA / Code Complexity](https://github.com/robbiehume/CS-Notes/wiki/DSA-%5C-Code-Complexity)
