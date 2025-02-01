@@ -18,3 +18,20 @@
   * **Scalability**: load balancing allows organizations to easily scale their infrastructure as traffic and demand increase
     * Additional servers can be added to the load balancing pool to accommodate increased demand, without the need for significant infrastructure changes
   
+
+
+## Database Design
+**SQL = structured, strict, relational**
+* **Use SQL when**:
+  * Data is structured with complex relationships (e.g., banking, ERP)
+  * ACID compliance and consistency are critical
+  * Complex queries (joins, aggregations) are needed
+
+**NoSQL = scalable, flexible, distributed**
+* **Use NoSQL when**:
+  * Scalability and high availability matter (e.g., real-time apps, IoT)
+  * Data is semi-structured or schema is flexible
+  * You need fast, distributed storage (e.g., caching, big data)
+
+
+
