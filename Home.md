@@ -60,6 +60,7 @@ Welcome to the CS-Notes wiki!
     * [Tomcat](https://github.com/robbiehume/CS-Notes/wiki/Tomcat)
 * [SQL](https://github.com/robbiehume/CS-Notes/wiki/SQL)
 * [bash scripting](https://github.com/robbiehume/CS-Notes/wiki/Bash-Scripting)
+* [NoSQL](https://github.com/robbiehume/CS-Notes/wiki/NoSQL)
 * [PowerShell](https://github.com/robbiehume/CS-Notes/wiki/PowerShell)
 * [PHP](https://github.com/robbiehume/CS-Notes/wiki/PHP)
 * [C / C++](https://github.com/robbiehume/CS-Notes/wiki/C-&-Cpp-Notes)
