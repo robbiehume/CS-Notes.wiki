@@ -172,10 +172,17 @@
     try: 
       if !var:
         raise ExampleException
+      else:
+        // do work
     except Exception as err: 
       if type(err) == ExampleException:
         // handle exception
+    finally:
+      // always runs regardless (even if the other blocks have a return statement)
+      print('inside')
     ```
+  * The `finally` block always runs regardless, even if the other blocks have a return statement 
+    * If the `finally` block has a return also, it overwrites the return from the other block
 ### Emptiness / None check
 * `if not nums` is preferred and quicker than `if len(nums) == 0`
 * If need to explicitly check for `None`, need to do `if nums is None` 
