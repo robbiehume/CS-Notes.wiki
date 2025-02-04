@@ -156,6 +156,24 @@
   * Behavior over type: The focus is on what an object can do, not what class it belongs to.
   * Flexibility: Allows functions to operate on any object that implements the expected interface, promoting reusable and adaptable code.
   * Python's dynamic nature: Python commonly uses duck typing, enabling developers to write generic functions that work with various objects as long as they provide the required attributes or methods
+* Ex:
+  * ```py
+    def quack_and_walk(duck):
+        duck.quack()
+        duck.walk()
+
+    class Duck:
+        def quack(self):
+            print('Quack!')
+
+    class Person:
+        def quack(self):
+            print('I can quack like a duck!')
+
+    # Both objects work with quack because they implement quack()
+    quack(Duck())
+    quack(Person())
+    ```
 
 ### Dunder Methods (aka Magic Methods)
 * Dunder methods are methods that allow instances of a class to interact with the built-in functions and operators of the language
