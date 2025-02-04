@@ -164,6 +164,25 @@
 ### Generators:
 * [Generators (Real Python)](https://realpython.com/introduction-to-python-generators/#building-generators-with-generator-expressions)
 
+
+## Classes / OOP
+* To access the base class methods and attributes, you can use `super()`
+  * Ex: calls both display_info() functions
+    ```py
+    class Polygon:
+        def __init__(self, sides):
+            self.sides = sides
+
+        def display_info(self):
+            print("A polygon is a two dimensional shape with straight lines.")
+
+    class Triangle(Polygon):
+        def display_info(self):
+            print("A triangle is a polygon with 3 edges.")
+            super().display_info() # call the display_info() method of Polygon
+    ```
+
+
 ## requests, urllib(3), & http modules
 
 ### Newer / higher-level: `urllib3` vs `requests`
