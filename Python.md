@@ -196,6 +196,11 @@
 * `@staticmethod` decorator defines a class method as **static**. It doesn't take a self parameter
 
 
+## Files vs Modules vs Packages vs Classes
+### Python Files (`.py`)
+* A Python file (`.py`) contains Python code (functions, variables, classes, etc.)
+* It can be executed directly or imported as a module
+
 ## requests, urllib(3), & http modules
 
 ### Newer / higher-level: `urllib3` vs `requests`
