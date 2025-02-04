@@ -181,6 +181,19 @@
             print("A triangle is a polygon with 3 edges.")
             super().display_info() # call the display_info() method of Polygon
     ```
+* If you have an `__init__()` constructor in the child class, you need to call `super()` inside it so that it initializes the attributes from the parent class
+  * Ex: calls both display_info() functions
+    ```py
+    class Person:
+        def __init__(self, name):
+            self.name = name
+
+    class Student(Person):
+        def __init__(self, student_id):
+            self.student_id = student_id
+            super().__init__()  # instantiate the Person attributes
+    ```
+* `@staticmethod` decorator defines a class method as **static**. It doesn't take a self parameter
 
 
 ## requests, urllib(3), & http modules
