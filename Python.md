@@ -196,10 +196,37 @@
 * `@staticmethod` decorator defines a class method as **static**. It doesn't take a self parameter
 
 
-## Files vs Modules vs Packages vs Classes
+## Python Code Organization: Classes, Files, Modules, Packages, Libraries, Frameworks, and Imports
+* modules ⊆ packages ⊆ libraries ⊆ frameworks
 ### Python Files (`.py`)
-* A Python file (`.py`) contains Python code (functions, variables, classes, etc.)
+* A **Python file** (`.py`) contains Python code (functions, variables, classes, etc.)
 * It can be executed directly or imported as a module
+
+### Modules (single file)
+* A **module** is simply a Python file (`.py`) that can be imported into another Python file
+* Modules help organize and reuse code
+* Standard modules (like `math`, `os`) are built-in
+
+### Packages (directory with modules)
+* A **package** is a directory containing **multiple modules** and an `__init__.py` file (optional in Python 3.3+)
+* Helps **organize large projects**
+* Example Package Structure:
+  ```
+    my_project/
+    │── main.py
+    │── my_package/
+    │   │── __init__.py
+    │   │── module1.py
+    │   │── module2.py
+  ```
+
+### Libraries (Collection of Modules & Packages)
+* A collection of modules or packages that provide reusable functionality
+* Examples: requests, numpy, flask
+
+### Frameworks (Structured Library for a Purpose)
+* A structured collection of libraries and conventions that help build applications
+* Examples: Django (web development), Flask (web framework), PyTorch (machine learning)
 
 ## requests, urllib(3), & http modules
 
