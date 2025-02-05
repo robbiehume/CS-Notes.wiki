@@ -54,6 +54,7 @@
 * `@property`: [Programiz link](https://www.programiz.com/python-programming/property)
 * Python classes / OOP: [Programiz link](https://www.programiz.com/python-programming/object-oriented-programming)
   * [getters and setters](https://realpython.com/python-getter-setter/)
+  * `@abstractmethod`
 * `contextlib.suppress()`
 * `collections.defaultdict`
 
