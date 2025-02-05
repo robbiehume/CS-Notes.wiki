@@ -46,7 +46,6 @@
 
 ## Look into
 * **funcy**: https://funcy.readthedocs.io/en/stable/overview.html
-* **pprint**: https://docs.python.org/3/library/pprint.html
 * [async python and databases article](https://techspot.zzzeek.org/2015/02/15/asynchronous-python-and-databases/)
 * `(var,)`
 * **pydantic**
@@ -371,7 +370,8 @@
 ## Misc.
 * `dis.dis()`: see what assembly calls are made for a python code snippet
 * `timeit.timeit()` see how long a specific code snippet takes to run
-* [`mypy` package](https://mypy.readthedocs.io/en/stable/?utm_source=substack&utm_medium=email): does static type checking
+* [`mypy` package](https://mypy.readthedocs.io/en/stable/): does static type checking
+* **`pprint`**: https://docs.python.org/3/library/pprint.html
 
 ## Version features 
 ### 3.8
