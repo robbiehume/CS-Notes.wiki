@@ -1,5 +1,6 @@
 Links
 * [The 7 Most Important Software Design Patterns](https://learningdaily.dev/the-7-most-important-software-design-patterns-d60e546afb0e)
+* [Design Patterns Catalog](https://refactoring.guru/design-patterns/catalog)
 
 ---
 ## Comparison (low to high level)
