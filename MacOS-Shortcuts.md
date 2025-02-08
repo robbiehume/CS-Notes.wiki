@@ -1,0 +1,1 @@
+* Switch between windows of current application: `Cmd`+`` ` ``
