@@ -53,6 +53,7 @@ Welcome to the CS-Notes wiki!
     * [Vue](https://github.com/robbiehume/CS-Notes/wiki/Vue-Notes)
         * [Vue related packages (PrimeVue, Pinia, Axios)](https://github.com/robbiehume/CS-Notes/wiki/Vue-related-packages)
     * [React](https://github.com/robbiehume/CS-Notes/wiki/React-Notes)
+    * [Node.js & Express](https://github.com/robbiehume/CS-Notes/wiki/Node.js-&-Express)
     * [npm & Vite](https://github.com/robbiehume/CS-Notes/wiki/npm-&-vite-notes)
 * [TypeScript](https://github.com/robbiehume/CS-Notes/wiki/TypeScript)
 * [Java](https://github.com/robbiehume/CS-Notes/wiki/Java)
