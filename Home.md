@@ -6,9 +6,9 @@ Welcome to the CS-Notes wiki!
 * [Code Smells Catalog](https://luzkan.github.io/smells/)
 * [DZone RefCards](https://dzone.com/refcardz?sort=popular)
 
-**Look into:**
+**Dive further into:**
 * Processes and threads 
-* how nginx / apache work
+* how nginx / apache specifically work
 
 **Networking / Web**
 * [TCP / IP Notes](https://github.com/robbiehume/CS-Notes/wiki/TCP-%5C---IP-Notes)
@@ -74,6 +74,7 @@ Welcome to the CS-Notes wiki!
 * [vim notes](https://github.com/robbiehume/CS-Notes/wiki/vim-notes)
 * [Regular Expressions](https://github.com/robbiehume/CS-Notes/wiki/Regular-Expressions-(regex))
 * [MS Windows Shortcuts](https://github.com/robbiehume/CS-Notes/wiki/Microsoft-Windows-Shortcuts)
+* [MacOS Shortcuts](https://github.com/robbiehume/CS-Notes/wiki/MacOS-Shortcuts)
 * [Doxygen / LaTeX](https://github.com/robbiehume/CS-Notes/wiki/Doxygen-%5C-LaTeX)
 * [IDE Notes (VS Code, IntelliJ)](https://github.com/robbiehume/CS-Notes/wiki/IDE-Notes)
 * [Ansible](https://github.com/robbiehume/CS-Notes/wiki/Ansible)
