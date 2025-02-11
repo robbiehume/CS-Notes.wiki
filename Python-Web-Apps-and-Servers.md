@@ -14,5 +14,15 @@
 
 
 # [Django](./Django)
+### General
+* [Good tutorial](https://realpython.com/get-started-with-django-1/)
+* [Django docs tutorial](https://docs.djangoproject.com/en/5.1/intro/overview/)
+
+### Overview
+* Uses a design similar to MVC, called MVT (model, view, template)
+  * The **view** and **template** in Django’s MVT pattern make up the **view** in the MVC pattern of other web frameworks
+  * Although it’s based on the MVC pattern, Django handles the **controller** part itself
+    * There’s no need to define how the database and views interact, it’s all done for you
+* Benefits of Django: rapid development, provides extensive library (security, sessions, authentication, etc.), it's very scalable 
 
 # [Flask](./Flask)
