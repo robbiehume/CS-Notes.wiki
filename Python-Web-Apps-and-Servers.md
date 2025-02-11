@@ -37,6 +37,17 @@
   * Each app can have its own database, and it’ll have its own functions to control how it displays data to the user in HTML templates
   * Each app also has its own URLs as well as its own HTML templates, and static files, such as JavaScript and CSS
 
+### Files / commands
+* `django-admin start-project <project_name>`: creates a new project
+* `__init__.py`: tells Python to treat the directory
+* `asgi.py`/`wsgi.py`: they allow django to communicate with the web server; you don't have to deal with them yourself
+* `settings.py`: overall settings file
+* `urls.py`: used to configure URL routes
+  * This can be at the project- or app-level
+* `manage.py`: a special command line tool to do different things
+* `python manage.py startapp <app_name>` (run from within project): create a new app
+  * Then go into the project subdirectory (<proj_name>/<proj_name>) and add the app_name to `settings.py` `INSTALLED_APPS` list
+
 
 ## Components:
 * **Apps:** At the heart of every Django website is apps, which are small pieces of the project that make up the entire website
