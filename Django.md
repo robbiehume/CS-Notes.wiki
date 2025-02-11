@@ -70,9 +70,14 @@
 
   def hello_world(request):
     return HttpResponse('hello world')
+    # return render  # or you can render a template
   ```
 * Different modules:
   * HttpResponse
 
 ### `templates/`: holds different HTML templates (can be at the project or app level)
-* 
+* Can use blocks to extend templates and fill in variables
+  * `home.html` (extends a `base.html` template that already exists)
+    ```py
+    
+    ```
