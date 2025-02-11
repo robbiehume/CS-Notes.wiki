@@ -36,7 +36,38 @@
 
 ## Components:
 * **Apps:** At the heart of every Django website is apps, which are small pieces of the project that make up the entire website
-    * Apps typically contain some kind of database models, URLs, views, and other info about about a particular part of the website
+  * Apps typically contain some kind of database models, URLs, views, and other info about about a particular part of the website
 * **Views:** functions that are in charge of processing a users request when they visit a certain URL or endpoint on the website.
 * **URL Routing:** to handle URL routing in a Django app, you create URL patterns in a list and attach different paths to those views
-    * This is how Django knows which view to fire off when a user visits a URL on the website
+  * This is how Django knows which view to fire off when a user visits a URL on the website
+
+## Files
+### `urls.py`: URL paths mapped to different views
+* This can be at the project- or app-level
+* project-level (`my_project/my_project/urls.py`)
+  ```py
+  from django.contrib import admin
+  from django.urls import path, include
+  
+  urlpatterns = [
+    path('admin/', admin.site.urls),
+    path('', include('my_app.urls')) # this will forward all URLs that start with / to the my_app urls.py and be routed from there
+  ]
+  ```
+* app-level (`my_project/my_app/urls.py`)
+  ```py
+  from django.urls import path
+  from . import views  # gets all the local views
+  
+  urlpatterns = [
+    path('', views.hello_world, name='hello')  # this will map / to the views.hello_world() function
+  ]
+  ```
+
+### `views.py`: handle different URL paths
+* ```py
+  def hello_world(request):
+    return HttpResponse('hello world')
+  ```
+* Different modules:
+  * HttpResponse
