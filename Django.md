@@ -77,7 +77,11 @@
 
 ### `templates/`: holds different HTML templates (can be at the project or app level)
 * Can use blocks to extend templates and fill in variables
-  * `home.html` (extends a `base.html` template that already exists)
+  * `home.html` (extends a `base.html` template that already exists: [link](https://pastebin.com/AMzZVL12))
     ```py
-    
+    {% extends 'base.html' %} 
+    {% block title %} Home Page {% endblock%}
+    {% block content %}
+      <p>this is the home page</p>
+    {% endblock %}
     ```
