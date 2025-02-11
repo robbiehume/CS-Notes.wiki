@@ -43,7 +43,9 @@ Welcome to the CS-Notes wiki!
 
 **Languages**
 * [Python](https://github.com/robbiehume/CS-Notes/wiki/Python)
-    * [Python Web Apps and Servers (Django & Flask)](https://github.com/robbiehume/CS-Notes/wiki/Python-Web-Apps-and-Servers)
+    * [Python Web Apps and Servers](https://github.com/robbiehume/CS-Notes/wiki/Python-Web-Apps-and-Servers)
+        * [Django](https://github.com/robbiehume/CS-Notes/wiki/Django)
+        * [Flask](https://github.com/robbiehume/CS-Notes/wiki/Flask)
     * [pandas](https://github.com/robbiehume/CS-Notes/wiki/pandas-Notes)
 * [HTML](https://github.com/robbiehume/CS-Notes/wiki/HTML)
 * [CSS](https://github.com/robbiehume/CS-Notes/wiki/CSS) 
