@@ -43,7 +43,7 @@
 
 ## Files
 ### `urls.py`: URL paths mapped to different views
-* This can be at the project- or app-level
+* This can be at the project or app level
 * project-level (`my_project/my_project/urls.py`)
   ```py
   from django.contrib import admin
@@ -66,8 +66,13 @@
 
 ### `views.py`: handle different URL paths
 * ```py
+  from django.shortcuts import render, HttpResponse
+
   def hello_world(request):
     return HttpResponse('hello world')
   ```
 * Different modules:
   * HttpResponse
+
+### `templates/`: holds different HTML templates (can be at the project or app level)
+* 
