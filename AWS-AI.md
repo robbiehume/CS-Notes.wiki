@@ -3,7 +3,6 @@
 
 ## Definitions
 * **Foundational Model (FM)**: a large, general-purpose model that is pre-trained on diverse datasets that can be fine-tuned for downstream tasks
-* **Retrieval augmented generation (RAG)**: the process of improving the quality and consistency of LLMs by referencing an external knowledge base that is outside of the LLM's training data sources
 * **Fine-tuning**: the process to further train and refine a pre-trained LLM on a smaller, targeted dataset
 * **Reinforcement learning**: a technique to train an ML model to achieve a goal and maximize cumulative reward
   * It uses a trial-and-error process and a reward-based system
@@ -12,6 +11,9 @@
   * Widely used for image classification and NLP (models like BERT and GPT)
   * It can appear on the exam as a general ML concept
   * Fine-tuning is a specific kind of transfer learning
+* **F1 score**: used to evaluate a model's accuracy for binary classification
+  * F1 scores use precision and recall to evaluate how accurate a model correctly classifies the correct class
+  * You **cannot** use the F1 score to assess the performance of an FM for text generation
 ### AI model issues
 * **Not enough training time**: leads to low accuracy on both the training data and testing data
 * **Underfitting**: when the model does not identify the relationships in the training data
@@ -20,6 +22,22 @@
 ### Tradeoffs of customizing an FM
 * **Higher cost**, **higher implementation complexity**
 
+## GenAI Concepts
+**Tokenization**: converting raw text into a sequence of tokens
+* Word-based tokenization: text is split into individual words
+* Subword tokenization: some words can be split too (helpful for long words)
+* Can experiment at https://platform.openai.com/tokenizer
+**Context Window**: the number of tokens an LLM can consider when generating text
+* The larger the context window, the more information and coherence
+* Large context windows require more memory and processing power
+* **It should be the first factor to look at when considering a model**
+**Embeddings**: create vectors (array of numerical values) out of text, images, or audio
+* Vectors have a high dimensionality to capture many features for one input token, such as semantic meaning, syntactic role, sentiment
+* **Embedding models are great for powering search applications**
+* Words (tokens) that have a semantic relationship have similar embeddings
+* Two ways to visualize embeddings:
+  * Dimensionality reduction of word embeddings to 2D and graph them
+  * Color visualization of vectors (tokens that have similar colors are semantically similar)
 
 ## ML development pipeline
 ### [Data collection](https://docs.aws.amazon.com/wellarchitected/latest/machine-learning-lens/data-collection.html)
@@ -108,7 +126,6 @@
 * **Effect**: expands knowledge and domain expertise but does not necessarily improve instruction-following ability
 * **Example**: training a general LLM on medical textbooks to enhance medical terminology comprehension
 
-
 ## Evaluating a model in Amazon Bedrock
 * Need to evaluate a model for quality control
 * Bedrock comes with some built-in task types:
@@ -121,12 +138,72 @@
 * Scores can be calculated automatically by a judge model 
   * Or you can do manual human evaluation 
 ### Automated Metrics to Evaluate an FM
-#### Recall-Oriented Understudy for Gisting Evaluation (ROUGE): 
-* A metric that you can use to evaluate the quality of text summarization and text generation * You **can** use ROUGE to assess the performance of an FM for text generation
-#### F1 score: 
-* Can use the F1 score to evaluate a model's accuracy for binary classification
-* F1 scores use precision and recall to evaluate how accurate a model correctly classifies the correct class
-* You **cannot** use the F1 score to assess the performance of an FM for text generation
+#### ROUGE: Recall-Oriented Understudy for Gisting Evaluation
+* A metric that you can use to evaluate the quality of text summarization and text generation 
+* You can use ROUGE to assess the performance of an FM for text generation
+* **ROUGE-N**: measure the number of matching n-grams between a reference text and the generated text
+  * Check how many n words match between them
+* **ROUGE-L**: longest common sub-sequence between reference and generated text
+#### BLEU: Bilingual Evaluation Understudy
+* Slightly more advanced than ROUGE
+* Evaluate the quality of generated text, especially for translations
+* Considers both precision and penalizes for too much brevity
+* Looks at a combination of n-grams (1, 2, 3, 4)
+#### BERTScore: Bidirectional Encoder Representations from Transformers
+* Looks at the semantic similarity (the actual meaning) between generated text
+* Uses pre-trained BERT models to compare contextualized embeddings of both texts and computes the cosine similarity between them
+* It's capable of capturing more nuance between the texts
+#### Perplexity
+* Looks at how well the model predicts the next token (lower is better)
+
+### Business Metrics To Evaluate a Model On
+* **User Satisfaction**: gather users' feedback and assess their satisfaction with the model responses (e.g. user satisfaction for an e-commerce platform)
+* **Average Revenue Per User (ARPU)**: average revenue per user attributed to the GenAI app (e.g. monitor e-commerce user base revenue)
+* **Cross-Domain Performance**: measure the model's ability to perform across different domain tasks (e.g. monitor multi-domain e-commerce platform)
+* **Conversion Rate**: generate recommended desired outcomes such as purchases (e.g. optimizing e-commerce platform for higher conversion rate)
+* **Efficiency**: evaluate the model's efficiency in computation, resource utilization, etc. (e.g. improve production line efficiency)
+
+## RAG & Knowledge Base in Bedrock
+### RAG: Retrival-Augmented Generation
+* RAG is the process of improving the quality and consistency of LLMs by referencing an external data source (knowledge base) that is outside of the LLM's training data sources (e.g. in S3)
+* Bedrock takes care of creating Vector Embeddings of your data in a database of your choice
+* An augmented prompt gets sent to the LLM as a combination of the query and retrieval text together
+  * **Augmented prompt** = **query** (original prompt) + **retrieval text** (data from knowledge base vector embeddings)
+* **Use cases**:
+  * Customer service chat bot
+    * Knowledge base: products, features, specifications, troubleshooting guides, and FAQs
+    * RAG application: chat bot that can answer customer queries 
+  * Legal research and analysis
+    * Knowledge base: laws, regulations, case precedents, legal opinions, and expert analysis 
+    * RAG application: chat bot that can provide relevant information for specific legal queries
+  * Healthcare question answering
+    * Knowledge base: diseases, treatments, clinical guidelines, research papers, patients, etc.
+    * RAG application: chat bot that can answer complex medical queries 
+
+### RAG Vector Embeddings 
+* Multiple parts that come together: knowledge base --> document chunks --> embeddings model --> vector database
+* The **knowledge base** (e.g. docs in S3) are broken into **chunks** and sent through an embeddings model (e.g. Titan, Cohere) which vectorize the data and store it in a **vector database** (OpenSearch, Aurora, MongoDB, Redis, Pinecone)
+
+### RAG Vector Database Types
+* The exam may ask to choose which type is best for a specific situation
+#### Preferred choices, great because they're great performance
+* Amazon OpenSearch Service: search & analytics database
+  * Real-time similarity queries; stores millions of vector embeddings
+  * Offers scalable index management and fast nearest-neighbor (kNN) search capability
+* Amazon DocumentDB (with MongoDB compatibility): NoSQL database
+  * Real-time similarity queries; stores millions of vector embeddings
+#### Relational DBs
+* **Amazon Aurora**: relational database, proprietary on AWS
+* **Amazon RDS for PostgreSQL**: relational database, open-source
+#### Graph DB
+* Amazon Neptune
+
+### RAG Data Sources
+* Amazon S3
+* Confluence
+* Microsoft SharePoint
+* Salesforce
+* Web pages (your website, social media feed, etc.)
 
 ## Cloud Services
 ### [Amazon Inspector](https://docs.aws.amazon.com/inspector/latest/user/what-is-inspector.html)
@@ -174,9 +251,13 @@
 * This is the most suitable solution for a company that does not want to train or manage ML models for image generation
 * Out-of-the box features: RAG, LLM Agents, etc.
 ### Guardrails for Amazon Bedrock
-* Helps you control the content that is generated by Amazon Bedrock
+* Helps you control the interaction between users and FMs
+* Can filter undesireable and harmful content
+* Can remove PII
+* Can reduce hallucinations
 * Can be used to ensure that the content aligns with safety and compliance policies
-* Can also be used to to avoid specific topics, filter harmful content, and monitor user inputs for violations
+* You have the ability to create multiple Guardrails and monitor and analyze user inputs that can violate the Guardrails
+
 
 ### Amazon Titan
 * High-performance FM from AWS
