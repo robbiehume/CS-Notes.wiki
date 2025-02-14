@@ -485,6 +485,9 @@
 * Suitable for offline processing when data can be processed in batches
 * It can support processing times of days
 
+### [SageMaker Canvas](https://aws.amazon.com/sagemaker-ai/canvas/?utm_source=chatgpt.com)
+* Can build, evaluate, and deploy ML models without writing any code
+* Can also be used in coordination with Bedrock to fine-tune and deploy language models
 
 ## Other AI Services
 ### [Amazon Rekognition](https://docs.aws.amazon.com/rekognition/latest/dg/what-is.html)
