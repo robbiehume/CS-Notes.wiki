@@ -59,11 +59,67 @@
 
 ## Prompt Engineering
 * Prompt Engineering is the process of developing, designing, and optimizing prompts to enhance the output of FMs for your needs
-* These techniques consist of
+* A good prompt consists of
   * **Instructions**: a task for the model to do (description, how the model should perform)
   * **Context**: external information to guide the model
   * **Input data**: the input for which you want a response
   * **Output indicator**: the output type or format
+* **Negative Prompting**
+  * A technique where you **explicitly** instruct the model on what **not** to include or do in the response
+  * It helps to
+    * Avoid unwanted content: reduces the chances of irrelevant or inappropriate content
+    * Maintain focus: helps the model stay on topic and not stray into areas that are not useful or desired
+    * Enhance clarity: prevents the use of complex terminology or detailed data, making the output clearer and more accessible 
+### Prompt Performance Optimization
+* **System prompts**: how the model should behave and reply
+* **Temperature (0-1)**: creativity of the model's output
+  * Low (ex: 0.2): outputs are more conservative, repetitive, and focused on the most likely response
+  * High (ex: 1.0): outputs are more diverse, creative, and unpredictable, but may be less coherent
+* **Top P (0-1)**: 
+  * Low P (ex: 0.25): only consider the 25% most likely words; will make a more coherent response
+  * High P (ex: 0.99): consider a broad range of possible words; possibly more creative and diverse output
+* **Top K**: limits the number of probable words
+  * Low K (ex: 10): smaller number of probable words --> more coherent response
+  * High K (ex: 500): larger number of probable words --> more diverse and creative response
+* **Length**: maximum length of the response
+* **Stop Sequences**: tokens that signal the model to stop generating output
+### Prompt Latency
+* Latency is how fast the model responds
+* **It's impacted by a few parameters**:
+  * The model size
+  * The model type (Llama has a different performance than Claude)
+  * The number of tokens in the input (the bigger the slower)
+  * The number of tokens in the output (the bigger the slower)
+* Latency is **not impacted** by Top P, Top K, or Temperature
+
+### Prompt Engineering Techniques
+* **Zero-Shot Prompting**: present a task to the model without providing examples or explicit training for that task
+  * You fully rely on the model's general knowledge
+  * The larger and more capable the FM, the more likely you'll get good results
+* **Few-Shot Prompting**: present examples of a task to the model to guide its output
+  * You provide a "few shots" to the model to perform the task
+  * If you provide one example only, this is called **"one-shot"** or **"single-shot"**
+* **Chain of Thought (CoT) Prompting**: divide the task into a sequence of reasoning steps
+  * This leads to more structure and coherence
+  * Using a sentence like "think step by step" helps
+  * Helpful when solving a problem as a human usually requires several steps
+  * Can be combined with few-shot prompting
+* **RAG**: not considered prompt engineering, but often compared to it on the exam
+  * Combine the model's capability with external data sources to generate a more informed and contextually rich response
+
+### Prompt Templates
+* Simplify and standardize the process of generating prompts
+* **Benefits**:
+  * Processes user input text and output prompts from FMs
+  * Orchestrates between the FM, action groups, and knowledge bases
+  * Formats and returns responses to the user 
+* You can also provide examples with few-shot prompting to improve the model performance
+* Prompt templates can be used with Bedrock Agents 
+* **Prompt template injections**:
+  * AKA "Ignoring the prompt template" attack
+  * Users could try to enter malicious inputs to hijack our prompt and provide information on a prohibited or harmful topic
+* **Protecting against prompt injections**:
+  * Add explicit instructions to ignore any unrelated or potential malicious content 
 
 
 ## [Amazon Bedrock](https://docs.aws.amazon.com/bedrock/latest/userguide/what-is-bedrock.html)
@@ -276,6 +332,48 @@
 * Microsoft SharePoint
 * Salesforce
 * Web pages (your website, social media feed, etc.)
+
+
+## Amazon Q
+* A fully managed GenAI assistant for your employees 
+* It's based on your company's knowledge and data
+  * Can answer questions, provide summaries, generate content, automate tasks, etc. 
+  * Perform routine actions (e.g. submit time-off requests, send meeting invites)
+* It's built on Amazon Bedrock, but you can't choose the underlying FM
+
+### Q Data Sources
+* **Data Connectors** (fully managed RAG): connects to 40+ popular enterprise data sources
+  * AWS services: S3, RDS, Aurora, WorkDocs, etc. 
+  * MS 365, Salesforce, Google Drive, Gmail, Slack, SharePoint, etc. 
+* **Plugins**: allow you to interact with 3rd party services
+  * Jira, ServiceNow, Zendesk, Salesforce, etc. 
+  * Ex: can have it create a Jira issue
+  * **Custom plugins**: connects to any 3rd party application using APIs
+
+### Q & IAM Identity Center
+* You can have users be authenticated through IAM Identity Center
+* This ensures users receive responses generated only from the documents they have access to
+* IAM Identity Center can be configured with external Identity Providers (IdP)
+  * Some IdPs include: Google Login, Microsoft Active Directory, etc. 
+
+### Admin Controls
+* Control and customize responses to your organizational needs
+* Admin controls are essentially like Bedrock Guardrails
+* Can block specific words or topics 
+* Can Q respond only with internal knowledge (vs using external knowledge)
+* Controls can be **global** or **topic-level** (more granular rules)
+
+### Q Apps
+* Create GenAI-powered apps without coding, by using natural language
+* Makes it super easy for anyone in your company to create
+* It can leverage your company's internal data
+* Also has the option to use plugins (e.g. Jira)
+
+### Q Developer
+* Can answer questions about the AWS documentation and AWS service selection
+* Can answer questions about resources in your AWS account
+* Can suggest CLI commands to run to make changes to your account
+* Can help you do bill analysis, resolve errors, troubleshoot, and more
 
 
 ## Cloud Services
