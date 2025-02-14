@@ -200,11 +200,104 @@
     * Predict any occluded part form all available parts 
   * After solving the pre-text tasks, we have a model trained that can solve our end goal: "downstream tasks"
 
-### Reinforcement Learning
-* An agent interacts with an environment and learns to make decisions by receiving rewards or penalties 
+### Reinforcement Learning (RL)
+* A type of ML where an agent interacts with an environment and learns to make the maximal decisions by receiving rewards or penalties 
+* Good YouTube channel: [channel](https://www.youtube.com/@aiwarehouse), [video](https://youtu.be/2tamH76Tjvw)
+* Key concepts: 
+  * Agent: the learner or decision-maker
+  * Environment: the external system the agent interacts with 
+  * Action: the choices made by the agent
+  * Reward: the feedback from the environment based on the agent's actions 
+  * State: the current situation of the environment 
+  * Policy: the strategy the agent uses to determine actions based on the state 
+* How does RL work?
+  * Learning Process
+    * The Agent observes the current State of the Environment
+    * It selects an Action based on its Policy
+    * The environment transitions to a new State and provides a Reward
+    * The Agent updates its Policy to improve future decisions
+  * Goal: Maximize cumulative reward over time
+* Example: RL in action
+  * Scenario: training a robot to navigate a maze
+  * Steps: robot (Agent) observes its position (State)
+    * Chooses a direction to move (Action)
+    * Receives a reward (-1 for taking a step, -10 for hitting a wall, +100 for going to the exit)
+    * Updates its Policy based on the Reward and new position
+  * Outcome: the robot learns to navigate the maze efficiently over time
+* Applications of RL
+  * Gaming – teaching AI to play complex games (e.g., Chess, Go)
+  * Robotics – navigating and manipulating objects in dynamic environments
+  * Finance – portfolio management and trading strategies
+  * Healthcare – optimizing treatment plans
+  * Autonomous Vehicles – path planning and decision-making
 
 ### RLHF: Reinforcement Learning from Human Feedback
+* Use human feedback to help ML models to self-learn more efficiently
+* **RLHF significantly enhances the model performance**
+* In RL there's a reward function. In RLHF, human feedback is incorporated in the reward function, to be more aligned with human goals, wants, and needs 
+  * First the model's responses are compared to human's responses 
+  * Then, a human assesses the quality of the model's responses 
+* RLHF is used thought GenAI applications including LLM models
+* Ex: grading text translations from "technically correct" to "human"
+* **For the AWS exam, mostly focus on knowing the 4 steps of RLHF below**
+* Example of how RLHF works: internal company knowledge chatbot
+  * Data collection
+    * Set of human-generated prompts and responses are created
+    * “Where is the location of the HR department in Boston?”
+  * Supervised fine-tuning of a language model
+    * Fine-tune an existing model with internal knowledge
+    * Then the model creates responses for the human-generated prompts
+    * Responses are mathematically compared to human-generated answers
+  * Build a separate reward model
+    * Humans can indicate which response they prefer from the same prompt
+    * The reward model can now estimate how a human would prefer a prompt response
+  * Optimize the language model with the reward-based model
+    * Use the **reward model** as a reward function for RL
+    * This part can be fully automated
 
+## Model Fit, Bias, and Variance
+
+<img src="https://github.com/user-attachments/assets/f2f0c99d-8b25-4d08-9b06-9d9e136d815a" width="400">
+
+### Model Fit
+* In case your model has poor performance, you need to look at its fit
+* **Overfitting** (high variance): model performs well on the training data but doesn't perform well on the evaluation data
+  * This can lead to high variance score
+* **Underfitting** (high bias): model performs poorly on training data
+  * Could be a problem of having model too simple or poor data features
+* What you want is a balance fit: neither overfitting or undercutting
+
+### Bias (high = underfitting)
+* The difference or error between the predicted and actual value
+* Occurs due to the wrong choice in the ML process 
+* High bias: means the model doesn't closely match the training data
+  * Ex: linear regression function on a non-linear dataset
+  * Considered as underfitting
+* Reducing the bias
+  * Use a more complex model 
+  * Or increase the number of features 
+
+### Variance (high = overfitting)
+* How much the performance of a model changes if trained on a different dataset that has a similar distribution 
+* High variance: means the model is very sensitive to changes in the training data
+  * This is occurs when overfitting: performs well on training data, but poorly on unseen test data
+* Reducing the variance
+  * Use feature selection: consider less features (only the important ones)
+  * Split the training and test data multiple times    
+
+## Model Evaluation
+### Confusion Matrix
+  * <img src="https://github.com/user-attachments/assets/88b08eb2-3d59-4580-a8ce-e1e21020e19c" width="250">
+* Uses true positives (TP) and negatives (TN), false positives (FP) and negatives (FN)
+* Metrics
+  * **Precision** – Best when false positives are costly
+    * `Precision = TP / (TP + FP)`
+  * **Recall** – Best when false negatives are costly
+    * `Recall = TP / (TP + FN)`
+  * **F1 Score** – Best when you want a balance between precision and recall, especially in imbalanced datasets
+    * `F1 = (2 * Precision * Recall) / (Precision + Recall)`
+  * **Accuracy** (rarely used) – Best for balanced datasets
+    * `Accuracy = (TP + TN) / (TP + TN + FP + FN`
 
 ## Prompt tips
 * [OpenAI prompt engineering tips](https://platform.openai.com/docs/guides/prompt-engineering)
