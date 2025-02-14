@@ -21,13 +21,30 @@
 * [Recombee](https://www.recombee.com/)
 * [Write Seed](https://writeseed.com/)
 
-
 ## Look into
 * RAG: [link](https://blogs.nvidia.com/blog/what-is-retrieval-augmented-generation/)
 * LoRA
 * CoT
 * CUDA
 * DSPy: [link](https://medium.com/aiguys/prompt-engineering-is-dead-dspy-is-new-paradigm-for-prompting-c80ba3fc4896)
+
+## Overview
+### What is AI
+* AI is a broad field for the development of intelligent systems capable of performing tasks that typically require human intelligence:
+  * Perception
+  * Reasoning
+  * Learning
+  * Problem solving
+  * Decision making
+* AI is an umbrella term for various techniques
+
+### AI Components 
+* **Data Layer**: collect vast amounts of data
+* **ML Framework and Algorithm Layer**: data scientists and engineers work together to understand use cases, requirements, and frameworks that can solve them
+* **Model Layer**: implement a model and train it
+  * We have the structure, parameters and functions, and set an optimizer function
+* **Application Layer**: how to serve the model and its capabilities to users
+
 
 
 ## Prompt tips
@@ -46,3 +63,4 @@
 
 ## Parameters
 * [Playground with parameters (Zapier)](https://zapier.com/blog/openai-playground/)
+
