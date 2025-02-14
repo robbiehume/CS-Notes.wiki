@@ -298,15 +298,15 @@
 * An augmented prompt gets sent to the LLM as a combination of the query and retrieval text together
   * **Augmented prompt** = **query** (original prompt) + **retrieval text** (data from knowledge base vector embeddings)
 * **Use cases**:
-  * Customer service chat bot
+  * Customer service chatbot
     * Knowledge base: products, features, specifications, troubleshooting guides, and FAQs
-    * RAG application: chat bot that can answer customer queries 
+    * RAG application: chatbot that can answer customer queries 
   * Legal research and analysis
     * Knowledge base: laws, regulations, case precedents, legal opinions, and expert analysis 
-    * RAG application: chat bot that can provide relevant information for specific legal queries
+    * RAG application: chatbot that can provide relevant information for specific legal queries
   * Healthcare question answering
     * Knowledge base: diseases, treatments, clinical guidelines, research papers, patients, etc.
-    * RAG application: chat bot that can answer complex medical queries 
+    * RAG application: chatbot that can answer complex medical queries 
 
 ### RAG Vector Embeddings 
 * Multiple parts that come together: knowledge base --> document chunks --> embeddings model --> vector database
@@ -370,13 +370,51 @@
 * Also has the option to use plugins (e.g. Jira)
 
 ### Q Developer
-* Can answer questions about the AWS documentation and AWS service selection
-* Can answer questions about resources in your AWS account
-* Can suggest CLI commands to run to make changes to your account
-* Can help you do bill analysis, resolve errors, troubleshoot, and more
+* Chatbot:
+  * Can answer questions about the AWS documentation and AWS service selection
+  * Can answer questions about resources in your AWS account
+  * Can suggest CLI commands to run to make changes to your account
+  * Can help you do bill analysis, resolve errors, troubleshoot, and more
+* Code companion
+  * Helps you code new applications (similar to GitHub Copilot)
+  * Can provide real-time code suggestions and security scans 
+  * Also provides a software agent that can implement features, generate documentation, and bootstrap new projects (boilerplate code)
+  * It integrates with multiple different IDEs
+
+### Q for AWS Services
+* **Q for Quicksight**
+  * **Amazon QuickSight** is used to visualize your data and create dashboards about them
+  * Instead you can use Amazon Q to:
+    * Create executive summaries of your data
+    * Ask and answer questions about your data
+    * Then generate and edit visuals for your dashboards
+* **Q for EC2**
+  * Q can provide guidance and suggestions for EC2 instance types that are best suited for your new workload
+  * You can provide requirements using natural language to get even more suggestions or ask for advice by providing other workload requirements 
+* **Q for Chatbot**
+  * **AWS Chatbot** is a way for you to deploy an AWS Chatbot in a Slack or MS Teams channel that knows about your AWS account
+    * It can troubleshoot issues, receive notifications for alarms, security findings, billing alerts, and create support requests
+  * You can access Amazon Q directly in AWS Chatbot to accelerate understanding of AWS services, troubleshoot issues, and identify remediation paths
+* **Q for Glue**
+  * **AWS Glue** is an ETL (Extract, Transform, & Load) service used to move data across places
+  * Amazon Q for Glue can help with:
+    * **Chat**:
+      * Answer general questions about Glue
+      * Provide links to the documentation
+    * **Data integration code generation**:
+      * Answer questions about AWS Glue ETL scripts
+      * Generate new code 
+    * **Troubleshoot**:
+      * Understand errors in AWS Glue jobs
+      * Provide step-by-step instructions, to find the root cause and resolve your issues
 
 
 ## Cloud Services
+### [PartyRock](https://partyrock.aws)
+* GenAI app-building playground (powered by Amazon Bedrock)
+* Allows you to experiment creating GenAI apps with various FMs (no coding or AWS account required)
+* UI is similar to Amazon Q Apps (with less setup and no AWS account required)
+
 ### [Amazon Inspector](https://docs.aws.amazon.com/inspector/latest/user/what-is-inspector.html)
 * Is a vulnerability management service that continuously scans workloads for software vulnerabilities and unintended network exposure
 * It assesses the security and compliance of your AWS resources by performing automated security checks based on best practices and common vulnerabilities
