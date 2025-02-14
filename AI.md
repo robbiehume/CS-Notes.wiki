@@ -45,7 +45,22 @@
   * We have the structure, parameters and functions, and set an optimizer function
 * **Application Layer**: how to serve the model and its capabilities to users
 
+## ML 
+### Supervised Learning
+* Models are trained on labeled data
+* The model 
+* **Types**: 
+  * **Classification** predicts discrete, binary outcomes (churn rate: yes/no, spam vs non-spam)
+  * **Regression** predicts continuous values (probabilities or scores; e.g. sales forecasts, temperature predictions) 
 
+### Unsupervised Learning
+* Models work with unlabeled data to find patterns, grouping, or underlying structures
+* Types:
+  * **Clustering**
+  * **Dimensionality Reduction**
+
+### Reinforcement Learning
+* An agent interacts with an environment and learns to make decisions by receiving rewards or penalties 
 
 ## Prompt tips
 * [OpenAI prompt engineering tips](https://platform.openai.com/docs/guides/prompt-engineering)
