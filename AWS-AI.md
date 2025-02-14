@@ -1,7 +1,22 @@
-## Overview
-* d
+## [AI Page](https://github.com/robbiehume/CS-Notes/wiki/AI)
 
-## Definitions
+## Overview
+* The primary advantage of using AWS GenAI service to build applications is that it allows you to **quickly prototype, deploy**, and **scale** high-performance AI apps
+
+
+## ML terms you may encounter on the exam 
+### GPT, BERT, and GAN are most common on the exam. But also just remember which is best for certain things: ResNet (images), WaveNet (audio), GAN (data augmentation), GPT/BERT (language) so that on the exam you can tell which is correct by process of elimination 
+* **GPT** (Generative Pre-Trained Transformer): generate human text or computer code based on input prompts
+* **BERT** (Bidirectional Encoder Representation from Transformers): similar intent to GPT, but reads the text in two directions, which makes it great for translation purposes
+* **GAN** (Generative Adversarial Network): models used to generate synthetic data such as images, videos, or sounds that resemble the training data
+  * Helpful for data augmentation where you have underrepresented training data and you want to generate some synthe
+* RNN (Recurrent Neural Network): meant for sequential data such as time-series or text; useful in speech recognition, time-series predictions 
+* **ResNet** (Residual Network): Deep Convolutional Neural Network (CNN) used for iamage recognition tasks, object detection, facial recognition 
+* **SVM** (Support Vector Machine): ML algorithm for classification and regression 
+* **WaveNet**: model used to generate raw audio waveform, used in Speech Synthesis 
+* **XGBoost** (Extreme Gradient Boosting): an implementation of gradient boosting and is used for regressions 
+
+## Other definitions
 * **Foundational Model (FM)**: a large, general-purpose model that is pre-trained on diverse datasets that can be fine-tuned for downstream tasks
 * **Fine-tuning**: the process to further train and refine a pre-trained LLM on a smaller, targeted dataset
 * **Reinforcement learning**: a technique to train an ML model to achieve a goal and maximize cumulative reward
@@ -248,9 +263,10 @@
     }
     ```
 
-### Continued pre-training (domain specialization)
+### Continued/further pre-training (domain specialization)
 * Also called **domain-adaptation fine-tuning**, to make a model an expert in a specific domain
 * **Purpose**: further trains a general LLM on additional **unlabeled text data**, typically domain-specific (e.g., legal, medical, or technical text)
+* **Data Type**: uses raw text or a specialized corpus without explicit instructions or labels
 * **Effect**: expands knowledge and domain expertise but does not necessarily improve instruction-following ability
 * **Example**: training a general LLM on medical textbooks to enhance medical terminology comprehension
 
@@ -285,6 +301,7 @@
 * Looks at how well the model predicts the next token (lower is better)
 
 ### Business Metrics To Evaluate a Model On
+* **Overall, model response quality is the most important**
 * **User Satisfaction**: gather users' feedback and assess their satisfaction with the model responses (e.g. user satisfaction for an e-commerce platform)
 * **Average Revenue Per User (ARPU)**: average revenue per user attributed to the GenAI app (e.g. monitor e-commerce user base revenue)
 * **Cross-Domain Performance**: measure the model's ability to perform across different domain tasks (e.g. monitor multi-domain e-commerce platform)
@@ -411,6 +428,7 @@
 
 ## Cloud Services
 ### [PartyRock](https://partyrock.aws)
+* For the exam, it's not considered a core service
 * GenAI app-building playground (powered by Amazon Bedrock)
 * Allows you to experiment creating GenAI apps with various FMs (no coding or AWS account required)
 * UI is similar to Amazon Q Apps (with less setup and no AWS account required)
@@ -472,7 +490,9 @@
 
 ### [JumpStart](https://docs.aws.amazon.com/sagemaker/latest/dg/jumpstart-foundation-models.html)
 * SageMaker JumpStart provides pre-trained, open source models for you to use
-* It offers FMs that you can use for summarization and audit use cases
+* It simplifies the process of getting started with machine learning, offering a wide range of ready-to-use solutions that can be easily deployed and modified as needed
+* (?) It offers FMs that you can use for summarization and audit use cases
+
 
 ### [SageMaker Inference](https://docs.aws.amazon.com/sagemaker/latest/dg/deploy-model.html#deploy-model-options)
 #### Real-time inference (lowest latency)
