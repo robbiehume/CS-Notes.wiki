@@ -57,6 +57,15 @@
 * It enhances the data by increasing the number of variables in the training dataset to ultimately improve model performance
 
 
+## Prompt Engineering
+* Prompt Engineering is the process of developing, designing, and optimizing prompts to enhance the output of FMs for your needs
+* These techniques consist of
+  * **Instructions**: a task for the model to do (description, how the model should perform)
+  * **Context**: external information to guide the model
+  * **Input data**: the input for which you want a response
+  * **Output indicator**: the output type or format
+
+
 ## [Amazon Bedrock](https://docs.aws.amazon.com/bedrock/latest/userguide/what-is-bedrock.html)
 * Used to build GenAI applications on AWS
 * It's a fully managed service that provides a unified API to access popular FMs
@@ -304,8 +313,6 @@
 
 ### [AWS Trusted Advisor](https://docs.aws.amazon.com/awssupport/latest/user/trusted-advisor.html)
 * Provides information on how to optimize account environments for cost and performance, while maintaining high security standards
-
-
 
 ### Amazon Titan
 * High-performance FM from AWS
