@@ -43,6 +43,8 @@
   * Problem solving
   * Decision making
 * AI is an umbrella term for various techniques
+* **Use cases**:
+  * **Intelligent Document Processing** (IDP): automatically extract structured data from various types of documents, such as invoices contracts, and forms
 
 ### AI Components 
 * **Data Layer**: collect vast amounts of data
@@ -81,6 +83,58 @@
   * Ex: Google BERT, ChatGPT (Generative Pretrained Transformer)
 * Diffusion models for images 
 
+### When is ML NOT appropriate 
+* For deterministic problems (the solution can be computed), it's better to write the **computer code** that is adapted to the problem 
+  * If we use (un)supervised learning or reinforcement learning, we may have an "approximation" of the result 
+
+## Phases of an ML Project
+* <img src="https://github.com/user-attachments/assets/cabc00fc-2b88-4b7d-b346-e3d5250bda53" width="600">
+* **Fill in from udemy video 66**
+### Define Business Goals
+* 
+### ML Problem Framing
+* 
+### Data Collection & Preparation 
+* 
+### Model Development
+*
+### Model Evaluation 
+*
+### Model Deployment 
+*
+### Model Monitoring 
+*
+### Model Iterations
+* 
+
+## Hyperparameter Tuning
+### Hyperparameter 
+* Settings that define the model structure and learning algorithm and process
+* Set before training begins
+* Examples: learning rate, batch size, number of epochs, and regularization 
+* Hyperparameters have nothing to do with the data, they're just about the algorithm used to train the model 
+### Hyperparameter Tuning
+* Finding the best hyperparameter values to optimize the model performance 
+* Improves model accuracy, reduces overfitting, and enhances generalization 
+### Implementations 
+* Grid search, random search
+* Using services such as SageMaker Automatic Model Tuning (AMT)
+### Important Hyperparameters 
+* **Learning rate**
+  * How large or small the steps are when updating the model's weights during training 
+  * **High learning rate** can lead to faster convergence, but risks overshooting the optimal solution
+  * **Low learning rate** may result in more precise but slower convergence 
+* **Batch size**
+  * How many training examples used to update the model weights in one iteration 
+  * **Smaller batches** can lead to more stable learning, but require more time to compute
+  * **Larger batches** are faster but may lead to less stable updates 
+* **Number of Epochs**
+  * How many times the model will iterate over the entire training dataset
+  * **Too few epochs** can lead to underfitting
+  * **Too many epochs** may cause overfitting 
+* **Regularization** 
+  * Adjusting the balance between simple and complex model 
+  * Increase regularization to reduce overfitting 
 
 ## Training Data
 * To train our model we must have good data (garbage in --> garbage out)
@@ -256,13 +310,21 @@
     * This part can be fully automated
 
 ## Model Fit, Bias, and Variance
-
-<img src="https://github.com/user-attachments/assets/f2f0c99d-8b25-4d08-9b06-9d9e136d815a" width="400">
-
+* <img src="https://github.com/user-attachments/assets/f2f0c99d-8b25-4d08-9b06-9d9e136d815a" width="400">
+* **You want no underrating or overfitting and low bias and variance**
 ### Model Fit
 * In case your model has poor performance, you need to look at its fit
 * **Overfitting** (high variance): model performs well on the training data but doesn't perform well on the evaluation data
   * This can lead to high variance score
+  * Occurs due to:
+    * Training data size too small or doesn't represent all possible input values
+    * The model trains too long on a single sample set of data 
+    * Model complexity is high and learns from the "noise" within the training data
+  * How to prevent it:
+    * Increase training data size
+    * Early stopping the training of the model
+    * Can do data augmentation to increase the diversity in the dataset
+    * Can adjust hyperparameters, but usually not the best method 
 * **Underfitting** (high bias): model performs poorly on training data
   * Could be a problem of having model too simple or poor data features
 * What you want is a balance fit: neither overfitting or undercutting
@@ -286,18 +348,57 @@
   * Split the training and test data multiple times    
 
 ## Model Evaluation
-### Confusion Matrix
+### Binary and multi-class classification 
+* Confusion Matrix
   * <img src="https://github.com/user-attachments/assets/88b08eb2-3d59-4580-a8ce-e1e21020e19c" width="250">
-* Uses true positives (TP) and negatives (TN), false positives (FP) and negatives (FN)
+  * Uses true positives (TP) and negatives (TN), false positives (FP) and negatives (FN)
+  * It's the best way to evaluate **performance** of a model that does **classifications** 
+  * Can be for binary classification (image above) or for multi-class classification (multi-dimension confusion matrix)
 * Metrics
   * **Precision** – Best when false positives are costly
     * `Precision = TP / (TP + FP)`
+    * Best when FP are costly
   * **Recall** – Best when false negatives are costly
     * `Recall = TP / (TP + FN)`
+    * Best when FN are costly
   * **F1 Score** – Best when you want a balance between precision and recall, especially in imbalanced datasets
     * `F1 = (2 * Precision * Recall) / (Precision + Recall)`
+    * Best when you want a balance between precision and recall, especially in imbalanced datasets
   * **Accuracy** (rarely used) – Best for balanced datasets
     * `Accuracy = (TP + TN) / (TP + TN + FP + FN`
+    * Best for balanced datasets
+* **For the AWS exam, you don't need to know the formulas, just need to know precision, recall, f1, and accuracy are used for binary classification**
+* Area Under the ROC Curve (AUC)
+  * Used for performance evaluation of binary classification models making probabilistic predictions 
+### Regression Metrics 
+* MAE
+* MAPE
+* RMSE
+* R^2 (R Squared)
+* These are used for evaluating models that predict a **continuous** value (i.e. regressions)
+  * For MAE, MAPE, and RMSE, the lower the better
+  * For R^2, the closer to 1 the better 
+
+## Inferencing
+* Inferencing is when a model is making a prediction on new data
+* **Real time**
+  * Computers have to make decisions quickly as data arrives
+  * Speed is preferred over perfect accuracy 
+  * Ex: chatbots
+* **Batch**
+  * Large amount of data that is analyzed all at once
+  * Often used for data analysis 
+  * Speed of the results is usually not a concern, accuracy is
+* **Inferencing at the Edge**
+  * Edge devices usually have less computing power and are close to where the data is generated, in places where internet connections can be limited 
+  * Small Language Model (SLM) on the edge device
+    * Very low latency
+    * Low compute footprint
+    * Offline capability; local inference
+  * Large Language Model (LLM) on a remote server
+    * More powerful model
+    * Higher latency
+    * Must be online to be accessed 
 
 ## Prompt tips
 * [OpenAI prompt engineering tips](https://platform.openai.com/docs/guides/prompt-engineering)
