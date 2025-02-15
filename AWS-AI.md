@@ -1,7 +1,18 @@
 ## [AI Page](https://github.com/robbiehume/CS-Notes/wiki/AI)
 
 ## Overview
+* <img src="https://github.com/user-attachments/assets/0745aab6-6529-41eb-86a2-2d0d21d54581" width="350">
+
+### Why AWS AI Managed Services
 * The primary advantage of using AWS GenAI service to build applications is that it allows you to **quickly prototype, deploy**, and **scale** high-performance AI apps
+* AWS AI Services are pre-trained ML services for you uses cases 
+* **Main benefits**
+  * **Responsiveness and availability** 
+  * **Redundancy and regional coverage**: deployed across multiple AZs and AWS regions 
+  * **Performance**: specialized CPU and GPUs for specific use cases for cost saving
+  * **Token-based pricing**: only pay for what you use
+    * **Provisioned throughput** is also offered for predictable workloads and gives cost savings and predictable performance 
+
 
 
 ## ML terms you may encounter on the exam 
@@ -283,7 +294,7 @@
   * Or you can do manual human evaluation 
 ### Automated Metrics to Evaluate an FM
 #### ROUGE: Recall-Oriented Understudy for Gisting Evaluation
-* A metric that you can use to evaluate the quality of text summarization and text generation 
+* A metric that you can use to evaluate the quality of **text summarization** and **text generation**
 * You can use ROUGE to assess the performance of an FM for text generation
 * **ROUGE-N**: measure the number of matching n-grams between a reference text and the generated text
   * Check how many n words match between them
@@ -433,6 +444,25 @@
 * Allows you to experiment creating GenAI apps with various FMs (no coding or AWS account required)
 * UI is similar to Amazon Q Apps (with less setup and no AWS account required)
 
+### CloudWatch vs CloudTrail vs Inspector
+* **CloudTrail** focuses on **logging** and **auditing**, especially for **API** calls
+* **CloudWatch** focuses on **monitoring** and **operational insight**
+* **Inspector** focuses on **proactive security assessments**
+* They often complement each other, with CloudTrail providing the event logs that can be ingested by CloudWatch for deeper operational insights
+
+### [AWS CloudTrail](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-user-guide.html)
+* Can use CloudTrail to log actions that are taken by a user, role, or service in your account
+  * Actions are recorded as events in CloudTrail
+* It can track user activity and changes that are made to AWS resources
+  * However, it **does not** directly assess the security posture of your environment or identify potential security vulnerabilities
+  * Instead, it provides a history of AWS API calls for auditing, compliance, and troubleshooting purposes
+
+### [Amazon CloudWatch](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/WhatIsCloudWatch.html)
+* Can use CloudWatch to gather and view metrics that relate to account resources
+* You can use CloudWatch to view the number of API calls to Amazon Bedrock
+  * However, it **does not** provide a mechanism to examine which user made the API call
+* How to monitor Amazon Bedrock by using CloudWatch: [link](https://docs.aws.amazon.com/bedrock/latest/userguide/what-is-bedrock.html)
+
 ### [Amazon Inspector](https://docs.aws.amazon.com/inspector/latest/user/what-is-inspector.html)
 * Is a vulnerability management service that continuously scans workloads for software vulnerabilities and unintended network exposure
 * It assesses the security and compliance of your AWS resources by performing automated security checks based on best practices and common vulnerabilities
@@ -448,19 +478,6 @@
 * It **does not** assess security vulnerabilities or compliance against specific regulations or standards
 * Instead, it focuses on monitoring resource configurations for compliance with desired configurations and best practices
 
-### [AWS CloudTrail](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-user-guide.html)
-* Can use CloudTrail to log actions that are taken by a user, role, or service in your account
-  * Actions are recorded as events in CloudTrail
-* It can track user activity and changes that are made to AWS resources
-  * However, it **does not** directly assess the security posture of your environment or identify potential security vulnerabilities
-  * Instead, it provides a history of AWS API calls for auditing, compliance, and troubleshooting purposes
-
-### [Amazon CloudWatch](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/WhatIsCloudWatch.html)
-* Can use CloudWatch to gather and view metrics that relate to account resources
-* You can use CloudWatch to view the number of API calls to Amazon Bedrock
-  * However, it **does not** provide a mechanism to examine which user made the API call
-* How to monitor Amazon Bedrock by using CloudWatch: [link](https://docs.aws.amazon.com/bedrock/latest/userguide/what-is-bedrock.html)
-
 ### [Amazon Macie](https://docs.aws.amazon.com/macie/latest/user/what-is-macie.html)
 * Can be used to discover, classify, and protect sensitive data that is stored in Amazon S3
 * It's useful for data security 
@@ -472,6 +489,12 @@
 * High-performance FM from AWS
 * Can be customized with your own data
 
+### Amazon AI Hardware
+* GPU-based EC2 instances: (P3, P4, P5, ..., G3...G6...)
+* AWS Trainium
+  * ML chip built to perform Deep Learning on 100B+ parameter models 
+* AWS Inferentia 
+  * ML cup built to deliver inference at high performance and low cost 
 
 ## Amazon SageMaker
 ### [Model Dashboard](https://docs.aws.amazon.com/sagemaker/latest/dg/model-dashboard.html)
@@ -489,7 +512,7 @@
 * SageMaker Model Monitor monitors the quality of ML models and data in production
 
 ### [JumpStart](https://docs.aws.amazon.com/sagemaker/latest/dg/jumpstart-foundation-models.html)
-* SageMaker JumpStart provides pre-trained, open source models for you to use
+* SageMaker JumpStart provides **pre-trained**, **open source** models for you to use
 * It simplifies the process of getting started with machine learning, offering a wide range of ready-to-use solutions that can be easily deployed and modified as needed
 * (?) It offers FMs that you can use for summarization and audit use cases
 
@@ -510,8 +533,13 @@
 * Can also be used in coordination with Bedrock to fine-tune and deploy language models
 
 ## Other AI Services
+### High level notes
+* **Transcribe**: speech-to-text; **Lex**: speech-to-text & recognize intentions; **Polly**: text-to-speech (TTS)
+* **Lex**: interpret speech; **Comprehend**: interpret text
+
 ### [Amazon Rekognition](https://docs.aws.amazon.com/rekognition/latest/dg/what-is.html)
 * Rekognition is a fully managed AI service that uses deep learning to analyze images and videos
+* You need to provide it with labeled images or videos to train the model 
 * It provides features such as object and scene detection, facial analysis, and text detection
 * It does not modify or generate new images
 
@@ -526,8 +554,9 @@
 * It does not provide access to FMs
 
 ### [Amazon Kendra](https://docs.aws.amazon.com/kendra/latest/dg/what-is-kendra.html)
-* An intelligent search service that provides answers to questions based on the data that is provided
+* An intelligent search service that provides answers to questions based on the data that is provided (can be from document)
 * It uses semantic and contextual understanding to provide specific answers
+* Can extract answers from within a document (text, pdf, HTML, PowerPoint, MS Word, FAQs, etc.)
 * It does not provide access to FMs
 
 ### [Amazon Q Business](https://docs.aws.amazon.com/amazonq/latest/qbusiness-ug/what-is.html)
@@ -537,6 +566,26 @@
 ### [Amazon Polly](https://docs.aws.amazon.com/polly/latest/dg/what-is.html)
 * A text-to-speech (TTS) service that can convert text into lifelike speech
 
+### [Amazon Lex](https://docs.aws.amazon.com/lexv2/latest/dg/what-is.html)
+* Can create conversational interfaces for applications 
+* It uses natural language understanding and automatic speech recognition to create chatbots 
+
+### [Amazon Comprehend](https://docs.aws.amazon.com/comprehend/latest/dg/what-is.html)
+* Uses natural language processing (NLP) to extract insights and relationships from text or documents 
+  * Language of the text
+  * Extracts key phrases, places, people, brands, or events
+  * Etc. (more from udemy video 71)
+* Fully managed and serverless
+* Sample use cases:
+  * Analyze customer interactions (emails) to find what leads to a positive or negative experience 
+* It's useful on its own, but you have the option of **Custom Classification**
+  * Organize documents into categories (classes) that you define 
+* **Named Entity Recognition** (NER)
+  * One of the main benefits of Comprehend 
+  * It extracts predefined, general-purpose entities such as people, places, organizations, dates, and other standard categories, from text
+* **Custom Entity Recognition**
+  * More in udemy video 77
+
 ### [Amazon Translate](https://docs.aws.amazon.com/translate/latest/dg/what-is.html)
 * Provides translation between multiple languages
 * Cannot be used to improve transcription for domain-specific speech
@@ -545,8 +594,25 @@
 * Can be used to convert speech into text
 * You can use batch language identification to automatically identify the language of audio files
 * If media contains domain-specific or non-standard terms, you can use a custom vocabulary or a custom model to improve the accuracy of the transcriptions
+* Amazon Transcribe Medical
+  * A HIPAA compliant model tailored for healthcare 
 
+### [Amazon Forecast]()
+* Fully managed service that can deliver highly accurate forecasts 
+* Ex: predict the future sales of a raincoat
+* 50% more accurate than looking at the data itself 
+* Reduce forecasting time from months to hours
+* **Use cases**: product demand planning, financial planning, resource planning
 
+### [Amazon Mechanical Turk]()
+* Crowdsourcing marketplace to perform simple human tasks 
+* Distributed virtual workforce
+* Use cases: image classification, data collection, business processing
+* Integrates with Amazon A2I, SageMaker Ground Truth, etc. 
+
+### [Amazon Augmented AI (A2I)
+* Gives human oversight of ML predictions in production 
+* The ML model can be built on AWS or elsewhere (SageMaker, Rekognition) 
 
 
 
