@@ -513,24 +513,41 @@
 number of features
     * K-means: find grouping within data
     * Anomaly Detection
-  * **Textual Algorithms**: NLP, summarization…
-  * **Image Processing**: classification, detection… 
-* SageMaker Automatic Model Tuning (AMT)
+  * **Textual Algorithms**: NLP, summarization, etc. 
+  * **Image Processing**: classification, detection, etc.
+* **SageMaker Studio**
+  * A unified interface for end-to-end ML development 
+  * Can do many things:
+    * Team collaboration 
+    * Tune and debug ML models
+    * Deploy ML models 
+    * Automated workflows 
+* **SageMaker Automatic Model Tuning (AMT)**
   * Used for hyperparameter tuning 
   * Saves you time and money
 
-### SageMaker model deployment and inference 
+
+### [SageMaker Model Deployment and Inference](https://docs.aws.amazon.com/sagemaker/latest/dg/deploy-model.html#deploy-model-options)
+* <img src="https://github.com/user-attachments/assets/bf8aded7-16c2-41f3-b548-84f99a3d4927" width="500">
 * Deploy with one click, automatic scaling, no servicer to manage (as opposed to self-hosted)
 * Managed solution: reduced overhead
 * **Deployment Types**
-  * **Real-time**
-    * One prediction at a time
   * **Serverless**
-    * Idle period between traffic spikes 
+    * Best for handling idle periods between traffic spikes 
     * You need to be able to tolerate more latency (cold starts) though 
-  * **Asynchronous**
-    * 
-    
+  * **Real-time** (lowest latency)
+    * One prediction at a time
+    * Suitable for use cases with low latency or high throughput requirements
+    * It offers the lowest latency requirements because of the **60-second** processing times
+  * **Asynchronous** (medium latency)
+    * For large payload sizes up to 1GB
+    * Suitable for use cases with larger datasets and processing times of up to **1 hour**
+    * Near real-time latency requirements 
+  * **Batch transform** (highest latency)
+    * Prediction for an entire dataset (multiple predictions)
+    * Suitable for offline processing when data can be processed in batches
+
+### [SageMaker Data Wrangler](https://aws.amazon.com/sagemaker-ai/data-wrangler/)
 
 ### [Model Dashboard](https://docs.aws.amazon.com/sagemaker/latest/dg/model-dashboard.html)
 * SageMaker Model Dashboard is a central place to view, search, and explore all models in an AWS account
@@ -550,18 +567,6 @@ number of features
 * SageMaker JumpStart provides **pre-trained**, **open source** models for you to use
 * It simplifies the process of getting started with machine learning, offering a wide range of ready-to-use solutions that can be easily deployed and modified as needed
 * (?) It offers FMs that you can use for summarization and audit use cases
-
-
-### [SageMaker Inference](https://docs.aws.amazon.com/sagemaker/latest/dg/deploy-model.html#deploy-model-options)
-#### Real-time inference (lowest latency)
-* Suitable for use cases with low latency or high throughput requirements
-* It offers the lowest latency requirements because of the **60-second** processing times
-#### Asynchronous inference (medium latency)
-* Suitable for use cases with larger datasets and processing times of up to **1 hour**
-* It can queue incoming requests for inference processing
-#### Batch transform (highest latency)
-* Suitable for offline processing when data can be processed in batches
-* It can support processing times of days
 
 ### [SageMaker Canvas](https://aws.amazon.com/sagemaker-ai/canvas/?utm_source=chatgpt.com)
 * Can build, evaluate, and deploy ML models without writing any code
