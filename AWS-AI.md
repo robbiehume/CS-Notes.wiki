@@ -497,6 +497,41 @@
   * ML cup built to deliver inference at high performance and low cost 
 
 ## Amazon SageMaker
+### Overview
+* **For AI Practitioner exam, only need to know about SageMaker and its capabilities at a high level**
+* Fully managed service for **developers** and **data scientists** to build ML models 
+* It's an end-to-end ML service used to: 
+  * Collect and prepare data
+  * Build and train ML models
+  * Deploy the models and monitor the performance of the predictions 
+* **SageMaker built-in algorithms**:
+  * **Supervised Algorithms**
+    * Linear regressions and classifications
+    * KNN Algorithms (for classification)
+  * **Unsupervised Algorithms**
+    * Principal Component Analysis (PCA): reduce
+number of features
+    * K-means: find grouping within data
+    * Anomaly Detection
+  * **Textual Algorithms**: NLP, summarization…
+  * **Image Processing**: classification, detection… 
+* SageMaker Automatic Model Tuning (AMT)
+  * Used for hyperparameter tuning 
+  * Saves you time and money
+
+### SageMaker model deployment and inference 
+* Deploy with one click, automatic scaling, no servicer to manage (as opposed to self-hosted)
+* Managed solution: reduced overhead
+* **Deployment Types**
+  * **Real-time**
+    * One prediction at a time
+  * **Serverless**
+    * Idle period between traffic spikes 
+    * You need to be able to tolerate more latency (cold starts) though 
+  * **Asynchronous**
+    * 
+    
+
 ### [Model Dashboard](https://docs.aws.amazon.com/sagemaker/latest/dg/model-dashboard.html)
 * SageMaker Model Dashboard is a central place to view, search, and explore all models in an AWS account
 * It provides insights into model deployment, usage, performance tracking, and monitoring
@@ -536,6 +571,7 @@
 ### High level notes
 * **Transcribe**: speech-to-text; **Lex**: speech-to-text & recognize intentions; **Polly**: text-to-speech (TTS)
 * **Lex**: interpret speech; **Comprehend**: interpret text
+* **Kendra**: search documents; **Comprehend**: interpret documents 
 
 ### [Amazon Rekognition](https://docs.aws.amazon.com/rekognition/latest/dg/what-is.html)
 * Rekognition is a fully managed AI service that uses deep learning to analyze images and videos
