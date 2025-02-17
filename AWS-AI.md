@@ -1,5 +1,11 @@
 ## [AI Page](https://github.com/robbiehume/CS-Notes/wiki/AI)
 
+## Quick comparison
+* **Transcribe**: speech-to-text; **Lex**: speech-to-text & recognize intentions; **Polly**: text-to-speech (TTS)
+* **Lex**: interpret speech; **Comprehend**: interpret text
+* **Kendra**: search documents; **Comprehend**: interpret documents 
+* **Bedrock**: GenAI FMs; **SageMaker JumpStart**: open-source and broader models, you manage more of the data/tuning
+
 ## Overview
 * <img src="https://github.com/user-attachments/assets/0745aab6-6529-41eb-86a2-2d0d21d54581" width="350">
 
@@ -13,7 +19,14 @@
   * **Token-based pricing**: only pay for what you use
     * **Provisioned throughput** is also offered for predictable workloads and gives cost savings and predictable performance 
 
+### AWS Cloud 
+* Shared responsibility model
+  * **AWS** is responsible for security **"of" the cloud**, including infrastructure, hardware, and software
+  * The **customer** is responsible for security **"in" the cloud**, including data, applications, and access management 
 
+### AWS Global Infrastructure 
+* Each AWS Region consists of a minimum of three Availability Zones (AZ)
+* Each Availability Zones (AZ) consists of one or more discrete data centers 
 
 ## ML terms you may encounter on the exam 
 ### GPT, BERT, and GAN are most common on the exam. But also just remember which is best for certain things: ResNet (images), WaveNet (audio), GAN (data augmentation), GPT/BERT (language) so that on the exam you can tell which is correct by process of elimination 
@@ -29,6 +42,7 @@
 
 ## Other definitions
 * **Foundational Model (FM)**: a large, general-purpose model that is pre-trained on diverse datasets that can be fine-tuned for downstream tasks
+  * They use unlabeled datasets for self-supervised learning
 * **Fine-tuning**: the process to further train and refine a pre-trained LLM on a smaller, targeted dataset
 * **Reinforcement learning**: a technique to train an ML model to achieve a goal and maximize cumulative reward
   * It uses a trial-and-error process and a reward-based system
@@ -144,8 +158,8 @@
 * **Prompt template injections**:
   * AKA "Ignoring the prompt template" attack
   * Users could try to enter malicious inputs to hijack our prompt and provide information on a prohibited or harmful topic
-* **Protecting against prompt injections**:
-  * Add explicit instructions to ignore any unrelated or potential malicious content 
+  * **Protecting against prompt injections**:
+    * Add explicit instructions (Guardrails) to ignore any unrelated or potential malicious content 
 
 
 ## [Amazon Bedrock](https://docs.aws.amazon.com/bedrock/latest/userguide/what-is-bedrock.html)
@@ -224,7 +238,7 @@
 * Training data must:
   * Adhere to a specific format
   * Be stored in S3
-* You must use "provisioned throughput" pricing model to use a fine-tuned model
+* **You must use "provisioned throughput"** pricing model to use a fine-tuned model
   * This is a different pricing model than on-demand
 * Things to know about fine-tuning:
   * Re-training an FM requires a higher budget
@@ -232,6 +246,15 @@
   * Instruction-based fine-tuning is usually **cheaper** as computations are less intense and the amount of data required is usually less
   * Running a fine-tuned model is also more expensive (provisioned throughput)
 * Fine-tuning is a specific kind of **transfer learning**, so the answer to a question might be transfer learning instead of fine-tuning
+
+### Fine-tuning vs further (continued) pre-training 
+* | Aspect                | Further (Continued) Pre-training (AWS)                                | Fine-Tuning (AWS)                                        | Instruction-Based Fine-Tuning (AWS)                            |
+  |-----------------------|----------------------------------------------------------------------|---------------------------------------------------------|-------------------------------------------------------------|
+  | Scope of Training     | Full model retraining (high cost)                                   | Updates selected model layers (e.g., output layers)     | Aligns the model to human-like responses using multi-task datasets |
+  | Data Source Type      | AWS-hosted datasets or customer-provided domain-specific datasets (e.g., AWS Data Exchange) | Task-specific datasets in S3 or SageMaker Data Wrangler | Instruction datasets, multi-task prompts stored in Amazon S3   |
+  | Outcome               | Domain-specialized models for further customization                 | Task-optimized models (e.g., fraud detection model)      | Multi-task models (e.g., chatbots, Q&A systems using Bedrock Agents) |
+  | Best AWS Use Case     | Building a domain-specific foundation model (e.g., a healthcare LLM) | Training a customer support model for a specific use case | Building a general-purpose chatbot that can complete diverse tasks |
+  | AWS Cost Impact       | Highest due to large datasets and long compute time (e.g., GPU costs) | Moderate (depends on the dataset size and compute resources) | Moderate (depends on instruction dataset size and model size)  |
 
 ### [Instruction-based fine-tuning](https://docs.aws.amazon.com/sagemaker/latest/dg/jumpstart-foundation-models-fine-tuning-instruction-based.html)
 * Improves the performance of a pre-trained FM on domain-specific tasks
@@ -363,7 +386,7 @@
 
 
 ## Amazon Q
-* A fully managed GenAI assistant for your employees 
+* A fully managed GenAI assistant for your employees and developers 
 * It's based on your company's knowledge and data
   * Can answer questions, provide summaries, generate content, automate tasks, etc. 
   * Perform routine actions (e.g. submit time-off requests, send meeting invites)
@@ -472,6 +495,9 @@
 * Provides on-demand access to security and compliance documents
 * It **does not** identify security vulnerabilities across EC2 instances and Amazon ECR repositories or provide recommendations for remediation 
 
+### [AWS Audit Manager]()
+* Helps you assess internal risk with pre-built frameworks that translate evidence from cloud services into security IT audit reports 
+
 ### [AWS Config](https://docs.aws.amazon.com/config/latest/developerguide/WhatIsConfig.html)
 * Provides a detailed view of your AWS resource configurations
 * It helps track resource configurations and changes
@@ -497,6 +523,27 @@
   * ML cup built to deliver inference at high performance and low cost 
 
 ## Amazon SageMaker
+### Summary for AI Practitioner exam
+* **SageMaker**: end-to-end ML service
+* **SageMaker Automatic Model Tuning** (AMT): tune hyperparameters
+* **SageMaker Deployment & Inference**: real-time, serverless, batch, async
+* **SageMaker Studio**: unified interface for SageMaker
+* **SageMaker Data Wrangle**r: explore and prepare datasets, create features
+* **SageMaker Feature Store**: store features metadata in a central place
+* **SageMaker Clarify**: compare models, explain model outputs, detect bias
+* **SageMaker Ground Truth**: RLHF, humans for model grading and data labeling
+* **SageMaker Model Cards**: ML model documentation
+* **SageMaker Model Dashboard**: view all your models in one place
+* **SageMaker Model Monitor**: monitoring and alerts for your model
+* **SageMaker Model Registry**: centralized repository to manage ML model versions
+* **SageMaker Pipelines**: CI/CD for Machine Learning
+* **SageMaker Role Manager**: access control
+* **SageMaker JumpStart**: ML model hub & pre-built ML solutions
+* **SageMaker Canvas**: no-code interface for SageMaker
+* **MLFlow on SageMaker**: use MLFlow tracking servers on AWS
+* **Network Isolation Mode**: run SageMaker job containers without any outbound internet access
+* **SageMaker DeepAR forecasting algorithm**: used to forecast **time series data**; leverages (RNN)
+
 ### Overview
 * **For AI Practitioner exam, only need to know about SageMaker and its capabilities at a high level**
 * Fully managed service for **developers** and **data scientists** to build ML models 
@@ -515,13 +562,6 @@ number of features
     * Anomaly Detection
   * **Textual Algorithms**: NLP, summarization, etc. 
   * **Image Processing**: classification, detection, etc.
-* **SageMaker Studio**
-  * A unified interface for end-to-end ML development 
-  * Can do many things:
-    * Team collaboration 
-    * Tune and debug ML models
-    * Deploy ML models 
-    * Automated workflows 
 * **SageMaker Automatic Model Tuning (AMT)**
   * Used for hyperparameter tuning 
   * Saves you time and money
@@ -547,37 +587,98 @@ number of features
     * Prediction for an entire dataset (multiple predictions)
     * Suitable for offline processing when data can be processed in batches
 
+### SageMaker Studio
+* A unified interface for end-to-end ML development 
+* Can do many things:
+  * Team collaboration 
+  * Tune and debug ML models
+  * Deploy ML models 
+  * Automated workflows 
+
 ### [SageMaker Data Wrangler](https://aws.amazon.com/sagemaker-ai/data-wrangler/)
+* Helps prepare tabular and image data for machine learning
+* Does data preparation, transformation, and feature engineering
+* Can also use it to visualize your data 
 
-### [Model Dashboard](https://docs.aws.amazon.com/sagemaker/latest/dg/model-dashboard.html)
-* SageMaker Model Dashboard is a central place to view, search, and explore all models in an AWS account
-* It provides insights into model deployment, usage, performance tracking, and monitoring
+### [SageMaker Feature Store]()
+* Ingests features from a variety of sources 
+* Gives you the ability to publish directly from SageMaker Data Wrangler into SageMaker Feature Store 
+* Features are discoverable within SageMaker Studio 
 
-### [Role Manager](https://docs.aws.amazon.com/sagemaker/latest/dg/role-manager.html)
-* Can use SageMaker Role Manager to define user permissions for ML activities
+### [SageMaker Clarify]()
+* Helps you evaluate FMs; it's part of **SageMaker Studio**
+* Can evaluate with human-factors 
+* Can use built-in datasets or bring your own
+* Another important feature is **model explainability** 
+  * This is a set of tools to help explain how ML models make predictions
+* It can also detect and explain biases in your datasets and models 
 
-### [Model Cards](https://docs.aws.amazon.com/sagemaker/latest/dg/model-cards.html)
-* Can use SageMaker Model Cards to create records and to document details about ML models in a single place
-* They support transparent and explainable model development by providing comprehensive, immutable documentation of essential model info
+### [SageMaker Ground Truth]()
+* Used for RLHF
+  * Model review, customization, and evaluation 
+* Human feedback for ML
+* With **SageMaker Ground Truth Plus**, you can **label data**
 
-### [Model Monitor](https://docs.aws.amazon.com/sagemaker/latest/dg/model-monitor.html)
-* SageMaker Model Monitor monitors the quality of ML models and data in production
+### [SageMaker ML Governance]()
+* **[SageMaker Model Cards](https://docs.aws.amazon.com/sagemaker/latest/dg/model-cards.html)**
+  * Can use SageMaker Model Cards to create records and to document details about ML models in a single place
+  * They support transparent and explainable model development by providing comprehensive, immutable documentation of essential model info
 
-### [JumpStart](https://docs.aws.amazon.com/sagemaker/latest/dg/jumpstart-foundation-models.html)
-* SageMaker JumpStart provides **pre-trained**, **open source** models for you to use
+* **[SageMaker Model Dashboard](https://docs.aws.amazon.com/sagemaker/latest/dg/model-dashboard.html)**
+  * SageMaker Model Dashboard is a central place to view, search, and explore all models in an AWS account
+  * It provides insights into model deployment, usage, performance tracking, and monitoring
+
+* **[SageMaker Role Manager](https://docs.aws.amazon.com/sagemaker/latest/dg/role-manager.html)**
+  * Can use SageMaker Role Manager to define user permissions for ML activities
+
+* **[SageMaker Model Monitor](https://docs.aws.amazon.com/sagemaker/latest/dg/model-monitor.html)**
+  * SageMaker Model Monitor monitors the quality of ML models and data in production
+
+* **[SageMaker Model Registry](https://docs.aws.amazon.com/sagemaker/latest/dg/model-monitor.html)**
+  * Centralized repository allows you to track, manage, and version ML models
+  * Can **manage approval status of a model**, automate model deployment, share models, etc. 
+
+* **[SageMaker Pipelines]()**
+  * A workflow that automates the process of building, training, and deploying an ML model
+  * Allows for CI/CD for ML, enabling you to iterate faster, reduce errors (no manual steps), have repeatable mechanisms, etc. 
+  * A pipeline is composed of **Steps**, and each **Step** performs a specific task 
+  * **Step types**:
+    * **Processing**: for data processing (e.g. feature engineering)
+    * **Training**: for hyperparameter tuning
+    * **AutoML**: automatically train a model 
+    * **Mode**: create or register a SageMaker model
+    * **ClarifyCheck**: perform drift checks against baselines (data bias, model bias, model explainability) 
+    * **QualityCheck**: perform drift checks against baselines (data quality, model quality)
+
+### [SageMaker JumpStart](https://docs.aws.amazon.com/sagemaker/latest/dg/jumpstart-foundation-models.html)
+* Provides **pre-trained**, **open source** (foundational) models for you to use
 * It simplifies the process of getting started with machine learning, offering a wide range of ready-to-use solutions that can be easily deployed and modified as needed
+* Models can be fully customized for your data 
+* Models are deployed on SageMaker directly (full control of deployment options) 
 * (?) It offers FMs that you can use for summarization and audit use cases
+* Two Options:
+  * ML Hub: 
+    * Browse
+    * Experiment
+    * Customize
+    * Deploy
+  * ML Solutions: 
+    * Access & browse
+    * Select & customize
+    * Deploy
 
 ### [SageMaker Canvas](https://aws.amazon.com/sagemaker-ai/canvas/?utm_source=chatgpt.com)
-* Can build, evaluate, and deploy ML models without writing any code
+* Can build, evaluate, and deploy ML models with a visual interface (**no coding required**)
 * Can also be used in coordination with Bedrock to fine-tune and deploy language models
+* Can leverage Data Wrangler for data preparation 
+* Has ready-to-use models from Rekognition, Comprehend, and Textract
+* Makes it easy to build a full ML pipeline without writing code and by leveraging various AWS AI services
+
+### [MLFLow on SageMaker]()
+* MLFlow: an open-source tool which helps ML teams manage the entire ML lifecycle 
+* MLFlow Tracking Servers: used to track runs and experiments 
 
 ## Other AI Services
-### High level notes
-* **Transcribe**: speech-to-text; **Lex**: speech-to-text & recognize intentions; **Polly**: text-to-speech (TTS)
-* **Lex**: interpret speech; **Comprehend**: interpret text
-* **Kendra**: search documents; **Comprehend**: interpret documents 
-
 ### [Amazon Rekognition](https://docs.aws.amazon.com/rekognition/latest/dg/what-is.html)
 * Rekognition is a fully managed AI service that uses deep learning to analyze images and videos
 * You need to provide it with labeled images or videos to train the model 
