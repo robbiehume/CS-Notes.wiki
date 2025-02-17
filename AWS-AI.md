@@ -1,10 +1,42 @@
 ## [AI Page](https://github.com/robbiehume/CS-Notes/wiki/AI)
 
 ## Quick comparison
-* **Transcribe**: speech-to-text; **Lex**: speech-to-text & recognize intentions; **Polly**: text-to-speech (TTS)
+* **Transcribe**: speech-to-text; **Polly**: text-to-speech (TTS); **Lex**: chatbot with voice (speech) & text, recognizes intentions
 * **Lex**: interpret speech; **Comprehend**: interpret text
 * **Kendra**: search documents; **Comprehend**: interpret documents 
 * **Bedrock**: GenAI FMs; **SageMaker JumpStart**: open-source and broader models, you manage more of the data/tuning
+
+## Services overview 
+### Machine Learning and AI Services  
+* **Amazon SageMaker:** Build, train, and deploy machine learning models  
+* **Amazon Bedrock:** Build generative AI apps using foundation models  
+* **Amazon Personalize:** Real-time personalized recommendations using ML  
+* **Amazon Forecast:** Time-series forecasting using machine learning  
+* **Amazon Q Business:** AI assistant for business insights and productivity  
+* **Amazon Q Developer:** AI-powered assistant for coding and development tasks  
+
+### Natural Language Processing (NLP) Services  
+* **Amazon Comprehend:** Analyze text for insights, sentiment, and entities  
+* **Amazon Translate:** Real-time and batch text translation  
+* **Amazon Textract:** Extract text and data from scanned documents  
+
+### Speech and Conversational AI Services  
+* **Amazon Lex:** Build chatbots and voice assistants  
+* **Amazon Polly:** Convert text to lifelike speech (text-to-speech)  
+* **Amazon Transcribe:** Convert speech to text (speech-to-text)  
+
+### Computer Vision Services  
+* **Amazon Rekognition:** Analyze images and videos for objects, people, and activities  
+
+### Analytics and Data Processing Services  
+* **AWS Glue:** Fully managed ETL service for data preparation  
+* **Amazon Kinesis:** Real-time streaming data processing  
+* **Amazon QuickSight:** Business intelligence (BI) service for dashboards and reports  
+
+### Security and Compliance Services  
+* **AWS Identity and Access Management (IAM):** Secure access and permissions management  
+* **Amazon CloudWatch:** Monitor AWS services and applications  
+* **AWS Key Management Service (KMS):** Manage encryption keys securely  
 
 ## Overview
 * <img src="https://github.com/user-attachments/assets/0745aab6-6529-41eb-86a2-2d0d21d54581" width="350">
