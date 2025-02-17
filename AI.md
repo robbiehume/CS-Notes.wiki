@@ -400,6 +400,42 @@
     * Higher latency
     * Must be online to be accessed 
 
+## Responsible AI & Security 
+### Responsible AI
+* Making sure AI systems are transparent and trustworthy 
+* Need to mitigate potential risk and negative outcomes 
+* Core facets of Responsible AI
+  * **Fairness**: promote inclusion and prevent discrimination 
+  * **Explainability**
+  * **Privacy and security**: individuals control when and if their data is used
+  * **Transparency**: 
+  * **Veracity and robustness**: reliable even in unexpected situations 
+  * **Governance**: define, implement and enforce responsible AI practices 
+  * **Safety**: algorithms are safe and beneficial for individuals and society
+  * **Controllability**: ability to align to human values and intent 
+* AWS Services for Responsible AI
+  * Bedrock: human or automatic model evaluation 
+  * Guardrails for Bedrock
+  * SageMaker Clarify: 
+    * FM evaluation on accuracy robustness, toxicity 
+    * Bias detection (ex data skewed towards one race)
+  * SageMaker Data Wrangler: fix bias by balancing dataset (e.g. with augmented data)
+  * SageMaker Model Monitor: quality analysis in production
+  * Amazon Augmented AI (A2I): human review of ML predictions 
+  * Governance: SageMaker Role Manager, Model Cards, and Model Dashboard
+  * Also have AWS AI Service Cards for some services 
+### Security
+* Ensure that confidentiality, integrity, and availability are maintained 
+* This applies to your data, information assets, and infrastructure 
+
+## Governance & Compliance 
+### Governance
+* Ensure to add value and manage risk in he operation of business
+* Need clear policies, guidelines, and oversight mechanisms to ensure AI systems align with legal and regulatory requirements 
+### Security
+* Ensure adherence to regulations and guidelines 
+* Especially for sensitive domains such as healthcare, finance, and legal applications 
+
 ## Prompt tips
 * [OpenAI prompt engineering tips](https://platform.openai.com/docs/guides/prompt-engineering)
 * [OpenAI API prompt tips](https://help.openai.com/en/articles/6654000-best-practices-for-prompt-engineering-with-the-openai-api)
