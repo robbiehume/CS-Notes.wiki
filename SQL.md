@@ -13,6 +13,7 @@
 * Stored procedures
 * CASE statement
 * VIEWs: virtual tables
+* Window functions 
 
 ## General
 * Always use single quotes (`'`) for strings to ensure compatibility across different SQL dialects
@@ -232,6 +233,49 @@
 ### **`ALL`**
 * True if the comparison is true for ALL of the values of the subquery
 
+## Window Functions
+### Overview of components 
+* 📊 **Window Function**: The calculation (e.g., `SUM()`, `ROW_NUMBER()`)
+* 🪟 `OVER()` **Clause**: The window (which rows to include)
+* 🧩 `PARTITION BY`: How to group windows
+* ```sql
+  <window_function>() OVER (PARTITION BY column_name ORDER BY column_name)
+  ```
+
+
+### Function Types
+* **Ranking Functions**:
+  * `ROW_NUMBER()` – Assigns a unique number to each row within a partition
+  * `RANK()` – Assigns a rank with gaps for ties
+  * `DENSE_RANK()` – Assigns a rank without gaps for ties
+* **Aggregate Functions as Window Functions**:
+  * `SUM()` – Running totals
+  * `AVG()` – Moving averages
+  * `COUNT()` – Cumulative counts
+  * `MIN()`/`MAX()` – Sliding minimum/maximum
+* **Analytic Functions**:
+  * `LAG()` – Finds the value of a previous row
+  * `LEAD()` – Finds the value of the next row
+  * `FIRST_VALUE()` – Finds the first value in the window
+  * `LAST_VALUE()` – Finds the last value in the window
+
+### Window Function Clauses: `OVER(()` and `PARTITION BY`
+* `OVER()` **Clause**:
+  * Defines the **window** (set of rows) for the window function
+  * It tells SQL:
+    * **How to partition the data** (group it)
+    * **How to order the data** (sequence it)
+  * **Required for all window functions**. It defines the **window frame**
+* `PARTITION BY` **Clause**
+  * **Similar to** `GROUP BY` **but without reducing rows**
+  * It **splits** the result set into partitions (subgroups) before performing calculations
+  * Each **partition** acts like a mini-table for the window function to operate on
+  * It's **optional**
+    * Without `PARTITION BY`:
+      * The window function acts on **all rows** together.
+    * With `PARTITION BY`:
+      * The window function **resets for each partition (group)**
+
 ## How to speed up (optimize) a query:
 * Indexing
 * Optimizing `JOIN`s
@@ -241,13 +285,13 @@
 * Try to avoid subqueries and use `JOIN`s where possible 
 * Stored procedures?
 
-## Stored procedures
+### Stored procedures
 * Stored procedures are recompiled collections of SQL statements that are saved and stored in a database for repeated use
 * Best situations for stored procedures:
   * Complex business logic that can be handled entirely within the database
   * Reducing application-database interaction when multiple queries would otherwise be required
 
-## Database indexes:
+### Database indexes:
 * https://www.codecademy.com/paths/analyze-data-with-sql/tracks/analyze-data-sql-get-started-with-sql/modules/analyze-data-sql-learn-manipulation-c4b/articles/sql-indexes
 * Indexes help speed up querying by providing a method to quickly lookup requested data
 * Simply put, an index is a pointer to data in a table. It's very similar to a index in the back of a book
@@ -342,10 +386,6 @@
   | **Use Cases**             | Simple filters, one-time calculations   | Complex logic, recursive queries, reusability |
 
 
-
-
-
-
  
 ## **Subqueries vs JOINs**
 * https://learnsql.com/blog/subquery-vs-join/
@@ -414,6 +454,21 @@ def insert_keywords(cursor, r_id, keywords):
                             , { 'r_id': r_id, **sql_dict})
 ```
 
+## Common problem types
+### Gaps and islands
+* Identifying and grouping consecutive rows (islands) that share a common characteristic, while recognizing the breaks (gaps) between these sequences
+
+### Top-N per Group
+* Selecting the top N rows for each category or group, which often involves ranking functions or subqueries
+
+### Running Totals / Cumulative Sums
+* Calculating an accumulated total or sum over a set of rows, usually in a time series or ordered dataset
+
+### Recursive / Hierarchical Queries
+* Querying data that has a recursive structure (such as organizational charts or bill-of-materials) using techniques like recursive common table expressions (CTEs)
+
+### Pivot and Unpivot
+* Transforming rows into columns (pivot) or columns into rows (unpivot) to reshape data for reporting or analysis.
 
 ## Specific scenarios:
 * Find all rows that have the max value of a column
