@@ -242,30 +242,29 @@
   <window_function>() OVER (PARTITION BY column_name ORDER BY column_name)
   ```
 
-
 ### Function Types
 * **Ranking Functions**:
   * `ROW_NUMBER()` – Assigns a unique number to each row within a partition
   * `RANK()` – Assigns a rank with gaps for ties
   * `DENSE_RANK()` – Assigns a rank without gaps for ties
-* **Aggregate Functions as Window Functions**:
-  * `SUM()` – Running totals
-  * `AVG()` – Moving averages
-  * `COUNT()` – Cumulative counts
-  * `MIN()`/`MAX()` – Sliding minimum/maximum
 * **Analytic Functions**:
   * `LAG()` – Finds the value of a previous row
   * `LEAD()` – Finds the value of the next row
   * `FIRST_VALUE()` – Finds the first value in the window
   * `LAST_VALUE()` – Finds the last value in the window
+* **Aggregate Functions that can be used as Window Functions** (but don't have to be):
+  * `SUM()` – Running totals
+  * `AVG()` – Moving averages
+  * `COUNT()` – Cumulative counts
+  * `MIN()`/`MAX()` – Sliding minimum/maximum
 
-### Window Function Clauses: `OVER(()` and `PARTITION BY`
+### Window Function Clauses: `OVER()` and `PARTITION BY`
 * `OVER()` **Clause**:
   * Defines the **window** (set of rows) for the window function
   * It tells SQL:
     * **How to partition the data** (group it)
     * **How to order the data** (sequence it)
-  * **Required for all window functions**. It defines the **window frame**
+  * **Required for all window functions** (accept aggregate functions). It defines the **window frame**
 * `PARTITION BY` **Clause**
   * **Similar to** `GROUP BY` **but without reducing rows**
   * It **splits** the result set into partitions (subgroups) before performing calculations
