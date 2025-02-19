@@ -87,6 +87,16 @@
   WHERE event_date BETWEEN '2024-11-01' AND '2024-11-30';
   ```
 
+### Aggregate functions 
+* `SUM()`, `AVG()`, `COUNT()`, `MIN()`, `MAX()`
+* | Scenario           | Example                                      | Requires `GROUP BY`? |
+  |--------------------|----------------------------------------------|----------------------|
+  | Standard Aggregate | `SELECT SUM(sales) FROM table`               | No                   |
+  | Grouped Aggregate  | `SELECT region, SUM(sales) GROUP BY region`  | Yes                  |
+  | Window Function    | `SELECT SUM(sales) OVER (...) FROM table`    | No (uses `OVER`)     |
+
+
+
 ### **`GROUP BY`**:
 * It's used with aggregate functions and used in collaboration with the `SELECT` statement to arrange identical data into groups
 * Can use column numbers (1, 2, etc.) instead of names. The numbers correspond to the order of the columns in the `SELECT` statement
@@ -119,10 +129,11 @@
     );
     ```
 
- 
 ### **`ORDER BY`**:
 * You don't need to `SELECT` the column you're applying the ORDER BY to
 * Can order by multiple columns (will order by the first, and use the second column to order any rows that have the same first column value)
+
+
  
 ### **`LIMIT`**:
 * Can provide an limit of how many results to select: `LIMIT 5`
@@ -264,7 +275,7 @@
   * It tells SQL:
     * **How to partition the data** (group it)
     * **How to order the data** (sequence it)
-  * **Required for all window functions** (accept aggregate functions). It defines the **window frame**
+  * **Required for all window functions** (except aggregate functions). It defines the **window frame**
 * `PARTITION BY` **Clause**
   * **Similar to** `GROUP BY` **but without reducing rows**
   * It **splits** the result set into partitions (subgroups) before performing calculations
