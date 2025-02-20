@@ -29,6 +29,7 @@
 * The JOIN operator lets you combine related information from multiple tables into a new table
 * Inner join vs outer join
     * **Inner join**: `JOIN`; keeps only the rows from both tables that's related to each other (in the resulting table)
+      * In MySQL, a plain `JOIN` without an `ON` is treated as a `CROSS JOIN`
     * **Outer joins**: will also keep rows that are not related to the other table and missing data will be filled with NULL
       * **Left (outer) join**: `LEFT JOIN`; keeps the unrelated data from the left (the first) table
           * Keeps any rows from the first table that don't have a match with the second table
@@ -47,6 +48,7 @@
   * Can also do joins by having multiple tables in the FROM statement
 * **Cross Join**: produces a Cartesian product, combining each row from the first table with every row from the second table
   * **Use**: you need every combination of rows from two tables
+  * In MySQL, a plain `JOIN` without an `ON` is treated as a `CROSS JOIN`
 * **Self Join**: joins a table to itself; same as an inner join with itself
   * **Use**: you need to compare rows within the same table
 
