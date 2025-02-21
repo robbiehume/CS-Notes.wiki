@@ -57,6 +57,7 @@
   * `@abstractmethod`
 * `contextlib.suppress()`
 * `collections.defaultdict`
+* Partial functions: [tech w/ tim video](https://www.youtube.com/watch?v=jg2zfLLu-eg)
 
 ## General Notes
 * To make FIPS compliant, from hashlib use `sha256()` instead of `md5()`
