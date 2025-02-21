@@ -51,6 +51,7 @@
 * **pydantic**
 * **dataclass**
 * `@property`: [Programiz link](https://www.programiz.com/python-programming/property)
+  * [Tech with Tim video](https://www.youtube.com/watch?v=WW7ppBY3jw4)
 * Python classes / OOP: [Programiz link](https://www.programiz.com/python-programming/object-oriented-programming)
   * [getters and setters](https://realpython.com/python-getter-setter/)
   * `@abstractmethod`
