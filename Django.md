@@ -88,6 +88,10 @@
 
 ### `models.py`: holds the database models
 * Need to register models in `admin.py`
+* Any time you make a change to your database models, you need to make a "migration"
+  * `python manage.py makemigrations`
+  * `python manage.py migrate`
+  * The migration is some automated code that Django will apply to the database, which allows you to change your models and update them, while maintaining that data and not breaking any previous schema or data
 * ```py
   from django.db import models
 
