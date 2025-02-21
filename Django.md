@@ -70,7 +70,7 @@
 
   def hello_world(request):
     return HttpResponse('hello world')
-    # return render  # or you can render a template
+    # or you can render a template, e.g. return render(request, 'home.html')
   ```
 * Different modules:
   * HttpResponse
@@ -85,3 +85,21 @@
       <p>this is the home page</p>
     {% endblock %}
     ```
+
+### `models.py`: holds the database models
+* Need to register models in `admin.py`
+* ```py
+  from django.db import models
+
+  class TodoItem(models.Model):
+    title = models.CharField(max_length=200)
+    completed = models.BooleanField(default=False)
+  ```
+
+### `admin.py`: registers your database models from `models.py`
+* ```py
+  from django.contrib import admin
+  from .models import TodoItem
+
+  admin.site.register(TodoItem)
+  ```
