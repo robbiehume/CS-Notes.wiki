@@ -15,6 +15,9 @@
 * [Cursor options (has good visual demo)](https://css-tricks.com/almanac/properties/c/cursor/)
 * [Sticky Headers And Full-Height Elements](https://www.smashingmagazine.com/2024/09/sticky-headers-full-height-elements-tricky-combination)
 
+### Useful links
+* [CSS Grid Generator](https://cssgridgenerator.io/)
+
 #### Look into:
 * Grid: [link](https://css-tricks.com/snippets/css/complete-guide-grid/)
 * CSS nesting: [link](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_nesting/Using_CSS_nesting)
