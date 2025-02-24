@@ -33,6 +33,14 @@
 * An ElastiCache cluster with a write-through strategy will allow for the read requests to be redirected to ElastiCache efficiently
   * This strategy will allow for the most up-to-date data to be retrieved
 
+## DynamoDB
+### See ElastiCache caching strategies above^
+
+## KMS (Key Management Service)
+* 
+
+## Systems Manager Parameter Store
+
 ## API Gateway
 * API Gateway stage variables: [link](https://docs.aws.amazon.com/apigateway/latest/developerguide/how-to-set-stage-variables-aws-console.html)
   * To add "stageVariable" to the Lambda ARN, you should use the following format: ${stageVariable.stageVariableName}
