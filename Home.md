@@ -19,6 +19,8 @@ Welcome to the CS-Notes wiki!
 * [Cloud Computing and Serverless](https://github.com/robbiehume/CS-Notes/wiki/Cloud-Computing-and-Serverless)
 * [DevOps (Containers & IaC)](https://github.com/robbiehume/CS-Notes/wiki/DevOps-(Containers-&-IaC))
 * [AWS](https://github.com/robbiehume/CS-Notes/wiki/AWS)
+  * [AWS Developer Certification](https://github.com/robbiehume/CS-Notes/wiki/AWS-Developer-Certification)
+  * [AWS AI](https://github.com/robbiehume/CS-Notes/wiki/AWS-AI)
 
 **Programming Concepts**
 * [Programming Tips & Tricks](https://github.com/robbiehume/CS-Notes/wiki/Programming-Tips-&-Tricks)
