@@ -5,6 +5,7 @@ Welcome to the CS-Notes wiki!
 * [Refactoring Resource](https://refactoring.com/catalog/)
 * [Code Smells Catalog](https://luzkan.github.io/smells/)
 * [DZone RefCards](https://dzone.com/refcardz?sort=popular)
+* [Roadmaps](https://roadmap.sh/)
 
 **Dive further into:**
 * Processes and threads 
