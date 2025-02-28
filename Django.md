@@ -61,16 +61,22 @@
   
   urlpatterns = [
     path('', views.hello_world, name='hello')  # this will map / to the views.hello_world() function
+    path('todos/', views.todos, name='Todos')
   ]
   ```
 
 ### `views.py`: handle different URL paths
 * ```py
   from django.shortcuts import render, HttpResponse
+  from .models import TodoItem
 
   def hello_world(request):
     return HttpResponse('hello world')
     # or you can render a template, e.g. return render(request, 'home.html')
+
+  def todos(request):
+    items = TodoItem.objects.all()
+    return render(request, 'todos.html', {'todos': items})
   ```
 * Different modules:
   * HttpResponse
@@ -107,3 +113,7 @@
 
   admin.site.register(TodoItem)
   ```
+
+## Admin Panel
+### Create a user
+* `python manage.py createsuperuser`
