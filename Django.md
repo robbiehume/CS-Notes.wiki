@@ -130,10 +130,10 @@
 ### Foreign Key Objects
 * If a class has a foreign key of another object, then you can create that class through the foreign key class
 * Ex:
-  ```class Item(models.Model):
-       todolist = models.ForeignKey(TodoList, on_delete=models.CASCADE)
-       text = models.CharField(max_length=300)
-  ```
+  * ```class Item(models.Model):
+         todolist = models.ForeignKey(TodoList, on_delete=models.CASCADE)
+         text = models.CharField(max_length=300)
+    ```
   * Create `Item` for `TodoLlist` `t`: `t.item_set.create(text='groceries')`
   * Query `Item`s: t.item_set.all()
     * NOTE: `item_set` is because the class name is Item; it follows the structure of `<lowercase_class_name>_set`
