@@ -114,6 +114,30 @@
   admin.site.register(TodoItem)
   ```
 
+## Class Model Objects
+**TodoList is just an example**
+
+### Creating an object
+* `t = TodoList(name='List 1')`
+* `t.save()`
+
+### Object methods
+* Get all objects: `TodoList.objects.all()`
+* Get objects by attribute: `TodoList.objects.get(<attr>=<attr_val>)`
+  * Get by id: `TodoList.objects.get(id=1)`
+  * Get by name (if it has that attribute): `TodoList.objects.get(name='List 1')`
+
+### Foreign Key Objects
+* If a class has a foreign key of another object, then you can create that class through the foreign key class
+* Ex:
+  ```class Item(models.Model):
+       todolist = models.ForeignKey(TodoList, on_delete=models.CASCADE)
+       text = models.CharField(max_length=300)
+  ```
+  * Create `Item` for `TodoLlist` `t`: `t.item_set.create(text='groceries')`
+  * Query `Item`s: t.item_set.all()
+    * NOTE: `item_set` is because the class name is Item; it follows the structure of `<lowercase_class_name>_set`
+
 ## Admin Panel
 ### Create a user
 * `python manage.py createsuperuser`
