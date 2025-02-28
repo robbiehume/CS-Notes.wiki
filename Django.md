@@ -60,7 +60,7 @@
   from . import views  # gets all the local views
   
   urlpatterns = [
-    path('', views.hello_world, name='hello')  # this will map / to the views.hello_world() function
+    path('', views.hello_world, name='hello'),  # this will map / to the views.hello_world() function
     path('todos/', views.todos, name='Todos')
   ]
   ```
