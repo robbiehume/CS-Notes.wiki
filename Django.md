@@ -32,6 +32,7 @@
 * `manage.py`: a special command line tool to do different things
 * `python manage.py startapp <app_name>` (run from within project): create a new app
   * Then go into the project subdirectory (<proj_name>/<proj_name>) and add the app_name to `settings.py` `INSTALLED_APPS` list
+* `python manage.py runserver <optional_port_num>`: starts the project server
 
 
 ## Components:
