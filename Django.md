@@ -115,7 +115,7 @@
   ```
 
 ## Class Model Objects
-**TodoList is just an example**
+**`TodoList` is just an example**
 
 ### Creating an object
 * `t = TodoList(name='List 1')`
