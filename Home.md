@@ -11,7 +11,7 @@ Welcome to the CS-Notes wiki!
 * Processes and threads 
 * how nginx / apache specifically work
 
-**Networking / Web**
+**Networking & Web**
 * [TCP / IP Notes](https://github.com/robbiehume/CS-Notes/wiki/TCP-%5C---IP-Notes)
 * [REST API & HTTP](https://github.com/robbiehume/CS-Notes/wiki/REST-API-&-HTTP)
 * [Web Apps & Servers](https://github.com/robbiehume/CS-Notes/wiki/Web-Apps-&-Servers)
@@ -23,7 +23,7 @@ Welcome to the CS-Notes wiki!
   * [AWS Developer Certification](https://github.com/robbiehume/CS-Notes/wiki/AWS-Developer-Certification)
   * [AWS AI](https://github.com/robbiehume/CS-Notes/wiki/AWS-AI)
 
-**Programming Concepts**
+**Programming Principles & Concepts**
 * [Programming Tips & Tricks](https://github.com/robbiehume/CS-Notes/wiki/Programming-Tips-&-Tricks)
 * [General Programming Notes](https://github.com/robbiehume/CS-Notes/wiki/General-Programming-Notes)
 * [Program Characteristics](https://github.com/robbiehume/CS-Notes/wiki/Program-Characteristics)
@@ -36,6 +36,8 @@ Welcome to the CS-Notes wiki!
 * [DSA / Code Complexity](https://github.com/robbiehume/CS-Notes/wiki/DSA-%5C-Code-Complexity)
     * [Data structures specific notes](https://github.com/robbiehume/CS-Notes/wiki/Data-Structures)
     * [Algorithms specific notes](https://github.com/robbiehume/CS-Notes/wiki/Algorithms)
+* [Testing](https://github.com/robbiehume/CS-Notes/wiki/Testing)
+* [Refactoring](https://github.com/robbiehume/CS-Notes/wiki/Refactoring)
 
 **OS, Processes, and Memory**
 * [Processes and Threading](https://github.com/robbiehume/CS-Notes/wiki/Processes-and-Threading)
@@ -73,6 +75,12 @@ Welcome to the CS-Notes wiki!
 * [C / C++](https://github.com/robbiehume/CS-Notes/wiki/C-&-Cpp-Notes)
     * [Qt](https://github.com/robbiehume/CS-Notes/wiki/Qt-&-Qt-Creator)
 
+**DevOps (Containers, IaC)
+* [Docker](https://github.com/robbiehume/CS-Notes/wiki/Docker)
+* [Kubernetes](https://github.com/robbiehume/CS-Notes/wiki/Kubernetes)
+* [Ansible](https://github.com/robbiehume/CS-Notes/wiki/Ansible)
+
+
 **Single topic pages**
 * [AI Notes](https://github.com/robbiehume/CS-Notes/wiki/AI)
   * [AWS AI](https://github.com/robbiehume/CS-Notes/wiki/AWS-AI)
@@ -84,7 +92,5 @@ Welcome to the CS-Notes wiki!
 * [MacOS Shortcuts](https://github.com/robbiehume/CS-Notes/wiki/MacOS-Shortcuts)
 * [Doxygen / LaTeX](https://github.com/robbiehume/CS-Notes/wiki/Doxygen-%5C-LaTeX)
 * [IDE Notes (VS Code, IntelliJ)](https://github.com/robbiehume/CS-Notes/wiki/IDE-Notes)
-* [Ansible](https://github.com/robbiehume/CS-Notes/wiki/Ansible)
-* [Testing](https://github.com/robbiehume/CS-Notes/wiki/Testing)
-* [Refactoring](https://github.com/robbiehume/CS-Notes/wiki/Refactoring)
+
 
