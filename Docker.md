@@ -53,23 +53,23 @@
 * There are already pre-built containers for common applications 
 
 ## Basic Docker Commands  
-```sh
-# Check Docker is installed
-docker --version
-# Pull an image from Docker Hub
-docker pull nginx
-# List available images
-docker images
-# Run a container from an image
-docker run -d -p 8080:80 nginx
-# List running containers
-docker ps
-# Stop a container
-docker stop <container_id>
-# Remove a container
-docker rm <container_id>
-# Remove an image
-docker rmi <image_id>
-# View container logs
-docker logs <container_id>
-```
+* ```sh
+  # Check Docker is installed
+   docker --version
+  # Pull an image from Docker Hub
+   docker pull nginx
+  # List available images
+   docker images
+  # Run a container from an image
+   docker run -d -p 8080:80 nginx
+  # List running containers
+   docker ps
+  # Stop a container
+   docker stop <container_id>
+  # Remove a container
+   docker rm <container_id>
+  # Remove an image
+   docker rmi <image_id>
+  # View container logs
+   docker logs <container_id>
+  ```
