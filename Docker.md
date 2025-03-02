@@ -84,6 +84,11 @@ Common Use Cases
    docker logs <container_id>
   ```
 
+## In depth commands
+* **Stop all running containers**: `docker stop $(docker ps -aq)`
+* **Remove all containers**: `docker rm $(docker ps -aq)`
+* **Remove all images**: `docker rmi $(docker images -aq)`
+
 ## Misc. 
 * When providing an ID to a command, you just need the first `n` characters that make it unique compared to others 
 
