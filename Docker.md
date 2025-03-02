@@ -9,8 +9,14 @@
 - **Lightweight** – Unlike virtual machines (VMs), containers share the host OS kernel, making them **much faster** and **more resource-efficient**  
 - **Scalability** – Works well with microservices architectures, allowing easy scaling of individual services  
 
-## Key Docker Concepts  
+Common Use Cases
+* Microservices: Run each service in a separate container
+* Development Environments: Developers can work with the same stack across machines
+* CI/CD Pipelines: Automate testing and deployment
+* Cloud Deployments: Easily run applications in cloud environments
 
+
+## Key Docker Concepts  
 | Concept       | Description |
 |--------------|-------------|
 | **Container** | A lightweight, isolated environment for running applications |
