@@ -63,15 +63,19 @@ Common Use Cases
   # Check Docker is installed
    docker --version
   # Pull an image from Docker Hub
+    # Or it will automatically pull it when you do the run command for the first time
    docker pull nginx
   # List available images
    docker images
-  # Run a container from an image
+  # Creates a new container from an image and starts it in the background 
+    # To run in foreground (attached), remove -d
    docker run -d -p 8080:80 nginx
   # List running containers
    docker ps
   # Stop a container
    docker stop <container_id>
+  # Starts an existing stopped container
+   docker start 
   # Remove a container
    docker rm <container_id>
   # Remove an image
@@ -79,3 +83,15 @@ Common Use Cases
   # View container logs
    docker logs <container_id>
   ```
+
+## Misc. 
+* When providing an ID to a command, you just need the first `n` characters that make it unique compared to others 
+
+## Basic `run` options
+* | Option               | Description                                         |
+  |----------------------|-----------------------------------------------------|
+  | `-d`                 | Runs the container in **detached mode** (background) |
+  | `-it`                | Interactive mode with a TTY (for CLI-based apps)     |
+  | `--rm`               | Removes the container after it stops                 |
+  | `--name <name>`      | Assigns a custom name to the container               |
+  | `--restart=<policy>` | Defines the restart policy (`always`, `unless-stopped`, `on-failure`) |
