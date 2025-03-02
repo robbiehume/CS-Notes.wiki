@@ -75,7 +75,7 @@ Welcome to the CS-Notes wiki!
 * [C / C++](https://github.com/robbiehume/CS-Notes/wiki/C-&-Cpp-Notes)
     * [Qt](https://github.com/robbiehume/CS-Notes/wiki/Qt-&-Qt-Creator)
 
-**DevOps (Containers, IaC)
+**DevOps (Containers, IaC)**
 * [Docker](https://github.com/robbiehume/CS-Notes/wiki/Docker)
 * [Kubernetes](https://github.com/robbiehume/CS-Notes/wiki/Kubernetes)
 * [Ansible](https://github.com/robbiehume/CS-Notes/wiki/Ansible)
