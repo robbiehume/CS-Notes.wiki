@@ -68,6 +68,8 @@
 ### Paths
 * Path variables
   * `path('<int:id>, views.index, name='index')`: looks for an integer in the path and passes it to `index()`
+  * Other types:
+    * `<str:name>` (name is just the variable name)
 
 ### `views.py`: handle different URL paths
 * ```py
