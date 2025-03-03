@@ -121,6 +121,15 @@
   admin.site.register(TodoItem)
   ```
 
+### `forms.py`: define forms for HTML templates
+* ```py
+  from django import forms
+
+  class CreateNewList(forms.Form):
+    name = forms.CharField(label='Name', max_length=200)
+    check = forms.BooleanField()
+  ```
+
 ## Class Model Objects
 **`TodoList` is just an example**
 
@@ -153,6 +162,7 @@
 ### Create a user
 * `python manage.py createsuperuser`
 
+## Forms
 
 ## [Templates Wiki Page](https://github.com/robbiehume/CS-Notes/wiki/Python-Templates)
 * Click above link to see Python templating and differences between Django Template Language (DTL) and Jinja2
