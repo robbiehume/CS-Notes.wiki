@@ -52,6 +52,7 @@ Welcome to the CS-Notes wiki!
         * [Django](https://github.com/robbiehume/CS-Notes/wiki/Django)
         * [Flask](https://github.com/robbiehume/CS-Notes/wiki/Flask)
     * [pandas](https://github.com/robbiehume/CS-Notes/wiki/pandas-Notes)
+    * [Templates (DTL & Jinja)](https://github.com/robbiehume/CS-Notes/wiki/Python-Templates)
 * [HTML](https://github.com/robbiehume/CS-Notes/wiki/HTML)
 * [CSS](https://github.com/robbiehume/CS-Notes/wiki/CSS) 
     * [CSS tools (PostCSS, Sass, Tailwind)](https://github.com/robbiehume/CS-Notes/wiki/CSS-tools)
