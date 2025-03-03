@@ -88,6 +88,7 @@
   * HttpResponse
 
 ### `templates/`: holds different HTML templates (can be at the project or app level)
+* For app templates, they need to be under app_name/templates/app_name
 * Can use blocks to extend templates and fill in variables
   * `home.html` (extends a `base.html` template that already exists: [link](https://pastebin.com/AMzZVL12))
     ```py
@@ -151,3 +152,7 @@
 ## Admin Panel
 ### Create a user
 * `python manage.py createsuperuser`
+
+
+## [Templates Wiki Page](https://github.com/robbiehume/CS-Notes/wiki/Python-Templates)
+* Click above link to see Python templating and differences between Django Template Language (DTL) and Jinja2
