@@ -65,6 +65,9 @@
     path('todos/', views.todos, name='Todos')
   ]
   ```
+### Paths
+* Path variables
+  * `path('<int:id>, views.index, name='index')`: looks for an integer in the path and passes it to `index()`
 
 ### `views.py`: handle different URL paths
 * ```py
@@ -127,6 +130,9 @@
 * Get objects by attribute: `TodoList.objects.get(<attr>=<attr_val>)`
   * Get by id: `TodoList.objects.get(id=1)`
   * Get by name (if it has that attribute): `TodoList.objects.get(name='List 1')`
+* Filter: `TodoList.objects.filter(<attr_functions>)`
+  * `TodoList.objects.filter(name__startswith="Robbie")`
+* Delete: `TodoList.objects.get(id=1).delete()`
 
 ### Foreign Key Objects
 * If a class has a foreign key of another object, then you can create that class through the foreign key class
@@ -136,7 +142,7 @@
        todolist = models.ForeignKey(TodoList, on_delete=models.CASCADE)
        text = models.CharField(max_length=300)
     ```
-  * Create `Item` for `TodoLlist` `t`: `t.item_set.create(text='groceries')`
+  * Create `Item` for `TodoList` `t`: `t.item_set.create(text='groceries')`
   * Query `Item`s: t.item_set.all()
     * NOTE: `item_set` is because the class name is Item; it follows the structure of `<lowercase_class_name>_set`
 
