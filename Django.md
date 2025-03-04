@@ -104,6 +104,7 @@
 * Need to register models in `admin.py`
 * Any time you make a change to your database models, you need to make a "migration"
   * `python manage.py makemigrations`
+    * Can also specify an app to only migrate: `python manage.py makemigrations my_app`
   * `python manage.py migrate`
   * The migration is some automated code that Django will apply to the database, which allows you to change your models and update them, while maintaining that data and not breaking any previous schema or data
 * ```py
@@ -112,6 +113,9 @@
   class TodoItem(models.Model):
     title = models.CharField(max_length=200)
     completed = models.BooleanField(default=False)
+
+    def __str__(self):  # method for printing TodoItem
+        return self.text
   ```
 
 ### `admin.py`: registers your database models from `models.py`
@@ -218,15 +222,13 @@
 * **NOTE**: tags must always have an end tag
   * Ex: `{% endfor %}`, `{% endif %}`, `{% endfor %}`
 * **`for` tag**: used to loop over each item in an iterable 
-  * **Syntax**: 
-    * ```
-      <ul>
-      {% for element in name_of_list %}
-          <li>{{ element }}</li>
-      {% endfor %}
-      </ul>
-      ```
-    * It is required to always use an end tag `{% endfor %}` with the `for` tag
+  * ```
+    <ul>
+    {% for element in name_of_list %}
+        <li>{{ element }}</li>
+    {% endfor %}
+    </ul>
+    ```
 * **`if`, `elif`, and `else` tags**:
   * ```py
       {% if condition %}
@@ -238,12 +240,63 @@
       {% endif %}
     ```
 * **Filters**: 
-  * Syntax: `{{ variable | filter_name }}`
+  * **Syntax**: `{{ variable | filter_name }}`
+  * A `|` (called a **pipe**) is used to apply a filter
+    * Basically, the syntax above will display the value of the `{{variable}}` after being filtered through the `filter_name` filter
+  * Some filters can also take arguments. A filter argument looks like this: `{{ bio|truncatewords:30 }}`
+    * This will display the first 30 words of the `bio` variable
+  * Django provides about sixty [built-in template filters](https://docs.djangoproject.com/en/3.0/ref/templates/builtins/#ref-templates-builtins-filters)
+  * **Below are some of the more commonly used template filters:**
+    * **`default` filter**: 
+      * `{{ value | default:"Value not provided" }}`
+      * Ex: for above, if `value` isn't provided, then it displays 'Value not provided.'
+    * **`length ` filter**: filters the length of the variable. Works for both strings and lists
+      * `{{ value | length }}`
+      * Ex: if `value` is **['north', 'south', 'east', 'west']**, the output will be **4**
+    * **`lower` filter**: 
+      * `{{ value | lower }}`
+      * Ex: if `value` is 'HeLlO tHeRe', then the output will be: 'hello there'
 
 * **Comments**: 
-  * Syntax: `{# #}`
+  * **Syntax**: `{# #}`
   * Ex: `{# My first comment #} Educative `
   * A comment can also contain any template code, invalid or not
     * `{# {% if foo %} bar {% else %} #}`
   * This syntax can only be used for single-line comments (no newlines are permitted between the `{# and #}` delimiters)
   * If you need to comment-out a multi-line portion of the template, see the [comment](https://docs.djangoproject.com/en/3.0/ref/templates/builtins/#std:templatetag-comment) tag
+
+
+## Models in Django
+* A Model in Django is a python class that generally maps to a single database table
+* SQLite comes with Django and is the default database
+  * To change to another DB, update `DATABASES` in `settings.py`
+
+### Creating a Model
+* To create a Model, we use a class structure inside of the relevant application’s `models.py` file
+* This class object will be a subclass of Django’s built-in class: `django.db.models.Model`
+* The model fields have specific types such as:
+  * `CharField`
+  * `BooleanField`
+  * `DateField`
+  * For a complete reference, refer to the [Django documentation](https://docs.djangoproject.com/en/3.0/ref/models/fields/#field-types)
+* Each field can also have constraints or options. For example:
+  * A `CharField` can have a `max_length` constraint, indicating the maximum numbers of characters allowed.
+  * Any field can have a `unique` option specifying that only unique instances of that field are allowed in the table.
+
+### Model class structure
+* Example of a blog post Model class: 
+  * ```
+    from django.db import models
+
+    class Post(models.Model):
+        author = models.ForeignKey(User, on_delete=models.CASCADE)
+        title = models.CharField(max_length=200)
+        text = models.TextField()
+        created_date = models.DateTimeField(default=timezone.now)
+        published_date = models.DateTimeField(blank=True, null=True)
+    ```
+  * Field types: 
+    * `models.CharField`: this is how we define text with a limited number of characters.
+    * `models.TextField`: this is for long text without a limit. Sounds ideal for blog post content, right?
+    * `models.DateTimeField`: this is for a date and time.
+    * `models.ForeignKey`: this is a link to another model
