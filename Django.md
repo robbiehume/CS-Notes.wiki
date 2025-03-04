@@ -159,6 +159,39 @@
   * Query `Item`s: t.item_set.all()
     * NOTE: `item_set` is because the class name is Item; it follows the structure of `<lowercase_class_name>_set`
 
+## Routing and URL mapping
+* Routing can be two types **static** or **dynamic**
+* Static: a specific URL that leads to a specific page
+  * Ex: `/home` --> home page, `/about` --> about page
+* Dynamic: URLs that lead to the same page, but depending on the variable part of the URL, the content shown can be different
+  * Ex: `/profile/101011` and `/profile/102045` lead to the same endpoint but the page is rendered according to the profile id
+
+### Static routing 
+* In static routing, we specify a constant URL string as a path in the `urls.py` file
+* NOTE: the path is a case-sensitive string. Therefore, `/home` and `/Home ` are two different URLs
+
+### Dynamic routing
+* In dynamic routing, we don’t specify a constant URL path. Instead, we pass a URL with variable parameters in it
+* The parameters may already be present in the URL itself, or they may be the result of user input
+* Syntax of dynamic routes
+  * To add a variable in a path, we use it between the angle brackets
+  * For example, `<question_id>`, where `question_id` is the name of the variable we pass to the `path` as the first parameter
+
+### Path converters
+* For the dynamic routes mentioned above, we can also convert the variable to another data type:
+  * `str`: Matches any non-empty string, excluding the path separator, `'/'`
+  * `int`: Matches zero or any positive integer
+  * `slug`: Matches any slug string consisting of ASCII letters or numbers, plus the hyphen and underscore characters
+    * For example, `building-your-1st-django-site`
+  * `uuid`: Matches a formatted UUID
+  * `path`: Matches any non-empty string, including the path separator, `'/'`
+    * This allows us to match against a complete URL path rather than a segment of a URL path, as with `str`
+
+### URL mappings & `include()` function
+* The `include()` function allows us to look for a match with the path defined in the `urls.py` file of our **project**, and link it back to our **application’s** own `urls.py` file
+* Whenever Django encounters `include()`, it takes whatever part of the URL matched up to that point and sends the remaining string to the `urls.py` file of the specified application
+  * Ex: 
+
 ## Admin Panel
 ### Create a user
 * `python manage.py createsuperuser`
@@ -166,4 +199,51 @@
 ## Forms
 
 ## [Templates Wiki Page](https://github.com/robbiehume/CS-Notes/wiki/Python-Templates)
-* Click above link to see Python templating and differences between Django Template Language (DTL) and Jinja2
+* Click above link to see Python templating and differences between Django Template Language (**DTL**) and **Jinja2**
+* The syntax of the Django template language involves four constructs:
+  * **Variables**: get replaced with values when the template is evaluated and rendered
+  * **Tags**: used to control the logic of the template
+    * These can be **conditions**, **loops**, or **filters**
+  * **Filters**: used to modify variables for display
+  * **Comments**: used to comment-out part of a line in a template
+
+### Variables
+* Syntax: `{{ variable }}`
+* Use: variables are used inside templates by passing any Python object to the `render()` function
+  * `return render(request,"index.html", context = any_object)`
+  * In the example above, `index.html` is the name of the template and `context` is the name of the object we are passing
+    * Context can be a a JSON object, class, etc. 
+
+### Tags and Loops
+* **NOTE**: tags must always have an end tag
+  * Ex: `{% endfor %}`, `{% endif %}`, `{% endfor %}`
+* **`for` tag**: used to loop over each item in an iterable 
+  * **Syntax**: 
+    * ```
+      <ul>
+      {% for element in name_of_list %}
+          <li>{{ element }}</li>
+      {% endfor %}
+      </ul>
+      ```
+    * It is required to always use an end tag `{% endfor %}` with the `for` tag
+* **`if`, `elif`, and `else` tags**:
+  * ```py
+      {% if condition %}
+          ....
+      {% elif condition %}
+          ....
+      {% else %}
+          ....
+      {% endif %}
+    ```
+* **Filters**: 
+  * Syntax: `{{ variable | filter_name }}`
+
+* **Comments**: 
+  * Syntax: `{# #}`
+  * Ex: `{# My first comment #} Educative `
+  * A comment can also contain any template code, invalid or not
+    * `{# {% if foo %} bar {% else %} #}`
+  * This syntax can only be used for single-line comments (no newlines are permitted between the `{# and #}` delimiters)
+  * If you need to comment-out a multi-line portion of the template, see the [comment](https://docs.djangoproject.com/en/3.0/ref/templates/builtins/#std:templatetag-comment) tag
