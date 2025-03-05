@@ -122,7 +122,8 @@
 ### `admin.py`: registers your database models from `models.py`
 * ```py
   from django.contrib import admin
-  from .models import TodoItem
+  from .models import TodoItem  # or my_app.models if the model is within the my_app app
+
 
   admin.site.register(TodoItem)
   ```
