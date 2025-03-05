@@ -306,3 +306,11 @@
     * `models.TextField`: this is for long text without a limit. Sounds ideal for blog post content, right?
     * `models.DateTimeField`: this is for a date and time.
     * `models.ForeignKey`: this is a link to another model
+  * Field validation options:
+    * `null`: if **True**, Django will store empty values as **NULL** in the database. Default is **False**
+    * `blank`: if **True**, the field is allowed to be blank. Default is **False**
+    * `db_column`: the name of the database column to use for the field it is applied to. If this isn’t given, Django will use the field’s name
+    * `default`: the default value for the field. This can be a value or a callable object. If callable, it will be called every time a new object is created
+    * `help_text`: extra “help” text to be displayed with the form widget. This is useful for documentation even if our field isn’t used on a form
+    * `primary_key`: if **True**, this field is the primary key for the model
+
