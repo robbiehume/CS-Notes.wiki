@@ -10,7 +10,8 @@
   * Although it’s based on the MVC pattern, Django handles the **controller** part itself
     * There’s no need to define how the database and views interact, it’s all done for you
 * Benefits of Django: rapid development, provides extensive library (security, sessions, authentication, etc.), it's very scalable 
-
+* **Django Rest Framework (DRF)** allows for REST APIs:
+  * It has things such as serializers, views, routers, authentication, etc. to make writing code easier and cleaner
 
 ## Project structure
 * A Django website consists of a single **project** that's split into separate **apps**
