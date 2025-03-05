@@ -142,6 +142,10 @@
 ### Creating an object
 * `t = TodoList(name='List 1')`
 * `t.save()`
+* Or to create with saving automatically: `t = TodoList.objects.create(name='List 1')`
+* Still need to save when updating the object:
+  * 't.name = 'New name'`
+  * `t.save()`
 
 ### Object methods
 * Get all objects: `TodoList.objects.all()`
