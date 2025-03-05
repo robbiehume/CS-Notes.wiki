@@ -314,3 +314,36 @@
     * `help_text`: extra “help” text to be displayed with the form widget. This is useful for documentation even if our field isn’t used on a form
     * `primary_key`: if **True**, this field is the primary key for the model
 
+## Django REST Framework (DRF)
+* Must add `'rest_framework'` to the `INSTALLED_APPS` in `settings.py`
+
+
+### Serializers (serializers.py)
+* Serializers allow us to convert complex Django data structures such as `QuerySet` or model instances into Python native objects that can be easily converted to **JSON** or **XML** format
+  * A serializer also serializes JSON or XML to native Python
+* The DRF provides a `serializers` package we can use to write serializers and validations when API calls are made to an endpoint using this serializer
+* To use serializers package, import it in serializers.py: `from rest_framework import serializers`
+* Example `serializers.py`:
+  * ```py
+    from rest_framework import serializers
+    from my_app.user.models import User  # User class from my_app/user/models.py
+
+    class UserSerializer(serializers.ModelSerializer):
+        # Rewriting some fields like the public id to be represented as the id of the object
+        id = serializers.UUIDField(source='public_id', read_only=True, format='hex')
+        created = serializers.DateTimeField(read_only=True)
+        updated = serializers.DateTimeField(read_only=True)
+
+        class Meta:
+            model = User
+            # List of all the fields that can be included in a request or a response
+            fields = ['id', 'username', 'first_name', 'last_name', 'bio', 'avatar', 'email', 'is_active', 'created', 'updated']
+            read_only_field = ['is_active']  # List of all the fields that can only be read by the user
+    ```
+
+### Viewsets (in views.py)
+* Django at its core is based on the Model-View-Template (MVT) architecture
+  * The model communicates with the views (or controllers) and the template displays responses or redirects requests to the views
+* When Django is coupled with DRF, the model can be directly connected to the view
+  * However, it's good practice to use a serializer between a model and a viewset
+
