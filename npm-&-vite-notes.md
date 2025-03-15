@@ -1,4 +1,5 @@
 ## General Notes
+* `nodemon` is a package that automatically restarts a program when a file changes 
 
 ## npm
 ### Common npm commands
@@ -12,10 +13,15 @@
 * List installed packages: `npm list`
 
 ### Installing dependencies 
-* `npm install <package-name>`: Installs the package and saves it to dependencies (default behavior)
+* Can do `i` instead of `install`, as it's an alias for it
+* `npm install <package-name>`: Installs the package locally and saves it to dependencies (default behavior) in `package.json`
     * `npm install <package-name> --save`: Legacy command that did the same as the default in modern npm (no longer needed)
-* `npm install <package-name> --save-dev`: Installs the package and saves it to devDependencies for development-only tools
+* `npm install <package-name> --save-dev`: Installs the package and saves it to "devDependencies" field in `package.json` for development-only tools
+  * Ex: `npm install nodemon --save-dev`
 * `npm install <package-name> --global` or `-g`: Installs the package globally on your system, not tied to a specific project
+* `npm install` or `npm i`: install all packages in `package.json`
+* `npm install --production`: install all packages in `package.json`, except for "devDependencies" 
+* **Because of this convenient command, it is recommended that you do not include your local node_modules/ folder in any repository that you use to store and share your code to avoid taking up precious storage resources**
 
 ### Versions
 * Change version: `npm version 1.0.0` (replace 1.0.0 with your version)
