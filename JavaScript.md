@@ -35,6 +35,7 @@
 * [Other link showing loop use case](https://dev.to/richardbray/why-the-var-and-let-keywords-shouldnt-be-used-interchangeably-3n07)
 * The main difference is scoping rules. Variables declared by `var` keyword are scoped to the immediate function body (hence the function scope) while `let` variables are scoped to the immediate enclosing block denoted by `{ }` (hence the block scope) 
 
+### CommonJS (`require()`) vs ES Modules (`import`)
 
 ## Syntax Notes
 * `||` and `??` operator in variable definition: [link](https://stackoverflow.com/questions/61480993/when-should-i-use-nullish-coalescing-vs-logical-or); [link2](https://stackoverflow.com/questions/2802055/what-does-the-construct-x-x-y-mean)
