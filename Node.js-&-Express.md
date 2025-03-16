@@ -23,7 +23,8 @@
 
 ## Modules
 * Modules in `global` scope (don't need to call `require()`
-  * `process`, `error`
+  * `console`, `process`, `error`, `Buffer`
+
 ### `events`
 * Need to require it to use it: `const events = require('events');`
 * `EventEmitter` class: `const myEmitter = new events.EventEmitter()`
@@ -33,6 +34,30 @@
   * `.emit()`: execute the named event 
     * It takes the name of the event as a string and the data to pass to the callback defined in `.on()`
     * Ex: `myEmitter.on('new user', newUserListener)
+
+### `console`
+* Examples:
+  * ```js
+    console.log('Hello World');
+    console.warn('This is a warning!');
+    console.error('This is an error');
+    console.error(new Error('This is a different error'));
+    ```
+* `console.trace('output message')`: used to print a **stack trace**
+* `console.table(<iterable>)`: outputs an iterable (JSON object, array, etc.) in a nice table format
+* `console.time('timer name')`: starts a timer with a name that we pass to it as a string
+* `console.timeEnd('timer name')`: stops the specified timer and outputs the time elapsed since it started
+* Previously, we were using the **global** `console` for printing to the **console**. What if we wanted to output to a **file**?
+  * For that, we can use the `Console` class:
+    ```js
+    const fs = require('fs');
+    const { Console } = require('console');
+    const output = fs.createWriteStream('./stdout.log');
+    const errorOutput = fs.createWriteStream('./stderr.log');
+    const logger = new Console({ stdout: output, stderr: errorOutput });
+    logger.log('number:', 5);  // In stdout.log: number 5
+    logger.error('error code:', 'code');
+    ```
 
 ### `process`
 
@@ -91,6 +116,20 @@
     ```
 * Node uses error-first callbacks in many of its asynchronous APIs because traditional `try...catch` statements won't work for error thrown during asynchronous operations
 
+### `Buffer`
+* Provides us with a class that stores an array of bytes that is used to represent binary data
+* `Buffer` objects correspond to fixed-sized blocks of memory, which cannot be changed after they are created
+* Different ways to allocate:
+  * ```js
+    const buf1 = Buffer.alloc(10);  // 10 is the length of the Buffer
+    const buf2 = Buffer.alloc(10, 15);  // 15 is the value it fills with; defaults to 0 if not provided
+    const buf3 = Buffer.allocUnsafe(10);  // unsafe (Buffer may or may not be empty), but faster
+    const buf3.fill(1);  // fills the Buffer with the argument passed (1's)
+    const buf2.write('abcdef');  // write a string to the Buffer; only writes the amount that will fit
+    const buf4 = Buffer.from([265, 6.5, -255, '7']);  // creates a Buffer from the provided data
+    const buf5 = Buffer.from('Hello world');  // can create from a string
+    console.log(buf5.toString());  // convert back to string ('Hello world')
+    ```
 
 # Express
 ## Overview
