@@ -34,7 +34,15 @@
     * It takes the name of the event as a string and the data to pass to the callback defined in `.on()`
     * Ex: `myEmitter.on('new user', newUserListener)
 
-### User input/output (`process`)
+### `process`
+
+
+### User input/output (`process`, `readline`)
+* `process.argv`: array of command line arguments passed to the program
+  * `argv[0]`: the path of the node executable (`process.execPath`)
+  * `argv[1]`: the path of the JavaScript file that is being run
+  * `argv[2], argv[3], ...`: the command line argument(s)
+  * There are also packages, such as [yargs](http://yargs.js.org/docs/) that make parsing CLI arguments easier
 * `process.stdin`: get input
   * `.stdin.on()`: retrieve input from the user
   * ```js
@@ -49,6 +57,22 @@
 * `process.stdout`: write input
   * `.stdout.write()`: write to the console
     * The `console.log()` method is a “thin wrapper” on the `process.stdout.write()` method
+* `readline`: get input
+  * The `readline` module needs an **interface** to work
+    * It can be a file, or in the example below, the console
+  * Ex:
+    ```js
+    const readline = require('readline');
+    const rl = readline.createInterface({
+      input: process.stdin,
+      output: process.stdout
+    });
+    let query = 'What is your name?\n'
+    rl.question(query, (answer) => {
+      console.log(`Hello ${answer}!`);
+      rl.close();
+    });
+    ```
 
 ### `error`
 * The `error` module has all the standard JS errors Cush as EvalError, SyntaxError, RangeError, ReferenceError, TypeError, and URIError as well as the JavaScript Error class for creating new error instances
