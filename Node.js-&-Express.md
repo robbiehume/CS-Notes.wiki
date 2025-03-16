@@ -3,6 +3,10 @@
 * In Node.js, there is no window object because it operates outside the browser environment
 * Instead, Node.js uses its own global object, `global`, to store globally accessible properties and functions
 * While we can reference properties on the `global` object explicitly, in most cases, we can access global properties directly without needing the `global.` prefix
+* In a browser, the top-level scope is the global scope, whereas, in Node.js, the top-level scope is not the global scope; it is local to each module
+  * A `var` defined in a browser will be global and accessible everywhere
+  * A `var` defined in a Node.js module will be local to that module alone
+    * That being said, using global variables is often not recommended
 * Node is often described as having event-driven architecture 
 
 ### Common global properties and functions
@@ -22,8 +26,15 @@
     ```
 
 ## Modules
+* Each separate file is treated as a module in Node.js
+
+
+## Core (built-in) Modules
 * Modules in `global` scope (don't need to call `require()`
-  * `console`, `process`, `error`, `Buffer`
+  * `console`, `process`, `error`, `Buffer`, timers (`setInterval`, `setTimeout`, etc.)
+
+### `os`
+* Gives info about the OS and program 
 
 ### `events`
 * Need to require it to use it: `const events = require('events');`
@@ -34,7 +45,7 @@
     * An event can have more than one listener added to it
   * `.emit()`: execute the named event 
     * It takes the name of the event as a string and the data to pass to the callback defined in `.on()`
-    * Ex: `myEmitter.on('new user', newUserListener)
+    * Ex: `myEmitter.emit('new user', 'Robbie')
 * Listener functions registered using the `.on()` method are called each time their specific event is ommitted
   * To only have it run once, use `.once()` instead: `myEmitter.once('new user', newUserListener)`
 * **Handling errors**: errors can cause issues when they occur in an `EventEmitter`
@@ -67,6 +78,42 @@
     ```
 
 ### `process`
+* Allows us to **control** and **get info** about the current process
+* Since it's an instance of the `EventEmitter` class, it has a few important events that we should know about
+  * `beforeExit` and `exit`
+    * `beforeExit` event: emitted when the event loop is empty (Node.js has done all its work and is about to exit)
+    * `exit` event: emitted when `process.exit()` is called, or the event loop has no additional work to perform 
+      * The exit event executes synchronously, and asynchronous calls may not return properly. This is why the console.log() call in the setTimeout below won't get output
+    * You can register the events to take action
+      * `process.on('beforeExit', (code) => {console.log('Process beforeExit event with code:', code)})`
+      * ```js
+        process.on('exit', (code) => {
+          setTimeout(() => { console.log('This will not work.') }, 0);
+          console.log('Process exit event with code:', code);
+        });
+        ```
+    * **NOTE**: if we explicitly call `process.exit()`, the `beforeExit` event is **not emitted**
+  * `uncaughtException`
+    * This event is fired when an exception occurs that has not been handled or dealt with in the program
+    * By default, Node.js exits and prints the stack trace in case an `uncaughtException` arises
+    * Using the process object, we can cater to these exceptions and deal with them as we wish:
+      ```
+      process.on('uncaughtException', (err, origin) => {
+        console.error('This caused a problem:', origin);
+        console.error(err.stack);
+      });
+* Other methods
+  * `process.cwd()`: returns the current working directory
+  * `process.chdir(directory)`: change the working directory of the process
+  * `process.exit(<code>)`: terminate the process with an exit status of <code>; the default is 0
+* Streams
+  * A stream is an abstract interface for working with streaming data in Node.js
+  * Streams can be readable, writable, or both
+  * All streams are instances of `EventEmitter`
+  * The streams include:
+    * `process.stdin`
+    * `process.stdout`
+    * `process.stderr`
 
 
 ### User input/output (`process`, `readline`)
@@ -137,6 +184,65 @@
     const buf5 = Buffer.from('Hello world');  // can create from a string
     console.log(buf5.toString());  // convert back to string ('Hello world')
     ```
+
+### `fs` (file system)
+* `fs` allows us to interact with the file system
+* It must be required before using: `const fs = require('fs')`
+* It has quite a few methods, some of which have both sync. and async. variants 
+  * **NOTE**: the async. forms of the methods **always** take a completion **callback** as the **last argument**
+  * For this callback, the **first argument** is reserved for an exception 
+* Reading files: `fs.readFile` and `fs.readFileSync`
+  * Takes a file path, optional arguments (such as encoding), and a callback function to call with data read from the file (no callback needed for sync. version)
+  * Asynchronous way: doesn't wait for reading to finish; outputs 'Hello!' first, then file data
+    ```js
+    fs.readFile('test.txt', 'utf-8', (err, data) => {
+      if (err) {
+        console.error(err)
+        return
+      }
+      console.log(data)
+    })
+    console.log("Hello!")  // outputs before file data since it's async
+    ```
+  * Synchronous way: waits for reading to finish; outputs file data first, then 'Hello!'
+    ```js
+    try {
+      const data = fs.readFileSync('test.txt', 'utf8')
+      console.log(data)
+    } catch (err) {
+      console.error(err)
+    }
+    console.log("Hello!")  // outputs after file data since it's sync and waits for reading to finish
+    ```
+* Writing to files: `fs.writeFile` and `fs.writeFileSync`
+  * Takes a file path, the content to write, and a callback function to call when finished (no callback needed for sync. version)
+  * Asynchronous way: doesn't wait for reading to finish; outputs 'Hello!' first, then file data
+    ```js
+    fs.writeFile('test.txt', 'hello', (err) => {
+      if (err) {
+        console.error(err)
+        return
+      }
+      console.log('File written!')
+    })
+    ```
+  * Synchronous way: waits for reading to finish; outputs file data first, then 'Hello!'
+    ```js
+    try {
+      const data = fs.writeFileSync('test.txt', 'hello')
+      console.log('File written!')
+    } catch (err) {
+      console.error(err)
+    }
+    ```
+* `fs.stat()`: provides useful info about files 
+* `fs.open()`/`fs.read()`/`fs.write()`: for reading/writing **in chunks**, fine-grained control; best for streaming or large files
+* `fs.readFile()`/`fs.writeFile()`: for reading/writing **entire files** at once
+
+
+### `net`
+* `net` module provides an asynchronous network API for creating stream-based TCP or IPC servers 
+
 
 # Express
 ## Overview
