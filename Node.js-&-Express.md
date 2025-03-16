@@ -31,9 +31,16 @@
   * `.on()`: assigns a listener callback function to a named event
     * It takes the name of the event as a string and the listener callback function
     * Ex: `myEmitter.on('new user', newUserListener)
+    * An event can have more than one listener added to it
   * `.emit()`: execute the named event 
     * It takes the name of the event as a string and the data to pass to the callback defined in `.on()`
     * Ex: `myEmitter.on('new user', newUserListener)
+* Listener functions registered using the `.on()` method are called each time their specific event is ommitted
+  * To only have it run once, use `.once()` instead: `myEmitter.once('new user', newUserListener)`
+* **Handling errors**: errors can cause issues when they occur in an `EventEmitter`
+  * If you don't have a listener registered to handle an `error` event, the process will exit and print a stack trace
+  * Therefore, it is good coding practice to have a listener for an `error` event:
+    * `myEmitter.on('error', handleError)`: handleError function will be called if an error occurs 
 
 ### `console`
 * Examples:
