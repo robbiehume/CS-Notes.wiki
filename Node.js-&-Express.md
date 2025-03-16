@@ -32,6 +32,21 @@
     * It takes the name of the event as a string and the data to pass to the callback defined in `.on()`
     * Ex: `myEmitter.on('new user', newUserListener)
 
+### User input/output (`process`)
+* `process.stdin`: get input
+  * `.stdin.on()`: retrieve input from the user
+  * ```js
+    process.stdin.on('data', (userInput) => {
+      let input = userInput.toString()
+      console.log(input)
+    });
+    ```
+  * Here, we were able to use `.on()` because under the hood `process.stdin` is an instance of `EventEmitter`
+  * When a user enters text into the terminal and hits enter, a `'data'` event will be fired and our anonymous listener callback will be invoked
+  * The `userInput` we receive is an instance of the Node `Buffer` class ([link(https://nodejs.org/api/buffer.html#buffer_buffer)), so we convert it to a string before printing
+* `process.stdout`: write input
+  * `.stdout.write()`: write to the console
+    * The `console.log()` method is a “thin wrapper” on the `process.stdout.write()` method
 
 # Express
 ## Overview
