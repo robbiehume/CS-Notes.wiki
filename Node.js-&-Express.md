@@ -22,6 +22,8 @@
     ```
 
 ## Modules
+* Modules in `global` scope (don't need to call `require()`
+  * `process`, `error`
 ### `events`
 * Need to require it to use it: `const events = require('events');`
 * `EventEmitter` class: `const myEmitter = new events.EventEmitter()`
@@ -47,6 +49,24 @@
 * `process.stdout`: write input
   * `.stdout.write()`: write to the console
     * The `console.log()` method is a “thin wrapper” on the `process.stdout.write()` method
+
+### `error`
+* The `error` module has all the standard JS errors Cush as EvalError, SyntaxError, RangeError, ReferenceError, TypeError, and URIError as well as the JavaScript Error class for creating new error instances
+* Within our own code, we can generate errors and `throw` them, and, with synchronous code in Node, we can use error handling techniques such as `try...catch` statements
+* Many asynchronous Node APIs use **error-first** callback functions—callback functions which have an **error as the first expected argument** and the **data as the second argument**
+  * If no error was thrown, the first argument will be `undefined`
+  * Ex:
+    ```js
+    const errorFirstCallback = (err, data)  => {
+      if (err) {
+         console.log(`There WAS an error: ${err}`);
+      } else { // err was falsy  
+        console.log(`There was NO error. Event data: ${data}`);
+      }
+    }
+    ```
+* Node uses error-first callbacks in many of its asynchronous APIs because traditional `try...catch` statements won't work for error thrown during asynchronous operations
+
 
 # Express
 ## Overview
