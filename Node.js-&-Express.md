@@ -3,6 +3,7 @@
 * In Node.js, there is no window object because it operates outside the browser environment
 * Instead, Node.js uses its own global object, `global`, to store globally accessible properties and functions
 * While we can reference properties on the `global` object explicitly, in most cases, we can access global properties directly without needing the `global.` prefix
+* Node is often described as having event-driven architecture 
 
 ### Common global properties and functions
 * The `setTimeout` function allows us to delay the execution of a function. This can be useful in asynchronous programming when we want to execute code after a certain amount of time
@@ -21,6 +22,15 @@
     ```
 
 ## Modules
+### `events`
+* Need to require it to use it: `const events = require('events');`
+* `EventEmitter` class: `const myEmitter = new events.EventEmitter()`
+  * `.on()`: assigns a listener callback function to a named event
+    * It takes the name of the event as a string and the listener callback function
+    * Ex: `myEmitter.on('new user', newUserListener)
+  * `.emit()`: execute the named event 
+    * It takes the name of the event as a string and the data to pass to the callback defined in `.on()`
+    * Ex: `myEmitter.on('new user', newUserListener)
 
 
 # Express
