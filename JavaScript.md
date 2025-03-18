@@ -106,6 +106,9 @@
   [10, 20] * 2;  // NaN (Multiple elements cause failure)
   ```
 
+## Strings
+* String literal to embed variables: `` let msg = `Hi ${name}, it's ${time} o'clock!` ``
+
 ## JavaScript Objects and JSON
 ### Comparison table
   * | Feature               | JavaScript Object                           | JSON                |
@@ -115,6 +118,36 @@
     | Execution            | Can contain executable code      | Pure data format, no code execution |
     | Comments allowed?    | ✅ Yes                           | ❌ No (JSON does not support comments) |
 ### JavaScript Objects
+* Can access values with `.`: `objectName.keyName`
+  * Can also do brackets (`[]`): `objectName['keyName']
+  * When the key is a variable, it's best to use brackets: `objectName[keyVar]`
+* Can do both `.` and `[]` notations for setting/updating values as well:
+  * `objectName.keyName = value` or `objectName['keyName'] = value`
+* Same for deleting: 
+  * `delete objectName.keyName` or `delete objectName['keyName']`
+* Get all keys from an object:
+  * `Object.keys(objectName)`  // returns an array
+* Get all values from an object:
+  * `Object.values(objectName)`  // returns an array
+* Get all key-value pairs from an object:
+  * `entries(objectName)`  // returns an array of arrays (key is first element, value is second)
+* Get length (# of keys) of an object:
+  * Objects don’t have a `.length`, need to get length of keys array
+  * `Object.keys(objectName).length`
+* Objects can also have methods:
+  * ```js
+    const book = {
+        title: 'The Hobbit',
+        author: 'J.R.R. Tolkien',
+        year: 1937,
+        genres: ['Fantasy', 'Adventure', 'Classic']
+
+        displayInfo: function () {
+            console.log(this.title + ' by ' + this.author);
+        }
+    };
+    book.displayInfo();   // 'The Hobbit by J.R.R. Tolkien'
+    ```
 * Can do something similar to python `.get()` 
   ```js
   const d = { a: 1, b: 2 };
@@ -196,7 +229,7 @@
 
 ### `for...in` (loops over Object keys, not array elements)
 * ```js
-  for (const i in x) {
+  for (const i in x) {   // can do let instead of const
     console.log(x[i]); // Access value using index
   }
   ```
