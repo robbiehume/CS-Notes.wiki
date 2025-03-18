@@ -107,7 +107,29 @@
   ```
 
 ## Strings
+* **NOTE**: strings cannot be modified directly, but they can be reassigned with a whole new value
 * String literal to embed variables: `` let msg = `Hi ${name}, it's ${time} o'clock!` ``
+* Access a character: `str[index]` or `str.charAt(index)`
+  * Difference is what happens when you access a non-existing string index:
+    * With `[]` you get an `undefined`
+    * With `charAt()` you get an empty string
+* Just like with arrays, you can loop through strings:
+  * `for` loop or `for...of` loop
+  * Ex:
+    ```js
+    for (let char of strName) {
+      console.log(char);
+    }
+    ```
+### String methods
+* `.slice()`
+  * `strName.slice(startIndex, stopIndex)`: get slice from start to stop index
+    * `startIndex` is inclusive, `stopIndex` is exclusive, just like python 
+    * Ex: `'hi there'.slice(0, 2)` --> `'hi'`
+  * `strName.slice(startIndex)`: get slice from start index to the end
+    * `startIndex` can be positive (count from beginning) or negative (count from the end)
+    * Ex: `'hello'.slice(3)` --> `'lo'`; `'hello'.slice(-2)` --> `'lo'`
+  * It doesn't modify the original, but returns a new one
 
 ## JavaScript Objects and JSON
 ### Comparison table
