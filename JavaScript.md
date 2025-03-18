@@ -113,6 +113,12 @@
   const val = d['c'] ?? 'default_val`;  // outputs: 'default_val'
   ```
 
+## Arrays
+* **Add element to end of array**: `push(val)`
+* **Remove element from end of array**: `pop(val)`
+
+### map, filter, reduce
+
 ## For loops
 ### Python `for...in` comparison
 * | **Python `for i in x`**          | **JavaScript Equivalent**              |
