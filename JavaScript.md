@@ -49,7 +49,13 @@
         * Ex: `const value = '' ?? 'default'`  // Since '' is neither null or undefined, it outputs '', even though it's falsy
     * The main difference is that `||` will treat all falsy values as if they need the fallback, whereas `??` only applies the fallback if the value is `null` or `undefined`; it is more restrictive 
 
+## Data types
+* Primitive data types: `Number`, `String`, `Boolean`, `null`, `undefined`
+* Non-primitive (reference) data types: `Object`, `Array`, `Function`
+* Get data type: `typeof <var name or value>` (e.g. `typeof 42`)
+
 ## Data type conversions
+
 ### Converting to a String
 * ```js
   String(42);        // "42"
