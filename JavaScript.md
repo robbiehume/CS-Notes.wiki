@@ -43,11 +43,13 @@
         * Returns the **first truthy value**
         * If the left-hand side is falsy (like `0`, `''`, `false`, `null`, or `undefined`), it returns the right-hand side
         * Ex: `const value = '' || 'default'` // Since '' is falsy, it outputs 'default'
-    * `&&` (nullish coalescing):
+    * `??` (nullish coalescing):
         * Returns the **first non-null / undefined** value
         * Only `null` and `undefined` trigger the fallback to the right-hand side
         * Ex: `const value = '' ?? 'default'`  // Since '' is neither null or undefined, it outputs '', even though it's falsy
+    * `&&`:
     * The main difference is that `||` will treat all falsy values as if they need the fallback, whereas `??` only applies the fallback if the value is `null` or `undefined`; it is more restrictive 
+
 
 ## Data types
 * Primitive data types: `Number`, `String`, `Boolean`, `null`, `undefined`
@@ -366,7 +368,7 @@
 * Example: 
   * ```js
     let user = {};
-    console.log(user.profile.name);   // throws an error: Cannot read property 'name' of undefined
+    console.log(user.profile.name);    // throws an error: Cannot read property 'name' of undefined
     console.log(user.profile?.name);   // returns undefined, no error
     ```
 
