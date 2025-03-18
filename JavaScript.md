@@ -106,18 +106,68 @@
   [10, 20] * 2;  // NaN (Multiple elements cause failure)
   ```
 
-## (JSON) Objects
+## JavaScript Objects and JSON
+### Comparison table
+  * | Feature               | JavaScript Object                           | JSON                |
+    |----------------------|---------------------------------|----------------------------------|
+    | Quotes around keys  | **Optional** (except special cases) | **Mandatory** (must use `"` only) |
+    | Data type flexibility | Can store functions, `undefined` | Only supports strings, numbers, `null`, arrays, and objects |
+    | Execution            | Can contain executable code      | Pure data format, no code execution |
+    | Comments allowed?    | ✅ Yes                           | ❌ No (JSON does not support comments) |
+### JavaScript Objects
 * Can do something similar to python `.get()` 
   ```js
   const d = { a: 1, b: 2 };
   const val = d['c'] ?? 'default_val`;  // outputs: 'default_val'
   ```
 
-## Arrays
+## Arrays & array methods
 * **Add element to end of array**: `push(val)`
 * **Remove element from end of array**: `pop(val)`
+* **Looping through array**: [link (forEach, for(i in arr), for(x of arr), etc.)](https://www.freecodecamp.org/news/how-to-loop-through-an-array-in-javascript-js-iterate-tutorial/)
+* [`.filter()` / `.map()` / `.reduce()`](https://medium.com/poka-techblog/simplify-your-javascript-use-map-reduce-and-filter-bd02c593cc2d)
+  * ```js
+    const numbers = [1, 2, 3, 4];
+    const evenNumbers = numbers.filter(num => num % 2 === 0);  // [2,4]
+    const doubled = numbers.map(num => num * 2);  // [2, 4, 6, 8]
+    const sum = numbers.reduce((acc, num) => acc + num, 0);  // 10
+    '''
+  * Can also use `reduce()` to find an object in the array with a certain value criteria 
+    * Ex. find the oldest person object: `people.reduce((max, person) => person.age > max.age ? person : max)`
+* `.forEach()`: [link](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/forEach)
+* `.some()` / `.every()` / `.find()`: [link](https://medium.com/poka-techblog/simplify-your-javascript-use-some-and-find-f9fb9826ddfd)
+    * `some()` / `every()` is equivalent to `any()` / `all()` in Python
+      * `some()`: `const containsPositive = numbers.some(num => num > 0)`  // true for numbers = [-1,2,3], false for [-1,-2]
+      * `every()`: `const containsAllPositive = numbers.every(num => num > 0)`  // true for numbers = [1,2,3], false for [-1,2,3]
+    * `find()` is the same syntax as `some()` / `every()`, except instead of a boolean it returns the object 
+      * Ex: `firstPositiveNumber = numbers.find(num => num > 0)`  // 1 for [1,2,3]
 
-### map, filter, reduce
+### `.map()`, `.filter()`, `.reduce()`
+* `.map()`: `<array>.map(<function>)`
+  * Transforms each element in an array (e.g., increasing every item price by $20)
+  * It doesn't modify the original array in-place and instead returns a new, modified array
+  * It's a cleaner and more efficient than doing a for loop through every element
+  * It's called on the array and takes in a function (pre-defined or arrow function)
+  * Ex: apply $20 discount to all prices 
+    ```js
+    const prices = [200, 300, 400];
+    const discountedPrices = prices.map(p => p - 20)
+    ```
+* `.filter()`: `<array>.filter(<function>)`
+  * Selects only the elements that pass a certain condition (e.g., keeping only item prices greater than $250)
+  * Like `.map()`, it creates and returns a new array
+  * Ex: find even numbers
+    ```js
+    const numbers = [1, 4, 7, 10, 9, 2];
+    const filteredNumbers = numbers.filter(n => n % 2 == 0)   // [4, 10, 2]
+    ```
+* `.reduce()`: `<array>.reduce(<function>, initialValue)`
+  * Processes the entire array to produce a single value (e.g., calculating the total price of all items)
+  * Ex: get product of integer array
+    ```js
+    const numbers = [1, 2, 3, 4, 5];
+    const total = numbers.reduce((acc, price) => acc * price, 1)   // 120
+    ```
 
 ## For loops
 ### Python `for...in` comparison
@@ -353,24 +403,6 @@
   showArguments(1, 2, 3); // Outputs: [1, 2, 3]
   ```
 
-## Arrays & array methods
-* **Looping through array**: [link (forEach, for(i in arr), for(x of arr), etc.)](https://www.freecodecamp.org/news/how-to-loop-through-an-array-in-javascript-js-iterate-tutorial/)
-* [`.filter()` / `.map()` / `.reduce()`](https://medium.com/poka-techblog/simplify-your-javascript-use-map-reduce-and-filter-bd02c593cc2d)
-  * ```js
-    const numbers = [1, 2, 3, 4];
-    const evenNumbers = numbers.filter(num => num % 2 === 0);  // [2,4]
-    const doubled = numbers.map(num => num * 2);  // [2, 4, 6, 8]
-    const sum = numbers.reduce((acc, num) => acc + num, 0);  // 10
-    '''
-  * Can also use `reduce()` to find an object in the array with a certain value criteria 
-    * Ex. find the oldest person object: `people.reduce((max, person) => person.age > max.age ? person : max)`
-* `.forEach()`: [link](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/forEach)
-* `.some()` / `.every()` / `.find()`: [link](https://medium.com/poka-techblog/simplify-your-javascript-use-some-and-find-f9fb9826ddfd)
-    * `some()` / `every()` is equivalent to `any()` / `all()` in Python
-      * `some()`: `const containsPositive = numbers.some(num => num > 0)`  // true for numbers = [-1,2,3], false for [-1,-2]
-      * `every()`: `const containsAllPositive = numbers.every(num => num > 0)`  // true for numbers = [1,2,3], false for [-1,2,3]
-    * `find()` is the same syntax as `some()` / `every()`, except instead of a boolean it returns the object 
-      * Ex: `firstPositiveNumber = numbers.find(num => num > 0)`  // 1 for [1,2,3]
 
 ## Misc.
 
