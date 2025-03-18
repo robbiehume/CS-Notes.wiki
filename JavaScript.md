@@ -89,6 +89,15 @@
 ### Converting an Object to a String or JSON
 * ```js
   // convert to String
+  JSON.stringify({ name: "Alice" }); // '{"name":"Alice"}'
+
+  // convert from JSON to Object
+  JSON.parse('{"name":"Alice"}');    // { name: "Alice" }
+  ```
+
+### Converting an Array to a String or Number
+* ```js
+  // convert to String
   [1, 2, 3].toString();  // "1,2,3"
   [1, 2, 3].join('-');   // "1-2-3"
 
@@ -97,8 +106,59 @@
   [10, 20] * 2;  // NaN (Multiple elements cause failure)
   ```
 
-### Converting an Array to a String or Number
+## For loops
+### Python `for...in` comparison
+* | **Python `for i in x`**          | **JavaScript Equivalent**              |
+  |----------------------------------|--------------------------------------|
+  | `for i in x:`                    | ✅ `for (const i of x) {}`           |
+  | `for i in range(len(x)):`        | ✅ `for (let i = 0; i < x.length; i++) {}` |
+  | `for i, v in enumerate(x):`      | ✅ `x.forEach((v, i) => console.log(i, v))` |
 
+### Basic `for` loop:
+* ```js
+  for (let i = 0; i < 10; i++) {
+    console.log(i);
+  }
+  ```
+
+### `for...of` (closest equivalent to Python `for...in`; preferred for Iterables):
+* ```js
+  const x = [10, 20, 30];
+  for (const i of x) {
+    console.log(i);
+  }
+  ```
+* Works on arrays, strings, Maps, Sets, and other iterables
+* **Best choice for iterating over values**
+
+### `for...in` (loops over Object keys, not array elements)
+* ```js
+  for (const i in x) {
+    console.log(x[i]); // Access value using index
+  }
+  ```
+* Iterates over **keys** (indexes for arrays, property names for objects)
+
+### `.forEach()` (functional approach):
+* ```js
+  x.forEach(i => console.log(i));
+  ```
+* Uses a `callback function` to iterate over elements
+* **Good for clean, functional-style loops**
+
+## `while` loops
+* Normal `while` loop
+  ```js
+  while (x < 10) {
+    i -= 1
+  }
+  ```
+* `do...while` loop
+  ```js
+  do {
+    // statement(s)
+  } while (boolean_expression);
+  ```
 
 ## Asynchronous 
 ### Overview
