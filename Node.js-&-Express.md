@@ -242,6 +242,10 @@
 
 ### `net`
 * `net` module provides an asynchronous network API for creating stream-based TCP or IPC servers 
+* Allows you to create client-server socket connections 
+
+### `http`
+
 
 
 # Express
