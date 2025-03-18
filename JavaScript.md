@@ -49,6 +49,49 @@
         * Ex: `const value = '' ?? 'default'`  // Since '' is neither null or undefined, it outputs '', even though it's falsy
     * The main difference is that `||` will treat all falsy values as if they need the fallback, whereas `??` only applies the fallback if the value is `null` or `undefined`; it is more restrictive 
 
+## Data type conversions
+### Converting to a String
+* ```js
+  String(42);        // "42"
+  (42).toString();   // "42"
+  true.toString();   // "true"
+  ```
+
+### Converting to a Number
+* ✅ Explicit Conversion (Recommended)
+  ```js
+  Number("42");       // 42
+  parseInt("42");     // 42 (Removes decimals)
+  parseFloat("42.5"); // 42.5
+  ```
+* ⚠ Watch out for invalid conversions
+  ```js
+  Number("hello");  // NaN
+  parseInt("42px"); // 42 (Stops at first non-number character)
+  ```
+
+### Converting to a String
+* ```js
+  Boolean(0);        // false
+  Boolean(1);        // true
+  Boolean("");       // false
+  Boolean("hello");  // true
+  ```
+
+### Converting an Object to a String or JSON
+* ```js
+  // convert to String
+  [1, 2, 3].toString();  // "1,2,3"
+  [1, 2, 3].join('-');   // "1-2-3"
+
+  // convert to Number (caution with Implicit Conversion)
+  [10] * 2;      // 20 (Array coerced to number)
+  [10, 20] * 2;  // NaN (Multiple elements cause failure)
+  ```
+
+### Converting an Array to a String or Number
+
+
 ## Asynchronous 
 ### Overview
 * [Demystifying JS Promises and `async`/`await`](https://blog.greenroots.info/series/javascript-promises)
