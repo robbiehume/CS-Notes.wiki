@@ -106,6 +106,13 @@
   [10, 20] * 2;  // NaN (Multiple elements cause failure)
   ```
 
+## (JSON) Objects
+* Can do something similar to python `.get()` 
+  ```js
+  const d = { a: 1, b: 2 };
+  const val = d['c'] ?? 'default_val`;  // outputs: 'default_val'
+  ```
+
 ## For loops
 ### Python `for...in` comparison
 * | **Python `for i in x`**          | **JavaScript Equivalent**              |
@@ -209,8 +216,6 @@
 
 ## Angular vs React vs Vue
 * [Comparison link](https://www.codeinwp.com/blog/angular-vs-vue-vs-react/)
-
-
 
 
 ## `this` Keyword
@@ -317,6 +322,7 @@
 
 ### Arrow function 
 * Gets access to `...args` object, which is a syntax that allows you to represent an indefinite number of arguments as an array, similar to `*args` unpacking in python 
+* **Note**: it's considered good practice to use `const` over `let` for declaring arrow functions so that once an arrow function is defined, it can't be reassigned
 
 ### `arguments` vs `...args`
 * When to use which:
