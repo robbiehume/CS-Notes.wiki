@@ -16,7 +16,7 @@
       console.log("This message appears after a 1-second delay");
     }, 1000);
     ```
-*The `setInterval` function is similar but repeatedly executes the function at specified intervals until stopped.
+* The `setInterval` function is similar but repeatedly executes the function at specified intervals until stopped.
   * ```js
     const intervalId = setInterval(() => {
       console.log("This message repeats every second");
