@@ -299,10 +299,19 @@
     // Code that might cause an exception
   } catch (error) {
     // Code to handle the exception
+  } finally {
+    // Code that always runs
   }
   ```
+* The `error` variable (commonly named `error` or `err`) holds an object with details about the exception
+  * This helps with diagnosing and handling issues effectively
+* The error object typically has these properties:
+  * `name`: Specifies the type of exception that occurred.
+  * `message`: Provides a description of what went wrong, offering helpful context about the issue.
 * **Note**: When an exception is encountered inside the `try` block, the program immediately exits the `try` block and jumps to the `catch` block
-  * This means any code after the exception in the `try` block does not execute
+  * This means any code after the exception-causing code in the `try` block does not execute
+* The `finally` block always runs, regardless of whether an exception occurs
+* **Note**: you must use either the `catch` or `finally` statement after a `try` block
 
 ## Asynchronous 
 ### Overview
