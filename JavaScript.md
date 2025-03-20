@@ -122,14 +122,23 @@
     }
     ```
 ### String methods
-* `.slice()`
+* `.slice()`:
   * `strName.slice(startIndex, stopIndex)`: get slice from start to stop index
     * `startIndex` is inclusive, `stopIndex` is exclusive, just like python 
-    * Ex: `'hi there'.slice(0, 2)` --> `'hi'`
+    * Ex: `'hi there'.slice(0, 2)` → `'hi'`
   * `strName.slice(startIndex)`: get slice from start index to the end
     * `startIndex` can be positive (count from beginning) or negative (count from the end)
-    * Ex: `'hello'.slice(3)` --> `'lo'`; `'hello'.slice(-2)` --> `'lo'`
+    * Ex: `'hello'.slice(3)` → `'lo'`; `'hello'.slice(-2)` → `'lo'`
   * It doesn't modify the original, but returns a new one
+* `.concat()`: works similar to `+`
+  * It can take any number of arguments
+  * Ex: `firstName.concat(lastName)`
+* `.toUpperCase()`: change all letters to up percase
+* `.toLowerCase()`: change all letters to lowercase
+* `.trim()`: remove unwanted spaces from both ends of the stirng
+  * Ex: `'   hello  '.trim()` →  `'hello'`
+* `.replace()`: replace a substring with another
+  * Ex: `''`
 
 ## JavaScript Objects and JSON
 ### Comparison table
