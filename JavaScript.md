@@ -537,7 +537,7 @@
     const sum = (a, b, c) => a + b + c;
     sum(...nums)  // can also be passed as function arguments; outputs 6
     ```
-* **Rest Parameters** (`...`): equivalent to Python packing
+* **Rest Parameters** (`...`): equivalent to Python `*args` packing
   * **Purpose**: gathers (collects) multiple arguments into a single array
   * **Used in**: function parameter lists to handle an indefinite number of arguments
   * ```js
