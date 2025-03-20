@@ -313,6 +313,25 @@
 * The `finally` block always runs, regardless of whether an exception occurs
 * **Note**: you must use either the `catch` or `finally` statement after a `try` block
 
+### `throw` statement
+* The `throw` statement allows you to generate a custom error that crashes the program
+  * It helps you detect an error before it happens, so you an customize the error 
+* You can use `throw` with or without `try...catch`
+* Throwing a custom error looks like: `throw new Error('custom error message')`
+* Ex: 
+  ```js
+    const numerator = 5;
+    const denominator = 0;
+    try {
+        if (denominator === 0) {  // Check if denominator is 0
+            throw new Error("Cannot divide by zero");  // Generate error
+        }
+        console.log(numerator / denominator);
+    } catch (error) {
+        console.log(`Error caught: ${error.message}`);
+    }
+  ```
+
 ## Asynchronous 
 ### Overview
 * [Demystifying JS Promises and `async`/`await`](https://blog.greenroots.info/series/javascript-promises)
