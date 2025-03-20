@@ -140,22 +140,17 @@
     | Execution            | Can contain executable code      | Pure data format, no code execution |
     | Comments allowed?    | ✅ Yes                           | ❌ No (JSON does not support comments) |
 ### JavaScript Objects
-* Can access values with `.`: `objectName.keyName`
-  * Can also do brackets (`[]`): `objectName['keyName']
+* Can **access values with `.`**: `objectName.keyName`
+  * Can also do **brackets (`[]`)**: `objectName['keyName']`
   * When the key is a variable, it's best to use brackets: `objectName[keyVar]`
-* Can do both `.` and `[]` notations for setting/updating values as well:
+* Can do **both** `.` and `[]` notations for **setting/updating** values as well:
   * `objectName.keyName = value` or `objectName['keyName'] = value`
-* Same for deleting: 
-  * `delete objectName.keyName` or `delete objectName['keyName']`
-* Get all keys from an object:
-  * `Object.keys(objectName)`  // returns an array
-* Get all values from an object:
-  * `Object.values(objectName)`  // returns an array
-* Get all key-value pairs from an object:
-  * `entries(objectName)`  // returns an array of arrays (key is first element, value is second)
-* Get length (# of keys) of an object:
+* **Same for deleting**: `delete objectName.keyName` or `delete objectName['keyName']`
+* **Get all keys from an object**: `Object.keys(objectName)`  // returns an array
+* **Get all values from an object**: `Object.values(objectName)`  // returns an array
+* **Get all key-value pairs from an object**: `entries(objectName)`  // returns an array of arrays (key is first element, value is second)
+* **Get length (# of keys) of an object**: `Object.keys(objectName).length`
   * Objects don’t have a `.length`, need to get length of keys array
-  * `Object.keys(objectName).length`
 * Objects can also have methods:
   * ```js
     const book = {
@@ -186,7 +181,7 @@
     const evenNumbers = numbers.filter(num => num % 2 === 0);  // [2,4]
     const doubled = numbers.map(num => num * 2);  // [2, 4, 6, 8]
     const sum = numbers.reduce((acc, num) => acc + num, 0);  // 10
-    '''
+    ```
   * Can also use `reduce()` to find an object in the array with a certain value criteria 
     * Ex. find the oldest person object: `people.reduce((max, person) => person.age > max.age ? person : max)`
 * `.forEach()`: [link](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/forEach)
@@ -198,7 +193,7 @@
       * Ex: `firstPositiveNumber = numbers.find(num => num > 0)`  // 1 for [1,2,3]
 
 ### `.map()`, `.filter()`, `.reduce()`
-* `.map()`: `<array>.map(<function>)`
+* `.map()`: `arrayName.map(<function>)`
   * Transforms each element in an array (e.g., increasing every item price by $20)
   * It doesn't modify the original array in-place and instead returns a new, modified array
   * It's a cleaner and more efficient than doing a for loop through every element
@@ -208,7 +203,7 @@
     const prices = [200, 300, 400];
     const discountedPrices = prices.map(p => p - 20)
     ```
-* `.filter()`: `<array>.filter(<function>)`
+* `.filter()`: `arrayName.filter(<function>)`
   * Selects only the elements that pass a certain condition (e.g., keeping only item prices greater than $250)
   * Like `.map()`, it creates and returns a new array
   * Ex: find even numbers
@@ -216,7 +211,7 @@
     const numbers = [1, 4, 7, 10, 9, 2];
     const filteredNumbers = numbers.filter(n => n % 2 == 0)   // [4, 10, 2]
     ```
-* `.reduce()`: `<array>.reduce(<function>, initialValue)`
+* `.reduce()`: `arrayName.reduce(<function>, initialValue)`
   * Processes the entire array to produce a single value (e.g., calculating the total price of all items)
   * Ex: get product of integer array
     ```js
