@@ -430,7 +430,7 @@
 * Gets access to `...args` object, which is a syntax that allows you to represent an indefinite number of arguments as an array, similar to `*args` unpacking in python 
 * **Note**: it's considered good practice to use `const` over `let` for declaring arrow functions so that once an arrow function is defined, it can't be reassigned
 
-### `arguments` vs `...args`
+### `arguments` vs `...args` (rest parameters)
 * When to use which:
   * Use `...args`: always prefer `...args` in modern JavaScript because it’s more flexible and works seamlessly with arrays and arrow functions.
   * Use `arguments`: only in legacy codebases where ES6 features aren’t available, or for specific reasons like accessing arguments in a non-rest-parameter function.
