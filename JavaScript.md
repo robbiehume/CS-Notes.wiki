@@ -196,6 +196,11 @@
     ```
   * Can also use `reduce()` to find an object in the array with a certain value criteria 
     * Ex. find the oldest person object: `people.reduce((max, person) => person.age > max.age ? person : max)`
+* JavaScript doesn't have a built-in `sum()` function, but it can be accomplished with `.reduce()`:
+  * ```js
+    const numbers = [1, 2, 3];
+    const sum = numbers.reduce((acc, num) => acc + num, 0);  // 1 + 2 + 3 = 6
+    ```
 * `.forEach()`: [link](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/forEach)
 * `.some()` / `.every()` / `.find()`: [link](https://medium.com/poka-techblog/simplify-your-javascript-use-some-and-find-f9fb9826ddfd)
     * `some()` / `every()` is equivalent to `any()` / `all()` in Python
@@ -526,10 +531,11 @@
   * **Used in**: array/object creation, function arguments, or combining structures
     * Also useful for creating a shallow copy of an array: `[...arr]`
   * ```js
-    const arr = [1, 2, 3];
-    const [first, ...last] = arr;   // first = 1; last = [2, 3]
-    const newArr = [...arr, 4, 5]   // spreads elements of 'arr' into a new array; outputs [1,2,3,4,5]
-    sum(...nums)  // can also be passed as function arguments 
+    const nums = [1, 2, 3];
+    const [first, ...last] = nums;   // first = 1; last = [2, 3]
+    const newNums = [...nums, 4, 5]   // spreads elements of 'nums' into a new array; outputs [1,2,3,4,5]
+    const sum = (a, b, c) => a + b + c;
+    sum(...nums)  // can also be passed as function arguments; outputs 6
     ```
 * **Rest Parameters** (`...`): equivalent to Python packing
   * **Purpose**: gathers (collects) multiple arguments into a single array
