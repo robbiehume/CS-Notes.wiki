@@ -135,10 +135,13 @@
   * Ex: `firstName.concat(lastName)`
 * `.toUpperCase()`: change all letters to up percase
 * `.toLowerCase()`: change all letters to lowercase
-* `.trim()`: remove unwanted spaces from both ends of the stirng
+* `.trim()`: remove unwanted spaces from both ends of the string
   * Ex: `'   hello  '.trim()` →  `'hello'`
 * `.replace()`: replace a substring with another
-  * Ex: `''`
+  * Ex: `'hello there'.replace('hello', 'hi')` → `'hi there'`
+  * **NOTE**: the `replace()` method only changes the first occurrence, use `replaceAll()` to change all
+* `.split()`: divide a string into an array of substrings based on a specified separator
+
 
 ## JavaScript Objects and JSON
 ### Comparison table
@@ -281,6 +284,25 @@
     // statement(s)
   } while (boolean_expression);
   ```
+
+## Error handling
+### Syntax vs Runtime errors
+* Syntax errors can't be handled
+  * The only way to fix a syntax error is to correct the mistake before running the program
+* Runtime errors (exceptions) can be handled
+  * You can prevent your program from crashing when a runtime error occurs by using error-handling techniques, which allow the program to continue running despite the error
+
+### `try...catch` block
+* Ex: 
+  ```js
+  try {
+    // Code that might cause an exception
+  } catch (error) {
+    // Code to handle the exception
+  }
+  ```
+* **Note**: When an exception is encountered inside the `try` block, the program immediately exits the `try` block and jumps to the `catch` block
+  * This means any code after the exception in the `try` block does not execute
 
 ## Asynchronous 
 ### Overview
