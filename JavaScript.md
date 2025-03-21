@@ -524,8 +524,12 @@
 ### Data Manipulation: Destructuring, Spread, and Rest
 * **Destructuring**: allows you to unpack values from arrays or properties from objects into distinct variables 
     * ```js
-      const person = { name: 'John', age: 30 };
+      const person = { name: 'John', age: 30, city: 'Nashville', job: 'Developer' };
       const { name, age } = person;   // name = 'John'; age = 30
+      const { name, age, ...otherInfo } = person;   // name = 'John'; age = 30; otherInfo = {city: 'Nashville', job: 'Developer'}
+
+      const fruits = ['apple', 'banana', 'kiwi'];
+      let [fruit1, fruit2, fruit3] = fruits;   // fruit1 = 'apple', fruit2 = 'banana', fruit3 = 'kiwi'
       ```
 * **Spread Operator** (`...`): equivalent to Python unpacking
   * **Purpose**: expands (spreads) the elements of an array, object, or iterable into individual elements
