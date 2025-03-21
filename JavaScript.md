@@ -186,6 +186,7 @@
 ## Arrays & array methods
 * **Add element to end of array**: `arr.push(val)`
 * **Remove element from end of array**: `arr.pop(val)`
+* **Check if a value is in an array**: `arr.includes(val)`
 * **Flatten multi-dimensional array**: `[].concat(...arr)`
 * **Looping through array**: [link (forEach, for(i in arr), for(x of arr), etc.)](https://www.freecodecamp.org/news/how-to-loop-through-an-array-in-javascript-js-iterate-tutorial/)
 * [`.filter()` / `.map()` / `.reduce()`](https://medium.com/poka-techblog/simplify-your-javascript-use-map-reduce-and-filter-bd02c593cc2d)
