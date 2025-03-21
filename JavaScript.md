@@ -49,6 +49,7 @@
         * Ex: `const value = '' ?? 'default'`  // Since '' is neither null or undefined, it outputs '', even though it's falsy
     * `&&`:
     * The main difference is that `||` will treat all falsy values as if they need the fallback, whereas `??` only applies the fallback if the value is `null` or `undefined`; it is more restrictive 
+* Ternary operator: `(test condition) ? expression1 : expression2;`
 
 
 ## Data types
@@ -151,6 +152,9 @@
     | Data type flexibility | Can store functions, `undefined` | Only supports strings, numbers, `null`, arrays, and objects |
     | Execution            | Can contain executable code      | Pure data format, no code execution |
     | Comments allowed?    | ✅ Yes                           | ❌ No (JSON does not support comments) |
+### Functions:
+* **Convert JSON string to object**: `JSON.parse('{ "name": "John", "age": 22 }')`  →  `{ name: "John", age: 22 }`
+* **Convert object to JSON string**: `JSON.stringify({ name: "John", age: 22 })`  →  `{"name": "John", "age": 22}`
 ### JavaScript Objects
 * Can **access values with `.`**: `objectName.keyName`
   * Can also do **brackets (`[]`)**: `objectName['keyName']`
