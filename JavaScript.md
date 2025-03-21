@@ -409,6 +409,13 @@
 * After the promise is executed, we can handle the result using the `.then()` method and any errors with the `.catch()` method
     * `promise.then(result => console.log(result))`
 * For promises, the JavaScript engine doesn't use the same `callback queue` we have seen earlier for browser APIs. It uses another special queue called the `job queue`
+* Can chain `.then()` where it will pass the return value onto the next
+  * Ex: 
+    ```js
+    fetch(url)
+      .then(response => response.json())
+      .then(data => console.log(data));
+    ```
 
 ### Job Queue
 * Every time a promise occurs in the code, the executor function gets into the job queue
