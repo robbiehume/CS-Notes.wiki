@@ -184,8 +184,9 @@
   ```
 
 ## Arrays & array methods
-* **Add element to end of array**: `push(val)`
-* **Remove element from end of array**: `pop(val)`
+* **Add element to end of array**: `arr.push(val)`
+* **Remove element from end of array**: `arr.pop(val)`
+* **Flatten multi-dimensional array**: `[].concat(...arr)`
 * **Looping through array**: [link (forEach, for(i in arr), for(x of arr), etc.)](https://www.freecodecamp.org/news/how-to-loop-through-an-array-in-javascript-js-iterate-tutorial/)
 * [`.filter()` / `.map()` / `.reduce()`](https://medium.com/poka-techblog/simplify-your-javascript-use-map-reduce-and-filter-bd02c593cc2d)
   * ```js
@@ -529,7 +530,9 @@
 * **Spread Operator** (`...`): equivalent to Python unpacking
   * **Purpose**: expands (spreads) the elements of an array, object, or iterable into individual elements
   * **Used in**: array/object creation, function arguments, or combining structures
-    * Also useful for creating a shallow copy of an array: `[...arr]`
+    * Also useful for creating a shallow copy of an array: `[...arr]` 
+      * This will create a **new array** with the **same primitive values** as `arr
+      * But if the array contains **objects** or **nested arrays**, the inner values are still **references**, not copies
   * ```js
     const nums = [1, 2, 3];
     const [first, ...last] = nums;   // first = 1; last = [2, 3]
