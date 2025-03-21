@@ -359,6 +359,21 @@
 * Order of precedence (first to last): call stack, promises, browser APIs (async callbacks)
 * <img src="https://www.freecodecamp.org/news/content/images/2021/09/fourth-flow.gif" width="400">
 
+### Built-in asynchronous functions
+* `setTimeout()`: run a function after a specific delay
+  * `setTimeout(function, milliseconds)`
+* `setInterval()`: run a function repeatedly on an interval
+  * `setInterval(function, milliseconds)`
+* `clearInterval()`: stop the execution of a running interval
+  * ```js
+    let intervalVariable = setInterval(function() {
+      console.log('This message repeats every 3 seconds.');
+    }, 3000); // 3000 milliseconds = 3 seconds
+    setTimeout(() => {
+      clearInterval(intervalVariable);
+    }, 10000);
+    ```
+
 ### Promises
 * [Guide to JS promises (free code camp)](https://www.freecodecamp.org/news/guide-to-javascript-promises/)
 * In JavaScript, promises are special objects that help you perform asynchronous operations
