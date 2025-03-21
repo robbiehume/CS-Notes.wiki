@@ -366,13 +366,38 @@
   * `setInterval(function, milliseconds)`
 * `clearInterval()`: stop the execution of a running interval
   * ```js
-    let intervalVariable = setInterval(function() {
+    let intervalID = setInterval(function() {
       console.log('This message repeats every 3 seconds.');
     }, 3000); // 3000 milliseconds = 3 seconds
     setTimeout(() => {
-      clearInterval(intervalVariable);
+      clearInterval(intervalID);
     }, 10000);
     ```
+* `fetch()`
+
+### Callbacks
+* A callback is a function passed into another function as an argument. It is executed after some operation has been completed
+* Ex: 
+    ```js
+    function readFile(callback) {
+        setTimeout(() => {
+            console.log("Reading file...");
+            const fileContent = "Hello, this is the file content!";
+            callback(fileContent);
+        }, 1000);
+    }
+
+    function processFileContent(content) {
+        console.log("Processing file content to uppercase:");
+        console.log(content.toUpperCase());
+    }
+
+    // Reading file and then processing its content
+    readFile(processFileContent);
+    ```
+* **Callback Hell**
+  * Callbacks are simple when it's a small amount, but when it's a large number it creates ugly nesting
+  * The modern solution is to use **Promises** instead 
 
 ### Promises
 * [Guide to JS promises (free code camp)](https://www.freecodecamp.org/news/guide-to-javascript-promises/)
