@@ -3,6 +3,9 @@
 * [Good tutorial (Real Python)](https://realpython.com/get-started-with-django-1/)
 * [Django docs tutorial](https://docs.djangoproject.com/en/5.1/intro/overview/)
 * [W3 schools tutorial](https://www.w3schools.com/django/index.php)
+* External documentation sites:
+  * [Django](https://ccbv.co.uk/)
+  * [DRF](https://www.cdrf.co/)
 
 ## Overview
 * Uses a design similar to MVC, called MVT (model, view, template)
