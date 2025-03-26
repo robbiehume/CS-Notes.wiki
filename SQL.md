@@ -243,22 +243,10 @@
     UNION
     SELECT name FROM Suppliers;
     ```
-
-
 ### **`IN`**:
 * If you want to get rows that have certain values you can use IN instead of multiple `=` statements
 * Ex: `WHERE color = 'red' OR color = 'blue'`  -->  `WHERE color IN ('red', 'blue')`
 
-### **`EXISTS`**:
-* If the subquery returns rows, then the result from the outer query is added to the result set
-  * If it returns NULL, then it's not added (skipped)
-* Can use the NOT operator to inverse the EXISTS clause
- 
-### **`ANY`**
-* True if the comparison is true for ANY of the values of the subquery
- 
-### **`ALL`**
-* True if the comparison is true for ALL of the values of the subquery
 
 ## Window Functions
 ### Overview of components 
@@ -364,6 +352,38 @@
           FROM cat
           GROUP BY breed) breed_count  // need this subquery table alias
     ```
+
+### **`ALL`**
+* True if the comparison is true for ALL of the values of the subquery
+* Can be used with logical operators: `= ALL`, `!= ALL`, `> ALL`, `>= ALL`, `< ALL`, `<= ALL`
+* Ex: find countries that have a population greater than every city
+  ```sql
+  SELECT * FROM country
+  WHERE population > ALL (
+    SELECT population FROM city
+  );
+  ```
+### **`ANY`**
+* True if the comparison is true for ANY of the values of the subquery
+* Same syntax and logical operators as `ALL`, just different logic
+
+### **`EXISTS`**:
+* If the subquery returns rows, then the result from the outer query is added to the result set
+  * If it returns NULL, then it's not added (skipped)
+* Can use the NOT operator to inverse the EXISTS clause
+
+### Correlated queries 
+* **Correlated queries** are subqueries that are dependent on the main query
+* Ex: find all countries whose area is equal to or smaller than the minimum city area in that particular country
+  ```sql
+  SELECT * FROM country
+  WHERE area <= (
+    SELECT MIN(area) FROM city
+    WHERE city.country_id = country.id
+  );
+  ```
+  * Why would we use such a query? It can be very convenient if we want to check whether there any are errors in our database
+    * If this query returned anything other than nothing, we would know that something fishy is going on in our records
 
 ## **CTEs (common table expressions)** aka WITH
 * https://learnsql.com/blog/what-is-sql-cte/
