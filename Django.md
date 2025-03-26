@@ -26,6 +26,7 @@
 * **App**:
   * Each app can have its own database, and it’ll have its own functions to control how it displays data to the user in HTML templates
   * Each app also has its own URLs as well as its own HTML templates, and static files, such as JavaScript and CSS
+* **Django apps are "pluggable"**: You can use an app in multiple projects, and you can distribute apps, because they don’t have to be tied to a given Django installation.
 
 ### Files / commands
 * `django-admin start-project <project_name>`: creates a new project
@@ -144,12 +145,16 @@
 **`TodoList` is just an example**
 
 ### Creating an object
-* `t = TodoList(name='List 1')`
-* `t.save()`
+* ```py
+  t = TodoList(name='List 1')
+  t.save()
+  ```
 * Or to create with saving automatically: `t = TodoList.objects.create(name='List 1')`
 * Still need to save when updating the object:
-  * 't.name = 'New name'`
-  * `t.save()`
+  * ```py
+    t.name = 'New name'
+    t.save()
+    ```
 
 ### Object methods
 * Get all objects: `TodoList.objects.all()`
