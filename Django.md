@@ -141,6 +141,19 @@
     check = forms.BooleanField()
   ```
 
+## Views
+* Types of views (DRF and built-in)
+  | **Scenario**                               | **Recommended View**                            | **Abstraction Level**            |
+  |--------------------------------------------|-------------------------------------------------|----------------------------------|
+  | Super fast one-off JSON endpoint           | `@api_view()`                                   | 1️⃣ Function-based                |
+  | Need full control over HTTP methods        | `APIView`                                       | 2️⃣ Manual CBV                    |
+  | Want less boilerplate but still control    | `GenericAPIView + Mixins`                       | 3️⃣ Semi-automated CBV            |
+  | Need single-action CRUD views              | `<Action>APIView` (e.g., `ListAPIView`)         | 4️⃣ Specialized CBV               |
+  | Clean, standard full CRUD API              | `ModelViewSet` (or `ViewSet`)                   | 5️⃣ Fully abstracted              |
+  | Serving HTML web pages                     | Django `ListView`, `DetailView`, etc.           | Separate stack (Django CBV)       |
+
+
+
 ## Class Model Objects
 **`TodoList` is just an example**
 
@@ -210,9 +223,11 @@
 * Whenever Django encounters `include()`, it takes whatever part of the URL matched up to that point and sends the remaining string to the `urls.py` file of the specified application
   * Ex: 
 
+
 ## Admin Panel
 ### Create a user
 * `python manage.py createsuperuser`
+
 
 ## Forms
 
