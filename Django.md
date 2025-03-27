@@ -142,7 +142,7 @@
   ```
 
 ## Views
-* Types of views (DRF and built-in)
+* Types of views (DRF and built-in Django)
   | **Scenario**                               | **Recommended View**                            | **Abstraction Level**            |
   |--------------------------------------------|-------------------------------------------------|----------------------------------|
   | Super fast one-off JSON endpoint           | `@api_view()`                                   | 1️⃣ Function-based                |
