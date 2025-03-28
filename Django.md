@@ -161,6 +161,13 @@
 * Django automatically handles the id field and uses it as the primary key
 * But if you want, you can set a different primary key:
   * E.g. for a product, set it as a SKU number: `sku = models.CharField(max_length=10, primary_key=True)`
+* Relationship types:
+  * `customer = models.OneToOneField(Customer, on_delete=models.CASCADE, primary_key=True)`
+  * `on_delete` options:
+    * `models.CASCADE`: 
+    * `models.SET_NULL`: 
+    * `models.SET_DEFAULT`: 
+    * Others: `DO_NOTHING`, `RESTRICT`, `PROTECT`, `SET()`
 
 ### Creating an object
 * ```py
