@@ -169,7 +169,7 @@
     | `models.CASCADE`      | Deletes the related objects too (cascades deletion)                     |
     | `models.PROTECT`      | Prevents deletion by raising a `ProtectedError`                         |
     | `models.SET_NULL`     | Sets the field to `NULL` (requires `null=True`)                         |
-  * These three cover **90%+ of real-world cases** you'll encounter when working with Django models
+  * These three cover **80-90%+ of real-world cases** you'll encounter when working with Django models
 
 
 ### Creating an object
