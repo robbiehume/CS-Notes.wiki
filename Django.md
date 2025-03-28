@@ -155,7 +155,12 @@
 
 
 ## Class Model Objects
-**`TodoList` is just an example**
+**`TodoList` is just an example class for the below code snippets**
+
+### Defining a model (in `models.py`)
+* Django automatically handles the id field and uses it as the primary key
+* But if you want, you can set a different primary key:
+  * E.g. for a product, set it as a SKU number: `sku = models.CharField(max_length=10, primary_key=True)`
 
 ### Creating an object
 * ```py
