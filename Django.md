@@ -153,15 +153,30 @@
   | Serving HTML web pages                     | Django `ListView`, `DetailView`, etc.           | Separate stack (Django CBV)       |
 
 
-
-## Class Model Objects
-**`TodoList` is just an example class for the below code snippets**
-
-### Defining a model (in `models.py`)
+## Creating / defining class model objects (in `models.py`)
 * Django automatically handles the id field and uses it as the primary key
 * But if you want, you can set a different primary key:
   * E.g. for a product, set it as a SKU number: `sku = models.CharField(max_length=10, primary_key=True)`
-* **Class (AKA Entity or Model) relationships**:
+### Field types: `models.<field_type>`
+* `TextField`:
+* **Numbers**:
+  * `IntegerField`
+  * `DecimalField`
+* `DateField`/`DateTimeField`: for dates with and without times 
+  * Specific options:
+    * `auto_now`:
+    * `auto_now_add`:
+### Field options:
+* `max_length`
+### `on_delete` options:
+  * |        Option         |                                    Behavior                                             |
+    |-----------------------|-----------------------------------------------------------------------------------------|
+    | `models.CASCADE`      | Deletes the related objects too (cascades deletion)                                     |
+    | `models.PROTECT`      | Prevents deletion by raising a `ProtectedError`                                         |
+    | `models.SET_NULL`     | Sets the foreign key field to `NULL` (requires `null=True`)                             |
+    | `models.RESTRICT`     | Like `PROTECT`, but less strict and only raises an error if there are dependent objects |
+  * These three cover **90%+ of real-world cases** you'll encounter when working with Django models
+### Class (AKA Entity or Model) relationships:
   * You can define relationships in either class, as Django will automatically create the reverse relationship
     * It will use the default names below, or you can pass in `related_name=<attr_name_for_related_model>` 
       * If you do use `related_name`s, it's best to do it consistently across your project or it will get ugly / hard to maintain
@@ -170,22 +185,17 @@
       | `ForeignKey` | Many-to-One | One-to-Many | `<related_model>_set` |
       | `ManyToManyField` | Many-to-Many | Many-to-Many | `<related_model>_set` |
       | `OneToOneField` | One-to-One | One-to-One | `<related_model>` (no `_set`) |
-* **Relationship types**: 
+### Relationship types: 
   * **One-to-one**: `customer = models.OneToOneField(Customer, on_delete=models.CASCADE, primary_key=True)`
   * **One-to-many**: `customer = models.ForeignKey(Customer, on_delete=models.PROTECT)` 
     * Use `PROTECT` if you don't want to delete the object if the customer is deleted 
   * **Many-to-many**: `customer = models.ManyToManyField(Customer)` 
-* **`on_delete` options**:
-  * |        Option         |                                    Behavior                                             |
-    |-----------------------|-----------------------------------------------------------------------------------------|
-    | `models.CASCADE`      | Deletes the related objects too (cascades deletion)                                     |
-    | `models.PROTECT`      | Prevents deletion by raising a `ProtectedError`                                         |
-    | `models.SET_NULL`     | Sets the foreign key field to `NULL` (requires `null=True`)                             |
-    | `models.RESTRICT`     | Like `PROTECT`, but less strict and only raises an error if there are dependent objects |
-  * These three cover **90%+ of real-world cases** you'll encounter when working with Django models
-* **Handling circular dependencies**:
-  * A **circular dependency** occurs when two classes depend on each other at the same time
+### Handling circular dependencies:
+* A **circular dependency** occurs when two classes depend on each other at the same time
 
+
+## Creating and querying class model instances 
+**`TodoList` is just an example class for the below code snippets**
 ### Creating an object
 * ```py
   t = TodoList(name='List 1')
@@ -218,6 +228,7 @@
   * Create `Item` for `TodoList` `t`: `t.item_set.create(text='groceries')`
   * Query `Item`s: t.item_set.all()
     * NOTE: `item_set` is because the class name is Item; it follows the structure of `<lowercase_class_name>_set`
+
 
 ## Routing and URL mapping
 * Routing can be two types **static** or **dynamic**
