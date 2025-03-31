@@ -163,17 +163,18 @@
   * E.g. for a product, set it as a SKU number: `sku = models.CharField(max_length=10, primary_key=True)`
 * Class (entity) relationships:
   * You can define relationships in either class, as Django will automatically create the reverse relationship
+    * It will use the default names below, or you can pass in `related_name=<attr_name_for_related_model>` 
+      * If you do use `related_name`s, it's best to do it consistently across your project or it will get ugly / hard to maintain
     * | Relationship | Forward | Reverse | Reverse Name (default) |
       |--------------|---------|---------|------------------------|
       | `ForeignKey` | Many-to-One | One-to-Many | `<related_model>_set` |
       | `ManyToManyField` | Many-to-Many | Many-to-Many | `<related_model>_set` |
       | `OneToOneField` | One-to-One | One-to-One | `<related_model>` (no `_set`) |
-
 * **Relationship types**: 
   * **One-to-one**: `customer = models.OneToOneField(Customer, on_delete=models.CASCADE, primary_key=True)`
   * **One-to-many**: `customer = models.ForeignKey(Customer, on_delete=models.PROTECT)` 
     * Use `PROTECT` if you don't want to delete the object if the customer is deleted 
-  * **Many-to-many**: `customer = models.ManyToManyField(Customer, on_delete=models.PROTECT)` 
+  * **Many-to-many**: `customer = models.ManyToManyField(Customer)` 
 * **`on_delete` options**:
   * |        Option         |                                    Behavior                                             |
     |-----------------------|-----------------------------------------------------------------------------------------|
