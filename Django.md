@@ -164,14 +164,16 @@
 * **Relationship types**: 
   * You can define relationships in either class, as Django will automatically create the reverse relationship
   * **One-to-one**: `customer = models.OneToOneField(Customer, on_delete=models.CASCADE, primary_key=True)`
-  * **One-to-many**: `customer = models.ForeignKey(Customer, on_delete=models.PROTECT)`  // if you don't want to delete the object if the customer is deleted 
+  * **One-to-many**: `customer = models.ForeignKey(Customer, on_delete=models.PROTECT)` 
+    * Use `PROTECT` if you don't want to delete the object if the customer is deleted 
+  * **Many-to-many**: `customer = models.ManyToManyField(Customer, on_delete=models.PROTECT)` 
 * **`on_delete` options**:
-  * | Option                | Behavior                                                     |
-    |-----------------------|--------------------------------------------------------------|
-    | `models.CASCADE`      | Deletes the related objects too (cascades deletion)          |
-    | `models.PROTECT`      | Prevents deletion by raising a `ProtectedError`              |
-    | `models.SET_NULL`     | Sets the foreign key field to `NULL` (requires `null=True`)  |
-    | `models.RESTRICT`     | A safe default (if using Django 3.1+)                        |
+  * |        Option         |                                    Behavior                                             |
+    |-----------------------|-----------------------------------------------------------------------------------------|
+    | `models.CASCADE`      | Deletes the related objects too (cascades deletion)                                     |
+    | `models.PROTECT`      | Prevents deletion by raising a `ProtectedError`                                         |
+    | `models.SET_NULL`     | Sets the foreign key field to `NULL` (requires `null=True`)                             |
+    | `models.RESTRICT`     | Like `PROTECT`, but less strict and only raises an error if there are dependent objects |
   * These three cover **90%+ of real-world cases** you'll encounter when working with Django models
 
 
