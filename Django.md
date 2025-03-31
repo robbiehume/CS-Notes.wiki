@@ -166,12 +166,13 @@
   * **One-to-one**: `customer = models.OneToOneField(Customer, on_delete=models.CASCADE, primary_key=True)`
   * **One-to-many**: `customer = models.ForeignKey(Customer, on_delete=models.PROTECT)`  // if you don't want to delete the object if the customer is deleted 
 * **`on_delete` options**:
-  * | Option                | Behavior                                                               |
-    |-----------------------|------------------------------------------------------------------------|
-    | `models.CASCADE`      | Deletes the related objects too (cascades deletion)                     |
-    | `models.PROTECT`      | Prevents deletion by raising a `ProtectedError`                         |
-    | `models.SET_NULL`     | Sets the field to `NULL` (requires `null=True`)                         |
-  * These three cover **80-90%+ of real-world cases** you'll encounter when working with Django models
+  * | Option                | Behavior                                                     |
+    |-----------------------|--------------------------------------------------------------|
+    | `models.CASCADE`      | Deletes the related objects too (cascades deletion)          |
+    | `models.PROTECT`      | Prevents deletion by raising a `ProtectedError`              |
+    | `models.SET_NULL`     | Sets the field to `NULL` (requires `null=True`)              |
+    | `models.RESTRICT`     | A safe default (if using Django 3.1+)                        |
+  * These three cover **90%+ of real-world cases** you'll encounter when working with Django models
 
 
 ### Creating an object
