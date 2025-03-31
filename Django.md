@@ -161,7 +161,7 @@
 * Django automatically handles the id field and uses it as the primary key
 * But if you want, you can set a different primary key:
   * E.g. for a product, set it as a SKU number: `sku = models.CharField(max_length=10, primary_key=True)`
-* Class (entity) relationships:
+* **Class (AKA Entity or Model) relationships**:
   * You can define relationships in either class, as Django will automatically create the reverse relationship
     * It will use the default names below, or you can pass in `related_name=<attr_name_for_related_model>` 
       * If you do use `related_name`s, it's best to do it consistently across your project or it will get ugly / hard to maintain
