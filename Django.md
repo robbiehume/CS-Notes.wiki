@@ -170,7 +170,7 @@
     |-----------------------|--------------------------------------------------------------|
     | `models.CASCADE`      | Deletes the related objects too (cascades deletion)          |
     | `models.PROTECT`      | Prevents deletion by raising a `ProtectedError`              |
-    | `models.SET_NULL`     | Sets the field to `NULL` (requires `null=True`)              |
+    | `models.SET_NULL`     | Sets the foreign key field to `NULL` (requires `null=True`)  |
     | `models.RESTRICT`     | A safe default (if using Django 3.1+)                        |
   * These three cover **90%+ of real-world cases** you'll encounter when working with Django models
 
