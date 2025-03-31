@@ -183,7 +183,8 @@
     | `models.SET_NULL`     | Sets the foreign key field to `NULL` (requires `null=True`)                             |
     | `models.RESTRICT`     | Like `PROTECT`, but less strict and only raises an error if there are dependent objects |
   * These three cover **90%+ of real-world cases** you'll encounter when working with Django models
-
+* **Handling circular dependencies**:
+  * A **circular dependency** occurs when two classes depend on each other at the same time
 
 ### Creating an object
 * ```py
