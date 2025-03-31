@@ -59,6 +59,7 @@
 * `collections.defaultdict`
 * Partial functions: [tech w/ tim video](https://www.youtube.com/watch?v=jg2zfLLu-eg)
 * `__init__.py`: [tech w/ tim video](https://www.youtube.com/watch?v=VEbuZox5qC4)
+* fire ducks (panda replacement?)
 
 ## General Notes
 * To make FIPS compliant, from hashlib use `sha256()` instead of `md5()`
