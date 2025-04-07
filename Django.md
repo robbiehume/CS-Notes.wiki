@@ -122,6 +122,8 @@
     * Can also specify an app to only migrate: `python manage.py makemigrations my_app`
   * `python manage.py migrate`
   * The migration is some automated code that Django will apply to the database, which allows you to change your models and update them, while maintaining that data and not breaking any previous schema or data
+    * It's like git commit history
+  * See exact SQL equivalent of a migration: `python manage.py sqlmigrate my_app <migration_number>`; example number: `0001`
 * ```py
   from django.db import models
 
@@ -218,6 +220,7 @@
 * For an example, see [`models.py`](https://github.com/robbiehume/mosh-django-tutorial/blob/main/tags/models.py) in the Mosh tutorial tags app
 * Use `GenericRelation` on target models:
   * `comments = GenericRelation(Comment)`
+  * This adds a reverse accessor: `post.comments.all()`
 
 ## Creating and querying class model instances 
 **`TodoList` is just an example class for the below code snippets**
