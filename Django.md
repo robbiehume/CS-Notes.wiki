@@ -216,6 +216,8 @@
   * The content object
     * `content_object = GenericForeignKey()`
 * For an example, see [`models.py`](https://github.com/robbiehume/mosh-django-tutorial/blob/main/tags/models.py) in the Mosh tutorial tags app
+* Use `GenericRelation` on target models:
+  * `comments = GenericRelation(Comment)`
 
 ## Creating and querying class model instances 
 **`TodoList` is just an example class for the below code snippets**
