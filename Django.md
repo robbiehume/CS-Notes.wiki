@@ -214,7 +214,7 @@
   * An object ID
     * `object_id = models.PositiveIntegerField()`
   * The content object
-    * `content_object = GenericForeignKey`
+    * `content_object = GenericForeignKey()`
 * For an example, see [`models.py`](https://github.com/robbiehume/mosh-django-tutorial/blob/main/tags/models.py) in the Mosh tutorial tags app
 
 ## Creating and querying class model instances 
