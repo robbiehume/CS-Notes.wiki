@@ -192,7 +192,17 @@
   * **Many-to-many**: `customer = models.ManyToManyField(Customer)` 
 ### Handling circular dependencies:
 * A **circular dependency** occurs when two classes depend on each other at the same time
-
+* To handle this, you can set `related_name` to another name that doesn't clash
+  * Or if you don't care about the reverse relationship, you can set `related_name='+'`
+### Generic relationships
+* When possible, we want relationships to be app agnostic (loosely coupled) and be able to be used in multiple places without having to customize it
+* What we need is a generic way to define an object
+  * Two things: **type** and **ID**
+    * This allows us to find the table and then use the ID to find the record (object) within the table (class)
+* To do this, we need to use a special abstract model class called `ContentType` when defining the foreign key
+  * Import it: `from django.contrib.contenttypes.models import ContentType`
+  * Use in relationship: `models.ForeignKey(ContentType)`
+* For an example, see [`models.py`](https://github.com/robbiehume/mosh-django-tutorial/blob/main/tags/models.py) in the Mosh tutorial tags app
 
 ## Creating and querying class model instances 
 **`TodoList` is just an example class for the below code snippets**
