@@ -196,12 +196,15 @@
   * Or if you don't care about the reverse relationship, you can set `related_name='+'`
 ### Generic relationships
 * When possible, we want relationships to be app agnostic (loosely coupled) and be able to be used in multiple places without having to customize it
-* What we need is a generic way to define an object
-  * Two things: **type** and **ID**
-    * This allows us to find the table and then use the ID to find the record (object) within the table (class)
-* To do this, we need to use a special abstract model class called `ContentType` when defining the foreign key
-  * Import it: `from django.contrib.contenttypes.models import ContentType`
-  * Use in relationship: `models.ForeignKey(ContentType)`
+* What we need is a generic way to define an object: **type** and **ID**
+  * This allows us to find the table and then use the ID to find the record (object) within the table (class)
+* **To do this, we need 3 things**:
+  * A special abstract model class called `ContentType` when defining the foreign key
+    * `content_type = models.ForeignKey(ContentType)`
+  * An object ID
+    * `object_id = models.PositiveIntegerField()`
+  * The content object
+    * `content_object = GenericForeignKey`
 * For an example, see [`models.py`](https://github.com/robbiehume/mosh-django-tutorial/blob/main/tags/models.py) in the Mosh tutorial tags app
 
 ## Creating and querying class model instances 
