@@ -40,6 +40,16 @@
   * Then go into the project subdirectory (<proj_name>/<proj_name>) and add the app_name to `settings.py` `INSTALLED_APPS` list
 * `python manage.py runserver <optional_port_num>`: starts the project server
 
+## Project and App management
+### Removing an app from a project
+1. Remove all references / imports / foreign keys to the app  
+2. Remove models from `models.py`  
+3. Run `makemigrations` to generate table-deleting migration  
+4. Run tests locally and verify correctness  
+5. (Optional) [Squash](https://docs.djangoproject.com/en/5.1/topics/migrations/#migration-squashing) references in other apps' migrations if needed  
+6. Apply migrations using `python manage.py migrate`  
+7. Remove the app from `INSTALLED_APPS`  
+8. Delete the app folder from the project  
 
 ## Components:
 * **Apps:** At the heart of every Django website is apps, which are small pieces of the project that make up the entire website
