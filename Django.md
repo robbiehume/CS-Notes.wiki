@@ -165,6 +165,49 @@
   | Serving HTML web pages                     | Django `ListView`, `DetailView`, etc.           | Separate stack (Django CBV)       |
 
 
+## Models in Django
+* A Model in Django is a python class that generally maps to a single database table
+* SQLite comes with Django and is the default database
+  * To change to another DB, update `DATABASES` in `settings.py`
+
+### Creating a Model
+* To create a Model, we use a class structure inside of the relevant application’s `models.py` file
+* This class object will be a subclass of Django’s built-in class: `django.db.models.Model`
+* The model fields have specific types such as:
+  * `CharField`
+  * `BooleanField`
+  * `DateField`
+  * For a complete reference, refer to the [Django documentation](https://docs.djangoproject.com/en/3.0/ref/models/fields/#field-types)
+* Each field can also have constraints or options. For example:
+  * A `CharField` can have a `max_length` constraint, indicating the maximum numbers of characters allowed.
+  * Any field can have a `unique` option specifying that only unique instances of that field are allowed in the table.
+
+### Model class structure
+* Example of a blog post Model class: 
+  * ```py
+    from django.db import models
+
+    class Post(models.Model):
+        author = models.ForeignKey(User, on_delete=models.CASCADE)
+        title = models.CharField(max_length=200)
+        text = models.TextField()
+        created_date = models.DateTimeField(default=timezone.now)
+        published_date = models.DateTimeField(blank=True, null=True)
+    ```
+  * Field types: 
+    * `models.CharField`: this is how we define text with a limited number of characters.
+    * `models.TextField`: this is for long text without a limit. Sounds ideal for blog post content, right?
+    * `models.DateTimeField`: this is for a date and time.
+    * `models.ForeignKey`: this is a link to another model
+  * Field validation options:
+    * `null`: if **True**, Django will store empty values as **NULL** in the database. Default is **False**
+    * `blank`: if **True**, the field is allowed to be blank. Default is **False**
+    * `db_column`: the name of the database column to use for the field it is applied to. If this isn’t given, Django will use the field’s name
+    * `default`: the default value for the field. This can be a value or a callable object. If callable, it will be called every time a new object is created
+    * `help_text`: extra “help” text to be displayed with the form widget. This is useful for documentation even if our field isn’t used on a form
+    * `primary_key`: if **True**, this field is the primary key for the model
+
+
 ## Creating / defining class model objects (in `models.py`)
 * Django automatically handles the id field and uses it as the primary key
 * But if you want, you can set a different primary key:
@@ -362,48 +405,6 @@
   * This syntax can only be used for single-line comments (no newlines are permitted between the `{# and #}` delimiters)
   * If you need to comment-out a multi-line portion of the template, see the [comment](https://docs.djangoproject.com/en/3.0/ref/templates/builtins/#std:templatetag-comment) tag
 
-
-## Models in Django
-* A Model in Django is a python class that generally maps to a single database table
-* SQLite comes with Django and is the default database
-  * To change to another DB, update `DATABASES` in `settings.py`
-
-### Creating a Model
-* To create a Model, we use a class structure inside of the relevant application’s `models.py` file
-* This class object will be a subclass of Django’s built-in class: `django.db.models.Model`
-* The model fields have specific types such as:
-  * `CharField`
-  * `BooleanField`
-  * `DateField`
-  * For a complete reference, refer to the [Django documentation](https://docs.djangoproject.com/en/3.0/ref/models/fields/#field-types)
-* Each field can also have constraints or options. For example:
-  * A `CharField` can have a `max_length` constraint, indicating the maximum numbers of characters allowed.
-  * Any field can have a `unique` option specifying that only unique instances of that field are allowed in the table.
-
-### Model class structure
-* Example of a blog post Model class: 
-  * ```py
-    from django.db import models
-
-    class Post(models.Model):
-        author = models.ForeignKey(User, on_delete=models.CASCADE)
-        title = models.CharField(max_length=200)
-        text = models.TextField()
-        created_date = models.DateTimeField(default=timezone.now)
-        published_date = models.DateTimeField(blank=True, null=True)
-    ```
-  * Field types: 
-    * `models.CharField`: this is how we define text with a limited number of characters.
-    * `models.TextField`: this is for long text without a limit. Sounds ideal for blog post content, right?
-    * `models.DateTimeField`: this is for a date and time.
-    * `models.ForeignKey`: this is a link to another model
-  * Field validation options:
-    * `null`: if **True**, Django will store empty values as **NULL** in the database. Default is **False**
-    * `blank`: if **True**, the field is allowed to be blank. Default is **False**
-    * `db_column`: the name of the database column to use for the field it is applied to. If this isn’t given, Django will use the field’s name
-    * `default`: the default value for the field. This can be a value or a callable object. If callable, it will be called every time a new object is created
-    * `help_text`: extra “help” text to be displayed with the form widget. This is useful for documentation even if our field isn’t used on a form
-    * `primary_key`: if **True**, this field is the primary key for the model
 
 ## Django REST Framework (DRF)
 * Must add `'rest_framework'` to the `INSTALLED_APPS` in `settings.py`
