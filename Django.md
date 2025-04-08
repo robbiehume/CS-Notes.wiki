@@ -175,9 +175,12 @@
 * SQLite comes with Django and is the default database
   * To change to another DB, update `DATABASES` in `settings.py`
 
-### Creating a Model
+### Creating / defining a Model (in `models.py`)
 * To create a Model, we use a class structure inside of the relevant application’s `models.py` file
 * This class object will be a subclass of Django’s built-in class: `django.db.models.Model`
+* Django automatically handles the id field and uses it as the primary key
+* But if you want, you can set a different primary key:
+  * E.g. for a product, set it as a SKU number: `sku = models.CharField(max_length=10, primary_key=True)`
 * The model fields have specific types such as:
   * `CharField`
   * `BooleanField`
@@ -199,48 +202,42 @@
         created_date = models.DateTimeField(default=timezone.now)
         published_date = models.DateTimeField(blank=True, null=True)
     ```
-  * Field types: 
-    * **Strings**:
-      * `CharField`: this is how we define text with a limited number of characters.
-      * `TextField`: this is for long text without a limit
-    * **Numbers**:
-      * `IntegerField`
-      * `DecimalField`
-    * `DateField`/`DateTimeField`: for dates with and without times 
-      * Specific options:
-        * `auto_now`:
-        * `auto_now_add`:
-    * `ForeignKey`: this is a link to another model
+* Field types: 
+  * **Strings**:
+    * `CharField`: this is how we define text with a limited number of characters.
+    * `TextField`: this is for long text without a limit
+  * **Numbers**:
+    * `IntegerField`
+    * `DecimalField`
+  * `DateField`/`DateTimeField`: for dates with and without times 
+    * Specific options:
+      * `auto_now`:
+      * `auto_now_add`:
+  * `ForeignKey`: this is a link to another model
+* Field validation options:
+  * `null`: if **True**, Django will store empty values as **NULL** in the database. Default is **False**
+  * `blank`: if **True**, the field is allowed to be blank. Default is **False**
+  * `max_length`:
+  * `db_column`: the name of the database column to use for the field it is applied to. If this isn’t given, Django will use the field’s name
+  * `default`: the default value for the field. This can be a value or a callable object. If callable, it will be called every time a new object is created
+  * `help_text`: extra “help” text to be displayed with the form widget. This is useful for documentation even if our field isn’t used on a form
+  * `primary_key`: if **True**, this field is the primary key for the model
+ 
 
-  * Field validation options:
-    * `null`: if **True**, Django will store empty values as **NULL** in the database. Default is **False**
-    * `blank`: if **True**, the field is allowed to be blank. Default is **False**
-    * `max_length`:
-    * `db_column`: the name of the database column to use for the field it is applied to. If this isn’t given, Django will use the field’s name
-    * `default`: the default value for the field. This can be a value or a callable object. If callable, it will be called every time a new object is created
-    * `help_text`: extra “help” text to be displayed with the form widget. This is useful for documentation even if our field isn’t used on a form
-    * `primary_key`: if **True**, this field is the primary key for the model
-  * 
-
-
-## Creating / defining class model objects (in `models.py`)
-* Django automatically handles the id field and uses it as the primary key
-* But if you want, you can set a different primary key:
-  * E.g. for a product, set it as a SKU number: `sku = models.CharField(max_length=10, primary_key=True)`
-### Class (AKA Entity or Model) relationships:
-  * You can define relationships in either class, as Django will automatically create the reverse relationship
-    * It will use the default names below, or you can pass in `related_name=<attr_name_for_related_model>` 
-      * If you do use `related_name`s, it's best to do it consistently across your project or it will get ugly / hard to maintain
-    * | Relationship | Forward | Reverse | Reverse Name (default) |
-      |--------------|---------|---------|------------------------|
-      | `ForeignKey` | Many-to-One | One-to-Many | `<related_model>_set` |
-      | `ManyToManyField` | Many-to-Many | Many-to-Many | `<related_model>_set` |
-      | `OneToOneField` | One-to-One | One-to-One | `<related_model>` (no `_set`) |
+## Class (AKA Entity or Model) relationships:
+* You can define relationships in either class, as Django will automatically create the reverse relationship
+  * It will use the default names below, or you can pass in `related_name=<attr_name_for_related_model>` 
+    * If you do use `related_name`s, it's best to do it consistently across your project or it will get ugly / hard to maintain
 ### Relationship types: 
   * **One-to-one**: `customer = models.OneToOneField(Customer, on_delete=models.CASCADE, primary_key=True)`
   * **One-to-many**: `customer = models.ForeignKey(Customer, on_delete=models.PROTECT)` 
     * Use `PROTECT` if you don't want to delete the object if the customer is deleted 
   * **Many-to-many**: `customer = models.ManyToManyField(Customer)` 
+  * | Relationship | Forward | Reverse | Reverse Name (default) |
+    |--------------|---------|---------|------------------------|
+    | `ForeignKey` | Many-to-One | One-to-Many | `<related_model>_set` |
+    | `ManyToManyField` | Many-to-Many | Many-to-Many | `<related_model>_set` |
+    | `OneToOneField` | One-to-One | One-to-One | `<related_model>` (no `_set`) |
 ### Handling circular dependencies:
 * A **circular dependency** occurs when two classes depend on each other at the same time
 * To handle this, you can set `related_name` to another name that doesn't clash
