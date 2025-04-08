@@ -6,6 +6,7 @@ Welcome to the CS-Notes wiki!
 * [Code Smells Catalog](https://luzkan.github.io/smells/)
 * [DZone RefCards](https://dzone.com/refcardz?sort=popular)
 * [Roadmaps](https://roadmap.sh/)
+* [Mockaroo dummy data genertor](https://www.mockaroo.com/)
 
 **Dive further into:**
 * Processes and threads 
