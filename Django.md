@@ -319,7 +319,7 @@
 * **NOTE**: tags must always have an end tag
   * Ex: `{% endfor %}`, `{% endif %}`, `{% endfor %}`
 * **`for` tag**: used to loop over each item in an iterable 
-  * ```
+  * ```py
     <ul>
     {% for element in name_of_list %}
         <li>{{ element }}</li>
@@ -382,7 +382,7 @@
 
 ### Model class structure
 * Example of a blog post Model class: 
-  * ```
+  * ```py
     from django.db import models
 
     class Post(models.Model):
