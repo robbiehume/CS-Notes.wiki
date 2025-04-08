@@ -200,42 +200,33 @@
         published_date = models.DateTimeField(blank=True, null=True)
     ```
   * Field types: 
-    * `models.CharField`: this is how we define text with a limited number of characters.
-    * `models.TextField`: this is for long text without a limit. Sounds ideal for blog post content, right?
-    * `models.DateTimeField`: this is for a date and time.
-    * `models.ForeignKey`: this is a link to another model
+    * **Strings**:
+      * `CharField`: this is how we define text with a limited number of characters.
+      * `TextField`: this is for long text without a limit
+    * **Numbers**:
+      * `IntegerField`
+      * `DecimalField`
+    * `DateField`/`DateTimeField`: for dates with and without times 
+      * Specific options:
+        * `auto_now`:
+        * `auto_now_add`:
+    * `ForeignKey`: this is a link to another model
+
   * Field validation options:
     * `null`: if **True**, Django will store empty values as **NULL** in the database. Default is **False**
     * `blank`: if **True**, the field is allowed to be blank. Default is **False**
+    * `max_length`:
     * `db_column`: the name of the database column to use for the field it is applied to. If this isn’t given, Django will use the field’s name
     * `default`: the default value for the field. This can be a value or a callable object. If callable, it will be called every time a new object is created
     * `help_text`: extra “help” text to be displayed with the form widget. This is useful for documentation even if our field isn’t used on a form
     * `primary_key`: if **True**, this field is the primary key for the model
+  * 
 
 
 ## Creating / defining class model objects (in `models.py`)
 * Django automatically handles the id field and uses it as the primary key
 * But if you want, you can set a different primary key:
   * E.g. for a product, set it as a SKU number: `sku = models.CharField(max_length=10, primary_key=True)`
-### Field types: `models.<field_type>`
-* `TextField`:
-* **Numbers**:
-  * `IntegerField`
-  * `DecimalField`
-* `DateField`/`DateTimeField`: for dates with and without times 
-  * Specific options:
-    * `auto_now`:
-    * `auto_now_add`:
-### Field options:
-* `max_length`
-### `on_delete` options:
-  * |        Option         |                                    Behavior                                             |
-    |-----------------------|-----------------------------------------------------------------------------------------|
-    | `models.CASCADE`      | Deletes the related objects too (cascades deletion)                                     |
-    | `models.PROTECT`      | Prevents deletion by raising a `ProtectedError`                                         |
-    | `models.SET_NULL`     | Sets the foreign key field to `NULL` (requires `null=True`)                             |
-    | `models.RESTRICT`     | Like `PROTECT`, but less strict and only raises an error if there are dependent objects |
-  * These three cover **90%+ of real-world cases** you'll encounter when working with Django models
 ### Class (AKA Entity or Model) relationships:
   * You can define relationships in either class, as Django will automatically create the reverse relationship
     * It will use the default names below, or you can pass in `related_name=<attr_name_for_related_model>` 
@@ -269,6 +260,12 @@
 * Use `GenericRelation` on target models:
   * `comments = GenericRelation(Comment)`
   * This adds a reverse accessor: `post.comments.all()`
+### `on_delete` options:
+  * These 4 cover **90%+ of real-world cases** you'll encounter when working with Django models
+    * `models.CASCADE`: Deletes the related objects too (cascades deletion)                                     
+    * `models.PROTECT`: Prevents deletion by raising a `ProtectedError`                                         
+    * `models.SET_NULL`: Sets the foreign key field to `NULL` (requires `null=True`)                             
+    * `models.RESTRICT`: Like `PROTECT`, but less strict and only raises an error if there are dependent objects 
 
 ## Creating and querying class model instances 
 **`TodoList` is just an example class for the below code snippets**
