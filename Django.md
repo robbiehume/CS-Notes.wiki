@@ -123,7 +123,12 @@
   * `python manage.py migrate`
   * The migration is some automated code that Django will apply to the database, which allows you to change your models and update them, while maintaining that data and not breaking any previous schema or data
     * It's like git commit history
-  * See exact SQL equivalent of a migration: `python manage.py sqlmigrate my_app <migration_number>`; example number: `0001`
+  * **See exact SQL equivalent of a migration**: `python manage.py sqlmigrate my_app <migration_number>`
+    * Example: `python manage.py sqlmigrate my_app 0002`
+  * **Revert back to a specific migration**:
+    * Example: `python manage.py migrate my_app 0002`
+    * **NOTE**: this only affects the database, not the migration files themselves
+      * If you also want to delete migration files, delete them manually and run `python manage.py makemigrations`
 * ```py
   from django.db import models
 
