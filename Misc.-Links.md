@@ -17,3 +17,7 @@
 * [Software Engineering Body of Knowledge](https://www.computer.org/education/bodies-of-knowledge/software-engineering)
 * [DZone](https://dzone.com/refcardz?sort=popular)
   * Useful RefCards and posts 
+
+
+**Projects / Apps to look into**:
+* [Cookiecutter](https://www.cookiecutter.io/article-post/cookiecutter-alternatives)
