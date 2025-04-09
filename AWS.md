@@ -37,7 +37,7 @@
 * [How to connect to your Linux instance](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/AccessingInstances.html)
 * [Getting started with AWS VPCs](https://docs.aws.amazon.com/vpc/latest/userguide/vpc-getting-started.html)
 * [Create an ASG using a launch template](https://docs.aws.amazon.com/autoscaling/ec2/userguide/create-asg-launch-template.html)
-
+* [AWS SAM tutorial](https://catalog.workshops.aws/complete-aws-sam/en-US/module-0-getting-started)
 
 ---
 
