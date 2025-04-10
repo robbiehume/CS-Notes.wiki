@@ -4,6 +4,7 @@
 
 [Unix vs Linux](https://opensource.com/article/18/5/differences-between-linux-and-unix)
 
+[GNU / Linux / BSD history explanation](https://www.reddit.com/r/linuxquestions/comments/1dcvvrx/comment/l80xpdi)
 
 ## Unix vs Linux
 ### Unix
