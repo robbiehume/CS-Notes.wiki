@@ -139,19 +139,19 @@
   |---------------|-----------------------------|-------------|--------|--------|
   | Date/Time     | `CURRENT_DATE`              | ✅          | ✅    | ✅     |
   | Date/Time     | `CURRENT_TIMESTAMP`         | ✅          | ✅    | ✅     |
-  | Date/Time     | `NOW()`                      | ✅          | ✅    | ❌ (Use datetime('now') instead)     |
-  | Date/Time     | `EXTRACT(<YEAR, MONTH, DAY> FROM <date>) `    | ✅          | ✅    | ❌ (use `strftime('%Y', date)` instead) |
-  | Date/Time     | `YEAR(<date>), MONTH(<date>), DAY(<date>)`     | ❌          | ✅    | ✅     |
-  | Date/Time     | `DATE_ADD()`                  | ❌          | ✅    | ❌     |
-  | Date/Time     | `SYSDATE`                     | ✅          | ✅    | ❌     |
-  | Strings       | `CONCAT()`                    | ✅          | ✅    | ❌     |
-  | Strings       | `\|\|` for concatenation    | ✅          | ❌    | ✅     |
-  | Strings       | `STRING_AGG()`                | ✅          | ❌    | ❌     |
-  | Strings       | `GROUP_CONCAT()`              | ❌          | ✅    | ❌     |
+  | Date/Time     | `NOW()`                      | ✅          | ✅    | ❌ (Use `datetime('now')`, `CURRENT_TIMESTAMP`)     |
+  | Date/Time     | `EXTRACT(<YEAR, MONTH, DAY> FROM <date>) `    | ✅          | ✅    | ❌ (use `strftime('%Y', date)`, etc.) |
+  | Date/Time     | `YEAR(<date>), MONTH(<date>), DAY(<date>)`     | ❌ (Use `EXTRACT`) | ✅   | ❌ (use `strftime('%Y', date)`, etc.)     |
+  | Date/Time     | `DATE_ADD()`                  | ❌ (Use interval arithmetic +)  | ✅    | ❌ (Use `datetime(date, '+X units')`) |
+  | Date/Time     | `SYSDATE`                     | ❌ (Core) / ✅ (with `orafce` ext) | ✅ (Note behavior difference vs `NOW()`)  | ❌     |
+  | Strings       | `CONCAT()`                    | ✅          | ✅    | ❌  Use `\|\|` |
+  | Strings       | `\|\|` for concatenation    | ✅          | ❌ (`\|\|` is logical OR) | ✅     |
+  | Strings       | `STRING_AGG()`                | ✅          | ❌ (Use `GROUP_CONCAT`) | ❌ (Use `GROUP_CONCAT`) |
+  | Strings       | `GROUP_CONCAT()`              | ❌ (Use `STRING_AGG`) | ✅    | ✅     |
   | Strings       | `TRIM()`                      | ✅          | ✅    | ✅     |
   | Strings       | `INITCAP()`                   | ✅          | ❌    | ❌     |
   | Logic/Null    | `COALESCE()`, `NULLIF()`        | ✅          | ✅    | ✅     |
-  | Other         | `RETURNING`                   | ✅          | ❌    | ❌     |
+  | Other         | `RETURNING`                   | ✅          | ❌    | ✅ (Since v3.35.0)     |
 
 
 ### Can combine multiple functions
