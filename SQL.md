@@ -137,13 +137,14 @@
 ### Comparison Table
 * | Category      | Feature                     | PostgreSQL  | MySQL  | SQLite |
   |---------------|-----------------------------|-------------|--------|--------|
-  | Date/Time     | `CURRENT_DATE`                | ✅          | ✅    | ✅     |
-  | Date/Time     | `CURRENT_TIMESTAMP`, `NOW()`    | ✅          | ✅    | ✅     |
-  | Date/Time     | `EXTRACT(<YEAR, MONTH, DAY> FROM <date>) `    | ✅          | ✅    | ✅     |
+  | Date/Time     | `CURRENT_DATE`              | ✅          | ✅    | ✅     |
+  | Date/Time     | `CURRENT_TIMESTAMP`         | ✅          | ✅    | ✅     |
+  | Date/Time     | `NOW()`                      | ✅          | ✅    | ❌ (Use datetime('now') instead)     |
+  | Date/Time     | `EXTRACT(<YEAR, MONTH, DAY> FROM <date>) `    | ✅          | ✅    | ❌ (use `strftime('%Y', date)` instead) |
   | Date/Time     | `YEAR(<date>), MONTH(<date>), DAY(<date>)`     | ❌          | ✅    | ✅     |
   | Date/Time     | `DATE_ADD()`                  | ❌          | ✅    | ❌     |
   | Date/Time     | `SYSDATE`                     | ✅          | ✅    | ❌     |
-  | Strings       | `CONCAT()`                    | ✅          | ✅    | ✅     |
+  | Strings       | `CONCAT()`                    | ✅          | ✅    | ❌     |
   | Strings       | `\|\|` for concatenation    | ✅          | ❌    | ✅     |
   | Strings       | `STRING_AGG()`                | ✅          | ❌    | ❌     |
   | Strings       | `GROUP_CONCAT()`              | ❌          | ✅    | ❌     |
