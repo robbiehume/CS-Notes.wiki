@@ -133,7 +133,32 @@
     * If any of the query steps say "Using full table", then it's potentially making your query slower
 * **`\G`**: in MySQL / MariaDB can add `\G` to the end before (or instead of) the semicolon to display a better row format for the results
 
-## Utility Functions
+## Built-in Utility Functions
+### Comparison Table
+* | Category      | Feature                     | PostgreSQL  | MySQL  | SQLite |
+  |---------------|-----------------------------|-------------|--------|--------|
+  | Date/Time     | CURRENT_DATE                | ✅          | ✅    | ✅     |
+  | Date/Time     | CURRENT_TIMESTAMP           | ✅          | ✅    | ✅     |
+  | Date/Time     | NOW()                       | ✅          | ✅    | ✅     |
+  | Date/Time     | EXTRACT(YEAR FROM date)     | ✅          | ✅    | ✅     |
+  | Date/Time     | DATE_ADD()                  | ❌          | ✅    | ❌     |
+  | Date/Time     | SYSDATE                     | ✅          | ✅    | ❌     |
+  | Strings       | CONCAT()                    | ✅          | ✅    | ✅     |
+  | Strings       | `\|\|` for concatenation    | ✅          | ❌    | ✅     |
+  | Strings       | STRING_AGG()                | ✅          | ❌    | ❌     |
+  | Strings       | GROUP_CONCAT()              | ❌          | ✅    | ❌     |
+  | Strings       | TRIM()                      | ✅          | ✅    | ✅     |
+  | Strings       | INITCAP()                   | ✅          | ❌    | ❌     |
+  | Logic/Null    | COALESCE()                  | ✅          | ✅    | ✅     |
+  | Logic/Null    | NULLIF()                    | ✅          | ✅    | ✅     |
+  | Aggregates    | SUM()                       | ✅          | ✅    | ✅     |
+  | Aggregates    | AVG()                       | ✅          | ✅    | ✅     |
+  | Aggregates    | COUNT()                     | ✅          | ✅    | ✅     |
+  | Control Flow  | CASE WHEN                   | ✅          | ✅    | ✅     |
+  | Other         | LIMIT                       | ✅          | ✅    | ✅     |
+  | Other         | RETURNING                   | ✅          | ❌    | ❌     |
+  | Other         | UPSERT (ON CONFLICT)        | ✅          | ✅    | ✅     |
+
 ### Can combine multiple functions
 * Ex: `SELECT ROUND(AVG(CHAR_LENGTH(COALESCE(summary, ''))), 2) AS avg_summary_length`
 
