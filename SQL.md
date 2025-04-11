@@ -24,7 +24,7 @@
 * Return the number of desired results + 1 so you know if there's more to get on the next page or not 
 
 ## Table data: `INSERT`, `UPDATE`, and `DELETE`
-### `INSERT`
+### Inserting data: `INSERT`
 * **Insert data**: all fields
   * ```sql
     INSERT INTO user 
@@ -41,6 +41,41 @@
     VALUES 
       (5, 'Alice')
       (6, 'Bob'); 
+    ```
+### Modifying data: `UPDATE`
+* **Modify column field**:
+  * ```sql
+    UPDATE user 
+    SET name = 'Robert'
+    WHERE id = 6;
+    ```
+* **Modify multiple columns**:
+    ```sql
+    UPDATE user 
+    SET name = 'Robert', age = 18
+    WHERE id = 6;
+    ```
+* **Modify multiple rows**:
+    ```sql
+    UPDATE user 
+    SET age = 18
+    WHERE id < 4;
+    ```
+* **Modify column field (with arithmetic operations)**:
+  * ```sql
+    UPDATE user 
+    SET age = 1 + age
+    WHERE id = 6;
+    ```
+### Deleting data: `DELETE`
+* **Delete row**:
+  * ```sql
+    DELETE FROM user 
+    WHERE id = 6;
+    ```
+* **Delete all rows**:
+  * ```sql
+    DELETE FROM user;
     ```
 
 ## Joins ([link](https://www.freecodecamp.org/news/sql-join-types-inner-join-vs-outer-join-example/))
