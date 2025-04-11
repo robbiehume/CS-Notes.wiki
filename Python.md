@@ -286,13 +286,13 @@
 ## Concurrent, asynchronous, multiprocessing
 * `concurrent.futures` allows for easy integration of async functionality for certain parts of a mostly synchronous program 
 
-## Performance / memory considerations
+## Performance / memory optimization considerations
 * **Sets** (O(1)) have faster lookup times than **lists** (O(n))
 * **List comprehensions** / **generator expressions** are typically faster than `filter()` / `map()` / `reduce()` combinations
 * **Generator expressions** are preferred over **list comprehensions** when possible
   * Generator expressions produce values on-the-fly and are more memory-efficient and typically faster than list comprehensions, as it avoids creating an intermediate list
   * However, generator expressions can be **slower** than list comprehensions for **small datasets** due to the overhead of creating the iterator
-
+* `if not my_list` is **~2x** faster than `if len(my_list) == 0`
 
 ## `itertools`
 [itertools tutorial / documentation](https://www.pythoncheatsheet.org/modules/itertools-module)
