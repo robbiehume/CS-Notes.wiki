@@ -23,6 +23,25 @@
 ## Tips and tricks
 * Return the number of desired results + 1 so you know if there's more to get on the next page or not 
 
+## Table data: `INSERT`, `UPDATE`, and `DELETE`
+### `INSERT`
+* **Insert data**: all fields
+  * ```sql
+    INSERT INTO user 
+    VALUES (5, 'Alice', 9); 
+    ```
+* **Insert partial data**:
+    ```sql
+    INSERT INTO user (id, name)
+    VALUES (5, 'Alice'); 
+    ```
+* **Insert multiple rows**:
+    ```sql
+    INSERT INTO user (id, name)
+    VALUES 
+      (5, 'Alice')
+      (6, 'Bob'); 
+    ```
 
 ## Joins ([link](https://www.freecodecamp.org/news/sql-join-types-inner-join-vs-outer-join-example/))
 * <img src="https://github.com/user-attachments/assets/1f3f812d-b921-4a18-9b13-807967facffc" width="500">
