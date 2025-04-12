@@ -155,12 +155,12 @@
 
 
 ### Can combine multiple functions
-* Ex: `SELECT ROUND(AVG(CHAR_LENGTH(COALESCE(summary, ''))), 2) AS avg_summary_length`
+* Ex: `SELECT ROUND(AVG(LENGTH(COALESCE(summary, ''))), 2) AS avg_summary_length`
 
 ### `COALESCE(col_name, 'default value')`
 * Replaces NULL or empty values with 'default value'
 
-### `CHAR_LENGTH(col_name)`
+### `LENGTH(col_name)`
 * Returns the number of characters in a string
 
 ### `ROUND(col_name, <decimal_places>)`
