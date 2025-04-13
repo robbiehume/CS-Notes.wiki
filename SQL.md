@@ -14,6 +14,9 @@
 * CASE statement
 * VIEWs: virtual tables
 * Window functions 
+* Correlate subqueries
+* Recursive
+* Pivot tables
 
 ## General
 * Always use single quotes (`'`) for strings to ensure compatibility across different SQL dialects
