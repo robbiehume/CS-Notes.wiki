@@ -8,7 +8,6 @@
   * Squirrel, Toad 
 
 ## Look into 
-* offset, limit
 * Indexes
 * Stored procedures
 * CASE statement
