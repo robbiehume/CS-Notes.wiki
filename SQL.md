@@ -14,6 +14,7 @@
 * VIEWs: virtual tables
 * Window functions 
 * Correlated subqueries
+* Scalar subqueries
 * Recursive CTEs
 * Pivot tables
 
