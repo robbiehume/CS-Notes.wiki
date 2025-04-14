@@ -621,12 +621,29 @@ def insert_keywords(cursor, r_id, keywords):
 * Split string on delimiter:
   * **MySQL**: `SUBSTRING_INDEX()` 
     * `SUBSTRING_INDEX(str, delim, n)`
-      * `str`: the full string you're operating on
+      * `str`: the full string to split
       * `delim`: the delimiter (e.g. '.')
       * `n` (count): how many parts to include; if:
         * **positive**: returns everything **before** the nth occurrence of `delim`
         * **negative**: returns everything **after** the nth-to-last occurrence of `delim`
-  * **MySQL**: `split_part()` 
+      * Ex:
+        ```sql
+        SELECT SUBSTRING_INDEX('www.example.com', '.', 1);   -- returns 'www'
+        SELECT SUBSTRING_INDEX('www.example.com', '.', 2);   -- returns 'www.example'
+        SELECT SUBSTRING_INDEX('www.example.com', '.', -1);  -- returns 'com'
+        SELECT SUBSTRING_INDEX('www.example.com', '.', -2);  -- returns 'example.com'
+        ```
+  * **PostgreSQL**: `split_part()` 
+    * `split_part(str, delim, index)`
+      * `str`: the full string to split
+      * `delim`: the delimiter (e.g. '.')
+      * `index`: the 1-based index of the part you want
+      * Ex:
+        ```sql
+           SELECT split_part('www.example.com', '.', 1);  -- 'www'
+           SELECT split_part('www.example.com', '.', 2);  -- 'example'
+           SELECT split_part('www.example.com', '.', 3);  -- 'com'
+        ```
 
 
 
