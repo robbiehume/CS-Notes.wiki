@@ -633,7 +633,7 @@ def insert_keywords(cursor, r_id, keywords):
         SELECT SUBSTRING_INDEX('www.example.com', '.', -1);  -- returns 'com'
         SELECT SUBSTRING_INDEX('www.example.com', '.', -2);  -- returns 'example.com'
         ```
-  * **PostgreSQL**: `split_part()` 
+  * **PostgreSQL**: `split_part()`, `string_to_array()` 
     * `split_part(str, delim, index)`
       * `str`: the full string to split
       * `delim`: the delimiter (e.g. '.')
@@ -644,6 +644,14 @@ def insert_keywords(cursor, r_id, keywords):
            SELECT split_part('www.example.com', '.', 2);  -- 'example'
            SELECT split_part('www.example.com', '.', 3);  -- 'com'
         ```
-
+    * `string_to_array(str, delim)`
+      * `str`: the full string to split
+      * `delim`: the delimiter (e.g. '.')
+      * Ex:
+        ```sql
+           SELECT (string_to_array('www.example.com', '.'))[1];  -- 'www'
+           SELECT (string_to_array('www.example.com', '.'))[2];  -- 'example'
+           SELECT (string_to_array('www.example.com', '.'))[3];  -- 'com'
+        ```
 
 
