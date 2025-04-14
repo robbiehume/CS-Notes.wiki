@@ -225,10 +225,13 @@
 * You don't need to `SELECT` the column you're applying the ORDER BY to
 * Can order by multiple columns (will order by the first, and use the second column to order any rows that have the same first column value)
  
-### **`LIMIT`**:
+### **`LIMIT`** (and offsets):
 * Can provide an limit of how many results to select: `LIMIT 5`
-* Can also add an offset: `LIMIT offset, count`; 
-  * Ex: `LIMIT 10, 5`; gets 5 results starting at result 10 (or 9?)
+* Can also add an offset: 
+  * **MySQL**: `LIMIT offset, count`; 
+    * Ex: `LIMIT 10, 5`; skips 10 rows, returns the next 5
+  * **PostgreSQL**: `LIMIT count OFFSET offset`; 
+    * Ex: `LIMIT 5 OFFSET 10`; skips 10 rows, returns the next 5
 
 ### **`LIKE`**:
 * On some RDBMS, `LIKE` is case-sensitive; on others it's not
