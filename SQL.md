@@ -5,7 +5,7 @@
 * [Write SQL like a pro](https://medium.com/learning-sql/writing-sql-like-a-pro-advanced-techniques-showcased-in-a-real-life-scenario-2811a848d34a)
  
 ### SQL software
-  * Squirrel, toad 
+  * Squirrel, Toad 
 
 ## Look into 
 * offset, limit
@@ -127,12 +127,12 @@
 * **Alternate key**: a candidate key that currently is not a primary key
 * **Composite key**: a combination of more than one field/column of a table
 * **Unique key**: a set of one or more fields/columns of a table that uniquely identify a record in a table
-  * It's like a primary key, but it can accept only one NULLvalue and it can not have duplicate values, while PK doesn't allow any NULL or duplicate values
+  * It's like a primary key, but it can accept only one NULL value and it can not have duplicate values, while PK doesn't allow any NULL or duplicate values
 * **Foreign key**: a field/column in the table that is the primary key in another table
 
 
 ## General Notes
-* **`explain`**: In MySQL / MariaDB (different keyword in others?), you can add "explain" to the beginning of the query to see each step it takes
+* **`EXPLAIN`**: In MySQL / MariaDB (different keyword in others?), you can add "EXPLAIN" to the beginning of the query to see each step it takes
     * If any of the query steps say "Using full table", then it's potentially making your query slower
 * **`\G`**: in MySQL / MariaDB can add `\G` to the end before (or instead of) the semicolon to display a better row format for the results
 
@@ -264,7 +264,7 @@
     SELECT * FROM files WHERE filename LIKE 'report_2023_%.pdf';  -- Matches filenames starting with "report_2023_" and ending with ".pdf"
     ```
 * **Performance Tips**:
-  * Avoid using `LIKE '%pattern%'` on large datasets as it prevents the use of indexes and can slow down queries.
+  * Avoid using `LIKE '%pattern%'` on large datasets as it prevents the use of indexes and can slow down queries
   * Consider using **full-text search** or indexed columns for better performance
  
 ### **`CASE`**:
@@ -294,7 +294,7 @@
   SELECT 
     CASE 
       WHEN item_count > 0 THEN 'True'
-      ELSE 'False END AS laptop_views,
+      ELSE 'False'
     END AS contains_items
   FROM inventory;
   ```
@@ -367,7 +367,7 @@
     * With `PARTITION BY`:
       * The window function **resets for each partition (group)**
 
-## How to speed up (optimize) a query:
+## How to speed up (optimize) a query to improve performance:
 * Indexing
 * Optimizing `JOIN`s
 * Avoiding `SELECT *` (retrieve only necessary data)
@@ -375,6 +375,7 @@
 * Use `LIMIT` to restrict the number of rows returned 
 * Try to avoid subqueries and use `JOIN`s where possible 
 * Stored procedures?
+* Can use `EXPLAIN ANALYZE`
 
 ### Stored procedures
 * Stored procedures are recompiled collections of SQL statements that are saved and stored in a database for repeated use
