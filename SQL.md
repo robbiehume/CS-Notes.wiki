@@ -14,8 +14,8 @@
 * CASE statement
 * VIEWs: virtual tables
 * Window functions 
-* Correlate subqueries
-* Recursive
+* Correlated subqueries
+* Recursive CTEs
 * Pivot tables
 
 ## General
@@ -618,3 +618,15 @@ def insert_keywords(cursor, r_id, keywords):
     FROM Books
     GROUP BY publisher;
     ```
+* Split string on delimiter:
+  * **MySQL**: `SUBSTRING_INDEX()` 
+    * `SUBSTRING_INDEX(str, delim, n)`
+      * `str`: the full string you're operating on
+      * `delim`: the delimiter (e.g. '.')
+      * `n` (count): how many parts to include; if:
+        * **positive**: returns everything **before** the nth occurrence of `delim`
+        * **negative**: returns everything **after** the nth-to-last occurrence of `delim`
+  * **MySQL**: `split_part()` 
+
+
+
