@@ -109,10 +109,10 @@
 * **Self Join**: joins a table to itself; same as an inner join with itself
   * **Use**: you need to compare rows within the same table
 
-**Table alisases**:
+**Table aliases**:
 * ```sql
      SELECT t.id
-     FROM table_name t    // or FROM table_name AS t
+     FROM table_name t    -- or FROM table_name AS t
   ```
 
 ## Types of keys:
@@ -126,7 +126,7 @@
   * There is only one chosen primary key
 * **Alternate key**: a candidate key that currently is not a primary key
 * **Composite key**: a combination of more than one field/column of a table
-* **Unique key**: a set of one or more fields/columns of a tale that uniquely identify a record in a table
+* **Unique key**: a set of one or more fields/columns of a table that uniquely identify a record in a table
   * It's like a primary key, but it can accept only one NULLvalue and it can not have duplicate values, while PK doesn't allow any NULL or duplicate values
 * **Foreign key**: a field/column in the table that is the primary key in another table
 
@@ -230,7 +230,7 @@
  
 ### **`LIMIT`**:
 * Can provide an limit of how many results to select: `LIMIT 5`
-* Can also add an offset: `LIKE offset, limit_num`; 
+* Can also add an offset: `LIMIT offset, count`; 
   * Ex: `LIMIT 10, 5`; gets 5 results starting at result 10 (or 9?)
 
 ### **`LIKE`**:
@@ -294,7 +294,7 @@
   SELECT 
     CASE 
       WHEN item_count > 0 THEN 'True'
-      ELSE 'False END) AS laptop_views,
+      ELSE 'False END AS laptop_views,
     END AS contains_items
   FROM inventory;
   ```
@@ -427,7 +427,7 @@
     SELECT MAX(number_of_cats)
     FROM (SELECT breed, COUNT(*) AS number_of_cats
           FROM cat
-          GROUP BY breed) breed_count  // need this subquery table alias
+          GROUP BY breed) breed_count  -- need this subquery table alias
     ```
 
 ### **`ALL`**
@@ -519,7 +519,7 @@
 ## **Syntax differences between MySQL (MariaDB), PostgreSQL, and SQLite**
 * MySQL: not case-sensitive, can use either "" or ''
 * PostgreSQL: case-sensitive, can only use ''
-* SQLite: case-sensitive, ca use either "" or ''
+* SQLite: case-sensitive, can use either "" or ''
 
 
 ## Complex Queries
@@ -653,5 +653,3 @@ def insert_keywords(cursor, r_id, keywords):
            SELECT (string_to_array('www.example.com', '.'))[2];  -- 'example'
            SELECT (string_to_array('www.example.com', '.'))[3];  -- 'com'
         ```
-
-
