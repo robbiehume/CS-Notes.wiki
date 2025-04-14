@@ -269,7 +269,7 @@
   | **Case Control** | `BINARY` keyword or `REGEXP_LIKE` flags | Use `~` vs `~*`, or flags in functions |
   | **Extraction** | `REGEXP_SUBSTR()`                       | `substring()`, `regexp_match[es]()`    |
   | **Replacement** | `REGEXP_REPLACE()`                      | `regexp_replace()`                     |
-  | **Pattern Syntax**| POSIX ERE                               | POSIX ERE                              |
+  | **Usage Example** (all that start with 'A') | `WHERE col REGEXP '^A'`               | `WHERE col ~ '^A'`                     |
 
 ### **`CASE`**:
 * It's a conditional expression that allows you to perform logical checks and return different values based on the conditions 
