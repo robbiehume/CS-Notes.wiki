@@ -138,23 +138,23 @@
 
 ## Built-in Utility Functions
 ### Comparison Table
-* | Category      | Feature                     | PostgreSQL  | MySQL  | SQLite |
-  |---------------|-----------------------------|-------------|--------|--------|
-  | Date/Time     | `CURRENT_DATE`              | ✅          | ✅    | ✅     |
-  | Date/Time     | `CURRENT_TIMESTAMP`         | ✅          | ✅    | ✅     |
-  | Date/Time     | `NOW()`                      | ✅          | ✅    | ❌ (Use `datetime('now')`, `CURRENT_TIMESTAMP`)     |
-  | Date/Time     | `EXTRACT(<YEAR, MONTH, DAY> FROM <date>) `    | ✅          | ✅    | ❌ (use `strftime('%Y', date)`, etc.) |
-  | Date/Time     | `YEAR(<date>), MONTH(<date>), DAY(<date>)`     | ❌ (Use `EXTRACT`) | ✅   | ❌ (use `strftime('%Y', date)`, etc.)     |
-  | Date/Time     | `DATE_ADD()`                  | ❌ (Use interval arithmetic +)  | ✅    | ❌ (Use `datetime(date, '+X units')`) |
-  | Date/Time     | `SYSDATE`                     | ❌ (Core) / ✅ (with `orafce` ext) | ✅ (Note behavior difference vs `NOW()`)  | ❌     |
-  | Strings       | `CONCAT()`                    | ✅          | ✅    | ❌  Use `\|\|` |
-  | Strings       | `\|\|` for concatenation    | ✅          | ❌ (`\|\|` is logical OR) | ✅     |
-  | Strings       | `STRING_AGG()`                | ✅          | ❌ (Use `GROUP_CONCAT`) | ❌ (Use `GROUP_CONCAT`) |
-  | Strings       | `GROUP_CONCAT()`              | ❌ (Use `STRING_AGG`) | ✅    | ✅     |
-  | Strings       | `TRIM()`                      | ✅          | ✅    | ✅     |
-  | Strings       | `INITCAP()`                   | ✅          | ❌    | ❌     |
-  | Logic/Null    | `COALESCE()`, `NULLIF()`        | ✅          | ✅    | ✅     |
-  | Other         | `RETURNING`                   | ✅          | ❌    | ✅ (Since v3.35.0)     |
+* | Category        | Feature                       | PostgreSQL    | MySQL    | SQLite   |
+  |:---------------:|:-----------------------------:|:-------------:|:--------:|:--------:|
+  | Date/Time       | `CURRENT_DATE`                  | ✅          | ✅    | ✅     |
+  | Date/Time       | `CURRENT_TIMESTAMP`             | ✅          | ✅    | ✅     |
+  | Date/Time       | `NOW()`                         | ✅          | ✅    | ❌ (Use `datetime('now')`, `CURRENT_TIMESTAMP`)     |
+  | Date/Time       | `EXTRACT(<YEAR, MONTH, DAY> FROM <date>) `    | ✅          | ✅    | ❌ (use `strftime('%Y', date)`, etc.) |
+  | Date/Time       | `YEAR(<date>), MONTH(<date>), DAY(<date>)`     | ❌ (Use `EXTRACT`) | ✅   | ❌ (use `strftime('%Y', date)`, etc.)     |
+  | Date/Time       | `DATE_ADD()`                  | ❌ (Use interval arithmetic +)  | ✅    | ❌ (Use `datetime(date, '+X units')`) |
+  | Date/Time       | `SYSDATE`                     | ❌ (Core) / ✅ (with `orafce` ext) | ✅ (Note behavior difference vs `NOW()`)  | ❌     |
+  | Strings         | `CONCAT()`                    | ✅          | ✅    | ❌  Use `\|\|` |
+  | Strings         | `\|\|` for concatenation    | ✅          | ❌ (`\|\|` is logical OR) | ✅     |
+  | Strings         | `STRING_AGG()`                | ✅          | ❌ (Use `GROUP_CONCAT`) | ❌ (Use `GROUP_CONCAT`) |
+  | Strings         | `GROUP_CONCAT()`              | ❌ (Use `STRING_AGG`) | ✅    | ✅     |
+  | Strings         | `TRIM()`                      | ✅          | ✅    | ✅     |
+  | Strings         | `INITCAP()`                   | ✅          | ❌    | ❌     |
+  | Logic/Null      | `COALESCE()`, `NULLIF()`        | ✅          | ✅    | ✅     |
+  | Other           | `RETURNING`                   | ✅          | ❌    | ✅ (Since v3.35.0)     |
 
 
 ### Can combine multiple functions
@@ -187,7 +187,6 @@
   | Standard Aggregate | `SELECT SUM(sales) FROM table`               | No                   |
   | Grouped Aggregate  | `SELECT region, SUM(sales) GROUP BY region`  | Yes                  |
   | Window Function    | `SELECT SUM(sales) OVER (...) FROM table`    | No (uses `OVER`)     |
-
 
 
 ### **`GROUP BY`**:
@@ -225,8 +224,6 @@
 ### **`ORDER BY`**:
 * You don't need to `SELECT` the column you're applying the ORDER BY to
 * Can order by multiple columns (will order by the first, and use the second column to order any rows that have the same first column value)
-
-
  
 ### **`LIMIT`**:
 * Can provide an limit of how many results to select: `LIMIT 5`
@@ -245,10 +242,6 @@
       WHERE title LIKE '% %'  -- Ensure the title has more than one word (contains a space between one or more characters on both sides)
       WHERE LOWER(title) NOT LIKE '%z%'  -- Exclude titles containing 'z' (case-insensitive)
       ```
-  * `[]`: matches any single character within the brackets; 
-    * ```sql
-      WHERE title LIKE '[AB]%'  -- Matches titles starting with either "A" or "B"
-      ``` 
 * **Common use cases**:
   * ```sql
     -- Search for substrings
@@ -267,6 +260,17 @@
   * Avoid using `LIKE '%pattern%'` on large datasets as it prevents the use of indexes and can slow down queries
   * Consider using **full-text search** or indexed columns for better performance
  
+### **Regex**:
+* | Feature           | MySQL                                   | PostgreSQL                             |
+  | :----------------: | :--------------------------------------: | :-------------------------------------: |
+  | **Matching Op** | `REGEXP`, `RLIKE`                       | `~` (case-sens), `~*` (case-insens)    |
+  | **Negated Op** | `NOT REGEXP`, `NOT RLIKE`               | `!~` (case-sens), `!~*` (case-insens)  |
+  | **Case Default** | Insensitive                             | Sensitive (depends on `~` vs `~*`)     |
+  | **Case Control** | `BINARY` keyword or `REGEXP_LIKE` flags | Use `~` vs `~*`, or flags in functions |
+  | **Extraction** | `REGEXP_SUBSTR()`                       | `substring()`, `regexp_match[es]()`    |
+  | **Replacement** | `REGEXP_REPLACE()`                      | `regexp_replace()`                     |
+  | **Pattern Syntax**| POSIX ERE                               | POSIX ERE                              |
+
 ### **`CASE`**:
 * It's a conditional expression that allows you to perform logical checks and return different values based on the conditions 
   * It's similar to an if/else statement
