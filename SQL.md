@@ -10,7 +10,6 @@
 ## Look into 
 * Indexes
 * Stored procedures
-* CASE statement
 * VIEWs: virtual tables
 * Window functions 
 * Correlated subqueries
@@ -411,8 +410,17 @@
   * They can be included in the `WHERE`, `FROM`, or `SELECT` clauses of the main query
 * Can use them with the `ANY` or `ALL` keywords if the subquery can return multiple rows
 * Can also use them with the `IN` operator
-* Scalar subqueries: return a single value, or exactly one row and exactly one column
-  * Ex: 
+* Ex of subquery in FROM (find most number of cats in one breed)
+  * ```sql
+    SELECT MAX(number_of_cats)
+    FROM (SELECT breed, COUNT(*) AS number_of_cats
+          FROM cat
+          GROUP BY breed) breed_count  -- need this subquery table alias
+    ```
+
+### **Scalar subqueries**: 
+  * return a single value, or exactly one row and exactly one column
+  * Ex: get paintings with a price higher than the average painting
     ```sql
         SELECT name, listed_price
         FROM paintings
@@ -421,22 +429,44 @@
             FROM paintings
         );
     ```
-* Multirow subqueries: return either one column with multiple rows (i.e. a list of values) or multiple columns with multiple rows (i.e. tables)
-* Correlated subqueries: where the inner query relies on information from the outer query
-  * They refer to the table from the outer query
-  * Each subquery is processed one-by-one for each value in the outer query
-  * You can even use them in the SELECT statement of the outer query
+### Correlated subqueries: 
+* **Overview**:
+  * A **correlated subquery** is a subquery that depends on the outer query for its values
+  * It's evaluated **once per row** of the outer query, making it useful for **row-wise comparisons** and **context-aware filtering**
+* 🔍 **What Makes It "Correlated"?**
+  * The subquery **references a column** from the outer query
+  * It **cannot be run independently** of the outer query
+  * It’s evaluated **repeatedly**—once for each row in the outer query
+* 📌 **Where can it be used?**
+  * In the `WHERE` clause: to filter rows based on dynamic comparisons
+  * In the `SELECT` clause: to return a value computed per row
+  * Also usable in `HAVING` and `FROM` (less common)
+* In `SELECT`:
+    * Ex: for each cat, computes the average age of all cats sharing the same name
     * ```sql
-      SELECT name, (SELECT AVG(age) FROM cats c2 WHERE c2.name = c1.name)
-      FROM cats c1
+      SELECT 
+         name, 
+         (SELECT AVG(age) 
+          FROM cats c2 
+          WHERE c2.name = c1.name) AS avg_age_for_name
+      FROM cats c1;
       ```
-* Ex of subquery in FROM (find most number of cats in one breed)
+* In `WHERE`:
+  * Ex: find all countries whose area is smaller than or equal to the smallest city area within that country
   * ```sql
-    SELECT MAX(number_of_cats)
-    FROM (SELECT breed, COUNT(*) AS number_of_cats
-          FROM cat
-          GROUP BY breed) breed_count  -- need this subquery table alias
+    SELECT * 
+    FROM country
+    WHERE area <= (
+      SELECT MIN(area) 
+      FROM city
+      WHERE city.country_id = country.id
+    );
     ```
+  * Why would we use such a query? It can be very convenient if we want to check whether there any are errors in our database
+    * If this query returned anything other than nothing, we would know that something fishy is going on in our records
+
+### Multirow subqueries:
+* Return either one column with multiple rows (i.e. a list of values) or multiple columns with multiple rows (i.e. tables)
 
 ### **`ALL`**
 * True if the comparison is true for ALL of the values of the subquery
@@ -457,18 +487,6 @@
   * If it returns NULL, then it's not added (skipped)
 * Can use the NOT operator to inverse the EXISTS clause
 
-### Correlated queries 
-* **Correlated queries** are subqueries that are dependent on the main query
-* Ex: find all countries whose area is equal to or smaller than the minimum city area in that particular country
-  ```sql
-  SELECT * FROM country
-  WHERE area <= (
-    SELECT MIN(area) FROM city
-    WHERE city.country_id = country.id
-  );
-  ```
-  * Why would we use such a query? It can be very convenient if we want to check whether there any are errors in our database
-    * If this query returned anything other than nothing, we would know that something fishy is going on in our records
 
 ## **CTEs (common table expressions)** aka WITH
 * https://learnsql.com/blog/what-is-sql-cte/
@@ -478,13 +496,13 @@
 * Can be used in SELECT, INSERT, UPDATE, DELETE, and MERGE statements
 * Ex: 
   * ```sql
-        
     --CTE
-	WITH cte_sales AS
-		(SELECT EmployeeID, COUNT(*) AS OrderID 
-		 FROM Orders
-		 GROUP BY EmployeeID)
-	--Query using CTE
+	WITH cte_sales AS (
+	    SELECT EmployeeID, COUNT(*) AS OrderID 
+	    FROM Orders
+	    GROUP BY EmployeeID
+        )
+    --Query using CTE
 	SELECT AVG(OrderID) AS average_orders_per_employee
 	FROM cte_sales; 
     ```
