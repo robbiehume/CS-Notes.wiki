@@ -265,7 +265,7 @@
     ```
 * **Performance Tips**:
   * Avoid using `LIKE '%pattern%'` on large datasets as it prevents the use of indexes and can slow down queries.
-  * Consider using **full-text search** or indexed columns for better performance.
+  * Consider using **full-text search** or indexed columns for better performance
  
 ### **`CASE`**:
 * It's a conditional expression that allows you to perform logical checks and return different values based on the conditions 
