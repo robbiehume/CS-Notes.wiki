@@ -33,12 +33,12 @@
     VALUES (5, 'Alice', 9); 
     ```
 * **Insert partial data**:
-    ```sql
+  * ```sql
     INSERT INTO user (id, name)
     VALUES (5, 'Alice'); 
     ```
 * **Insert multiple rows**:
-    ```sql
+  * ```sql
     INSERT INTO user (id, name)
     VALUES 
       (5, 'Alice')
@@ -52,13 +52,13 @@
     WHERE id = 6;
     ```
 * **Modify multiple columns**:
-    ```sql
+  * ```sql
     UPDATE user 
     SET name = 'Robert', age = 18
     WHERE id = 6;
     ```
 * **Modify multiple rows**:
-    ```sql
+  * ```sql
     UPDATE user 
     SET age = 18
     WHERE id < 4;
