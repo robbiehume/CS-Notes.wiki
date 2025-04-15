@@ -415,7 +415,7 @@
     SELECT MAX(number_of_cats)
     FROM (SELECT breed, COUNT(*) AS number_of_cats
           FROM cat
-          GROUP BY breed) breed_count  -- need this subquery table alias
+          GROUP BY breed) breed_count   -- need this subquery table alias
     ```
 
 ### **Scalar subqueries**: 
@@ -468,6 +468,20 @@
 ### Multirow subqueries:
 * Return either one column with multiple rows (i.e. a list of values) or multiple columns with multiple rows (i.e. tables)
 
+### **`IN`**:
+* If you want to get rows that have certain values you can use IN instead of multiple `=` statements
+* Ex: `WHERE color = 'red' OR color = 'blue'`  -->  `WHERE color IN ('red', 'blue')`
+* Can also use it in subqueries
+  * Ex: get the price of trips to cities with populations greater than 100,000
+  * ```sql
+    SELECT price
+    FROM trip
+    WHERE city_id IN (
+      SELECT id
+      FROM city
+      WHERE population > 100000
+    );
+    ```
 ### **`ALL`**
 * True if the comparison is true for ALL of the values of the subquery
 * Can be used with logical operators: `= ALL`, `!= ALL`, `> ALL`, `>= ALL`, `< ALL`, `<= ALL`
@@ -478,6 +492,7 @@
     SELECT population FROM city
   );
   ```
+
 ### **`ANY`**
 * True if the comparison is true for ANY of the values of the subquery
 * Same syntax and logical operators as `ALL`, just different logic
