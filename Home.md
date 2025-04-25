@@ -88,6 +88,7 @@ Welcome to the CS-Notes wiki!
 **Single topic pages**
 * [AI Notes](https://github.com/robbiehume/CS-Notes/wiki/AI)
   * [AWS AI](https://github.com/robbiehume/CS-Notes/wiki/AWS-AI)
+* [Web Scraping (Beautiful Soup, Selenium, Scrapy, etc.)](https://github.com/robbiehume/CS-Notes/wiki/Web-Scraping)
 * [Misc. Topics (Solr, etc.)](https://github.com/robbiehume/CS-Notes/wiki/Misc.-Topics)
 * [git notes](https://github.com/robbiehume/CS-Notes/wiki/Git-Notes)
 * [vim notes](https://github.com/robbiehume/CS-Notes/wiki/vim-notes)
