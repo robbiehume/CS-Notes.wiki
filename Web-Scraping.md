@@ -24,11 +24,58 @@
     soup = BeautifulSoup(response.content, 'html.parser')
     ```
 
+## Methods
+* | Method                   | Purpose                                       | Example Usage                         |
+  |:------------------------|:---------------------------------------------|:-------------------------------------|
+  | `BeautifulSoup(html, parser)` | Create a BeautifulSoup object              | `soup = BeautifulSoup(html, 'html.parser')` |
+  | `find(name, attrs)`      | Find **first** matching tag                  | `soup.find('p', class_='title')`      |
+  | `find_all(name, attrs)`  | Find **all** matching tags                   | `soup.find_all('a')`                  |
+  | `select(css_selector)`   | Find tags using **CSS selectors**            | `soup.select('div > p.title')`        |
+  | `select_one(css_selector)` | Find **first** match using CSS selectors   | `soup.select_one('p.content')`        |
+  | `tag.text` or `tag.get_text()` | Extract **text** inside a tag             | `title.get_text()`                   |
+  | `tag['attribute']`       | Get a **specific attribute**                 | `link['href']`                       |
+  | `tag.attrs`              | Get **all attributes** of a tag              | `tag.attrs`                          |
+  | `tag.parent`             | Access the **parent** tag                    | `p_tag.parent`                       |
+  | `tag.children`           | Iterate over **direct children**             | `for child in div_tag.children`       |
+  | `tag.descendants`        | Iterate over **all nested children**         | `for descendant in div_tag.descendants` |
+  | `tag.next_sibling`       | Go to the **next sibling**                   | `p_tag.next_sibling`                  |
+  | `tag.previous_sibling`   | Go to the **previous sibling**               | `p_tag.previous_sibling`              |
+  | `tag.string.replace_with('new text')` | Replace text inside a tag     | `h1.string.replace_with('New Title')` |
+  | `tag.decompose()`        | **Remove** the tag from the tree             | `p_tag.decompose()`                   |
+
+
 ## Retrieve elements
 * **Initialize tree parser**: `soup = BeautifulSoup(html_doc, 'html.parser')`
 * **Get element(s)**: `soup.body.div ...`
 * **View formatted element(s)**: `soup.prettify()`; `soup.body.div.prettify()`
 * **Get element attribute**: `soup.body.div.a.get('href')`
+
+## Searching the tree:
+* `.find(name, attrs, recursive, string)`: finds the **first** matching tag
+* `.find_all(name, attrs, recursive, string)`: finds **all** matching tags (returns a list)
+* `.select(css_selector)`: find tags using **CSS selectors** (powerful)
+* `.select_one(css_selector)`: find the **first** match via CSS selector
+* `.get_text()`: extracts all text inside a tag
+
+## Modifying the tree:
+* `tag.string.replace_with('new text')`: replace text inside a tag
+* `tag.insert(position, new_tag)`: insert a new tag
+* `tag.decompose()`: remove a tag from the tree
+
+## Mini example:
+* ```py
+  from bs4 import BeautifulSoup
+
+  html = '<div><p class="title">Title</p><p class="content">Content</p></div>'
+  soup = BeautifulSoup(html, 'html.parser')
+
+  title = soup.find('p', class_='title')     # find a <p> with class="title"
+  print(title.text)                          # Output: Title
+
+  content = soup.select_one('p.content')      # select using CSS selector
+  print(content.get_text())                   # Output: Content
+  ```
+
 
 ## Soup HTML tree
 * `.tag`
