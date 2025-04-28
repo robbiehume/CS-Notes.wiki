@@ -7,6 +7,7 @@ Welcome to the CS-Notes wiki!
 * [DZone RefCards](https://dzone.com/refcardz?sort=popular)
 * [Roadmaps](https://roadmap.sh/)
 * [Mockaroo dummy data genertor](https://www.mockaroo.com/)
+* [Aggregated list of resources](https://strategizeyourcareer.com/p/from-zero-to-software-engineer-100)
 
 **Dive further into:**
 * Processes and threads 
