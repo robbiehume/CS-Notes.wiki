@@ -15,13 +15,18 @@
     
     with open('page.html', 'r') as f:
         html_doc = f.read()
-    tree = BeautifulSoup(html_doc, 'html.parser')  # Parse using BeautifulSoup
-    print(tree.body.div.p.text)  # print the p element content
+    soup = BeautifulSoup(html_doc, 'html.parser')  # Parse using BeautifulSoup
+    print(soup.body.div.p.text)  # print the p element content
+    ```
+* **NOTE**: to handle the response decoding process effectively, it is always better to use `.content` instead of `.text` while using Beautiful Soup
+  * ```py
+    response = requests.get("https://quotes.toscrape.com/")
+    soup = BeautifulSoup(response.content, 'html.parser')
     ```
 
 ## Retrieve elements
-* **Initialize tree parser**: `tree = BeautifulSoup(html_doc, 'html.parser')`
-* **View formatted tree**: `tree.prettify()`
-* **Get element**: `tree.body.div ...`
-* **Get element attribute**: `tree.body.div.a.get('href')`
+* **Initialize tree parser**: `soup = BeautifulSoup(html_doc, 'html.parser')`
+* **Get element(s)**: `soup.body.div ...`
+* **View formatted element(s)**: `soup.prettify()`; `soup.body.div.prettify()`
+* **Get element attribute**: `soup.body.div.a.get('href')`
 
