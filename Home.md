@@ -11,7 +11,11 @@ Welcome to the CS-Notes wiki!
 
 **Dive further into:**
 * Processes and threads 
-* how nginx / apache specifically work
+* How nginx / apache specifically work
+* How bash redirects work
+* `awk`
+* Add .inputrc/readline shortcut for ctrl-i to paste
+* regex
 
 **Networking & Web**
 * [TCP / IP Notes](https://github.com/robbiehume/CS-Notes/wiki/TCP-%5C---IP-Notes)
