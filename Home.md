@@ -10,7 +10,7 @@ Welcome to the CS-Notes wiki!
 * [Aggregated list of resources](https://strategizeyourcareer.com/p/from-zero-to-software-engineer-100)
 
 **Dive further into:**
-* Processes and threads 
+* Processes & threads 
 * How nginx / apache specifically work
 * How bash redirects work
 * `awk`
