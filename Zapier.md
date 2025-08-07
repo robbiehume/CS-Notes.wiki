@@ -14,5 +14,14 @@
 ## Types of triggers 
 ### Time-based 
 * Time-based triggers are set up to run automatically, saving you time and keeping your workflow consistent 
-* **Note**: zapier sets all times to UTC, so need to calculate it based on your timezone 
-  * Although setting the timezone in your profile (which I did) should override that
+* Time-based types:
+  * Set time schedule 
+  * Calendar/Event based
+  * Misc.: weather, 
+
+
+### App-based
+Tips:
+1. Select "Event" based on how much you want to automate vs human-in-the-loop, like adding emails to a to-do list, or turning weblinks from slack into blog posts
+2. Determine the "App" or "Event" based on how wide or narrow your use case, like creating a new customer profile from an online purchase 
+3. Determine the "App" or "Event" based on inputs you get to start with 
