@@ -312,5 +312,11 @@ ___
           show = diff-highlight | less
           diff = diff-highlight | less
       ```
+  - Or even better, install `diff-so-fancy`
+    - Then run:
+        ```bash
+        git config --global core.pager "diff-so-fancy | less --tabs=4 -RF"
+        git config --global interactive.diffFilter "diff-so-fancy --patch"
+        ```
 
 ### Miscellaneous Utilities
