@@ -10,7 +10,7 @@
 * [Rosetta code](https://rosettacode.org/wiki/Rosetta_Code): shows how to do something in different languages
 
 ### Data structure and Algorithms
-* [https://visualgo.net/en
+* https://visualgo.net/en - good visualizations 
 
 ### **Misc.:**
 * [DigitalOcean](https://www.digitalocean.com)
