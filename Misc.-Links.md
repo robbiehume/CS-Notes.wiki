@@ -8,6 +8,7 @@
 * [programiz.com](https://www.programiz.com/)
 * [w3schools.com](https://www.w3schools.com)
 * [Rosetta code](https://rosettacode.org/wiki/Rosetta_Code): shows how to do something in different languages
+* https://shipthatcode.com/ - free hands on learning through building actual systems, not just tutorials 
 
 ### Data structure and Algorithms
 * https://visualgo.net/en - good visualizations 
