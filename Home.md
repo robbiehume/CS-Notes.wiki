@@ -1,5 +1,6 @@
 Welcome to the CS-Notes wiki!
 
+* [Resources](https://github.com/robbiehume/CS-Notes/wiki/Resources)
 * [Misc. Links](https://github.com/robbiehume/CS-Notes/wiki/Misc.-Links)
 * [Code Visualizer](https://pythontutor.com/render.html#mode=display)
 * [Refactoring Resource](https://refactoring.com/catalog/)
