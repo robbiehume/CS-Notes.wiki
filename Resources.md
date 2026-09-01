@@ -4,3 +4,4 @@
 ## Books
 - Pragmatic Programmer
 - A philosophy of software design - John Ousterhout
+- The Design Concept - Frederick P. Brookes
