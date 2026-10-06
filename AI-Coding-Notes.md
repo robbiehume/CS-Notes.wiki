@@ -21,4 +21,14 @@
   * Also make sure you review its work 
 
 
+## Uncle Bob on Software Fundamentals in the Age of AI ([link](https://www.youtube.com/watch?v=zcLPGC-tvgk))
+- His approach is to start pulling himself a bit away from the code and full human review, to construct scaffolding around the code so that you don’t have to interact with it much yourself and the agent is constrained enough so that it doesn't make a mistake 
+- You can try to stuff everything in a CLAUDE.md, but that can get long and they can just treat them as "guidelines" and not actually follow them 
+- There's a "lost in the middle" phenomenon where the stuff at the very beginning and end of the conversation have more prominence than the stuff in the middle and can get forgotten 
+- The key with agents is to trim that initial prompt down to the absolute minimum where you can get as much of it as possible into it's a priority and then do deterministic tools after the fact. 
+- 
+
+
+
+
 
