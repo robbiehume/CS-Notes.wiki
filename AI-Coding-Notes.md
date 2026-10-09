@@ -1,5 +1,14 @@
 ## Overview
 
+## General Notes
+- Need to have good restraints, testing, verification 
+  - Manual QA
+  - Tests: unit tests, integration tests, architecture tests
+  - Mutation testing 
+  - Skills to tell agent how to test/verify code it produces
+  - Can build custom debuggers, add harnesses to ensure whatever code is produced works correctly
+  - Can make/use tools to help validate the functionality of the app/code
+  -  
 
 ## Claude Code
 ### Workflow
