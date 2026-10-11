@@ -49,7 +49,18 @@
   - Then goes through a QA agent who takes the QA document and turns it into an executable script that manipulates the system and comes up with a deterministic result 
 - It's important to keep the direction/trajectory of the model and it's context window focused and unconfused where it knows the direction its going in and everything in the context window is consistent, then its not going to have crazy hallucinations or misalignment 
 - Planning up front 
-  - 
+  - The tempation is to specify, specify, specify but that's where the waterfall method went wrong where all the heavy upfront planning makes a mess of everything, because what comes out at the end doesn't looks like the plan and never has
+  - The temptation with agents is to do the same thing and plan, plan, plan. Then we'll give it to the agent
+  - Uncle Bob tried this but its always a disaster where you make the plan but as the agents are running, you as the human realize that they can't follow that plan because you didn't think of everything, and they're not as wise as you are. 
+    - So they're running off on some half-baked plan, and you have to stop, back up, rewrite the plan, and then start them over
+  - So he's given up on that and started to try an agile approach, where they do a story or two and then he'll look at the architecture at the end and maybe manually get involved
+    - Then a few more stories, and so on
+- $1 house analogy
+  - As-you-go changes are cheap now with AI. The up front planning can be expensive 
+- Bob uses spec as ephemeral starting points that can change, and doesn't persist them 
+- Source code is the 
+- The thing he's been doing lately is instead of creating a specification that defines what he wants or defines what he has, he looks at the end result and says, "Well, that is a specification." 
+  - He's got a bunch of custom tools he built for testing and keeping them in a harness
 
 
 
