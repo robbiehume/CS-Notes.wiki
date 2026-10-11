@@ -34,10 +34,22 @@
 - His approach is to start pulling himself a bit away from the code and full human review, to construct scaffolding around the code so that you don’t have to interact with it much yourself and the agent is constrained enough so that it doesn't make a mistake 
 - You can try to stuff everything in a CLAUDE.md, but that can get long and they can just treat them as "guidelines" and not actually follow them 
 - There's a "lost in the middle" phenomenon where the stuff at the very beginning and end of the conversation have more prominence than the stuff in the middle and can get forgotten 
-- The key with agents is to trim that initial prompt down to the absolute minimum where you can get as much of it as possible into it's a priority and then do deterministic tools after the fact. 
-- 
-
-
+- The key with agents is to trim that initial prompt down to the absolute minimum where you can get as much of it as possible into it's a priority and then do deterministic/automated tools/checks after the fact
+- When using the automated checks, you're slowing it down and putting it in a "loop" by basically saying "you must change the code until this tool(s) say that it's okay"
+- Matt thinks large Multi-agent architecture/flows can get overwhelming and keep you out of the loop, but it can be useful to break out separate implementation and review agents
+  - First have it do the implementation and its kind of like a red-green refactor approach, where the implementer writes the bad tests nd then make it work. It doesn't have to make it beautiful 
+  - Then the reviewer comes in and it doesn't have to do the exploration because it already has the diff from the implementer, and it knows exactly what its reviewing
+    - Then you compile a lot more steering instructions in there because the task is much less constrained 
+- Uncle Bob likes multi agents to keep things focused though 
+- He uses a specifier that takes a human written document and turns it into a gherkin and QA procedure (system test)
+  - Have it write it from a human's point of view "You are a human. You are operating this system at the UI. You must prove that the system works"
+  - Then those documents feed into the coder whose job is to write unit tests and the code that implements the described "story" and also get the gherkin tests working 
+  - Then once that's working, that gets fed into a cleaner agent, who's job is to run crap analysis and general code review and clean up whatever mess the implementer made
+  - Then it goes to a hardener who runs the mutation testing and is merciless
+  - Then goes through a QA agent who takes the QA document and turns it into an executable script that manipulates the system and comes up with a deterministic result 
+- It's important to keep the direction/trajectory of the model and it's context window focused and unconfused where it knows the direction its going in and everything in the context window is consistent, then its not going to have crazy hallucinations or misalignment 
+- Planning up front 
+  - 
 
 
 
