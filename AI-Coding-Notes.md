@@ -48,6 +48,7 @@
   - Then it goes to a hardener who runs the mutation testing and is merciless
   - Then goes through a QA agent who takes the QA document and turns it into an executable script that manipulates the system and comes up with a deterministic result 
 - It's important to keep the direction/trajectory of the model and it's context window focused and unconfused where it knows the direction its going in and everything in the context window is consistent, then its not going to have crazy hallucinations or misalignment 
+- @27 Bob uses an architecture viewer to visualize things and drill down as needed 
 - Planning up front 
   - The tempation is to specify, specify, specify but that's where the waterfall method went wrong where all the heavy upfront planning makes a mess of everything, because what comes out at the end doesn't looks like the plan and never has
   - The temptation with agents is to do the same thing and plan, plan, plan. Then we'll give it to the agent
@@ -61,6 +62,13 @@
 - Source code is the 
 - The thing he's been doing lately is instead of creating a specification that defines what he wants or defines what he has, he looks at the end result and says, "Well, that is a specification." 
   - He's got a bunch of custom tools he built for testing and keeping them in a harness
-
+- John Ousterhout strategic vs tactical programming: agents are good at lower level tactical but now are job as developers is to be the strategic 
+- Resources and books to grow as a strategic programmer 
+ - Tom DeMarco or Ed Yordan books 
+ - Programatic Programmer  
+- AI is just the next abstraction layer just like we went from binary, to Assembly, to C, to higher languages like Java and Python
+  - At each of those abstraction steps, there were people complaining that it was going to ruin everything, just like they are where they are with AI
+  - All the software fundamentals stay the same, and things aren't changing. It's just a new abstraction layer
+  - Even Plato back then said that writing was going to make people stupider lol
 
 
