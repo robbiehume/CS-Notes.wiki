@@ -72,3 +72,4 @@
   - Even Plato back then said that writing was going to make people stupider lol
 
 
+## How To Be A Great Engineer In The AI Era | Mitchell Hashimoto ([link](https://www.youtube.com/watch?v=qHrXR1KYVjg))
